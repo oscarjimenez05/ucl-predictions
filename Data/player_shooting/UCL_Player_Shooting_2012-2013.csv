@@ -1,0 +1,699 @@
+﻿Year,Rk,Player,Nation,Pos,Country,Squad,Age,Born,90s,Gls,Sh,SoT,SoT%,Sh/90,SoT/90,G/Sh,G/SoT,PK,PKatt,Matches,Player_ID,Source
+2012-2013,1,Ignazio Abate,it ITA,DFMF,it,Milan,25,1986,3.1,0,,0,,,0.00,,,0,0,Matches,1c529186,FBref (Sports Reference) - https://fbref.com/
+2012-2013,2,Christian Abbiati,it ITA,GK,it,Milan,35,1977,7.0,0,,0,,,0.00,,,0,0,Matches,322421c2,FBref (Sports Reference) - https://fbref.com/
+2012-2013,3,Djamel Abdoun,dz ALG,MF,gr,Olympiacos,26,1986,4.2,1,,7,,,1.68,,0.14,0,0,Matches,e2656e6f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,4,Francesco Acerbi,it ITA,DF,it,Milan,24,1988,1.9,0,,0,,,0.00,,,0,0,Matches,b96b595c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,5,Antonio Adán,es ESP,GK,es,Real Madrid,25,1987,1.0,0,,0,,,0.00,,,0,0,Matches,65d62814,FBref (Sports Reference) - https://fbref.com/
+2012-2013,6,Arijan Ademi,mk MKD,MF,hr,Dinamo Zagreb,21,1991,4.6,0,,2,,,0.43,,0.00,0,0,Matches,ee926a02,FBref (Sports Reference) - https://fbref.com/
+2012-2013,7,Adriano,br BRA,DFMF,es,Barcelona,27,1984,4.5,0,,7,,,1.56,,0.00,0,0,Matches,9d8586c4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,8,Luiz Adriano,br BRA,FWMF,ua,Shakhtar D.,25,1987,6.7,3,,8,,,1.19,,0.38,0,0,Matches,2557c196,FBref (Sports Reference) - https://fbref.com/
+2012-2013,9,Ibrahim Afellay,nl NED,FWMF,de,Schalke 04,26,1986,2.5,1,,4,,,1.59,,0.25,0,0,Matches,9a8c6673,FBref (Sports Reference) - https://fbref.com/
+2012-2013,10,Sergio Agüero,ar ARG,FW,eng,Manchester City,24,1988,4.3,2,,12,,,2.76,,0.17,1,1,Matches,4d034881,FBref (Sports Reference) - https://fbref.com/
+2012-2013,11,Matías Aguirregaray,uy URU,DFMF,ro,CFR Cluj,23,1989,2.1,0,,1,,,0.48,,0.00,0,0,Matches,8617e3d9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,12,Pablo Aimar,ar ARG,MF,pt,Benfica,32,1979,1.0,0,,1,,,0.97,,0.00,0,0,Matches,ab6c00d3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,13,Karim Aït-Fana,ma MAR,FWMF,fr,Montpellier,23,1989,0.9,1,,2,,,2.34,,0.50,0,0,Matches,e4f090b8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,14,David Alaba,at AUT,DFMF,de,Bayern Munich,20,1992,9.4,2,,7,,,0.75,,0.29,0,0,Matches,05439de2,FBref (Sports Reference) - https://fbref.com/
+2012-2013,15,Alan,pt POR,FWMF,pt,Braga,32,1979,5.5,5,,7,,,1.28,,0.71,1,1,Matches,039fa136,FBref (Sports Reference) - https://fbref.com/
+2012-2013,16,Jordi Alba,es ESP,DFMF,es,Barcelona,23,1989,9.0,2,,4,,,0.45,,0.50,0,0,Matches,4601e194,FBref (Sports Reference) - https://fbref.com/
+2012-2013,17,David Albelda,es ESP,DFMF,es,Valencia,34,1977,2.3,0,,0,,,0.00,,,0,0,Matches,def14f68,FBref (Sports Reference) - https://fbref.com/
+2012-2013,18,Luís Alberto,br BRA,MF,ro,CFR Cluj,28,1983,5.5,1,,4,,,0.73,,0.25,0,0,Matches,7e95a4db,FBref (Sports Reference) - https://fbref.com/
+2012-2013,19,Raúl Albiol,es ESP,DF,es,Real Madrid,26,1985,0.1,0,,0,,,0.00,,,0,0,Matches,4bd414c1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,20,Thiago Alcántara,es ESP,MF,es,Barcelona,21,1991,1.3,0,,0,,,0.00,,,0,0,Matches,77e84962,FBref (Sports Reference) - https://fbref.com/
+2012-2013,21,Toby Alderweireld,be BEL,DF,nl,Ajax,23,1989,6.0,0,,0,,,0.00,,,0,0,Matches,f7d50789,FBref (Sports Reference) - https://fbref.com/
+2012-2013,22,Alex,br BRA,DF,fr,Paris SG,30,1982,8.5,2,,4,,,0.47,,0.50,0,0,Matches,58721835,FBref (Sports Reference) - https://fbref.com/
+2012-2013,23,André Almeida,pt POR,DFMF,pt,Benfica,21,1990,3.2,0,,3,,,0.94,,0.00,0,0,Matches,67b3d74b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,24,Xabi Alonso,es ESP,MF,es,Real Madrid,30,1981,9.6,0,,2,,,0.21,,0.00,0,0,Matches,dc001a06,FBref (Sports Reference) - https://fbref.com/
+2012-2013,25,Hamit Altıntop,tr TUR,DFMF,tr,Galatasaray,29,1982,7.0,1,,8,,,1.14,,0.13,0,0,Matches,98e33da5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,26,Bruno Alves,pt POR,DF,ru,Zenit,30,1981,3.4,0,,0,,,0.00,,,0,0,Matches,585a73a8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,27,Dani Alves,br BRA,DFMF,es,Barcelona,29,1983,9.7,1,,2,,,0.21,,0.50,0,0,Matches,c9e99e49,FBref (Sports Reference) - https://fbref.com/
+2012-2013,28,Diego Alves,br BRA,GK,es,Valencia,27,1985,2.0,0,,0,,,0.00,,,0,0,Matches,12421a7c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,29,Edhar Alyakhnovich,by BLR,MF,by,BATE Borisov,25,1987,4.9,1,,4,,,0.81,,0.25,0,0,Matches,bb23c8df,FBref (Sports Reference) - https://fbref.com/
+2012-2013,30,Efe Ambrose,ng NGA,DF,sct,Celtic,23,1988,6.5,0,,2,,,0.31,,0.00,0,0,Matches,31e86a0f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,31,Massimo Ambrosini,it ITA,MF,it,Milan,35,1977,3.7,0,,0,,,0.00,,,0,0,Matches,26b20735,FBref (Sports Reference) - https://fbref.com/
+2012-2013,32,Marco Amelia,it ITA,GK,it,Milan,30,1982,1.0,0,,0,,,0.00,,,0,0,Matches,54da8e59,FBref (Sports Reference) - https://fbref.com/
+2012-2013,33,Rúben Amorim,pt POR,MF,pt,Braga,27,1985,4.8,0,,3,,,0.62,,0.00,0,0,Matches,a9dfa7ad,FBref (Sports Reference) - https://fbref.com/
+2012-2013,34,Nordin Amrabat,ma MAR,FWMF,tr,Galatasaray,25,1987,5.0,0,,6,,,1.19,,0.00,0,0,Matches,7c2a398c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,35,Jano Ananidze,ge GEO,MF,ru,Spartak Moscow,19,1992,1.2,0,,0,,,0.00,,,0,0,Matches,d8988c46,FBref (Sports Reference) - https://fbref.com/
+2012-2013,36,Anderson,br BRA,MF,eng,Manchester Utd,24,1988,2.9,0,,1,,,0.35,,0.00,0,0,Matches,ffcbeb74,FBref (Sports Reference) - https://fbref.com/
+2012-2013,37,Nuno André Coelho,pt POR,DF,pt,Braga,26,1986,5.0,0,,4,,,0.80,,0.00,0,0,Matches,a47b3845,FBref (Sports Reference) - https://fbref.com/
+2012-2013,38,Nicolas Anelka,fr FRA,FW,it,Juventus,33,1979,0.0,0,,0,,,0.00,,,0,0,Matches,931ed5e9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,39,Martin Angha,ch SUI,DF,eng,Arsenal,18,1994,0.1,0,,0,,,0.00,,,0,0,Matches,41a1a2c8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,40,Luca Antonini,it ITA,DFMF,it,Milan,29,1982,2.0,0,,0,,,0.00,,,0,0,Matches,09952eb7,FBref (Sports Reference) - https://fbref.com/
+2012-2013,41,Vitorino Antunes,pt POR,DF,es,Málaga,25,1987,4.0,0,,1,,,0.25,,0.00,0,0,Matches,3e4f735d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,42,Aleksandr Anyukov,ru RUS,DF,ru,Zenit,29,1982,5.9,0,,1,,,0.17,,0.00,0,0,Matches,02df3a4b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,43,Álvaro Arbeloa,es ESP,DF,es,Real Madrid,29,1983,6.0,0,,2,,,0.33,,0.00,0,0,Matches,6dc73abd,FBref (Sports Reference) - https://fbref.com/
+2012-2013,44,Ari,ru RUS,FW,ru,Spartak Moscow,26,1985,5.6,1,,3,,,0.54,,0.33,0,0,Matches,30643ce2,FBref (Sports Reference) - https://fbref.com/
+2012-2013,45,Sylvain Armand,fr FRA,DF,fr,Paris SG,31,1980,0.2,0,,0,,,0.00,,,0,0,Matches,cfa036c3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,46,Helton Arruda,br BRA,GK,pt,Porto,34,1978,8.0,0,,0,,,0.00,,,0,0,Matches,cef4f775,FBref (Sports Reference) - https://fbref.com/
+2012-2013,47,Andrey Arshavin,ru RUS,FWMF,eng,Arsenal,31,1981,0.6,0,,2,,,3.53,,0.00,0,0,Matches,8fd1ea1f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,48,Mikel Arteta,es ESP,MF,eng,Arsenal,30,1982,7.0,0,,0,,,0.00,,,0,0,Matches,d934d1e6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,49,Kwadwo Asamoah,gh GHA,DFMF,it,Juventus,23,1988,6.3,0,,0,,,0.00,,,0,0,Matches,089550f5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,50,Christian Atsu,gh GHA,FWMF,pt,Porto,20,1992,1.5,0,,6,,,3.97,,0.00,0,0,Matches,8816329f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,51,César Azpilicueta,es ESP,DFMF,eng,Chelsea,22,1989,0.7,0,,0,,,0.00,,,0,0,Matches,53cad200,FBref (Sports Reference) - https://fbref.com/
+2012-2013,52,Abdoulaye Ba,sn SEN,DF,pt,Porto,21,1991,1.8,0,,0,,,0.00,,,0,0,Matches,1f54ed90,FBref (Sports Reference) - https://fbref.com/
+2012-2013,53,Ryan Babel,nl NED,FWMF,nl,Ajax,25,1986,3.8,0,,4,,,1.06,,0.00,0,0,Matches,6438d426,FBref (Sports Reference) - https://fbref.com/
+2012-2013,54,Holger Badstuber,de GER,DF,de,Bayern Munich,23,1989,3.9,0,,1,,,0.26,,0.00,0,0,Matches,45b7edae,FBref (Sports Reference) - https://fbref.com/
+2012-2013,55,Dzmitry Baha,by BLR,MF,by,BATE Borisov,22,1990,3.0,0,,3,,,1.00,,0.00,0,0,Matches,ce538b0b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,56,Florent Balmont,fr FRA,MF,fr,Lille,32,1980,4.8,0,,4,,,0.84,,0.00,0,0,Matches,4e7bfc23,FBref (Sports Reference) - https://fbref.com/
+2012-2013,57,Mario Balotelli,it ITA,FW,eng,Manchester City,21,1990,1.0,1,,2,,,1.96,,0.50,1,1,Matches,8ff07990,FBref (Sports Reference) - https://fbref.com/
+2012-2013,58,Hakan Balta,tr TUR,DF,tr,Galatasaray,29,1983,1.0,0,,0,,,0.00,,,0,0,Matches,a307f892,FBref (Sports Reference) - https://fbref.com/
+2012-2013,59,Éver Banega,ar ARG,MF,es,Valencia,24,1988,2.3,0,,0,,,0.00,,,0,0,Matches,fa937f7a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,60,Júlio Baptista,br BRA,FWMF,es,Málaga,30,1981,3.5,0,,1,,,0.29,,0.00,0,0,Matches,44557475,FBref (Sports Reference) - https://fbref.com/
+2012-2013,61,Hélder Barbosa,pt POR,FWMF,pt,Braga,25,1987,1.3,0,,1,,,0.74,,0.00,0,0,Matches,e0fd942a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,62,Maksim Bardachow,by BLR,DFMF,by,BATE Borisov,26,1986,5.9,0,,0,,,0.00,,,0,0,Matches,b2ce0eb8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,63,Renan Bardini Bressan,by BLR,MF,by,BATE Borisov,23,1988,2.7,2,,9,,,3.36,,0.22,0,0,Matches,387a3094,FBref (Sports Reference) - https://fbref.com/
+2012-2013,64,Tranquillo Barnetta,ch SUI,MF,de,Schalke 04,27,1985,2.1,0,,0,,,0.00,,,0,0,Matches,6b594e37,FBref (Sports Reference) - https://fbref.com/
+2012-2013,65,Antonio Barragán,es ESP,DFMF,es,Valencia,25,1987,2.5,0,,0,,,0.00,,,0,0,Matches,487d9b09,FBref (Sports Reference) - https://fbref.com/
+2012-2013,66,Gareth Barry,eng ENG,MF,eng,Manchester City,31,1981,3.7,0,,0,,,0.00,,,0,0,Matches,7dbbe367,FBref (Sports Reference) - https://fbref.com/
+2012-2013,67,Marc Bartra,es ESP,DF,es,Barcelona,21,1991,4.1,0,,2,,,0.48,,0.00,0,0,Matches,b742cc0d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,68,Andrea Barzagli,it ITA,DF,it,Juventus,31,1981,9.0,0,,0,,,0.00,,,0,0,Matches,7c0000fd,FBref (Sports Reference) - https://fbref.com/
+2012-2013,69,Marko Baša,me MNE,DF,fr,Lille,29,1982,5.0,0,,1,,,0.20,,0.00,0,0,Matches,f170b78c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,70,Michel Bastos,br BRA,DFMF,de,Schalke 04,28,1983,2.0,1,,6,,,3.00,,0.17,0,0,Matches,014a3e8c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,71,Rafael Bastos,br BRA,FWMF,ro,CFR Cluj,27,1985,5.1,2,,6,,,1.17,,0.33,0,0,Matches,4b5f3339,FBref (Sports Reference) - https://fbref.com/
+2012-2013,72,Engin Baytar,tr TUR,MF,tr,Galatasaray,29,1983,0.3,0,,0,,,0.00,,,0,0,Matches,fbeed9b4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,73,Fatos Bećiraj,me MNE,FW,hr,Dinamo Zagreb,24,1988,3.0,0,,4,,,1.35,,0.00,0,0,Matches,17c2f8f5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,74,David Beckham,eng ENG,MF,fr,Paris SG,37,1975,0.9,0,,0,,,0.00,,,0,0,Matches,53539318,FBref (Sports Reference) - https://fbref.com/
+2012-2013,75,Mikkel Beckmann,dk DEN,FWMF,dk,Nordsjælland,28,1983,4.3,1,,4,,,0.93,,0.25,0,0,Matches,d2a6af58,FBref (Sports Reference) - https://fbref.com/
+2012-2013,76,Henri Bedimo,cm CMR,DF,fr,Montpellier,28,1984,5.0,0,,1,,,0.20,,0.00,0,0,Matches,0d57f1c1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,77,Younès Belhanda,ma MAR,FWMF,fr,Montpellier,22,1990,5.0,2,,9,,,1.80,,0.22,2,2,Matches,e204ec12,FBref (Sports Reference) - https://fbref.com/
+2012-2013,78,Sven Bender,de GER,DFMF,de,Dortmund,23,1989,8.0,0,,1,,,0.12,,0.00,0,0,Matches,070ec0b1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,79,Nicklas Bendtner,dk DEN,FW,it,Juventus,24,1988,0.2,0,,0,,,0.00,,,0,0,Matches,9f9c57f0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,80,Karim Benzema,fr FRA,FW,es,Real Madrid,24,1987,5.9,5,,13,,,2.20,,0.38,0,0,Matches,70d74ece,FBref (Sports Reference) - https://fbref.com/
+2012-2013,81,Franck Béria,fr FRA,DF,fr,Lille,29,1983,4.0,0,,1,,,0.25,,0.00,0,0,Matches,c4d64855,FBref (Sports Reference) - https://fbref.com/
+2012-2013,82,Ryan Bertrand,eng ENG,DFMF,eng,Chelsea,22,1989,1.6,0,,0,,,0.00,,,0,0,Matches,01226327,FBref (Sports Reference) - https://fbref.com/
+2012-2013,83,Betão,br BRA,DF,ua,Dynamo Kyiv,28,1983,4.5,0,,0,,,0.00,,,0,0,Matches,f96e52eb,FBref (Sports Reference) - https://fbref.com/
+2012-2013,84,Beto,pt POR,GK,pt,Braga,30,1982,5.0,0,,0,,,0.00,,,0,0,Matches,3b4941e4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,85,Lucas Biglia,ar ARG,MF,be,Anderlecht,26,1986,6.0,0,,0,,,0.00,,,0,0,Matches,5710a281,FBref (Sports Reference) - https://fbref.com/
+2012-2013,86,Diniyar Bilyaletdinov,ru RUS,MF,ru,Spartak Moscow,27,1985,1.7,0,,4,,,2.37,,0.00,0,0,Matches,7e8050c6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,87,Leonardo Bittencourt,de GER,FWMF,de,Dortmund,18,1993,0.0,0,,0,,,0.00,,,0,0,Matches,dc62fbee,FBref (Sports Reference) - https://fbref.com/
+2012-2013,88,Saša Bjelanović,hr CRO,FW,ro,CFR Cluj,33,1979,0.8,0,,0,,,0.00,,,0,0,Matches,192f6c2b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,89,Daley Blind,nl NED,DFMF,nl,Ajax,22,1990,6.0,0,,0,,,0.00,,,0,0,Matches,691bef82,FBref (Sports Reference) - https://fbref.com/
+2012-2013,90,Jérôme Boateng,de GER,DF,de,Bayern Munich,23,1988,8.2,0,,1,,,0.12,,0.00,0,0,Matches,2db2fd7b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,91,Kevin-Prince Boateng,gh GHA,FWMF,it,Milan,25,1987,5.9,1,,6,,,1.02,,0.17,0,0,Matches,f4ec4fd0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,92,Garry Bocaly,fr FRA,DF,fr,Montpellier,24,1988,2.6,0,,0,,,0.00,,,0,0,Matches,0d627659,FBref (Sports Reference) - https://fbref.com/
+2012-2013,93,Mathieu Bodmer,fr FRA,DFMF,fr,Paris SG,29,1982,0.7,0,,1,,,1.53,,0.00,0,0,Matches,f3642ba8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,94,Derk Boerrigter,nl NED,FWMF,nl,Ajax,25,1986,4.8,1,,6,,,1.24,,0.17,0,0,Matches,72ca1c7d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,95,Andriy Bohdanov,ua UKR,MF,ua,Dynamo Kyiv,22,1990,0.1,0,,0,,,0.00,,,0,0,Matches,b774e187,FBref (Sports Reference) - https://fbref.com/
+2012-2013,96,Daniele Bonera,it ITA,DF,it,Milan,31,1981,3.8,0,,0,,,0.00,,,0,0,Matches,13b0c150,FBref (Sports Reference) - https://fbref.com/
+2012-2013,97,Laurent Bonnart,fr FRA,DF,fr,Lille,32,1979,0.1,0,,0,,,0.00,,,0,0,Matches,fbb6569e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,98,Leonardo Bonucci,it ITA,DF,it,Juventus,25,1987,10.0,1,,3,,,0.30,,0.33,0,0,Matches,52ec54d0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,99,Scott Brown,sct SCO,MF,sct,Celtic,27,1985,5.3,0,,3,,,0.57,,0.00,0,0,Matches,0be28faf,FBref (Sports Reference) - https://fbref.com/
+2012-2013,100,Marcelo Brozović,hr CRO,MF,hr,Dinamo Zagreb,19,1992,5.8,0,,4,,,0.69,,0.00,0,0,Matches,33b8d077,FBref (Sports Reference) - https://fbref.com/
+2012-2013,101,Gianni Bruno,be BEL,FWMF,fr,Lille,20,1991,1.6,1,,3,,,1.91,,0.33,0,0,Matches,6f919f5a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,102,Massimo Bruno,be BEL,FWMF,be,Anderlecht,18,1993,3.9,0,,4,,,1.02,,0.00,0,0,Matches,4e18cf1c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,103,Sergei Bryzgalov,ru RUS,DF,ru,Spartak Moscow,19,1992,0.6,0,,0,,,0.00,,,0,0,Matches,add19e21,FBref (Sports Reference) - https://fbref.com/
+2012-2013,104,Gianluigi Buffon,it ITA,GK,it,Juventus,34,1978,10.0,0,,0,,,0.00,,,0,0,Matches,e40d028b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,105,Aleksandr Bukharov,ru RUS,FW,ru,Zenit,27,1985,0.0,0,,0,,,0.00,,,0,0,Matches,66bd5abf,FBref (Sports Reference) - https://fbref.com/
+2012-2013,106,Umut Bulut,tr TUR,FWMF,tr,Galatasaray,29,1983,4.2,1,,2,,,0.47,,0.50,0,0,Matches,f490b222,FBref (Sports Reference) - https://fbref.com/
+2012-2013,107,Diego Buonanotte,ar ARG,FWMF,es,Málaga,24,1988,2.0,1,,5,,,2.50,,0.20,0,0,Matches,4680cb30,FBref (Sports Reference) - https://fbref.com/
+2012-2013,108,Sergio Busquets,es ESP,MF,es,Barcelona,24,1988,8.0,0,,1,,,0.13,,0.00,0,0,Matches,5ab0ea87,FBref (Sports Reference) - https://fbref.com/
+2012-2013,109,Alexander Büttner,nl NED,DFMF,eng,Manchester Utd,23,1989,3.0,0,,0,,,0.00,,,0,0,Matches,a44f7c60,FBref (Sports Reference) - https://fbref.com/
+2012-2013,110,Vladimir Bystrov,ru RUS,MF,ru,Zenit,28,1984,2.7,0,,2,,,0.75,,0.00,0,0,Matches,b505ec03,FBref (Sports Reference) - https://fbref.com/
+2012-2013,111,Jakub Błaszczykowski,pl POL,MF,de,Dortmund,26,1985,7.9,1,,6,,,0.76,,0.17,0,0,Matches,2b350e6b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,112,Willy Caballero,ar ARG,GK,es,Málaga,30,1981,9.0,0,,0,,,0.00,,,0,0,Matches,a179d516,FBref (Sports Reference) - https://fbref.com/
+2012-2013,113,Rémy Cabella,fr FRA,FWMF,fr,Montpellier,22,1990,5.3,0,,5,,,0.95,,0.00,0,0,Matches,148e136f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,114,Martín Cáceres,uy URU,DF,it,Juventus,25,1987,1.2,0,,0,,,0.00,,,0,0,Matches,e94d79e3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,115,Cadú,pt POR,DF,ro,CFR Cluj,30,1981,6.0,0,,2,,,0.33,,0.00,0,0,Matches,d2b571a7,FBref (Sports Reference) - https://fbref.com/
+2012-2013,116,Gary Cahill,eng ENG,DF,eng,Chelsea,26,1985,4.0,1,,1,,,0.25,,1.00,0,0,Matches,7914b9fe,FBref (Sports Reference) - https://fbref.com/
+2012-2013,117,Adrián Calello,ar ARG,MF,hr,Dinamo Zagreb,25,1987,2.1,0,,1,,,0.48,,0.00,0,0,Matches,3f332fc1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,118,José Callejón,es ESP,FWMF,es,Real Madrid,25,1987,2.4,2,,5,,,2.07,,0.40,0,0,Matches,78841da9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,119,Ignacio Camacho,es ESP,MF,es,Málaga,22,1990,7.0,0,,0,,,0.00,,,0,0,Matches,8ed9b33a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,120,Souleymane Camara,sn SEN,FW,fr,Montpellier,29,1982,3.8,1,,1,,,0.26,,1.00,0,0,Matches,c58270f8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,121,Zoumana Camara,fr FRA,DF,fr,Paris SG,33,1979,0.6,0,,0,,,0.00,,,0,0,Matches,dd8ab3d6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,122,Camora,ro ROU,DFMF,ro,CFR Cluj,25,1986,6.0,0,,0,,,0.00,,,0,0,Matches,ca033449,FBref (Sports Reference) - https://fbref.com/
+2012-2013,123,Sergio Canales,es ESP,FWMF,es,Valencia,21,1991,0.5,0,,0,,,0.00,,,0,0,Matches,a6de370d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,124,Fernando Canesin,br BRA,FWMF,be,Anderlecht,20,1992,0.1,0,,0,,,0.00,,,0,0,Matches,ea3091b7,FBref (Sports Reference) - https://fbref.com/
+2012-2013,125,Óscar Cardozo,py PAR,FW,pt,Benfica,29,1983,2.2,2,,8,,,3.56,,0.25,0,1,Matches,b1a5c0ed,FBref (Sports Reference) - https://fbref.com/
+2012-2013,126,Rafael Carioca,br BRA,MF,ru,Spartak Moscow,23,1989,5.8,1,,1,,,0.17,,1.00,0,0,Matches,19ae4d5c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,127,Carlão,br BRA,FW,pt,Braga,25,1986,0.0,0,,0,,,0.00,,,0,0,Matches,437136d3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,128,Bryan Carrasco,cl CHI,DFFW,hr,Dinamo Zagreb,21,1991,0.4,0,,2,,,5.14,,0.00,0,0,Matches,8cce9a77,FBref (Sports Reference) - https://fbref.com/
+2012-2013,129,Michael Carrick,eng ENG,MF,eng,Manchester Utd,31,1981,5.0,1,,2,,,0.40,,0.50,0,0,Matches,ab7263c1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,130,Roy Carroll,nir NIR,GK,gr,Olympiacos,34,1977,4.0,0,,0,,,0.00,,,0,0,Matches,0e880937,FBref (Sports Reference) - https://fbref.com/
+2012-2013,131,Ricardo Carvalho,pt POR,DF,es,Real Madrid,34,1978,1.0,0,,0,,,0.00,,,0,0,Matches,57e7081e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,132,Iker Casillas,es ESP,GK,es,Real Madrid,31,1981,5.0,0,,0,,,0.00,,,0,0,Matches,1ddbb0da,FBref (Sports Reference) - https://fbref.com/
+2012-2013,133,André Castro,pt POR,MF,pt,Porto,24,1988,0.1,0,,0,,,0.00,,,0,0,Matches,37d0048f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,134,Custódio Castro,pt POR,MF,pt,Braga,29,1983,5.9,0,,6,,,1.02,,0.00,0,0,Matches,3be7f8d2,FBref (Sports Reference) - https://fbref.com/
+2012-2013,135,Santi Cazorla,es ESP,MF,eng,Arsenal,27,1984,6.9,0,,6,,,0.87,,0.00,0,0,Matches,e2e9c250,FBref (Sports Reference) - https://fbref.com/
+2012-2013,136,Petr Čech,cz CZE,GK,eng,Chelsea,30,1982,6.0,0,,0,,,0.00,,,0,0,Matches,71672fa0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,137,Bruno César,br BRA,FWMF,pt,Benfica,23,1988,1.9,0,,4,,,2.07,,0.00,0,0,Matches,f0faccb9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,138,Marouane Chamakh,ma MAR,FW,eng,Arsenal,28,1984,1.0,0,,1,,,1.00,,0.00,0,0,Matches,790ca5f3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,139,Clément Chantôme,fr FRA,MF,fr,Paris SG,24,1987,4.7,0,,1,,,0.21,,0.00,0,0,Matches,f1df248c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,140,Gaëtan Charbonnier,fr FRA,FWMF,fr,Montpellier,23,1988,2.0,1,,2,,,0.99,,0.50,0,0,Matches,18ebca4b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,141,Aurélien Chedjou,cm CMR,DF,fr,Lille,27,1985,4.9,1,,2,,,0.41,,0.50,0,0,Matches,80e4c841,FBref (Sports Reference) - https://fbref.com/
+2012-2013,142,Giorgio Chiellini,it ITA,DF,it,Juventus,27,1984,7.8,0,,2,,,0.26,,0.00,0,0,Matches,e85fb9b8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,143,Søren Christensen,dk DEN,MF,dk,Nordsjælland,26,1986,2.2,0,,0,,,0.00,,,0,0,Matches,f0f536a4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,144,Anders Christiansen,dk DEN,MF,dk,Nordsjælland,22,1990,1.8,0,,1,,,0.54,,0.00,0,0,Matches,770ebf00,FBref (Sports Reference) - https://fbref.com/
+2012-2013,145,Dmytro Chygrynskiy,ua UKR,DF,ua,Shakhtar D.,25,1986,1.0,0,,0,,,0.00,,,0,0,Matches,b20f5a66,FBref (Sports Reference) - https://fbref.com/
+2012-2013,146,Aly Cissokho,fr FRA,DF,es,Valencia,24,1987,7.0,0,,0,,,0.00,,,0,0,Matches,83a2bb30,FBref (Sports Reference) - https://fbref.com/
+2012-2013,147,Tom Cleverley,eng ENG,MF,eng,Manchester Utd,22,1989,4.3,0,,2,,,0.46,,0.00,0,0,Matches,6cdd8245,FBref (Sports Reference) - https://fbref.com/
+2012-2013,148,Gaël Clichy,fr FRA,DF,eng,Manchester City,27,1985,3.9,0,,0,,,0.00,,,0,0,Matches,450ad405,FBref (Sports Reference) - https://fbref.com/
+2012-2013,149,Fábio Coentrão,pt POR,DF,es,Real Madrid,24,1988,6.9,0,,2,,,0.29,,0.00,0,0,Matches,0f8bd0a6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,150,Emre Çolak,tr TUR,MF,tr,Galatasaray,21,1991,3.6,0,,3,,,0.84,,0.00,0,0,Matches,643b39a6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,151,Ashley Cole,eng ENG,DF,eng,Chelsea,31,1980,4.7,0,,0,,,0.00,,,0,0,Matches,be091289,FBref (Sports Reference) - https://fbref.com/
+2012-2013,152,Kris Commons,sct SCO,FWMF,sct,Celtic,28,1983,6.2,1,,13,,,2.09,,0.08,1,1,Matches,f0900597,FBref (Sports Reference) - https://fbref.com/
+2012-2013,153,Daniel Congré,fr FRA,DF,fr,Montpellier,27,1985,2.5,0,,0,,,0.00,,,0,0,Matches,3f5b4635,FBref (Sports Reference) - https://fbref.com/
+2012-2013,154,Kévin Constant,gn GUI,DFMF,it,Milan,25,1987,4.7,0,,0,,,0.00,,,0,0,Matches,062b01b9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,155,Diego Contento,de GER,DF,de,Bayern Munich,22,1990,1.0,0,,0,,,0.00,,,0,0,Matches,15a21c79,FBref (Sports Reference) - https://fbref.com/
+2012-2013,156,Pablo Contreras,cl CHI,DF,gr,Olympiacos,33,1978,4.0,0,,0,,,0.00,,,0,0,Matches,1cba86c6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,157,Duje Čop,hr CRO,FW,hr,Dinamo Zagreb,22,1990,4.2,0,,3,,,0.72,,0.00,0,0,Matches,8b0b02c9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,158,Francis Coquelin,fr FRA,DFMF,eng,Arsenal,21,1991,3.1,0,,0,,,0.00,,,0,0,Matches,a6951bf8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,159,Douglas Costa,br BRA,FWMF,ua,Shakhtar D.,21,1990,1.1,1,,3,,,2.84,,0.33,0,0,Matches,4fa7cb9b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,160,Ricardo Costa,pt POR,DF,es,Valencia,31,1981,6.0,0,,0,,,0.00,,,0,0,Matches,cd7325e1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,161,Tino Costa,ar ARG,MF,es,Valencia,27,1985,8.0,0,,8,,,1.00,,0.00,0,0,Matches,8f747a86,FBref (Sports Reference) - https://fbref.com/
+2012-2013,162,Cris,br BRA,DF,tr,Galatasaray,35,1977,1.0,0,,0,,,0.00,,,0,0,Matches,823a6cc9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,163,Domenico Criscito,it ITA,DFMF,ru,Zenit,25,1986,3.0,0,,0,,,0.00,,,0,0,Matches,35dd6d80,FBref (Sports Reference) - https://fbref.com/
+2012-2013,164,Danilo,br BRA,DFMF,pt,Porto,21,1991,7.0,0,,3,,,0.43,,0.00,0,0,Matches,94b2001f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,165,Danny,pt POR,MF,ru,Zenit,28,1983,2.5,2,,5,,,2.01,,0.40,0,0,Matches,077b773d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,166,Dante,br BRA,DF,de,Bayern Munich,28,1983,11.4,0,,1,,,0.09,,0.00,0,0,Matches,fd2bc67d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,167,Paolo De Ceglie,it ITA,DF,it,Juventus,25,1986,1.0,0,,0,,,0.00,,,0,0,Matches,bdc1a432,FBref (Sports Reference) - https://fbref.com/
+2012-2013,168,Mattia De Sciglio,it ITA,DFMF,it,Milan,19,1992,4.9,0,,1,,,0.20,,0.00,0,0,Matches,ae4e2852,FBref (Sports Reference) - https://fbref.com/
+2012-2013,169,Tom De Sutter,be BEL,FW,be,Anderlecht,27,1985,1.4,1,,2,,,1.45,,0.50,0,0,Matches,118d30ca,FBref (Sports Reference) - https://fbref.com/
+2012-2013,170,Mathieu Debuchy,fr FRA,DF,fr,Lille,27,1985,2.9,0,,2,,,0.69,,0.00,0,0,Matches,92232aad,FBref (Sports Reference) - https://fbref.com/
+2012-2013,171,Steven Defour,be BEL,MF,pt,Porto,24,1988,3.6,1,,1,,,0.27,,1.00,0,0,Matches,73489527,FBref (Sports Reference) - https://fbref.com/
+2012-2013,172,Carlos Delgado,es ESP,DF,es,Valencia,22,1990,1.0,0,,0,,,0.00,,,0,0,Matches,294afef4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,173,Martín Demichelis,ar ARG,DFMF,es,Málaga,31,1980,8.5,0,,0,,,0.00,,,0,0,Matches,e9c7102a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,174,Igor Denisov,ru RUS,MF,ru,Zenit,28,1984,4.0,0,,0,,,0.00,,,0,0,Matches,fbb23472,FBref (Sports Reference) - https://fbref.com/
+2012-2013,175,Mathieu Deplagne,fr FRA,DF,fr,Montpellier,20,1991,1.0,0,,0,,,0.00,,,0,0,Matches,ff16ecad,FBref (Sports Reference) - https://fbref.com/
+2012-2013,176,Gregory van der Wiel,nl NED,DF,fr,Paris SG,24,1988,3.4,0,,2,,,0.59,,0.00,0,0,Matches,2fb3ad46,FBref (Sports Reference) - https://fbref.com/
+2012-2013,177,Olivier Deschacht,be BEL,DF,be,Anderlecht,31,1981,5.0,0,,0,,,0.00,,,0,0,Matches,a6997e06,FBref (Sports Reference) - https://fbref.com/
+2012-2013,178,Gerard Deulofeu,es ESP,FWMF,es,Barcelona,18,1994,0.2,0,,0,,,0.00,,,0,0,Matches,39583cfd,FBref (Sports Reference) - https://fbref.com/
+2012-2013,179,Marko Dević,ua UKR,FWMF,ua,Shakhtar D.,28,1983,0.7,0,,2,,,3.05,,0.00,0,0,Matches,2107fa02,FBref (Sports Reference) - https://fbref.com/
+2012-2013,180,Ángel Di María,ar ARG,FWMF,es,Real Madrid,24,1988,8.8,0,,11,,,1.24,,0.00,0,0,Matches,19cda00b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,181,Abou Diaby,fr FRA,MF,eng,Arsenal,26,1986,1.0,0,,0,,,0.00,,,0,0,Matches,8c8b5071,FBref (Sports Reference) - https://fbref.com/
+2012-2013,182,Drissa Diakité,ml MLI,DFMF,gr,Olympiacos,27,1985,1.8,0,,0,,,0.00,,,0,0,Matches,2db38ed0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,183,Lucas Digne,fr FRA,DFMF,fr,Lille,19,1993,4.1,0,,1,,,0.24,,0.00,0,0,Matches,1b84dbe1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,184,Rafik Djebbour,dz ALG,FW,gr,Olympiacos,28,1984,2.9,0,,1,,,0.35,,0.00,0,0,Matches,db37e4aa,FBref (Sports Reference) - https://fbref.com/
+2012-2013,185,Douglão,br BRA,DF,pt,Braga,26,1986,2.5,0,,0,,,0.00,,,0,0,Matches,fe534fe9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,186,Julian Draxler,de GER,FWMF,de,Schalke 04,18,1993,4.5,1,,8,,,1.77,,0.13,0,0,Matches,1a992676,FBref (Sports Reference) - https://fbref.com/
+2012-2013,187,Didier Drogba,ci CIV,FW,tr,Galatasaray,34,1978,4.0,1,,8,,,2.00,,0.13,0,0,Matches,945dea33,FBref (Sports Reference) - https://fbref.com/
+2012-2013,188,Duda,pt POR,DFFW,es,Málaga,32,1980,2.7,2,,8,,,2.93,,0.25,0,0,Matches,13d41642,FBref (Sports Reference) - https://fbref.com/
+2012-2013,189,Dudu,br BRA,FWMF,ua,Dynamo Kyiv,20,1992,1.9,0,,2,,,1.05,,0.00,0,0,Matches,895ef5ec,FBref (Sports Reference) - https://fbref.com/
+2012-2013,190,Andriy Dykan,ua UKR,GK,ru,Spartak Moscow,35,1977,2.0,0,,0,,,0.00,,,0,0,Matches,adfebf27,FBref (Sports Reference) - https://fbref.com/
+2012-2013,191,Edin Džeko,ba BIH,FW,eng,Manchester City,26,1986,4.3,1,,7,,,1.64,,0.14,0,0,Matches,3bb7f478,FBref (Sports Reference) - https://fbref.com/
+2012-2013,192,Artem Dzyuba,ru RUS,FW,ru,Spartak Moscow,23,1988,1.4,0,,2,,,1.38,,0.00,0,0,Matches,448a3608,FBref (Sports Reference) - https://fbref.com/
+2012-2013,193,Emmanuel Eboué,ci CIV,DFMF,tr,Galatasaray,29,1983,8.9,1,,4,,,0.45,,0.25,0,0,Matches,1bfae04c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,194,Elderson Echiéjilé,ng NGA,DF,pt,Braga,24,1988,3.0,0,,1,,,0.33,,0.00,0,0,Matches,f95570f9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,195,Éder,pt POR,FW,pt,Braga,24,1987,5.6,0,,9,,,1.61,,0.00,0,0,Matches,f0fc9d0e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,196,Steeve Elana,gn GUI,GK,fr,Lille,32,1980,2.0,0,,0,,,0.00,,,0,0,Matches,57c09a1b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,197,Eliseu,pt POR,DFMF,es,Málaga,28,1983,6.2,4,,7,,,1.13,,0.57,0,0,Matches,981869fc,FBref (Sports Reference) - https://fbref.com/
+2012-2013,198,Johan Elmander,se SWE,FW,tr,Galatasaray,31,1981,2.8,0,,0,,,0.00,,,0,0,Matches,3438cef9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,199,Urby Emanuelson,nl NED,DFFW,it,Milan,26,1986,4.7,1,,10,,,2.14,,0.10,0,0,Matches,66e83563,FBref (Sports Reference) - https://fbref.com/
+2012-2013,200,Emmanuel Emenike,ng NGA,FW,ru,Spartak Moscow,25,1987,3.7,2,,5,,,1.35,,0.40,0,0,Matches,df6bcd09,FBref (Sports Reference) - https://fbref.com/
+2012-2013,201,Eyong Enoh,cm CMR,MF,nl,Ajax,26,1986,1.2,0,,0,,,0.00,,,0,0,Matches,d3dcab48,FBref (Sports Reference) - https://fbref.com/
+2012-2013,202,Christian Eriksen,dk DEN,MF,nl,Ajax,20,1992,6.0,1,,7,,,1.17,,0.14,0,0,Matches,980522ec,FBref (Sports Reference) - https://fbref.com/
+2012-2013,203,Michael Essien,gh GHA,DFMF,es,Real Madrid,29,1982,5.4,0,,1,,,0.18,,0.00,0,0,Matches,d6577282,FBref (Sports Reference) - https://fbref.com/
+2012-2013,204,Marco Estrada,cl CHI,DFMF,fr,Montpellier,29,1983,3.8,0,,2,,,0.52,,0.00,0,0,Matches,ac6d2ffd,FBref (Sports Reference) - https://fbref.com/
+2012-2013,205,Jonny Evans,nir NIR,DF,eng,Manchester Utd,24,1988,4.5,1,,2,,,0.44,,0.50,0,0,Matches,f8fcd2a5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,206,Patrice Evra,fr FRA,DF,eng,Manchester Utd,31,1981,5.0,0,,1,,,0.20,,0.00,0,0,Matches,51a3caf1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,207,Łukasz Fabiański,pl POL,GK,eng,Arsenal,27,1985,1.0,0,,0,,,0.00,,,0,0,Matches,9328b835,FBref (Sports Reference) - https://fbref.com/
+2012-2013,208,Cesc Fàbregas,es ESP,FWMF,es,Barcelona,25,1987,5.9,1,,6,,,1.02,,0.17,0,0,Matches,33508c78,FBref (Sports Reference) - https://fbref.com/
+2012-2013,209,Jefferson Farfán,pe PER,FWMF,de,Schalke 04,27,1984,6.3,1,,6,,,0.96,,0.17,0,0,Matches,c886b062,FBref (Sports Reference) - https://fbref.com/
+2012-2013,210,Viktor Fayzulin,ru RUS,MF,ru,Zenit,26,1986,2.7,1,,3,,,1.10,,0.33,0,0,Matches,5d5c8506,FBref (Sports Reference) - https://fbref.com/
+2012-2013,211,Sofiane Feghouli,dz ALG,FWMF,es,Valencia,22,1989,7.2,3,,7,,,0.97,,0.43,0,0,Matches,691f64f5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,212,Ljubomir Fejsa,rs SRB,MF,gr,Olympiacos,23,1988,0.7,0,,0,,,0.00,,,0,0,Matches,874d7a32,FBref (Sports Reference) - https://fbref.com/
+2012-2013,213,Mário Felgueiras,pt POR,GK,ro,CFR Cluj,25,1986,6.0,0,,0,,,0.00,,,0,0,Matches,192dec8c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,214,Rio Ferdinand,eng ENG,DF,eng,Manchester Utd,33,1978,3.3,0,,1,,,0.30,,0.00,0,0,Matches,52465662,FBref (Sports Reference) - https://fbref.com/
+2012-2013,215,Seba Fernández,uy URU,FW,es,Málaga,27,1985,2.0,1,,2,,,0.98,,0.50,0,0,Matches,8ea14d54,FBref (Sports Reference) - https://fbref.com/
+2012-2013,216,Fernandinho,br BRA,DFMF,ua,Shakhtar D.,27,1985,8.0,1,,8,,,1.00,,0.13,0,0,Matches,101da2b5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,217,Fernando,br BRA,DFMF,pt,Porto,25,1987,5.0,0,,0,,,0.00,,,0,0,Matches,41f32541,FBref (Sports Reference) - https://fbref.com/
+2012-2013,218,Paulo Ferreira,pt POR,DF,eng,Chelsea,33,1979,0.2,0,,0,,,0.00,,,0,0,Matches,4ca16d65,FBref (Sports Reference) - https://fbref.com/
+2012-2013,219,Egor Filipenko,by BLR,DF,by,BATE Borisov,24,1988,5.0,1,,1,,,0.20,,1.00,0,0,Matches,1321d6f0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,220,Viktor Fischer,dk DEN,FWMF,nl,Ajax,18,1994,1.1,0,,2,,,1.86,,0.00,0,0,Matches,b5920350,FBref (Sports Reference) - https://fbref.com/
+2012-2013,221,Mathieu Flamini,fr FRA,MF,it,Milan,28,1984,2.7,0,,2,,,0.73,,0.00,0,0,Matches,148d4105,FBref (Sports Reference) - https://fbref.com/
+2012-2013,222,Darren Fletcher,sct SCO,MF,eng,Manchester Utd,28,1984,3.2,0,,0,,,0.00,,,0,0,Matches,184e4970,FBref (Sports Reference) - https://fbref.com/
+2012-2013,223,James Forrest,sct SCO,FWMF,sct,Celtic,21,1991,3.2,0,,2,,,0.63,,0.00,0,0,Matches,e73659d3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,224,Fraser Forster,eng ENG,GK,sct,Celtic,24,1988,8.0,0,,0,,,0.00,,,0,0,Matches,c3e39f12,FBref (Sports Reference) - https://fbref.com/
+2012-2013,225,Christian Fuchs,at AUT,DFMF,de,Schalke 04,26,1986,5.5,1,,4,,,0.73,,0.25,0,0,Matches,a67a09fb,FBref (Sports Reference) - https://fbref.com/
+2012-2013,226,David Fuster,es ESP,MF,gr,Olympiacos,30,1982,3.4,0,,4,,,1.17,,0.00,0,0,Matches,23cbf415,FBref (Sports Reference) - https://fbref.com/
+2012-2013,227,Fernando Gago,ar ARG,MF,es,Valencia,26,1986,3.2,0,,0,,,0.00,,,0,0,Matches,e86337bd,FBref (Sports Reference) - https://fbref.com/
+2012-2013,228,Nicolás Gaitán,ar ARG,FWMF,pt,Benfica,24,1988,2.2,0,,2,,,0.91,,0.00,0,0,Matches,7ebfac0f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,229,Kévin Gameiro,fr FRA,FW,fr,Paris SG,25,1987,0.6,0,,0,,,0.00,,,0,0,Matches,42276181,FBref (Sports Reference) - https://fbref.com/
+2012-2013,230,Jesús Gámez,es ESP,DF,es,Málaga,27,1985,7.4,0,,0,,,0.00,,,0,0,Matches,bd1d1cbb,FBref (Sports Reference) - https://fbref.com/
+2012-2013,231,Ezequiel Garay,ar ARG,DF,pt,Benfica,25,1986,6.0,1,,2,,,0.33,,0.50,0,0,Matches,ac3fb1be,FBref (Sports Reference) - https://fbref.com/
+2012-2013,232,Javi García,es ESP,DFMF,eng,Manchester City,25,1987,3.4,0,,0,,,0.00,,,0,0,Matches,167c1bb0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,233,David de Gea,es ESP,GK,eng,Manchester Utd,21,1990,7.0,0,,0,,,0.00,,,0,0,Matches,7ba6d84e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,234,Gervinho,ci CIV,FWMF,eng,Arsenal,25,1987,4.0,2,,2,,,0.50,,1.00,0,0,Matches,e468c053,FBref (Sports Reference) - https://fbref.com/
+2012-2013,235,Emanuele Giaccherini,it ITA,FWMF,it,Juventus,27,1985,0.4,0,,0,,,0.00,,,0,0,Matches,1c50f354,FBref (Sports Reference) - https://fbref.com/
+2012-2013,236,Kieran Gibbs,eng ENG,DFMF,eng,Arsenal,22,1989,3.0,0,,0,,,0.00,,,0,0,Matches,46ee5234,FBref (Sports Reference) - https://fbref.com/
+2012-2013,237,Ryan Giggs,wls WAL,FWMF,eng,Manchester Utd,38,1973,3.4,0,,2,,,0.60,,0.00,0,0,Matches,561de8d0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,238,Guillaume Gillet,be BEL,DFMF,be,Anderlecht,28,1984,6.0,0,,1,,,0.17,,0.00,0,0,Matches,3f944dad,FBref (Sports Reference) - https://fbref.com/
+2012-2013,239,Sebastian Giovinco,it ITA,FWMF,it,Juventus,25,1987,4.2,2,,9,,,2.13,,0.22,0,0,Matches,2b7c18ae,FBref (Sports Reference) - https://fbref.com/
+2012-2013,240,Olivier Giroud,fr FRA,FW,eng,Arsenal,25,1986,4.3,2,,10,,,2.34,,0.20,0,0,Matches,16ceb862,FBref (Sports Reference) - https://fbref.com/
+2012-2013,241,Serge Gnabry,de GER,FWMF,eng,Arsenal,17,1995,0.1,0,,1,,,12.86,,0.00,0,0,Matches,88e357ef,FBref (Sports Reference) - https://fbref.com/
+2012-2013,242,Nicolas Godemèche,fr FRA,MF,ro,CFR Cluj,28,1984,1.9,0,,0,,,0.00,,,0,0,Matches,ef8e1aee,FBref (Sports Reference) - https://fbref.com/
+2012-2013,243,André Gomes,pt POR,MF,pt,Benfica,19,1993,1.1,0,,2,,,1.84,,0.00,0,0,Matches,1961b2aa,FBref (Sports Reference) - https://fbref.com/
+2012-2013,244,Mario Gómez,de GER,FW,de,Bayern Munich,27,1985,2.2,2,,3,,,1.34,,0.67,0,0,Matches,71a20ce8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,245,Lucho González,ar ARG,MF,pt,Porto,31,1981,7.7,2,,6,,,0.78,,0.33,0,0,Matches,e59b83c0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,246,Mario Götze,de GER,FWMF,de,Dortmund,20,1992,9.9,2,,18,,,1.83,,0.11,0,0,Matches,9efa1d25,FBref (Sports Reference) - https://fbref.com/
+2012-2013,247,Leandro Greco,it ITA,MF,gr,Olympiacos,26,1986,4.4,1,,1,,,0.23,,1.00,0,0,Matches,0d9b99a4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,248,Kevin Großkreutz,de GER,DFFW,de,Dortmund,24,1988,7.2,0,,4,,,0.55,,0.00,0,0,Matches,fbeee546,FBref (Sports Reference) - https://fbref.com/
+2012-2013,249,Vicente Guaita,es ESP,GK,es,Valencia,25,1987,6.0,0,,0,,,0.00,,,0,0,Matches,ab13a5aa,FBref (Sports Reference) - https://fbref.com/
+2012-2013,250,Andrés Guardado,mx MEX,DFFW,es,Valencia,25,1986,6.7,0,,2,,,0.30,,0.00,0,0,Matches,ef322658,FBref (Sports Reference) - https://fbref.com/
+2012-2013,251,Idrissa Gueye,sn SEN,MF,fr,Lille,22,1989,3.0,0,,0,,,0.00,,,0,0,Matches,72c812f3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,252,Mark Gundelach,dk DEN,DFMF,dk,Nordsjælland,20,1992,1.0,0,,0,,,0.00,,,0,0,Matches,ef17f5b1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,253,İlkay Gündoğan,de GER,MF,de,Dortmund,21,1990,10.9,1,,9,,,0.82,,0.11,1,1,Matches,819b3158,FBref (Sports Reference) - https://fbref.com/
+2012-2013,254,Luiz Gustavo,br BRA,DFMF,de,Bayern Munich,25,1987,4.1,0,,5,,,1.22,,0.00,0,0,Matches,82671804,FBref (Sports Reference) - https://fbref.com/
+2012-2013,255,Alen Halilović,hr CRO,MF,hr,Dinamo Zagreb,16,1996,0.1,0,,1,,,9.00,,0.00,0,0,Matches,a6b9bd00,FBref (Sports Reference) - https://fbref.com/
+2012-2013,256,Oğuz Han Aynaoğlu,dk DEN,FWMF,dk,Nordsjælland,20,1992,0.1,0,,0,,,0.00,,,0,0,Matches,dd2b7c43,FBref (Sports Reference) - https://fbref.com/
+2012-2013,257,Jesper Hansen,dk DEN,GK,dk,Nordsjælland,27,1985,6.0,0,,0,,,0.00,,,0,0,Matches,a3b952f8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,258,Andrey Harbunow,by BLR,GK,by,BATE Borisov,29,1983,6.0,0,,0,,,0.00,,,0,0,Matches,8fc951c7,FBref (Sports Reference) - https://fbref.com/
+2012-2013,259,Denys Harmash,ua UKR,FWMF,ua,Dynamo Kyiv,22,1990,3.9,0,,1,,,0.25,,0.00,0,0,Matches,bfc5768b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,260,Joe Hart,eng ENG,GK,eng,Manchester City,25,1987,6.0,0,,0,,,0.00,,,0,0,Matches,cb4f24c6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,261,Lukman Haruna,ng NGA,MF,ua,Dynamo Kyiv,21,1990,2.1,0,,2,,,0.95,,0.00,0,0,Matches,df1dddfb,FBref (Sports Reference) - https://fbref.com/
+2012-2013,262,Eden Hazard,be BEL,FWMF,eng,Chelsea,21,1991,5.1,0,,10,,,1.97,,0.00,0,1,Matches,a39bb753,FBref (Sports Reference) - https://fbref.com/
+2012-2013,263,Javier Hernández,mx MEX,FW,eng,Manchester Utd,24,1988,4.9,3,,11,,,2.24,,0.27,0,0,Matches,189cee7b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,264,Emanuel Herrera,ar ARG,FW,fr,Montpellier,25,1987,1.4,1,,6,,,4.39,,0.17,0,0,Matches,f9436015,FBref (Sports Reference) - https://fbref.com/
+2012-2013,265,Gonzalo Higuaín,ar ARG,FWMF,es,Real Madrid,24,1987,5.3,1,,5,,,0.94,,0.20,0,0,Matches,8a08491a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,266,Timo Hildebrand,de GER,GK,de,Schalke 04,33,1979,3.0,0,,0,,,0.00,,,0,0,Matches,672b5171,FBref (Sports Reference) - https://fbref.com/
+2012-2013,267,Vitorino Hilton,br BRA,DF,fr,Montpellier,34,1977,4.9,0,,0,,,0.00,,,0,0,Matches,c4bbea9f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,268,Alexander Hleb,by BLR,MF,by,BATE Borisov,31,1981,5.7,0,,1,,,0.18,,0.00,0,0,Matches,35cf43aa,FBref (Sports Reference) - https://fbref.com/
+2012-2013,269,Guillaume Hoarau,fr FRA,FW,fr,Paris SG,28,1984,0.3,1,,1,,,3.33,,1.00,0,0,Matches,cff7dcb0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,270,Danny Hoesen,nl NED,FW,nl,Ajax,21,1991,1.4,1,,4,,,2.81,,0.25,0,0,Matches,5ef1939b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,271,Marco Höger,de GER,DFMF,de,Schalke 04,22,1989,3.9,0,,0,,,0.00,,,0,0,Matches,4114f306,FBref (Sports Reference) - https://fbref.com/
+2012-2013,272,José Holebas,gr GRE,DFMF,gr,Olympiacos,28,1984,5.0,0,,0,,,0.00,,,0,0,Matches,12aa7661,FBref (Sports Reference) - https://fbref.com/
+2012-2013,273,Lewis Holtby,de GER,MF,de,Schalke 04,21,1990,5.4,0,,2,,,0.37,,0.00,0,0,Matches,410ab123,FBref (Sports Reference) - https://fbref.com/
+2012-2013,274,Gary Hooper,eng ENG,FW,sct,Celtic,24,1988,6.3,2,,4,,,0.64,,0.50,0,0,Matches,b73ce4ba,FBref (Sports Reference) - https://fbref.com/
+2012-2013,275,Benedikt Höwedes,de GER,DF,de,Schalke 04,24,1988,8.0,2,,3,,,0.37,,0.67,0,0,Matches,d5c04323,FBref (Sports Reference) - https://fbref.com/
+2012-2013,276,Tomáš Hubočan,sk SVK,DF,ru,Zenit,26,1985,5.0,0,,2,,,0.40,,0.00,0,0,Matches,97b87472,FBref (Sports Reference) - https://fbref.com/
+2012-2013,277,Tomáš Hübschman,cz CZE,DFMF,ua,Shakhtar D.,30,1981,5.9,0,,2,,,0.34,,0.00,0,0,Matches,2c8b7022,FBref (Sports Reference) - https://fbref.com/
+2012-2013,278,Hulk,br BRA,FWMF,ru,Zenit,26,1986,4.9,1,,7,,,1.43,,0.14,0,0,Matches,33a1f72e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,279,Mats Hummels,de GER,DF,de,Dortmund,23,1988,9.9,1,,3,,,0.30,,0.33,0,1,Matches,05d548d8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,280,Klaas-Jan Huntelaar,nl NED,FW,de,Schalke 04,28,1983,5.9,4,,9,,,1.51,,0.44,1,2,Matches,5042e5c2,FBref (Sports Reference) - https://fbref.com/
+2012-2013,281,Oleh Husyev,ua UKR,DFMF,ua,Dynamo Kyiv,29,1983,3.8,2,,5,,,1.31,,0.40,0,0,Matches,e32721e6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,282,Ariel Ibagaza,ar ARG,MF,gr,Olympiacos,35,1976,0.7,0,,0,,,0.00,,,0,0,Matches,bd513ca4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,283,Luis Ibáñez,ar ARG,DFMF,hr,Dinamo Zagreb,24,1988,1.5,0,,3,,,1.99,,0.00,0,0,Matches,d24afef5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,284,Zlatan Ibrahimović,se SWE,FW,fr,Paris SG,30,1981,8.8,3,,23,,,2.61,,0.13,1,1,Matches,4cde5509,FBref (Sports Reference) - https://fbref.com/
+2012-2013,285,Brown Ideye,ng NGA,FW,ua,Dynamo Kyiv,23,1988,5.1,1,,6,,,1.18,,0.17,0,0,Matches,f519b556,FBref (Sports Reference) - https://fbref.com/
+2012-2013,286,Ilsinho,br BRA,DFMF,ua,Shakhtar D.,26,1985,1.4,0,,1,,,0.72,,0.00,0,0,Matches,aa8683ae,FBref (Sports Reference) - https://fbref.com/
+2012-2013,287,Selçuk İnan,tr TUR,MF,tr,Galatasaray,27,1985,10.0,0,,9,,,0.90,,0.00,0,0,Matches,54f2d108,FBref (Sports Reference) - https://fbref.com/
+2012-2013,288,Andrés Iniesta,es ESP,MF,es,Barcelona,28,1984,8.9,1,,14,,,1.57,,0.07,0,0,Matches,cfd65a29,FBref (Sports Reference) - https://fbref.com/
+2012-2013,289,Isco,es ESP,FWMF,es,Málaga,20,1992,7.9,3,,10,,,1.27,,0.30,0,0,Matches,a0b4bb3e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,290,Mauricio Isla,cl CHI,DFMF,it,Juventus,24,1988,2.6,0,,3,,,1.14,,0.00,0,0,Matches,de4517dd,FBref (Sports Reference) - https://fbref.com/
+2012-2013,291,Ismaily,br BRA,DF,pt,Braga,22,1990,3.9,0,,5,,,1.27,,0.00,0,0,Matches,cf182add,FBref (Sports Reference) - https://fbref.com/
+2012-2013,292,Kamal Issah,gh GHA,MF,dk,Nordsjælland,19,1992,0.3,0,,0,,,0.00,,,0,0,Matches,b72936f0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,293,Manuel Iturra,cl CHI,MF,es,Málaga,28,1984,7.2,0,,2,,,0.28,,0.00,0,0,Matches,000b3da6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,294,Branislav Ivanović,rs SRB,DF,eng,Chelsea,28,1984,6.0,0,,2,,,0.33,,0.00,0,0,Matches,85f8571a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,295,Emilio Izaguirre,hn HON,DF,sct,Celtic,26,1986,5.7,0,,1,,,0.17,,0.00,0,0,Matches,56923ba9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,296,Marat Izmailov,ru RUS,MF,pt,Porto,29,1982,0.8,0,,1,,,1.29,,0.00,0,0,Matches,79bc5159,FBref (Sports Reference) - https://fbref.com/
+2012-2013,297,Christophe Jallet,fr FRA,DF,fr,Paris SG,28,1983,6.6,0,,0,,,0.00,,,0,0,Matches,46d50339,FBref (Sports Reference) - https://fbref.com/
+2012-2013,298,Jardel,br BRA,DF,pt,Benfica,26,1986,4.0,0,,2,,,0.50,,0.00,0,0,Matches,ce9e8024,FBref (Sports Reference) - https://fbref.com/
+2012-2013,299,Carl Jenkinson,eng ENG,DF,eng,Arsenal,20,1992,4.9,0,,0,,,0.00,,,0,0,Matches,874125a3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,300,Joaquín,es ESP,FWMF,es,Málaga,31,1981,7.3,3,,9,,,1.24,,0.33,1,2,Matches,4c5b14d2,FBref (Sports Reference) - https://fbref.com/
+2012-2013,301,Joshua John,aw ARU,FWMF,dk,Nordsjælland,23,1988,5.8,1,,2,,,0.34,,0.50,0,0,Matches,d3009186,FBref (Sports Reference) - https://fbref.com/
+2012-2013,302,Ola John,nl NED,FWMF,pt,Benfica,20,1992,3.0,1,,4,,,1.33,,0.25,0,0,Matches,82b2a290,FBref (Sports Reference) - https://fbref.com/
+2012-2013,303,Jonas,br BRA,FW,es,Valencia,28,1984,5.0,5,,10,,,2.00,,0.50,1,1,Matches,9bcd6455,FBref (Sports Reference) - https://fbref.com/
+2012-2013,304,Jermaine Jones,us USA,MF,de,Schalke 04,30,1981,4.7,1,,6,,,1.28,,0.17,0,0,Matches,0c577541,FBref (Sports Reference) - https://fbref.com/
+2012-2013,305,Phil Jones,eng ENG,DFMF,eng,Manchester Utd,20,1992,3.0,0,,1,,,0.33,,0.00,0,0,Matches,def899bd,FBref (Sports Reference) - https://fbref.com/
+2012-2013,306,Nigel de Jong,nl NED,MF,it,Milan,27,1984,4.0,0,,2,,,0.50,,0.00,0,0,Matches,a0e209bc,FBref (Sports Reference) - https://fbref.com/
+2012-2013,307,Siem de Jong,nl NED,FWMF,nl,Ajax,23,1989,6.0,3,,8,,,1.33,,0.38,0,0,Matches,cf2a6ace,FBref (Sports Reference) - https://fbref.com/
+2012-2013,308,Geoffrey Jourdren,fr FRA,GK,fr,Montpellier,26,1986,4.0,0,,0,,,0.00,,,0,0,Matches,aaa7b6bf,FBref (Sports Reference) - https://fbref.com/
+2012-2013,309,Milan Jovanović,rs SRB,FWMF,be,Anderlecht,31,1981,4.5,1,,4,,,0.90,,0.25,0,0,Matches,bd89b75e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,310,Juanmi,es ESP,FWMF,es,Málaga,19,1993,0.2,0,,0,,,0.00,,,0,0,Matches,84399660,FBref (Sports Reference) - https://fbref.com/
+2012-2013,311,Roland Juhász,hu HUN,DF,be,Anderlecht,29,1983,0.1,0,,0,,,0.00,,,0,0,Matches,2535e885,FBref (Sports Reference) - https://fbref.com/
+2012-2013,312,Shinji Kagawa,jp JPN,FWMF,eng,Manchester Utd,23,1989,2.2,0,,2,,,0.93,,0.00,0,0,Matches,5afafbfe,FBref (Sports Reference) - https://fbref.com/
+2012-2013,313,Kaká,br BRA,FWMF,es,Real Madrid,30,1982,2.7,1,,6,,,2.19,,0.17,0,0,Matches,b2d6ea70,FBref (Sports Reference) - https://fbref.com/
+2012-2013,314,Kim Källström,se SWE,MF,ru,Spartak Moscow,29,1982,5.5,0,,0,,,0.00,,,0,0,Matches,c9880157,FBref (Sports Reference) - https://fbref.com/
+2012-2013,315,Salomon Kalou,ci CIV,FWMF,fr,Lille,26,1985,4.2,1,,4,,,0.96,,0.25,0,0,Matches,2042d931,FBref (Sports Reference) - https://fbref.com/
+2012-2013,316,Carlos Kameni,cm CMR,GK,es,Málaga,28,1984,1.0,0,,0,,,0.00,,,0,0,Matches,867c7fb3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,317,Kanu,br BRA,FWMF,be,Anderlecht,24,1987,3.1,0,,1,,,0.32,,0.00,0,0,Matches,a489cd68,FBref (Sports Reference) - https://fbref.com/
+2012-2013,318,Maksim Kanunnikov,ru RUS,FWMF,ru,Zenit,21,1991,0.3,0,,0,,,0.00,,,0,0,Matches,f2fa26f4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,319,Abdelhamid El Kaoutari,ma MAR,DF,fr,Montpellier,22,1990,1.0,0,,0,,,0.00,,,0,0,Matches,494a3a41,FBref (Sports Reference) - https://fbref.com/
+2012-2013,320,Pantelis Kapetanos,gr GRE,FW,ro,CFR Cluj,29,1983,3.5,1,,2,,,0.57,,0.50,0,0,Matches,a8996780,FBref (Sports Reference) - https://fbref.com/
+2012-2013,321,Semih Kaya,tr TUR,DF,tr,Galatasaray,21,1991,8.9,0,,0,,,0.00,,,0,0,Matches,0446d684,FBref (Sports Reference) - https://fbref.com/
+2012-2013,322,Beram Kayal,il ISR,MF,sct,Celtic,24,1988,2.7,0,,3,,,1.12,,0.00,0,0,Matches,26679cdf,FBref (Sports Reference) - https://fbref.com/
+2012-2013,323,Sebastian Kehl,de GER,DFMF,de,Dortmund,32,1980,5.5,0,,4,,,0.72,,0.00,0,0,Matches,6167875f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,324,Ivan Kelava,hr CRO,GK,hr,Dinamo Zagreb,24,1988,6.0,0,,0,,,0.00,,,0,0,Matches,fc188b82,FBref (Sports Reference) - https://fbref.com/
+2012-2013,325,Aleksandr Kerzhakov,ru RUS,FW,ru,Zenit,29,1982,5.0,1,,6,,,1.20,,0.17,1,1,Matches,e8cb6c66,FBref (Sports Reference) - https://fbref.com/
+2012-2013,326,Yevhen Khacheridi,ua UKR,DF,ua,Dynamo Kyiv,25,1987,5.0,0,,0,,,0.00,,,0,0,Matches,7b66eec0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,327,Sami Khedira,de GER,MF,es,Real Madrid,25,1987,8.4,0,,7,,,0.83,,0.00,0,0,Matches,38ac43d3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,328,Henrik Kildentoft,dk DEN,DF,dk,Nordsjælland,27,1985,0.3,0,,0,,,0.00,,,0,0,Matches,a56ad8c4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,329,Joshua King,no NOR,FWMF,eng,Manchester Utd,20,1992,0.1,0,,0,,,0.00,,,0,0,Matches,43458538,FBref (Sports Reference) - https://fbref.com/
+2012-2013,330,Oliver Kirch,de GER,DFMF,de,Dortmund,29,1982,1.0,0,,1,,,1.02,,0.00,0,0,Matches,5764c4fc,FBref (Sports Reference) - https://fbref.com/
+2012-2013,331,Kléber,br BRA,FW,pt,Porto,22,1990,0.1,0,,0,,,0.00,,,0,0,Matches,af5aad8f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,332,Sacha Kljestan,us USA,MF,be,Anderlecht,26,1985,4.5,0,,2,,,0.45,,0.00,0,0,Matches,73682895,FBref (Sports Reference) - https://fbref.com/
+2012-2013,333,Enoch Kofi Adu,gh GHA,MF,dk,Nordsjælland,21,1990,5.5,0,,2,,,0.36,,0.00,0,0,Matches,8f43c32d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,334,Aleksandar Kolarov,rs SRB,DF,eng,Manchester City,26,1985,1.8,1,,4,,,2.20,,0.25,0,0,Matches,eda40760,FBref (Sports Reference) - https://fbref.com/
+2012-2013,335,Sead Kolašinac,ba BIH,DFMF,de,Schalke 04,19,1993,3.0,0,,0,,,0.00,,,0,0,Matches,3935e52e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,336,Dmitri Kombarov,ru RUS,DFMF,ru,Spartak Moscow,25,1987,6.0,0,,2,,,0.33,,0.00,0,0,Matches,6d3f2898,FBref (Sports Reference) - https://fbref.com/
+2012-2013,337,Kirill Kombarov,ru RUS,DFMF,ru,Spartak Moscow,25,1987,3.3,0,,0,,,0.00,,,0,0,Matches,3e9a1176,FBref (Sports Reference) - https://fbref.com/
+2012-2013,338,Vincent Kompany,be BEL,DF,eng,Manchester City,26,1986,6.0,0,,1,,,0.17,,0.00,0,0,Matches,d2bff301,FBref (Sports Reference) - https://fbref.com/
+2012-2013,339,Artem Kontsevoy,by BLR,FW,by,BATE Borisov,29,1983,1.2,0,,1,,,0.87,,0.00,0,0,Matches,36900a1a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,340,Laurent Koscielny,fr FRA,DF,eng,Arsenal,26,1985,5.0,1,,1,,,0.20,,1.00,0,0,Matches,f5efb153,FBref (Sports Reference) - https://fbref.com/
+2012-2013,341,Cheikhou Kouyaté,sn SEN,DFMF,be,Anderlecht,22,1989,5.9,0,,0,,,0.00,,,0,0,Matches,8d3c902d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,342,Mateo Kovačić,hr CRO,MF,hr,Dinamo Zagreb,18,1994,5.1,0,,0,,,0.00,,,0,0,Matches,79c0821a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,343,Maksym Koval,ua UKR,GK,ua,Dynamo Kyiv,19,1992,4.0,0,,0,,,0.00,,,0,0,Matches,60713cb3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,344,Aleksandr Kozlov,ru RUS,FWMF,ru,Spartak Moscow,19,1993,0.0,0,,0,,,0.00,,,0,0,Matches,571fdb56,FBref (Sports Reference) - https://fbref.com/
+2012-2013,345,Niko Kranjčar,hr CRO,MF,ua,Dynamo Kyiv,27,1984,1.5,0,,2,,,1.37,,0.00,0,0,Matches,403d2184,FBref (Sports Reference) - https://fbref.com/
+2012-2013,346,Bojan Krkić,es ESP,FWMF,it,Milan,21,1990,3.6,0,,6,,,1.66,,0.00,0,0,Matches,9fa0a0b8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,347,Toni Kroos,de GER,MF,de,Bayern Munich,22,1990,6.6,3,,15,,,2.28,,0.20,0,0,Matches,6ce1f46f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,348,Ivan Krstanović,ba BIH,FW,hr,Dinamo Zagreb,29,1983,0.4,1,,2,,,5.29,,0.50,1,1,Matches,4f0d84ca,FBref (Sports Reference) - https://fbref.com/
+2012-2013,349,Oleksandr Kucher,ua UKR,DF,ua,Shakhtar D.,29,1982,7.0,0,,0,,,0.00,,,0,0,Matches,46041bc8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,350,Yekta Kurtuluş,tr TUR,MF,tr,Galatasaray,26,1985,1.1,0,,0,,,0.00,,,0,0,Matches,8f459075,FBref (Sports Reference) - https://fbref.com/
+2012-2013,351,Philipp Lahm,de GER,DFMF,de,Bayern Munich,28,1983,11.9,0,,4,,,0.34,,0.00,0,0,Matches,de491a33,FBref (Sports Reference) - https://fbref.com/
+2012-2013,352,Frank Lampard,eng ENG,MF,eng,Chelsea,34,1978,2.2,0,,1,,,0.45,,0.00,0,0,Matches,268df6b1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,353,Mickaël Landreau,fr FRA,GK,fr,Lille,33,1979,4.0,0,,0,,,0.00,,,0,0,Matches,12bf5523,FBref (Sports Reference) - https://fbref.com/
+2012-2013,354,Andreas Laudrup,dk DEN,MF,dk,Nordsjælland,21,1990,1.5,0,,0,,,0.00,,,0,0,Matches,3b390f67,FBref (Sports Reference) - https://fbref.com/
+2012-2013,355,Ezequiel Lavezzi,ar ARG,FWMF,fr,Paris SG,27,1985,6.4,5,,11,,,1.73,,0.45,0,0,Matches,6d6456d7,FBref (Sports Reference) - https://fbref.com/
+2012-2013,356,Joe Ledley,wls WAL,MF,sct,Celtic,25,1987,4.1,0,,1,,,0.25,,0.00,0,0,Matches,c221f149,FBref (Sports Reference) - https://fbref.com/
+2012-2013,357,Moritz Leitner,de GER,MF,de,Dortmund,19,1992,1.1,0,,0,,,0.00,,,0,0,Matches,9460aaed,FBref (Sports Reference) - https://fbref.com/
+2012-2013,358,Joleon Lescott,eng ENG,DF,eng,Manchester City,29,1982,1.7,0,,0,,,0.00,,,0,0,Matches,62393d3b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,359,Robert Lewandowski,pl POL,FW,de,Dortmund,23,1988,12.1,10,,26,,,2.15,,0.38,1,1,Matches,8d78e732,FBref (Sports Reference) - https://fbref.com/
+2012-2013,360,Stephan Lichtsteiner,ch SUI,DFMF,it,Juventus,28,1984,5.6,0,,4,,,0.71,,0.00,0,0,Matches,99b1d0e6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,361,Jonathan Ligali,fr FRA,GK,fr,Montpellier,21,1991,1.0,0,,0,,,0.00,,,0,0,Matches,c69a3268,FBref (Sports Reference) - https://fbref.com/
+2012-2013,362,Dzmitry Likhtarovich,by BLR,MF,by,BATE Borisov,34,1978,2.7,0,,1,,,0.37,,0.00,0,0,Matches,729bdfea,FBref (Sports Reference) - https://fbref.com/
+2012-2013,363,Lima,br BRA,FW,pt,Benfica,29,1983,4.5,1,,9,,,2.01,,0.11,0,0,Matches,deb26e4c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,364,Anders Lindegaard,dk DEN,GK,eng,Manchester Utd,28,1984,1.0,0,,0,,,0.00,,,0,0,Matches,636f1a28,FBref (Sports Reference) - https://fbref.com/
+2012-2013,365,Nicolas Lombaerts,be BEL,DF,ru,Zenit,27,1985,5.8,0,,0,,,0.00,,,0,0,Matches,65fd5556,FBref (Sports Reference) - https://fbref.com/
+2012-2013,366,Miguel Lopes,pt POR,DF,pt,Porto,25,1986,1.0,0,,0,,,0.00,,,0,0,Matches,258b0d9b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,367,Diego López,es ESP,GK,es,Real Madrid,30,1981,6.0,0,,0,,,0.00,,,0,0,Matches,73683fa9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,368,Kasper Lorentzen,dk DEN,MF,dk,Nordsjælland,26,1985,5.7,1,,3,,,0.52,,0.33,0,0,Matches,2e9334ba,FBref (Sports Reference) - https://fbref.com/
+2012-2013,369,Lúcio,br BRA,DF,it,Juventus,34,1978,1.1,0,,0,,,0.00,,,0,0,Matches,8abd0414,FBref (Sports Reference) - https://fbref.com/
+2012-2013,370,Zé Luís,cv CPV,FW,pt,Braga,21,1991,0.7,0,,0,,,0.00,,,0,0,Matches,520c318f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,371,Luisão,br BRA,DF,pt,Benfica,31,1981,2.0,0,,1,,,0.50,,0.00,0,0,Matches,60a93897,FBref (Sports Reference) - https://fbref.com/
+2012-2013,372,David Luiz,br BRA,DFMF,eng,Chelsea,25,1987,6.0,2,,6,,,1.00,,0.33,1,1,Matches,c0e27d1a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,373,Jody Lukoki,cd COD,FWMF,nl,Ajax,19,1992,1.1,0,,1,,,0.91,,0.00,0,0,Matches,f5eedf74,FBref (Sports Reference) - https://fbref.com/
+2012-2013,374,Aleksandar Luković,rs SRB,DF,ru,Zenit,29,1982,0.4,0,,0,,,0.00,,,0,0,Matches,caf327a5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,375,Michael Lumb,dk DEN,DF,ru,Zenit,24,1988,0.0,0,,0,,,0.00,,,0,0,Matches,0c0508dc,FBref (Sports Reference) - https://fbref.com/
+2012-2013,376,Mikael Lustig,se SWE,DF,sct,Celtic,25,1986,5.9,0,,2,,,0.34,,0.00,0,0,Matches,54c9ed15,FBref (Sports Reference) - https://fbref.com/
+2012-2013,377,Babis Lykogiannis,gr GRE,DFMF,gr,Olympiacos,18,1993,0.0,0,,0,,,0.00,,,0,0,Matches,5efc5389,FBref (Sports Reference) - https://fbref.com/
+2012-2013,378,Paulo Machado,pt POR,MF,gr,Olympiacos,26,1986,5.9,1,,9,,,1.53,,0.11,0,0,Matches,e4ad1288,FBref (Sports Reference) - https://fbref.com/
+2012-2013,379,Federico Macheda,it ITA,FW,eng,Manchester Utd,20,1991,0.4,0,,0,,,0.00,,,0,0,Matches,e14daddc,FBref (Sports Reference) - https://fbref.com/
+2012-2013,380,Vasile Maftei,ro ROU,DF,ro,CFR Cluj,31,1981,0.1,0,,0,,,0.00,,,0,0,Matches,6cf50e53,FBref (Sports Reference) - https://fbref.com/
+2012-2013,381,Djamal Mahamat,ly LBY,MF,pt,Braga,29,1983,0.1,0,,0,,,0.00,,,0,0,Matches,c8e924f6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,382,Maicon,br BRA,DF,pt,Porto,23,1988,3.4,0,,2,,,0.60,,0.00,0,0,Matches,2a8683b9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,383,Yevgeni Makeyev,ru RUS,DF,ru,Spartak Moscow,23,1989,4.5,0,,0,,,0.00,,,0,0,Matches,dda72955,FBref (Sports Reference) - https://fbref.com/
+2012-2013,384,Vyacheslav Malafeev,ru RUS,GK,ru,Zenit,33,1979,6.0,0,,0,,,0.00,,,0,0,Matches,314c747e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,385,Mario Mandžukić,hr CRO,FWMF,de,Bayern Munich,26,1986,8.0,3,,10,,,1.25,,0.30,0,1,Matches,afa0d4e0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,386,Eliaquim Mangala,fr FRA,DF,pt,Porto,21,1991,6.0,0,,0,,,0.00,,,0,0,Matches,f520049f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,387,Giannis Maniatis,gr GRE,DFMF,gr,Olympiacos,25,1986,6.0,1,,2,,,0.33,,0.50,0,0,Matches,17ba757b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,388,Vito Mannone,it ITA,GK,eng,Arsenal,24,1988,4.0,0,,0,,,0.00,,,0,0,Matches,c4173f1a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,389,Kostas Manolas,gr GRE,DF,gr,Olympiacos,21,1991,6.0,0,,0,,,0.00,,,0,0,Matches,c707411f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,390,Juan Manuel Insaurralde,ar ARG,DF,ru,Spartak Moscow,27,1984,4.7,0,,0,,,0.00,,,0,0,Matches,deb82749,FBref (Sports Reference) - https://fbref.com/
+2012-2013,391,José Manuel Jurado,es ESP,MF,ru,Spartak Moscow,26,1986,4.1,0,,3,,,0.73,,0.00,0,0,Matches,71d4e271,FBref (Sports Reference) - https://fbref.com/
+2012-2013,392,José Manuel Pinto,es ESP,GK,es,Barcelona,36,1975,1.0,0,,0,,,0.00,,,0,0,Matches,4a3cd9b7,FBref (Sports Reference) - https://fbref.com/
+2012-2013,393,Marcelo,br BRA,DFMF,es,Real Madrid,24,1988,2.0,1,,3,,,1.50,,0.33,0,0,Matches,603116a7,FBref (Sports Reference) - https://fbref.com/
+2012-2013,394,Claudio Marchisio,it ITA,MF,it,Juventus,26,1986,7.9,2,,11,,,1.40,,0.18,0,0,Matches,e304acd5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,395,Ciprian Marica,ro ROU,FW,de,Schalke 04,26,1985,0.9,0,,2,,,2.25,,0.00,0,0,Matches,3953ae4a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,396,Luca Marrone,it ITA,DFMF,it,Juventus,22,1990,1.0,0,,0,,,0.00,,,0,0,Matches,ea468ea8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,397,Jonas Martin,fr FRA,DFMF,fr,Montpellier,22,1990,0.2,0,,0,,,0.00,,,0,0,Matches,468fdbad,FBref (Sports Reference) - https://fbref.com/
+2012-2013,398,Marvin Martin,fr FRA,MF,fr,Lille,24,1988,3.0,0,,0,,,0.00,,,0,0,Matches,f4319ee8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,399,Jackson Martínez,co COL,FW,pt,Porto,25,1986,7.9,3,,12,,,1.53,,0.25,0,0,Matches,89fbacc3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,400,Javi Martínez,es ESP,DFMF,de,Bayern Munich,23,1988,10.2,0,,1,,,0.10,,0.00,0,0,Matches,7f97771d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,401,Carlos Martins,pt POR,MF,pt,Benfica,30,1982,0.5,0,,0,,,0.00,,,0,0,Matches,23cfa96c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,402,Joris Marveaux,mq MTQ,MF,fr,Montpellier,29,1982,1.4,0,,2,,,1.41,,0.00,0,0,Matches,df8795f4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,403,Javier Mascherano,ar ARG,DFMF,es,Barcelona,28,1984,6.8,0,,0,,,0.00,,,0,0,Matches,5070881b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,404,Juan Mata,es ESP,FWMF,eng,Chelsea,24,1988,4.9,3,,8,,,1.63,,0.38,0,0,Matches,29733c72,FBref (Sports Reference) - https://fbref.com/
+2012-2013,405,Jérémy Mathieu,fr FRA,DF,es,Valencia,28,1983,1.0,0,,0,,,0.00,,,0,0,Matches,5b887c7a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,406,Nemanja Matić,rs SRB,MF,pt,Benfica,23,1988,4.9,0,,2,,,0.41,,0.00,0,0,Matches,eb7822d7,FBref (Sports Reference) - https://fbref.com/
+2012-2013,407,Joël Matip,cm CMR,DFMF,de,Schalke 04,20,1991,6.0,0,,0,,,0.00,,,0,0,Matches,b217ef29,FBref (Sports Reference) - https://fbref.com/
+2012-2013,408,Alessandro Matri,it ITA,FW,it,Juventus,27,1984,5.4,2,,8,,,1.48,,0.25,0,0,Matches,58d97e77,FBref (Sports Reference) - https://fbref.com/
+2012-2013,409,Adam Matthews,wls WAL,DFMF,sct,Celtic,20,1992,4.1,0,,1,,,0.24,,0.00,0,0,Matches,d8bffa70,FBref (Sports Reference) - https://fbref.com/
+2012-2013,410,Blaise Matuidi,fr FRA,MF,fr,Paris SG,25,1987,9.0,2,,5,,,0.56,,0.40,0,0,Matches,c0cddebe,FBref (Sports Reference) - https://fbref.com/
+2012-2013,411,Rio Mavuba,fr FRA,MF,fr,Lille,28,1984,2.1,0,,1,,,0.48,,0.00,0,0,Matches,48c16bf5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,412,Maxwell,br BRA,DF,fr,Paris SG,30,1981,10.0,0,,1,,,0.10,,0.00,0,0,Matches,6f08cece,FBref (Sports Reference) - https://fbref.com/
+2012-2013,413,Dzmitry Mazalewski,by BLR,FW,by,BATE Borisov,27,1985,0.4,1,,1,,,2.25,,1.00,0,0,Matches,5bbd68d3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,414,Dieumerci Mbokani,cd COD,FW,be,Anderlecht,26,1985,5.0,2,,5,,,1.00,,0.40,0,0,Matches,d9847696,FBref (Sports Reference) - https://fbref.com/
+2012-2013,415,Aiden McGeady,ie IRL,FWMF,ru,Spartak Moscow,26,1986,2.2,0,,1,,,0.46,,0.00,0,0,Matches,c7df693b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,416,Jernade Meade,ms MSR,DFMF,eng,Arsenal,19,1992,0.9,0,,0,,,0.00,,,0,0,Matches,6674a036,FBref (Sports Reference) - https://fbref.com/
+2012-2013,417,Balázs Megyeri,hu HUN,GK,gr,Olympiacos,22,1990,2.0,0,,0,,,0.00,,,0,0,Matches,ae42df8f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,418,Admir Mehmedi,ch SUI,FWMF,ua,Dynamo Kyiv,21,1991,0.2,0,,0,,,0.00,,,0,0,Matches,b500b384,FBref (Sports Reference) - https://fbref.com/
+2012-2013,419,Lorenzo Melgarejo,py PAR,DFFW,pt,Benfica,21,1990,6.0,0,,1,,,0.17,,0.00,0,0,Matches,f346787e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,420,Felipe Melo,br BRA,DFMF,tr,Galatasaray,29,1983,8.7,0,,7,,,0.80,,0.00,0,0,Matches,b14d84d3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,421,Túlio de Melo,br BRA,FW,fr,Lille,27,1985,2.3,0,,1,,,0.44,,0.00,0,0,Matches,a2a9ab91,FBref (Sports Reference) - https://fbref.com/
+2012-2013,422,Ryan Mendes,cv CPV,FWMF,fr,Lille,22,1990,1.4,0,,3,,,2.08,,0.00,0,0,Matches,ba6e01ab,FBref (Sports Reference) - https://fbref.com/
+2012-2013,423,Jérémy Ménez,fr FRA,FWMF,fr,Paris SG,25,1987,4.7,2,,6,,,1.27,,0.33,0,0,Matches,41976af1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,424,Per Mertesacker,de GER,DF,eng,Arsenal,27,1984,6.0,0,,1,,,0.17,,0.00,0,0,Matches,5be28712,FBref (Sports Reference) - https://fbref.com/
+2012-2013,425,Djamel Mesbah,dz ALG,DFMF,it,Milan,27,1984,0.7,0,,0,,,0.00,,,0,0,Matches,72158162,FBref (Sports Reference) - https://fbref.com/
+2012-2013,426,Lionel Messi,ar ARG,FWMF,es,Barcelona,25,1987,9.2,8,,29,,,3.16,,0.28,0,0,Matches,d70ce98e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,427,Christoph Metzelder,de GER,DF,de,Schalke 04,31,1980,1.0,0,,0,,,0.00,,,0,0,Matches,3f866377,FBref (Sports Reference) - https://fbref.com/
+2012-2013,428,Philippe Mexès,fr FRA,DF,it,Milan,30,1982,5.9,1,,1,,,0.17,,1.00,0,0,Matches,a5eb25eb,FBref (Sports Reference) - https://fbref.com/
+2012-2013,429,Max Meyer,de GER,FWMF,de,Schalke 04,16,1995,0.1,0,,0,,,0.00,,,0,0,Matches,eba42d2b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,430,Rúben Micael,pt POR,MF,pt,Braga,25,1986,5.0,1,,9,,,1.81,,0.11,0,0,Matches,107c6fbd,FBref (Sports Reference) - https://fbref.com/
+2012-2013,431,Miku,ve VEN,FWMF,sct,Celtic,26,1985,2.0,0,,0,,,0.00,,,0,0,Matches,4eba9598,FBref (Sports Reference) - https://fbref.com/
+2012-2013,432,Artem Milevskiy,ua UKR,FW,ua,Dynamo Kyiv,27,1985,0.9,0,,0,,,0.00,,,0,0,Matches,c52c9cb2,FBref (Sports Reference) - https://fbref.com/
+2012-2013,433,James Milner,eng ENG,DFMF,eng,Manchester City,26,1986,0.9,0,,0,,,0.00,,,0,0,Matches,2f90f6b8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,434,Kostas Mitroglou,gr GRE,FW,gr,Olympiacos,24,1988,3.5,4,,9,,,2.59,,0.44,0,0,Matches,c6ac6579,FBref (Sports Reference) - https://fbref.com/
+2012-2013,435,Henrikh Mkhitaryan,am ARM,FWMF,ua,Shakhtar D.,23,1989,8.0,2,,14,,,1.75,,0.14,0,0,Matches,dd0daf32,FBref (Sports Reference) - https://fbref.com/
+2012-2013,436,François Modesto,fr FRA,DFMF,gr,Olympiacos,33,1978,3.5,0,,0,,,0.00,,,0,0,Matches,6691423e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,437,Luka Modrić,hr CRO,MF,es,Real Madrid,26,1985,6.6,1,,8,,,1.21,,0.13,0,0,Matches,6025fab1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,438,Niklas Moisander,fi FIN,DF,nl,Ajax,26,1985,6.0,2,,2,,,0.33,,1.00,0,0,Matches,00844823,FBref (Sports Reference) - https://fbref.com/
+2012-2013,439,Guillermo Molins,se SWE,FWMF,be,Anderlecht,23,1988,0.1,0,,0,,,0.00,,,0,0,Matches,cda49f68,FBref (Sports Reference) - https://fbref.com/
+2012-2013,440,Nacho Monreal,es ESP,DF,es,Málaga,26,1986,2.0,0,,0,,,0.00,,,0,0,Matches,d4cb83cc,FBref (Sports Reference) - https://fbref.com/
+2012-2013,441,Riccardo Montolivo,it ITA,MF,it,Milan,27,1985,6.0,0,,4,,,0.67,,0.00,0,0,Matches,b746d309,FBref (Sports Reference) - https://fbref.com/
+2012-2013,442,Martín Montoya,es ESP,DF,es,Barcelona,21,1991,1.1,0,,0,,,0.00,,,0,0,Matches,5cec2487,FBref (Sports Reference) - https://fbref.com/
+2012-2013,443,Artur Moraes,br BRA,GK,pt,Benfica,31,1981,6.0,0,,0,,,0.00,,,0,0,Matches,25012505,FBref (Sports Reference) - https://fbref.com/
+2012-2013,444,Álvaro Morata,es ESP,FW,es,Real Madrid,19,1992,0.1,0,,0,,,0.00,,,0,0,Matches,129af0db,FBref (Sports Reference) - https://fbref.com/
+2012-2013,445,Victor Moses,ng NGA,FWMF,eng,Chelsea,21,1990,2.2,1,,5,,,2.30,,0.20,0,0,Matches,e726e11e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,446,Mossoró,br BRA,MF,pt,Braga,29,1983,2.3,1,,3,,,1.29,,0.33,0,0,Matches,3cfc870f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,447,Thiago Motta,it ITA,MF,fr,Paris SG,29,1982,1.6,0,,0,,,0.00,,,0,0,Matches,57ef0d97,FBref (Sports Reference) - https://fbref.com/
+2012-2013,448,Anthony Mounier,fr FRA,FWMF,fr,Montpellier,24,1987,3.9,0,,0,,,0.00,,,0,0,Matches,d9255c9a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,449,Lucas Moura,br BRA,FWMF,fr,Paris SG,19,1992,3.5,0,,5,,,1.42,,0.00,0,0,Matches,2b622f01,FBref (Sports Reference) - https://fbref.com/
+2012-2013,450,João Moutinho,pt POR,MF,pt,Porto,25,1986,7.3,2,,5,,,0.68,,0.40,0,0,Matches,f5a00fa4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,451,Patrick Mtiliga,dk DEN,DF,dk,Nordsjælland,31,1981,6.0,0,,2,,,0.33,,0.00,0,0,Matches,594ebb79,FBref (Sports Reference) - https://fbref.com/
+2012-2013,452,Charlie Mulgrew,sct SCO,DFMF,sct,Celtic,26,1986,7.2,0,,5,,,0.69,,0.00,0,0,Matches,0ab91559,FBref (Sports Reference) - https://fbref.com/
+2012-2013,453,Thomas Müller,de GER,FWMF,de,Bayern Munich,22,1989,11.6,8,,18,,,1.55,,0.44,1,1,Matches,3c6089ab,FBref (Sports Reference) - https://fbref.com/
+2012-2013,454,Sulley Muntari,gh GHA,MF,it,Milan,27,1984,1.3,1,,1,,,0.75,,1.00,0,0,Matches,e185aa52,FBref (Sports Reference) - https://fbref.com/
+2012-2013,455,Gabriel Mureșan,ro ROU,DFMF,ro,CFR Cluj,30,1982,5.1,0,,3,,,0.58,,0.00,0,0,Matches,712b2aae,FBref (Sports Reference) - https://fbref.com/
+2012-2013,456,Fernando Muslera,uy URU,GK,tr,Galatasaray,26,1986,10.0,0,,0,,,0.00,,,0,0,Matches,a2abe631,FBref (Sports Reference) - https://fbref.com/
+2012-2013,457,Taras Mykhalyk,ua UKR,DFMF,ua,Dynamo Kyiv,28,1983,4.5,0,,1,,,0.22,,0.00,0,0,Matches,eb174a27,FBref (Sports Reference) - https://fbref.com/
+2012-2013,458,Nacho,es ESP,DF,es,Real Madrid,22,1990,1.0,0,,0,,,0.00,,,0,0,Matches,2946f9a1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,459,Nani,pt POR,FWMF,eng,Manchester Utd,25,1986,2.9,0,,10,,,3.42,,0.00,0,1,Matches,15e9c7e6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,460,Samir Nasri,fr FRA,FWMF,eng,Manchester City,25,1987,4.5,1,,3,,,0.67,,0.33,0,0,Matches,165bed61,FBref (Sports Reference) - https://fbref.com/
+2012-2013,461,Matija Nastasić,rs SRB,DF,eng,Manchester City,19,1993,5.0,0,,1,,,0.20,,0.00,0,0,Matches,f35430a4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,462,Nenê,br BRA,FWMF,fr,Paris SG,31,1981,2.1,0,,1,,,0.47,,0.00,0,0,Matches,265ebd37,FBref (Sports Reference) - https://fbref.com/
+2012-2013,463,Manuel Neuer,de GER,GK,de,Bayern Munich,26,1986,13.0,0,,0,,,0.00,,,0,0,Matches,8778c910,FBref (Sports Reference) - https://fbref.com/
+2012-2013,464,Roman Neustädter,ru RUS,DFMF,de,Schalke 04,24,1988,7.5,1,,2,,,0.27,,0.50,0,0,Matches,98d5ecc2,FBref (Sports Reference) - https://fbref.com/
+2012-2013,465,M'Baye Niang,sn SEN,FWMF,it,Milan,17,1994,0.8,0,,0,,,0.00,,,0,0,Matches,2054d037,FBref (Sports Reference) - https://fbref.com/
+2012-2013,466,Viorel Nicoară,ro ROU,MF,ro,CFR Cluj,24,1987,0.3,0,,0,,,0.00,,,0,0,Matches,712d9b27,FBref (Sports Reference) - https://fbref.com/
+2012-2013,467,Antonio Nocerino,it ITA,MF,it,Milan,27,1985,2.3,0,,1,,,0.44,,0.00,0,0,Matches,07cf67f3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,468,Nolito,es ESP,FWMF,pt,Benfica,25,1986,0.9,0,,2,,,2.12,,0.00,0,0,Matches,b2d0ec1b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,469,Morten Nordstrand,dk DEN,FW,dk,Nordsjælland,29,1983,2.2,1,,2,,,0.91,,0.50,0,0,Matches,04503703,FBref (Sports Reference) - https://fbref.com/
+2012-2013,470,Lassad Nouioui,tn TUN,FW,sct,Celtic,26,1986,0.4,0,,0,,,0.00,,,0,0,Matches,fca860e6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,471,Dany Nounkeu,cm CMR,DF,tr,Galatasaray,26,1986,9.0,0,,0,,,0.00,,,0,0,Matches,819a94a2,FBref (Sports Reference) - https://fbref.com/
+2012-2013,472,Bram Nuytinck,nl NED,DF,be,Anderlecht,22,1990,4.8,0,,0,,,0.00,,,0,0,Matches,e33f36d5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,473,Chinedu Obasi,ng NGA,FW,de,Schalke 04,26,1986,0.1,0,,0,,,0.00,,,0,0,Matches,be26f25e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,474,John Obi Mikel,ng NGA,MF,eng,Chelsea,25,1987,3.9,0,,0,,,0.00,,,0,0,Matches,424d5f72,FBref (Sports Reference) - https://fbref.com/
+2012-2013,475,Jores Okore,dk DEN,DF,dk,Nordsjælland,19,1992,5.0,0,,0,,,0.00,,,0,0,Matches,bd7138e5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,476,Weligton Oliveira,br BRA,DF,es,Málaga,32,1979,8.1,0,,1,,,0.12,,0.00,0,0,Matches,ce8c6861,FBref (Sports Reference) - https://fbref.com/
+2012-2013,477,Oguchi Onyewu,us USA,DF,es,Málaga,30,1982,2.0,0,,0,,,0.00,,,0,0,Matches,79283d79,FBref (Sports Reference) - https://fbref.com/
+2012-2013,478,Oscar,br BRA,FWMF,eng,Chelsea,20,1991,5.0,5,,8,,,1.60,,0.63,0,0,Matches,57fe98dd,FBref (Sports Reference) - https://fbref.com/
+2012-2013,479,Nicolás Otamendi,ar ARG,DF,pt,Porto,24,1988,8.0,0,,0,,,0.00,,,0,0,Matches,0d267745,FBref (Sports Reference) - https://fbref.com/
+2012-2013,480,Alex Oxlade-Chamberlain,eng ENG,FWMF,eng,Arsenal,18,1993,2.8,0,,1,,,0.36,,0.00,0,0,Matches,38c7feef,FBref (Sports Reference) - https://fbref.com/
+2012-2013,481,Mesut Özil,de GER,MF,es,Real Madrid,23,1988,8.0,1,,6,,,0.75,,0.17,0,0,Matches,16380240,FBref (Sports Reference) - https://fbref.com/
+2012-2013,482,Simone Padoin,it ITA,DFMF,it,Juventus,28,1984,2.0,0,,1,,,0.50,,0.00,0,0,Matches,5eb72339,FBref (Sports Reference) - https://fbref.com/
+2012-2013,483,Dzyanis Palyakow,by BLR,DF,by,BATE Borisov,21,1991,5.8,0,,1,,,0.17,,0.00,0,0,Matches,8ed1d91b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,484,Marko Pantelić,rs SRB,FW,gr,Olympiacos,33,1978,0.1,0,,0,,,0.00,,,0,0,Matches,7dc0f388,FBref (Sports Reference) - https://fbref.com/
+2012-2013,485,Kyriakos Papadopoulos,gr GRE,DFMF,de,Schalke 04,20,1992,3.3,0,,2,,,0.61,,0.00,0,0,Matches,931b7c30,FBref (Sports Reference) - https://fbref.com/
+2012-2013,486,Nicolás Pareja,ar ARG,DF,ru,Spartak Moscow,28,1984,2.8,0,,3,,,1.05,,0.00,0,0,Matches,a92669f6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,487,Daniel Parejo,es ESP,MF,es,Valencia,23,1989,3.9,0,,0,,,0.00,,,0,0,Matches,7460ca0d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,488,Michael Parkhurst,us USA,DF,dk,Nordsjælland,28,1984,6.0,0,,0,,,0.00,,,0,0,Matches,602e2c34,FBref (Sports Reference) - https://fbref.com/
+2012-2013,489,Javier Pastore,ar ARG,MF,fr,Paris SG,23,1989,7.2,3,,10,,,1.39,,0.30,0,0,Matches,881ef58c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,490,Alexandre Pato,br BRA,FWMF,it,Milan,22,1989,1.5,2,,2,,,1.34,,1.00,0,0,Matches,7dd83c7d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,491,Alyaksandr Pawlaw,by BLR,MF,by,BATE Borisov,27,1984,2.6,1,,1,,,0.39,,1.00,0,0,Matches,31139b0b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,492,Dimitri Payet,fr FRA,FWMF,fr,Lille,25,1987,3.4,0,,8,,,2.38,,0.00,0,0,Matches,58ae47b2,FBref (Sports Reference) - https://fbref.com/
+2012-2013,493,Giampaolo Pazzini,it ITA,FW,it,Milan,27,1984,4.3,0,,2,,,0.47,,0.00,0,0,Matches,6ca663b4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,494,Benoît Pedretti,fr FRA,MF,fr,Lille,31,1980,4.0,0,,1,,,0.25,,0.00,0,0,Matches,c1c8eff9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,495,Pedro,es ESP,FWMF,es,Barcelona,25,1987,9.6,1,,12,,,1.26,,0.08,0,0,Matches,3ca7254a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,496,Rui Pedro,pt POR,FWMF,ro,CFR Cluj,24,1988,1.8,3,,3,,,1.66,,1.00,0,0,Matches,7e117c4f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,497,Federico Peluso,it ITA,DF,it,Juventus,28,1984,2.3,0,,0,,,0.00,,,0,0,Matches,4f2908e5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,498,Pepe,pt POR,DFMF,es,Real Madrid,29,1983,8.1,1,,3,,,0.37,,0.33,0,0,Matches,c906ce0f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,499,João Pereira,pt POR,DFMF,es,Valencia,28,1984,4.0,0,,1,,,0.25,,0.00,0,0,Matches,aefd0c5b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,500,Maxi Pereira,uy URU,DF,pt,Benfica,28,1984,4.0,0,,1,,,0.25,,0.00,0,0,Matches,6e592fa4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,501,Enzo Pérez,ar ARG,MF,pt,Benfica,26,1986,4.7,0,,1,,,0.21,,0.00,0,0,Matches,6d27cfc2,FBref (Sports Reference) - https://fbref.com/
+2012-2013,502,Ivan Perišić,hr CRO,FWMF,de,Dortmund,23,1989,1.6,0,,2,,,1.25,,0.00,0,0,Matches,6fe90922,FBref (Sports Reference) - https://fbref.com/
+2012-2013,503,Robin van Persie,nl NED,FW,eng,Manchester Utd,28,1983,5.2,3,,16,,,3.10,,0.19,0,0,Matches,3fcab3a8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,504,Sergei Pesyakov,ru RUS,GK,ru,Spartak Moscow,23,1988,2.0,0,,0,,,0.00,,,0,0,Matches,9f575e96,FBref (Sports Reference) - https://fbref.com/
+2012-2013,505,Andrea Petagna,it ITA,FW,it,Milan,17,1995,0.0,0,,0,,,0.00,,,0,0,Matches,03f946ed,FBref (Sports Reference) - https://fbref.com/
+2012-2013,506,Pablo Piatti,ar ARG,FWMF,es,Valencia,23,1989,0.6,0,,0,,,0.00,,,0,0,Matches,48e89655,FBref (Sports Reference) - https://fbref.com/
+2012-2013,507,Lucas Piazon,br BRA,FWMF,es,Málaga,18,1994,0.3,0,,0,,,0.00,,,0,0,Matches,f201798c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,508,Felice Piccolo,it ITA,DF,ro,CFR Cluj,28,1983,4.0,0,,1,,,0.25,,0.00,0,0,Matches,75de4ad7,FBref (Sports Reference) - https://fbref.com/
+2012-2013,509,Ivo Pinto,pt POR,DF,ro,CFR Cluj,22,1990,6.0,0,,0,,,0.00,,,0,0,Matches,8d82551b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,510,Laurent Pionnier,fr FRA,GK,fr,Montpellier,30,1982,1.0,0,,0,,,0.00,,,0,0,Matches,05856228,FBref (Sports Reference) - https://fbref.com/
+2012-2013,511,Gerard Piqué,es ESP,DF,es,Barcelona,25,1987,7.6,0,,1,,,0.13,,0.00,0,0,Matches,adfc9123,FBref (Sports Reference) - https://fbref.com/
+2012-2013,512,Andrea Pirlo,it ITA,MF,it,Juventus,33,1979,9.8,0,,6,,,0.61,,0.00,0,0,Matches,71c5f16f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,513,Łukasz Piszczek,pl POL,DFMF,de,Dortmund,27,1985,11.9,0,,2,,,0.17,,0.00,0,0,Matches,fe2db476,FBref (Sports Reference) - https://fbref.com/
+2012-2013,514,Romain Pitau,fr FRA,MF,fr,Montpellier,34,1977,0.5,0,,0,,,0.00,,,0,0,Matches,8a45ccf1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,515,Josip Pivarić,hr CRO,DF,hr,Dinamo Zagreb,23,1989,5.2,0,,2,,,0.38,,0.00,0,0,Matches,7c224498,FBref (Sports Reference) - https://fbref.com/
+2012-2013,516,Claudio Pizarro,pe PER,FW,de,Bayern Munich,33,1978,2.8,4,,6,,,2.18,,0.67,0,0,Matches,54b6ee79,FBref (Sports Reference) - https://fbref.com/
+2012-2013,517,Carles Planas,es ESP,DF,es,Barcelona,21,1991,1.0,0,,0,,,0.00,,,0,0,Matches,72b92c4e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,518,Lukas Podolski,de GER,FWMF,eng,Arsenal,27,1985,5.6,4,,6,,,1.07,,0.67,0,0,Matches,88f0a9a0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,519,Paul Pogba,fr FRA,MF,it,Juventus,19,1993,3.7,0,,5,,,1.34,,0.00,0,0,Matches,867239d3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,520,Francisco Portillo,es ESP,MF,es,Málaga,22,1990,2.5,0,,0,,,0.00,,,0,0,Matches,8e010ff4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,521,Christian Poulsen,dk DEN,MF,nl,Ajax,32,1980,4.7,0,,0,,,0.00,,,0,0,Matches,4b83b362,FBref (Sports Reference) - https://fbref.com/
+2012-2013,522,Nick Powell,eng ENG,FWMF,eng,Manchester Utd,18,1994,1.6,0,,3,,,1.84,,0.00,0,0,Matches,05ca4fcb,FBref (Sports Reference) - https://fbref.com/
+2012-2013,523,Dennis Praet,be BEL,MF,be,Anderlecht,18,1994,3.4,0,,3,,,0.87,,0.00,0,0,Matches,86695068,FBref (Sports Reference) - https://fbref.com/
+2012-2013,524,Silvio Proto,be BEL,GK,be,Anderlecht,29,1983,6.0,0,,0,,,0.00,,,0,0,Matches,c8a88acd,FBref (Sports Reference) - https://fbref.com/
+2012-2013,525,Teemu Pukki,fi FIN,FW,de,Schalke 04,22,1990,3.0,0,,8,,,2.68,,0.00,0,0,Matches,0745b37d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,526,Ante Puljić,hr CRO,DF,hr,Dinamo Zagreb,24,1987,2.2,0,,0,,,0.00,,,0,0,Matches,5a8e0f9c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,527,Carles Puyol,es ESP,DF,es,Barcelona,34,1978,3.0,0,,0,,,0.00,,,0,0,Matches,7c0bda9b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,528,Andriy Pyatov,ua UKR,GK,ua,Shakhtar D.,28,1984,8.0,0,,0,,,0.00,,,0,0,Matches,34c3b935,FBref (Sports Reference) - https://fbref.com/
+2012-2013,529,Fabio Quagliarella,it ITA,FW,it,Juventus,29,1983,4.2,4,,12,,,2.85,,0.33,0,0,Matches,ee4f2f3b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,530,Quim,pt POR,GK,pt,Braga,36,1975,1.0,0,,0,,,0.00,,,0,0,Matches,3e754736,FBref (Sports Reference) - https://fbref.com/
+2012-2013,531,Adrien Rabiot,fr FRA,MF,fr,Paris SG,17,1995,1.0,0,,0,,,0.00,,,0,0,Matches,8794e251,FBref (Sports Reference) - https://fbref.com/
+2012-2013,532,Ionuț Rada,ro ROU,DF,ro,CFR Cluj,30,1982,4.4,0,,1,,,0.23,,0.00,0,0,Matches,7e0e3458,FBref (Sports Reference) - https://fbref.com/
+2012-2013,533,Artem Radkov,by BLR,DF,by,BATE Borisov,26,1985,4.0,0,,0,,,0.00,,,0,0,Matches,4bfe702a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,534,Rafael,br BRA,DFMF,eng,Manchester Utd,22,1990,6.2,0,,1,,,0.16,,0.00,0,0,Matches,9a1f2e1c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,535,Raffael,br BRA,FWMF,ua,Dynamo Kyiv,27,1985,1.1,0,,0,,,0.00,,,0,0,Matches,791af558,FBref (Sports Reference) - https://fbref.com/
+2012-2013,536,Rafinha,br BRA,DF,de,Bayern Munich,26,1985,1.1,0,,0,,,0.00,,,0,0,Matches,d003e213,FBref (Sports Reference) - https://fbref.com/
+2012-2013,537,Rafinha,br BRA,MF,es,Barcelona,19,1993,0.6,0,,1,,,1.55,,0.00,0,0,Matches,0c2ac3cb,FBref (Sports Reference) - https://fbref.com/
+2012-2013,538,Yaroslav Rakitskiy,ua UKR,DF,ua,Shakhtar D.,22,1989,8.0,0,,7,,,0.87,,0.00,0,0,Matches,47fd5136,FBref (Sports Reference) - https://fbref.com/
+2012-2013,539,Adil Rami,fr FRA,DF,es,Valencia,26,1985,6.0,1,,2,,,0.33,,0.50,0,0,Matches,8dbff17c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,540,Ramires,br BRA,MF,eng,Chelsea,25,1987,5.5,1,,3,,,0.55,,0.33,0,0,Matches,4cce2c67,FBref (Sports Reference) - https://fbref.com/
+2012-2013,541,Sergio Ramos,es ESP,DF,es,Real Madrid,26,1986,9.0,1,,5,,,0.56,,0.20,0,0,Matches,08511d65,FBref (Sports Reference) - https://fbref.com/
+2012-2013,542,Aaron Ramsey,wls WAL,MF,eng,Arsenal,21,1990,4.1,1,,2,,,0.49,,0.50,0,0,Matches,ef619b0b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,543,Răzvan Raț,ro ROU,DF,ua,Shakhtar D.,31,1981,8.0,0,,4,,,0.50,,0.00,0,0,Matches,0a0ee36e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,544,Artyom Rebrov,ru RUS,GK,ru,Spartak Moscow,28,1984,2.0,0,,0,,,0.00,,,0,0,Matches,50310821,FBref (Sports Reference) - https://fbref.com/
+2012-2013,545,Marco Reus,de GER,FWMF,de,Dortmund,23,1989,12.0,4,,21,,,1.75,,0.19,0,0,Matches,36a3ff67,FBref (Sports Reference) - https://fbref.com/
+2012-2013,546,Ricardo van Rhijn,nl NED,DF,nl,Ajax,21,1991,6.0,0,,0,,,0.00,,,0,0,Matches,1493462d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,547,Franck Ribéry,fr FRA,FWMF,de,Bayern Munich,29,1983,9.5,1,,6,,,0.63,,0.17,0,0,Matches,f61c7c4e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,548,Micah Richards,eng ENG,DF,eng,Manchester City,24,1988,1.0,0,,1,,,1.00,,0.00,0,0,Matches,ff87875a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,549,Albert Riera,es ESP,DFFW,tr,Galatasaray,30,1982,8.9,0,,1,,,0.11,,0.00,0,0,Matches,3a0a5056,FBref (Sports Reference) - https://fbref.com/
+2012-2013,550,Arjen Robben,nl NED,FWMF,de,Bayern Munich,28,1984,8.1,4,,22,,,2.71,,0.18,0,0,Matches,09586899,FBref (Sports Reference) - https://fbref.com/
+2012-2013,551,Sergi Roberto,es ESP,DFMF,es,Barcelona,20,1992,1.0,0,,0,,,0.00,,,0,0,Matches,335fa267,FBref (Sports Reference) - https://fbref.com/
+2012-2013,552,Robinho,br BRA,FWMF,it,Milan,28,1984,0.7,0,,1,,,1.38,,0.00,0,0,Matches,f034613c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,553,Ronny Rodelin,fr FRA,FWMF,fr,Lille,22,1989,2.2,0,,3,,,1.37,,0.00,0,0,Matches,1f8c7aa9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,554,Vitali Rodionov,by BLR,FW,by,BATE Borisov,28,1983,5.7,2,,6,,,1.05,,0.33,0,0,Matches,5ba3c9cb,FBref (Sports Reference) - https://fbref.com/
+2012-2013,555,Rodrigo,es ESP,FWMF,pt,Benfica,21,1991,2.8,0,,2,,,0.71,,0.00,0,0,Matches,1fb1c435,FBref (Sports Reference) - https://fbref.com/
+2012-2013,556,James Rodríguez,co COL,FWMF,pt,Porto,21,1991,6.8,1,,17,,,2.49,,0.06,0,0,Matches,715bf047,FBref (Sports Reference) - https://fbref.com/
+2012-2013,557,José Rodríguez,es ESP,MF,es,Real Madrid,17,1994,0.2,0,,0,,,0.00,,,0,0,Matches,55e81c76,FBref (Sports Reference) - https://fbref.com/
+2012-2013,558,Jack Rodwell,eng ENG,DFMF,eng,Manchester City,21,1991,0.6,0,,0,,,0.00,,,0,0,Matches,a07579ee,FBref (Sports Reference) - https://fbref.com/
+2012-2013,559,Thomas Rogne,no NOR,DF,sct,Celtic,22,1990,0.3,0,,0,,,0.00,,,0,0,Matches,86b3d4cc,FBref (Sports Reference) - https://fbref.com/
+2012-2013,560,Oriol Romeu,es ESP,MF,eng,Chelsea,20,1991,1.0,0,,0,,,0.00,,,0,0,Matches,4b511457,FBref (Sports Reference) - https://fbref.com/
+2012-2013,561,Rômulo,br BRA,MF,ru,Spartak Moscow,21,1990,1.0,1,,2,,,2.00,,0.50,0,0,Matches,0d5056c6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,562,Cristiano Ronaldo,pt POR,FWMF,es,Real Madrid,27,1985,12.0,12,,47,,,3.92,,0.26,0,0,Matches,dea698d9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,563,Wayne Rooney,eng ENG,FWMF,eng,Manchester Utd,26,1985,5.1,1,,7,,,1.37,,0.14,1,1,Matches,f07be45a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,564,Paulo César Rocha Rosa,br BRA,FW,pt,Braga,32,1980,0.2,0,,0,,,0.00,,,0,0,Matches,10d0df85,FBref (Sports Reference) - https://fbref.com/
+2012-2013,565,Tomáš Rosický,cz CZE,MF,eng,Arsenal,31,1980,1.7,1,,1,,,0.58,,1.00,0,0,Matches,dbb688e3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,566,Nolan Roux,fr FRA,FWMF,fr,Lille,24,1988,3.5,0,,4,,,1.15,,0.00,0,0,Matches,3071a619,FBref (Sports Reference) - https://fbref.com/
+2012-2013,567,David Rozehnal,cz CZE,DF,fr,Lille,32,1980,1.5,0,,0,,,0.00,,,0,0,Matches,f97753b7,FBref (Sports Reference) - https://fbref.com/
+2012-2013,568,Marco Ruben,ar ARG,FW,ua,Dynamo Kyiv,25,1986,0.9,0,,1,,,1.11,,0.00,0,0,Matches,30795728,FBref (Sports Reference) - https://fbref.com/
+2012-2013,569,Víctor Ruiz,es ESP,DFMF,es,Valencia,23,1989,2.9,0,,0,,,0.00,,,0,0,Matches,b3dc6eca,FBref (Sports Reference) - https://fbref.com/
+2012-2013,570,Ante Rukavina,hr CRO,FW,hr,Dinamo Zagreb,26,1986,2.1,0,,0,,,0.00,,,0,0,Matches,3c0032d9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,571,Ivan Runje,hr CRO,DF,dk,Nordsjælland,21,1990,5.1,0,,1,,,0.20,,0.00,0,0,Matches,6750bcba,FBref (Sports Reference) - https://fbref.com/
+2012-2013,572,Behrang Safari,se SWE,DF,be,Anderlecht,27,1985,2.0,0,,0,,,0.00,,,0,0,Matches,5c6ba09a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,573,Bacary Sagna,fr FRA,DF,eng,Arsenal,29,1983,3.0,0,,0,,,0.00,,,0,0,Matches,6ef56efd,FBref (Sports Reference) - https://fbref.com/
+2012-2013,574,Nuri Şahin,tr TUR,MF,de,Dortmund,23,1988,0.3,0,,0,,,0.00,,,0,0,Matches,f4081572,FBref (Sports Reference) - https://fbref.com/
+2012-2013,575,Jamel Saihi,tn TUN,MF,fr,Montpellier,25,1987,3.9,0,,1,,,0.25,,0.00,0,0,Matches,5b29dd71,FBref (Sports Reference) - https://fbref.com/
+2012-2013,576,Mamadou Sakho,fr FRA,DF,fr,Paris SG,22,1990,2.1,0,,0,,,0.00,,,0,0,Matches,87935cf3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,577,Leandro Salino,br BRA,DFMF,pt,Braga,27,1985,5.1,0,,1,,,0.19,,0.00,0,0,Matches,fa9a691c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,578,Eduardo Salvio,ar ARG,FWMF,pt,Benfica,22,1990,5.0,0,,8,,,1.60,,0.00,0,0,Matches,5f424f35,FBref (Sports Reference) - https://fbref.com/
+2012-2013,579,Georgios Samaras,gr GRE,FWMF,sct,Celtic,27,1985,5.4,3,,4,,,0.75,,0.75,0,0,Matches,1b77cb6a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,580,Sammir,hr CRO,FWMF,hr,Dinamo Zagreb,25,1987,5.7,0,,3,,,0.53,,0.00,0,0,Matches,4ba410e6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,581,Tobias Sana,se SWE,FWMF,nl,Ajax,23,1989,2.7,0,,2,,,0.74,,0.00,0,0,Matches,52a7bcfe,FBref (Sports Reference) - https://fbref.com/
+2012-2013,582,Alexis Sánchez,cl CHI,FWMF,es,Barcelona,23,1988,5.8,1,,6,,,1.04,,0.17,0,0,Matches,2c0f8e9e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,583,Sergio Sánchez,es ESP,DF,es,Málaga,26,1986,5.0,0,,0,,,0.00,,,0,0,Matches,83a83b0a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,584,Alex Sandro,br BRA,DFMF,pt,Porto,21,1991,5.0,0,,0,,,0.00,,,0,0,Matches,0d82903c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,585,Roque Santa Cruz,py PAR,FW,es,Málaga,30,1981,4.4,1,,2,,,0.45,,0.50,0,0,Matches,7f2107eb,FBref (Sports Reference) - https://fbref.com/
+2012-2013,586,Felipe Santana,br BRA,DF,de,Dortmund,26,1986,5.2,2,,2,,,0.39,,1.00,0,0,Matches,156527c0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,587,André Santos,br BRA,DFMF,eng,Arsenal,29,1983,1.0,0,,0,,,0.00,,,0,0,Matches,2ee47557,FBref (Sports Reference) - https://fbref.com/
+2012-2013,588,Sabri Sarıoğlu,tr TUR,DFMF,tr,Galatasaray,28,1984,1.5,0,,1,,,0.68,,0.00,0,0,Matches,c87d78c1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,589,Javier Saviola,ar ARG,FW,es,Málaga,30,1981,4.6,1,,5,,,1.09,,0.20,0,0,Matches,de544fdb,FBref (Sports Reference) - https://fbref.com/
+2012-2013,590,Julian Schieber,de GER,FW,de,Dortmund,23,1989,1.5,1,,4,,,2.73,,0.25,0,0,Matches,37c213cf,FBref (Sports Reference) - https://fbref.com/
+2012-2013,591,Marcel Schmelzer,de GER,DF,de,Dortmund,24,1988,13.0,1,,6,,,0.46,,0.17,0,0,Matches,89565ac5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,592,Paul Scholes,eng ENG,MF,eng,Manchester Utd,37,1974,1.4,0,,1,,,0.73,,0.00,0,0,Matches,24a3a72c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,593,Lasse Schöne,dk DEN,MF,nl,Ajax,26,1986,3.0,0,,1,,,0.33,,0.00,0,0,Matches,c3a8bcd8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,594,Bastian Schweinsteiger,de GER,DFMF,de,Bayern Munich,27,1984,10.4,2,,8,,,0.77,,0.25,0,0,Matches,ccc22fea,FBref (Sports Reference) - https://fbref.com/
+2012-2013,595,Sergei Semak,ru RUS,MF,ru,Zenit,36,1976,2.3,0,,1,,,0.44,,0.00,0,0,Matches,f11b6821,FBref (Sports Reference) - https://fbref.com/
+2012-2013,596,László Sepsi,ro ROU,DF,ro,CFR Cluj,25,1987,2.9,0,,0,,,0.00,,,0,0,Matches,8bb2be61,FBref (Sports Reference) - https://fbref.com/
+2012-2013,597,Stephan El Shaarawy,it ITA,FWMF,it,Milan,19,1992,6.1,2,,9,,,1.48,,0.22,0,0,Matches,d3aaad90,FBref (Sports Reference) - https://fbref.com/
+2012-2013,598,Xherdan Shaqiri,ch SUI,FWMF,de,Bayern Munich,20,1991,2.3,1,,3,,,1.29,,0.33,0,0,Matches,6421ec64,FBref (Sports Reference) - https://fbref.com/
+2012-2013,599,Roman Shirokov,ru RUS,DFMF,ru,Zenit,31,1981,5.6,1,,4,,,0.72,,0.25,0,0,Matches,0bd38d50,FBref (Sports Reference) - https://fbref.com/
+2012-2013,600,Oleksandr Shovkovskiy,ua UKR,GK,ua,Dynamo Kyiv,37,1975,2.0,0,,0,,,0.00,,,0,0,Matches,9e718503,FBref (Sports Reference) - https://fbref.com/
+2012-2013,601,Djibril Sidibé,fr FRA,DFMF,fr,Lille,20,1992,1.9,1,,1,,,0.53,,1.00,0,0,Matches,4c5b714f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,602,Danilo da Silva,br BRA,DF,ua,Dynamo Kyiv,25,1986,3.0,0,,0,,,0.00,,,0,0,Matches,1286ba63,FBref (Sports Reference) - https://fbref.com/
+2012-2013,603,David Silva,es ESP,FWMF,eng,Manchester City,26,1986,2.7,0,,2,,,0.74,,0.00,0,0,Matches,e2716bd0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,604,Eduardo da Silva,hr CRO,FW,ua,Shakhtar D.,29,1983,0.7,0,,0,,,0.00,,,0,0,Matches,10ba6807,FBref (Sports Reference) - https://fbref.com/
+2012-2013,605,Thiago Silva,br BRA,DF,fr,Paris SG,27,1984,8.9,2,,4,,,0.45,,0.50,0,0,Matches,86e7deaf,FBref (Sports Reference) - https://fbref.com/
+2012-2013,606,Marko Simić,me MNE,DFMF,by,BATE Borisov,25,1987,3.0,0,,0,,,0.00,,,0,0,Matches,135555e0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,607,Josip Šimunić,hr CRO,DF,hr,Dinamo Zagreb,34,1978,5.7,0,,0,,,0.00,,,0,0,Matches,6f10d8e1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,608,Scott Sinclair,eng ENG,FWMF,eng,Manchester City,23,1989,0.6,0,,0,,,0.00,,,0,0,Matches,273c483b,FBref (Sports Reference) - https://fbref.com/
+2012-2013,609,Dimitris Siovas,gr GRE,DFMF,gr,Olympiacos,23,1988,3.0,0,,0,,,0.00,,,0,0,Matches,92d38e6c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,610,Salvatore Sirigu,it ITA,GK,fr,Paris SG,25,1987,10.0,0,,0,,,0.00,,,0,0,Matches,10dc46f0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,611,Maicon Sisenando,br BRA,DF,eng,Manchester City,31,1981,2.8,0,,0,,,0.00,,,0,0,Matches,fbc5d136,FBref (Sports Reference) - https://fbref.com/
+2012-2013,612,Mohamed Sissoko,ml MLI,MF,fr,Paris SG,27,1985,1.6,0,,0,,,0.00,,,0,0,Matches,2c1a819e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,613,Mikhail Sivakow,by BLR,DFMF,by,BATE Borisov,24,1988,1.5,0,,0,,,0.00,,,0,0,Matches,55be2bf5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,614,Chris Smalling,eng ENG,DF,eng,Manchester Utd,22,1989,2.0,0,,0,,,0.00,,,0,0,Matches,b6964eb6,FBref (Sports Reference) - https://fbref.com/
+2012-2013,615,Wesley Sneijder,nl NED,MF,tr,Galatasaray,28,1984,2.8,1,,2,,,0.71,,0.50,0,0,Matches,ad625c12,FBref (Sports Reference) - https://fbref.com/
+2012-2013,616,Roberto Soldado,es ESP,FW,es,Valencia,27,1985,6.6,4,,10,,,1.51,,0.40,2,2,Matches,9d66fbe3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,617,Alexandre Song,cm CMR,DFMF,es,Barcelona,24,1987,4.9,0,,0,,,0.00,,,0,0,Matches,1c32281d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,618,Modou Sougou,sn SEN,FWMF,ro,CFR Cluj,27,1984,3.6,1,,3,,,0.83,,0.33,0,0,Matches,9f595113,FBref (Sports Reference) - https://fbref.com/
+2012-2013,619,Fabian Sporkslede,nl NED,DFMF,nl,Ajax,18,1993,0.2,0,,0,,,0.00,,,0,0,Matches,0c30d558,FBref (Sports Reference) - https://fbref.com/
+2012-2013,620,Sébastien Squillaci,fr FRA,DF,eng,Arsenal,31,1980,1.0,0,,0,,,0.00,,,0,0,Matches,f7ec06db,FBref (Sports Reference) - https://fbref.com/
+2012-2013,621,Darijo Srna,hr CRO,DFMF,ua,Shakhtar D.,30,1982,8.0,1,,4,,,0.50,,0.25,0,0,Matches,edd6c8e9,FBref (Sports Reference) - https://fbref.com/
+2012-2013,622,Benjamin Stambouli,fr FRA,DFMF,fr,Montpellier,21,1990,2.6,0,,0,,,0.00,,,0,0,Matches,5939baa2,FBref (Sports Reference) - https://fbref.com/
+2012-2013,623,Taras Stepanenko,ua UKR,MF,ua,Shakhtar D.,22,1989,2.1,0,,1,,,0.48,,0.00,0,0,Matches,ee3519f5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,624,Nicolai Stokholm,dk DEN,MF,dk,Nordsjælland,36,1976,6.0,0,,4,,,0.67,,0.00,0,1,Matches,959e4609,FBref (Sports Reference) - https://fbref.com/
+2012-2013,625,Daniel Sturridge,eng ENG,FWMF,eng,Chelsea,22,1989,0.2,0,,0,,,0.00,,,0,0,Matches,1b7ec703,FBref (Sports Reference) - https://fbref.com/
+2012-2013,626,Neven Subotić,rs SRB,DF,de,Dortmund,23,1988,11.0,0,,0,,,0.00,,,0,0,Matches,821233cc,FBref (Sports Reference) - https://fbref.com/
+2012-2013,627,Marek Suchý,cz CZE,DF,ru,Spartak Moscow,24,1988,4.1,0,,0,,,0.00,,,0,0,Matches,c5224618,FBref (Sports Reference) - https://fbref.com/
+2012-2013,628,Miralem Sulejmani,rs SRB,FWMF,nl,Ajax,23,1988,0.0,0,,0,,,0.00,,,0,0,Matches,615c4d8f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,629,Wojciech Szczęsny,pl POL,GK,eng,Arsenal,22,1990,3.0,0,,0,,,0.00,,,0,0,Matches,01b8a2b2,FBref (Sports Reference) - https://fbref.com/
+2012-2013,630,Taison,br BRA,FWMF,ua,Shakhtar D.,24,1988,1.2,0,,1,,,0.83,,0.00,0,0,Matches,7272a72a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,631,Taye Taiwo,ng NGA,DF,ua,Dynamo Kyiv,27,1985,6.0,0,,0,,,0.00,,,0,0,Matches,1e437f1f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,632,Alex Teixeira,br BRA,FWMF,ua,Shakhtar D.,22,1990,6.5,2,,4,,,0.62,,0.50,0,0,Matches,ae530c73,FBref (Sports Reference) - https://fbref.com/
+2012-2013,633,Cristian Tello,es ESP,FWMF,es,Barcelona,20,1991,1.9,1,,1,,,0.51,,1.00,0,0,Matches,72a99e38,FBref (Sports Reference) - https://fbref.com/
+2012-2013,634,John Terry,eng ENG,DF,eng,Chelsea,31,1980,2.0,0,,0,,,0.00,,,0,0,Matches,68517cfd,FBref (Sports Reference) - https://fbref.com/
+2012-2013,635,Carlos Tevez,ar ARG,FWMF,eng,Manchester City,28,1984,3.3,0,,3,,,0.92,,0.00,0,0,Matches,c1a26d43,FBref (Sports Reference) - https://fbref.com/
+2012-2013,636,Mario Tičinović,hr CRO,DFMF,dk,Nordsjælland,20,1991,1.2,0,,1,,,0.86,,0.00,0,0,Matches,0d9a9051,FBref (Sports Reference) - https://fbref.com/
+2012-2013,637,Jonathan Tinhan,bj BEN,FWMF,fr,Montpellier,23,1989,0.6,0,,1,,,1.80,,0.00,0,0,Matches,871fc5f8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,638,Tonel,pt POR,DF,hr,Dinamo Zagreb,32,1980,2.0,0,,2,,,1.00,,0.00,0,0,Matches,b66bf82a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,639,Vasilis Torosidis,gr GRE,DFMF,gr,Olympiacos,27,1985,5.0,1,,2,,,0.40,,0.50,0,0,Matches,8ea2c099,FBref (Sports Reference) - https://fbref.com/
+2012-2013,640,Fernando Torres,es ESP,FW,eng,Chelsea,28,1984,5.0,3,,15,,,3.00,,0.20,0,0,Matches,bdf7b97d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,641,Jérémy Toulalan,fr FRA,DFMF,es,Málaga,28,1983,5.3,0,,5,,,0.94,,0.00,0,0,Matches,7adea561,FBref (Sports Reference) - https://fbref.com/
+2012-2013,642,Yaya Touré,ci CIV,MF,eng,Manchester City,29,1983,5.0,1,,2,,,0.40,,0.50,0,0,Matches,c204f844,FBref (Sports Reference) - https://fbref.com/
+2012-2013,643,Bakaye Traoré,ml MLI,MF,it,Milan,27,1985,0.0,0,,1,,,30.00,,0.00,0,0,Matches,84f75519,FBref (Sports Reference) - https://fbref.com/
+2012-2013,644,Anatoliy Tymoshchuk,ua UKR,DFMF,de,Bayern Munich,33,1979,1.5,0,,1,,,0.65,,0.00,0,0,Matches,48c971c4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,645,Atsuto Uchida,jp JPN,DF,de,Schalke 04,24,1988,4.3,0,,0,,,0.00,,,0,0,Matches,7c81e887,FBref (Sports Reference) - https://fbref.com/
+2012-2013,646,Lars Unnerstall,de GER,GK,de,Schalke 04,22,1990,5.0,0,,0,,,0.00,,,0,0,Matches,4b1793b0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,647,John Utaka,ng NGA,FWMF,fr,Montpellier,30,1982,1.3,0,,3,,,2.39,,0.00,0,0,Matches,8f0d78f4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,648,Alyaksandr Valadzko,by BLR,MF,by,BATE Borisov,26,1986,5.3,1,,4,,,0.75,,0.25,0,0,Matches,ce6480b1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,649,Víctor Valdés,es ESP,GK,es,Barcelona,30,1982,11.0,0,,0,,,0.00,,,0,0,Matches,e029e404,FBref (Sports Reference) - https://fbref.com/
+2012-2013,650,Nelson Valdez,py PAR,FW,es,Valencia,28,1983,2.2,1,,2,,,0.92,,0.50,0,0,Matches,040d8500,FBref (Sports Reference) - https://fbref.com/
+2012-2013,651,Antonio Valencia,ec ECU,DFMF,eng,Manchester Utd,26,1985,2.2,0,,1,,,0.45,,0.00,0,0,Matches,08aa17d0,FBref (Sports Reference) - https://fbref.com/
+2012-2013,652,Diogo Valente,pt POR,FWMF,ro,CFR Cluj,27,1984,0.1,0,,0,,,0.00,,,0,0,Matches,2e5aceac,FBref (Sports Reference) - https://fbref.com/
+2012-2013,653,Daniel Van Buyten,be BEL,DF,de,Bayern Munich,34,1978,5.4,0,,1,,,0.19,,0.00,0,0,Matches,18a7d190,FBref (Sports Reference) - https://fbref.com/
+2012-2013,654,Raphaël Varane,fr FRA,DFMF,es,Real Madrid,19,1993,10.2,0,,3,,,0.30,,0.00,0,0,Matches,9f8e9423,FBref (Sports Reference) - https://fbref.com/
+2012-2013,655,Silvestre Varela,pt POR,FWMF,pt,Porto,27,1985,6.4,2,,7,,,1.09,,0.29,0,0,Matches,9dffef9e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,656,Ronald Vargas,ve VEN,FWMF,be,Anderlecht,25,1986,0.1,0,,0,,,0.00,,,0,0,Matches,c1af0580,FBref (Sports Reference) - https://fbref.com/
+2012-2013,657,Raman Vasilyuk,by BLR,FW,by,BATE Borisov,33,1978,0.3,0,,0,,,0.00,,,0,0,Matches,5b8a55bb,FBref (Sports Reference) - https://fbref.com/
+2012-2013,658,Miguel Veloso,pt POR,MF,ua,Dynamo Kyiv,26,1986,6.0,1,,7,,,1.17,,0.14,0,0,Matches,ab1ca213,FBref (Sports Reference) - https://fbref.com/
+2012-2013,659,Thomas Vermaelen,be BEL,DF,eng,Arsenal,26,1985,7.0,0,,1,,,0.14,,0.00,0,0,Matches,d0d79694,FBref (Sports Reference) - https://fbref.com/
+2012-2013,660,Kenneth Vermeer,nl NED,GK,nl,Ajax,26,1986,6.0,0,,0,,,0.00,,,0,0,Matches,22a94b80,FBref (Sports Reference) - https://fbref.com/
+2012-2013,661,Marco Verratti,it ITA,MF,fr,Paris SG,19,1992,6.6,0,,1,,,0.15,,0.00,0,0,Matches,1467af0d,FBref (Sports Reference) - https://fbref.com/
+2012-2013,662,Hugo Viana,pt POR,MF,pt,Braga,29,1983,4.4,0,,7,,,1.59,,0.00,0,0,Matches,9a5542cc,FBref (Sports Reference) - https://fbref.com/
+2012-2013,663,Domagoj Vida,hr CRO,DFMF,hr,Dinamo Zagreb,23,1989,6.0,0,,1,,,0.17,,0.00,0,0,Matches,3f359b33,FBref (Sports Reference) - https://fbref.com/
+2012-2013,664,Arturo Vidal,cl CHI,MF,it,Juventus,25,1987,8.2,3,,10,,,1.22,,0.30,0,0,Matches,67cdbc0e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,665,Nemanja Vidić,rs SRB,DF,eng,Manchester Utd,30,1981,2.0,0,,1,,,0.50,,0.00,0,0,Matches,4b30b37e,FBref (Sports Reference) - https://fbref.com/
+2012-2013,666,Jonathan Viera,es ESP,FWMF,es,Valencia,22,1989,0.4,0,,0,,,0.00,,,0,0,Matches,efa708aa,FBref (Sports Reference) - https://fbref.com/
+2012-2013,667,David Villa,es ESP,FWMF,es,Barcelona,30,1981,5.4,1,,11,,,2.05,,0.09,0,0,Matches,ade08a67,FBref (Sports Reference) - https://fbref.com/
+2012-2013,668,Paulo Vinícius,br BRA,DFMF,pt,Braga,27,1984,4.0,0,,2,,,0.50,,0.00,0,0,Matches,1395682c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,669,Šime Vrsaljko,hr CRO,DFMF,hr,Dinamo Zagreb,20,1992,4.0,0,,0,,,0.00,,,0,0,Matches,46a8347f,FBref (Sports Reference) - https://fbref.com/
+2012-2013,670,Mirko Vučinić,me MNE,FW,it,Juventus,28,1983,6.0,2,,5,,,0.83,,0.40,0,0,Matches,b04b9530,FBref (Sports Reference) - https://fbref.com/
+2012-2013,671,Ognjen Vukojević,hr CRO,MF,ua,Dynamo Kyiv,28,1983,4.3,0,,0,,,0.00,,,0,0,Matches,41eeb169,FBref (Sports Reference) - https://fbref.com/
+2012-2013,672,Theo Walcott,eng ENG,FWMF,eng,Arsenal,23,1989,3.0,1,,4,,,1.33,,0.25,0,0,Matches,1ecb65be,FBref (Sports Reference) - https://fbref.com/
+2012-2013,673,Victor Wanyama,ke KEN,MF,sct,Celtic,21,1991,6.3,1,,4,,,0.64,,0.25,0,0,Matches,e0900238,FBref (Sports Reference) - https://fbref.com/
+2012-2013,674,Marcin Wasilewski,pl POL,DF,be,Anderlecht,32,1980,2.9,0,,0,,,0.00,,,0,0,Matches,24249219,FBref (Sports Reference) - https://fbref.com/
+2012-2013,675,Tony Watt,sct SCO,FWMF,sct,Celtic,18,1993,0.5,1,,2,,,4.00,,0.50,0,0,Matches,99cf5805,FBref (Sports Reference) - https://fbref.com/
+2012-2013,676,Roman Weidenfeller,de GER,GK,de,Dortmund,31,1980,13.0,0,,0,,,0.00,,,0,0,Matches,16b8fabd,FBref (Sports Reference) - https://fbref.com/
+2012-2013,677,Danny Welbeck,eng ENG,FWMF,eng,Manchester Utd,21,1990,4.5,1,,7,,,1.54,,0.14,0,0,Matches,ce5143da,FBref (Sports Reference) - https://fbref.com/
+2012-2013,678,Welliton,br BRA,FW,ru,Spartak Moscow,25,1986,0.5,0,,1,,,2.05,,0.00,0,0,Matches,17082008,FBref (Sports Reference) - https://fbref.com/
+2012-2013,679,Willian,br BRA,FWMF,ua,Shakhtar D.,23,1988,5.8,4,,9,,,1.54,,0.44,0,0,Matches,8b9ebd03,FBref (Sports Reference) - https://fbref.com/
+2012-2013,680,Jack Wilshere,eng ENG,MF,eng,Arsenal,20,1992,3.0,1,,3,,,1.00,,0.33,0,0,Matches,9c318325,FBref (Sports Reference) - https://fbref.com/
+2012-2013,681,Kelvin Wilson,eng ENG,DF,sct,Celtic,26,1985,8.0,0,,0,,,0.00,,,0,0,Matches,5396e242,FBref (Sports Reference) - https://fbref.com/
+2012-2013,682,Axel Witsel,be BEL,DFMF,ru,Zenit,23,1989,5.0,0,,1,,,0.20,,0.00,0,0,Matches,5dfc6ad5,FBref (Sports Reference) - https://fbref.com/
+2012-2013,683,Scott Wootton,eng ENG,DF,eng,Manchester Utd,20,1991,1.1,0,,0,,,0.00,,,0,0,Matches,6f5afaeb,FBref (Sports Reference) - https://fbref.com/
+2012-2013,684,Xavi,es ESP,MF,es,Barcelona,32,1980,10.5,1,,5,,,0.48,,0.20,1,1,Matches,c1b4188c,FBref (Sports Reference) - https://fbref.com/
+2012-2013,685,Oleksandr Yakovenko,ua UKR,FWMF,be,Anderlecht,25,1987,1.0,0,,1,,,0.99,,0.00,0,0,Matches,40a520a4,FBref (Sports Reference) - https://fbref.com/
+2012-2013,686,Mapou Yanga-Mbiwa,fr FRA,DF,fr,Montpellier,23,1989,6.0,0,,1,,,0.17,,0.00,0,0,Matches,20573d10,FBref (Sports Reference) - https://fbref.com/
+2012-2013,687,Andriy Yarmolenko,ua UKR,FWMF,ua,Dynamo Kyiv,22,1989,5.1,1,,8,,,1.56,,0.13,0,0,Matches,849c826a,FBref (Sports Reference) - https://fbref.com/
+2012-2013,688,Mario Yepes,co COL,DF,it,Milan,36,1976,1.3,0,,0,,,0.00,,,0,0,Matches,a7562b55,FBref (Sports Reference) - https://fbref.com/
+2012-2013,689,Aydın Yılmaz,tr TUR,MF,tr,Galatasaray,24,1988,1.1,1,,1,,,0.91,,1.00,0,0,Matches,8d590713,FBref (Sports Reference) - https://fbref.com/
+2012-2013,690,Burak Yılmaz,tr TUR,FW,tr,Galatasaray,27,1985,8.5,8,,19,,,2.23,,0.42,0,0,Matches,165a2e40,FBref (Sports Reference) - https://fbref.com/
+2012-2013,691,Ashley Young,eng ENG,DFFW,eng,Manchester Utd,27,1985,0.3,0,,0,,,0.00,,,0,0,Matches,be927d03,FBref (Sports Reference) - https://fbref.com/
+2012-2013,692,Alyaksandr Yurevich,by BLR,DF,by,BATE Borisov,32,1979,0.1,0,,0,,,0.00,,,0,0,Matches,f716c708,FBref (Sports Reference) - https://fbref.com/
+2012-2013,693,Pablo Zabaleta,ar ARG,DFMF,eng,Manchester City,27,1985,3.4,0,,1,,,0.29,,0.00,0,0,Matches,6813ac34,FBref (Sports Reference) - https://fbref.com/
+2012-2013,694,Gökhan Zan,tr TUR,DF,tr,Galatasaray,30,1981,1.6,0,,0,,,0.00,,,0,0,Matches,aa220df3,FBref (Sports Reference) - https://fbref.com/
+2012-2013,695,Cristián Zapata,co COL,DF,it,Milan,25,1986,4.1,0,,0,,,0.00,,,0,0,Matches,b1deecf8,FBref (Sports Reference) - https://fbref.com/
+2012-2013,696,Demy de Zeeuw,nl NED,MF,ru,Spartak Moscow,29,1983,0.7,0,,0,,,0.00,,,0,0,Matches,9d6146f1,FBref (Sports Reference) - https://fbref.com/
+2012-2013,697,Konstantin Zyryanov,ru RUS,MF,ru,Zenit,34,1977,1.4,0,,1,,,0.71,,0.00,0,0,Matches,634ca7ee,FBref (Sports Reference) - https://fbref.com/
+2012-2013,698,Luka Đorđević,me MNE,FW,ru,Zenit,18,1994,0.2,0,,0,,,0.00,,,0,0,Matches,ea0cc5c5,FBref (Sports Reference) - https://fbref.com/
