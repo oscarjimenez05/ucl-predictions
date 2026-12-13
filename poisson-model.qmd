@@ -5,9 +5,31 @@ editor: visual
 author: "Eudmarly Gedeon and Oscar Jimenez"
 ---
 
-## Load the data
+# Research Question
+
+*Is it possible to use past UCL data and domestic football statistics along with assessment of team UCL skill to both predict players’ goal totals for the next UCL season and determine who will win the 2026-27 Golden Boot?*
+
+The UCL Golden Boot is one of the most highly regarded personal accolades in professional football. Predicting its recipient is notoriously challenging. Unlike the 38 games played in a typical domestic season, UCL players only play a limited number of matches (with significant variation between players), and a player’s chance to score in the UCL is strongly influenced by how far their team progresses in the UCL knock-out stages. Additionally, substantial changes have been made to the UCL format over the last 25 years (including increasing participation in the group stage from 32 to 36 teams for the 2024-25 season, adopting a Swiss league format). As such, comparing raw goal statistics across different time periods is non-trivial.
+
+We wish to develop a repeatable and ‘clean’ (i.e. not using knowledge of specific players) machine learning approach using data covering 25+ years (from 2000-01 to 2025-26) across European football to effectively assess leading goal scorers for future (unseen) UCL seasons. We will then assess which combination of domestic and UCL-related variables provides most effective prediction of players’ UCL goals. Finally, we will produce two predictions for the Golden Boot winner, one based purely on pre-season information and another which incorporates assessment of the 2026-27 season’s UCL league-phase performance to provide an updated prediction for May 2027.
+
+# Data Preparation
+
+## Data Sources and Acquisition
+
+Seasonal data (2000/01 – 2026/27) was gathered from FBref (Sports Reference). Three separate tables were created containing:
+
+- UCL Team Performance details (ucl_team: 876 rows). This contains team results (including number of games (MP), goals scored/against (GF/GA), points (Pts) and round of competition reached (Rk)) for both 32 team (2000-24) and 36 team (2024-27) competitions.
+
+- UCL Player Shooting data (ucl_player_shooting: 17,552 cleaned player seasons). This contains details of player appearances (90s), goals (Gls) and shots on target (SoT) along with penalty kicks (PK, PKatt). Player position (Pos) and age are also provided.
+
+- Domestic top 5 league shooting data (domestic_shooting: 63,429 cleaned player seasons). Provides shooting data for players playing in the top 5 European leagues (Premier League, La Liga, Bundesliga, Serie A and Ligue 1).
+
+As data covers almost three decades, there were variations between file structures (for example, current season 2026/27 files record Age in a ‘years-days’ format whereas completed seasons use numerical data for this variable). To avoid issues relating to variable type matching, all data files are imported as text and then processed in a common way following combination of files.
 
 ```{r}
+#| message: false
+#| warning: false
 library(tidyverse)
 ```
 
@@ -56,7 +78,7 @@ ucl_team <- map_dfr(sort(ucl_team_files), function(path) {
 })
 ```
 
-## Clean the data
+## Cleaning the data
 
 ```{r}
 ucl_team_clean <- ucl_team |>
@@ -180,9 +202,61 @@ ucl_player_clean |> summarise(
 )
 ```
 
-## Split data
+### Cleaning Decisions and Data Limitations
+
+A number of issues needed to be addressed when preparing data from FBref for analysis including:
+
+- Schema: For much of the period analyzed, FBref stored a player’s unique ID across two variables (-9999 and Player_ID). Club country names were also stored both in a ‘Country’ variable and appended to the Squad variable (for example, ‘eng Arsenal’). Combining these variables resulted in no missing player IDs and no missing country data for all 17,552 UCL player-seasons.
+
+- Transfers: Players that transferred between clubs during a single season were listed on more than one line. Consolidating to a single line for each (Player,Season) (and adding up statistics where appropriate) and selecting the main club (by minutes played) avoided issues arising from multiple lines being joined together.
+
+- Time neutral features: Complex statistics (including xG, npxG and even basic shot data Sh) are not recorded for early 2000s data. Rather than lose data from this period (over 15 years), we defined our set of features using common statistics (such as Gls, SoT and 90s) and translated these into season-specific ordered rankings and percentageiles (dom_gls_pct, dom_sot90_pct and ucl_gls_pct). Tournament phases (GR1, GR2, GR, Lg, KO, W/1 and F/2) were similarly combined into a single numerical variable (stage_depth, taking values 1-6) along with an additional variable (format_max_mp 13 vs 17) to recognise differences in the number of matches played due to differing competition formats.
+
+- Selection: Goal keepers and players with no match minutes were excluded. The model was then limited to just those clubs belonging to the Top-5 European leagues (representing 57.4% of UCL players). These clubs encompass almost all past Golden Boot award winners and guarantee coverage of all domestic leagues.
+
+> **Important caveats**
+>
+> By limiting our analysis to only Top-5 league clubs, we exclude some of the best goal-scorers from other leagues (for example from Portugal, Holland and Turkey, who sometimes make it into the top 10 scorers). As noted above, our data does not include information on player injuries. Further, we do not have details about players’ summer transfer activity (apart from their new club). Finally, we lack data on predicted goals (xG) prior to 2017, so cannot distinguish between a player’s ability to score efficiently and the quality of their shots in earlier periods.
+
+## Exploratory Data Analysis
+
+Our analysis of the processed data identified three key features which influenced our modelling approach:
+
+- Approximately two thirds of outfield players in the UCL fail to score any goals during a season. By contrast, Golden Boot winners have 10-15+ goals in a season. Hence we confirmed that the response variable follows highly skewed (non-Gaussian) zero inflated count data.
 
 ```{r}
+ucl_player_clean |>
+  filter(season_end <= 2026, is_top5) |>
+  mutate(role = if_else(is_fw == 1, "Forward", "Midfielder / Defender")) |>
+  ggplot(aes(x = ucl_gls, fill = role)) +
+  geom_histogram(binwidth = 1, boundary = -0.5, color = "white", alpha = 0.85) +
+  facet_wrap(~ role, scales = "free_y") +
+  scale_fill_manual(values = c("Forward" = "#1f77b4", "Midfielder / Defender" = "#7f8c8d")) +
+  labs(
+    title = "Distribution of UCL Goals Scored per Season (2000–2026)",
+    subtitle = "Severe zero-inflation and right-skew motivate a Poisson count model\nover linear regression",
+    x = "UCL Goals Scored in Season",
+    y = "Number of Player-Seasons"
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(legend.position = "none")
+```
+
+- Several variables relating to attacking performance (previous season’s home goals, non-penalty goals, goals per 90 minutes and shots on target per 90 minutes) exhibit strong inter-correlation. Unconstrained linear regression models can produce highly variable model parameter estimates when faced with such high levels of multi-collinearity. To overcome this issue we applied ridge ($L_2$) regression regularization.
+
+- Forward players dominate in producing extreme high goal values. Seasons involving increased numbers of matches (both the 2000-03 period (double group stage) and current 2024+ Swiss league season (up to 17 matches) generate greater maximum goal values than those observed during the 2003-2024 period (only 13 matches per season).
+
+# Modeling
+
+## Leak-Free Construction and Temporal Validation
+
+Data was advanced by 1 year to predict goals for season t from data up to (but not including) season t. Players who had not played in the previous UCL season (prior to season t) were specifically identified (played_ucl_prev=0) and their previous UCL appearances were defined as 0. Data from the current (ongoing) 2026-27 season (441 top-5 outfield players) was wholly excluded from both the training and testing of models. Thus, model_data contained a total of 9,295 historical player-seasons.
+
+As football continues to change (for instance in terms of playing style, goal-scoring and competition structures), simply randomly dividing data into training and test sets would allow information about future periods to be included in the ‘past’. Instead, we implemented a time-based division (initial_time_split()) – training models on data up-to (and including) the 2020-21 season. The five latest finished seasons (2022-26) were then kept separate as a pristine test set. To optimise model hyper-parameters and compare different models, we performed time series cross-validation (sliding_period()). This produced 9 consecutive 1-year periods. Models were trained on all data up-to (but not including) each period and tested on just one season following that period.
+
+```{r}
+#| message: false
+#| warning: false
 library(tidymodels)
 library(lubridate)
 
@@ -225,7 +299,7 @@ prior_team <- ucl_team_clean |>
 
 # Join everything onto the target season t
 full_panel <- ucl_player_clean |>
-  filter(season_end >= 2001, is_top5) |>   # 2001-02 onward (needs t-1) & Top-5 clubs
+  filter(season_end >= 2002, is_top5) |>   # 2001-02 onward (needs t-1) & Top-5 clubs
   left_join(prior_ucl,  by = c("fbref_id", "season_end")) |>
   left_join(prior_dom,  by = c("Player", "season_end")) |>
   left_join(prior_team, by = c("Squad", "season_end")) |>
@@ -250,6 +324,26 @@ predict_2027 <- full_panel |> filter(season_end == 2027)
 
 nrow(model_data)
 nrow(predict_2027)
+```
+
+```{r}
+model_data |>
+  filter(is_fw == 1, !is.na(prev_dom_pct)) |>
+  mutate(format_label = if_else(format_max_mp == 17, "17-Match Era (00–03, 24–26)", "13-Match Era (03–24)")) |>
+  ggplot(aes(x = prev_dom_pct, y = ucl_gls, color = format_label)) +
+  geom_jitter(alpha = 0.25, height = 0.2, size = 1.5) +
+  geom_smooth(method = "glm", method.args = list(family = "poisson"), se = TRUE, linewidth = 1.2) +
+  scale_color_manual(values = c("17-Match Era (00–03, 24–26)" = "#d62728", "13-Match Era (03–24)" = "#1f77b4")) +
+  scale_x_continuous(labels = scales::percent_format()) +
+  labs(
+    title = "Prior Domestic Goal Percentile vs. Next-Season UCL Goals (Forwards)",
+    subtitle = "Exponential relationship in the upper tail and higher scoring in 17-match formats",
+    x = "Prior-Season Domestic League Goal Percentile",
+    y = "Next-Season UCL Goals",
+    color = "UCL Format"
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(legend.position = "bottom")
 ```
 
 ```{r}
@@ -293,9 +387,25 @@ ucl_recipe <- recipe(
   step_normalize(all_numeric_predictors())
 ```
 
-# Train models
+## Preprocessing Pipeline
+
+Around 15% of rows of training data did not contain previous season (within country) top-5 information, usually relating to players who had been promoted from academies or imported from non-top 5 leagues. Median imputation (step_impute_median()) and normalisation (step_normalise()) were therefore included within the tidymodels recipe to ensure that medians, means and standard deviations are calculated separately for each training fold (to prevent data leakage). Normalisation is particularly important as ridge regression penalises variables according to their scale.
+
+# Training models
+
+## Candidate Models
+
+Three models were assessed (all with identical pre-processing and cross-validation splits). They are:
+
+- Linear regression (\`lm’): Provides a basic model, but does not recognize that goals scored are non-negative and right-skewed. It can also produce models which predict negative numbers of goals (for example for defenders).
+
+- Poisson Ridge Regression (`poisson_reg’,`glmnet’, \`mixture=0’): Uses a log-link function to fit a Poisson model for predicting goals scored (ensuring positive predicted values; and non-linear multiplicative interactions in the upper range of predicted values). An $L_2$ ‘Ridge’ penalty is used to help deal with highly-correlated variables relating to shooting opportunities. Again, λ was searched across a 15 point logarithmic scale.
+
+- Random forest (`ranger’, 500 trees,`mtry=5’, \`min_n=10’): A non-linear, non-parametric method which automatically detects complex interactions (for example between playing position, high number of shots at home and good club), rather than requiring users to define such interactions explicitly.
 
 ```{r}
+#| message: false
+#| warning: false
 library(glmnet)
 library(ranger)
 library(poissonreg)
@@ -349,35 +459,49 @@ cv_summary <- bind_rows(
 cv_summary
 ```
 
+## Cross-Validation Comparison
+
+Across the 9 increasing window cross-validation splits, the average validation root mean square error was very similar for each of the three models (around 1.14, with standard errors of \~0.04). Linear Regression had a marginally better average test mean absolute error than both Random Forest (0.673 vs 0.688) and Poisson-Ridge (0.688 vs 0.689). As \~65% of footballers do not score any goals, both the average test MAE and RMSE are largely driven by those players (predominantly defenders and deep midfielders) who tend to score close to zero goals. We now assess how well each model identifies potential Golden Boot winners (both generally and amongst forwards) using the separate 2022-2026 test data.
+
 ```{r}
 # Finalize & fit on full ucl_train
-lm_fit <- fit(lm_wf, data = ucl_train)
-pois_fit <- fit(finalize_workflow(pois_wf,  best_pois),  data = ucl_train)
-rf_fit <- fit(rf_wf, data = ucl_train)
+lm_fit   <- fit(lm_wf, data = ucl_train)
+pois_fit <- fit(finalize_workflow(pois_wf, best_pois), data = ucl_train)
+rf_fit   <- fit(rf_wf, data = ucl_train)
 
 # Generate test-set predictions
 test_preds <- ucl_test |>
   select(Season, season_end, Player, Squad, ucl_gls) |>
   mutate(
-    pred_lm = predict(lm_fit,    ucl_test)$.pred,
-    pred_pois  = predict(pois_fit,  ucl_test)$.pred,
-    pred_rf = predict(rf_fit,    ucl_test)$.pred
+    pred_lm = predict(lm_fit,   ucl_test)$.pred,
+    pred_pois = predict(pois_fit, ucl_test)$.pred,
+    pred_rf = predict(rf_fit,   ucl_test)$.pred
   )
 
-# Test-set RMSE comparison
+# Test-set RMSE & MAE comparison
 test_preds |>
   pivot_longer(starts_with("pred_"), names_to = "model", values_to = ".pred") |>
   group_by(model) |>
   reg_metrics(truth = ucl_gls, estimate = .pred) |>
   arrange(.metric, .estimate)
 
-# Golden Boot sanity check: Top 15 predicted scorers in 2025-2026 (Poisson-Ridge)
+# Golden Boot sanity check: Top 15 predicted scorers in 2025-2026
 test_preds |>
   filter(season_end == 2026) |>
   arrange(desc(pred_pois)) |>
   select(Player, Squad, actual_gls = ucl_gls, pred_pois, pred_rf) |>
   slice_head(n = 15)
 ```
+
+## Test-Set Evaluation, Final Selection, and Feature Importance
+
+Across the 2022-26 seasons (not seen during model development), Poisson-Ridge was unambiguously best according to all key measures for predicting Golden Boot winners:
+
+- Overall test error: Poisson-Ridge produced the smallest test Root Mean Squared Error (RMSE) (1.20), better than both Linear Regression (1.22) and Random Forest (1.23). It was virtually level with Random Forest on Mean Absolute Error (MAE; 0.738 v 0.742).
+
+- Forwards only: Further analysing just forwards (where Golden Boot winners come from) increased Poisson-Ridge’s lead. It produced the smallest forward-only test RMSE (1.86 compared to 1.92 for Linear Regression and 1.94 for Random Forest) and best Spearman correlation (0.498 compared to 0.495 and 0.466 for the other models). Top scorers (2025-26 ‘Sanity Check’): For the 2025-26 season, Poisson-Ridge partially got correct top UCL scorers, Kylian Mbappé (15 goals, 9.47 predicted), Dembélé (8 goals, 6.03 predicted) and Kane (14 goals, 5.88 predicted). Conversely, Random Forest bunched together its top predicted scorers (in a relatively tight range of 5.3 to 6.4) and put Raphinha (6.29) & Guirassy (6.13) ahead of Kane (5.28). Again this shows a key difference between tree-based models (which average predictions across tree leaves and have difficulty predicting extreme values at the top end of a distribution) and Poisson regression (whose exponential function inherently allows for extended predictions, particularly useful for modelling top scorers).
+
+But what variables affect predictions? Examining the standardised coefficients for Poisson-Ridge (λ=0.0001) verifies that our normalization approach worked well. The most influential variables were: **previous domestic percentage of shots on target** (prev_dom_sot_pct, +0.267); **being a forward** (is_fw, +0.234); and **previous domestic goal percentile** (prev_dom_pct, +0.234). Other influential variables (format_max_mp +0.0693) confirm that Poisson-Ridge does indeed upscale for the increased length (17 games) of this season’s competition. Variables relating to past domestic game activity (prev_dom_np_gls, prev_dom_gls) and past UCL game experience (prev_ucl_90s) proved far more important than simply past number of UCL goals scored (prev_ucl_gls, +0.0158). This reflects that an athlete’s 38-game domestic season provides a less ‘noisy’ measure of their underlying goal scoring ability than a brief period of previous UCL games.
 
 ```{r}
 # Evaluate specifically on Forwards (where the Golden Boot actually lives)
@@ -390,7 +514,7 @@ test_preds |>
   pivot_longer(starts_with("pred_"), names_to = "model", values_to = ".pred") |>
   group_by(model) |>
   summarise(
-    fw_rmse  = rmse_vec(ucl_gls, .pred),
+    fw_rmse = rmse_vec(ucl_gls, .pred),
     spearman = cor(ucl_gls, .pred, method = "spearman")
   ) |>
   arrange(fw_rmse)
@@ -404,7 +528,34 @@ pois_fit |>
   print(n = 25)
 ```
 
-# Predict 26-27 Golden Boot
+```{r}
+pois_fit |>
+  extract_fit_parsnip() |>
+  tidy() |>
+  filter(term != "(Intercept)") |>
+  slice_max(abs(estimate), n = 12) |>
+  mutate(
+    direction = if_else(estimate > 0, "Positive", "Negative"),
+    term = fct_reorder(term, abs(estimate))
+  ) |>
+  ggplot(aes(x = estimate, y = term, fill = direction)) +
+  geom_col(alpha = 0.9) +
+  geom_vline(xintercept = 0, linetype = "dashed", color = "gray40") +
+  scale_fill_manual(values = c("Positive" = "#2ca02c", "Negative" = "#d62728")) +
+  labs(
+    title = "Top 12 Predictors in the Poisson-Ridge Model",
+    subtitle = "Standardized log-rate coefficients (penalty = 0.0001)",
+    x = "Standardized Coefficient Estimate",
+    y = NULL,
+    fill = "Effect"
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(legend.position = "none")
+```
+
+# Predicting the 26-27 Golden Boot
+
+To both maximize sample data and utilize new (2025-26) information, we re-fitted our chosen Poisson-Ridge approach to all past completed seasons (2001-2026). Two forecasts were then produced for 2026-27: Pure Pre-Season Forecast (pred_preseason), Predicted total UCL goals for the 2026-27 season based purely on 2025-26 information. Updated May 2027 Projection (proj_may_2027), Blends together real 2026-27 league phase goals already achieved (goals_so_far) with 60% of the model’s pre-determined full season output to estimate both remaining league phase and knock-out phase goal production.
 
 ```{r}
 # Refit final Poisson-Ridge workflow on ALL completed seasons (2001-2026)
@@ -418,7 +569,7 @@ preds_2027 <- predict_2027 |>
   mutate(
     pred_preseason = predict(final_pois_fit, new_data = predict_2027)$.pred,
     # Blend: goals already scored + expected remaining goals (~60% of a deep UCL run left)
-    proj_may_2027  = goals_so_far + 0.60 * pred_preseason
+    proj_may_2027 = goals_so_far + 0.60 * pred_preseason
   )
 
 # Top 15 by Pure Pre-Season Model Forecast
@@ -431,3 +582,60 @@ preds_2027 |>
   arrange(desc(proj_may_2027)) |>
   slice_head(n = 15)
 ```
+
+```{r}
+preds_2027 |>
+  slice_max(proj_may_2027, n = 12) |>
+  mutate(
+    projected_remaining = 0.60 * pred_preseason,
+    label = paste0(Player, " (", Squad, ")"),
+    label = fct_reorder(label, proj_may_2027)
+  ) |>
+  pivot_longer(
+    cols = c(goals_so_far, projected_remaining),
+    names_to = "component",
+    values_to = "goals"
+  ) |>
+  mutate(component = recode(
+    component,
+    "goals_so_far" = "Scored So Far (2026–27 League Phase)",
+    "projected_remaining" = "Projected Remaining (60% of Model Prior)"
+  )) |>
+  ggplot(aes(x = goals, y = label, fill = component)) +
+  geom_col(position = position_stack(reverse = TRUE), alpha = 0.9) +
+  scale_fill_manual(values = c(
+    "Scored So Far (2026–27 League Phase)" = "#1f77b4",
+    "Projected Remaining (60% of Model Prior)" = "#aec7e8"
+  )) +
+  labs(
+    title = "2026–2027 UCL Golden Boot:\nUpdated May 2027 Projections",
+    subtitle = "Actual league-phase goals combined with\nPoisson-Ridge remaining-season forecast",
+    x = "Projected Total UCL Goals",
+    y = NULL,
+    fill = NULL
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(legend.position = "bottom")
+```
+
+# Conclusion
+
+Pure Pre-season prediction favoured Harry Kane (Bayern Munich, 11.0 expected goals), then Kylian Mbappe (Real Madrid, 8.44) and Erling Haaland (Man City, 7.59). Vinicius Jnr (5.15) and Lamine Yamal (4.50) were next in line. After including goals scored during the 2026/27 league phase, Kylian Mbappe (13.06 projected goals, having already scored 8 goals in 6 complete 90s) barely beat Harry Kane (10.60, 4 goals scored) and Erling Haaland (10.55, 6 goals scored) to be top. Serhou Guirassy (7.51), Anastasios Douvikas (7.13) and Raphinha (7.00) followed. And so:
+
+1.  Appropriate model selection (even when RMSE appears similar between models, particularly where there is zero inflation) greatly enhances precision in predicting top scorers. Rather than using linear regression or Random Forests, we should select a model which uses a suitable probability distribution (such as Poisson) to model counts.
+2.  By converting both home and away goals, and number of shots, into league-wide percentiles we were able to utilize 25 years’ worth of data, spanning entirely different cohorts of players.
+3.  Further development options include analyzing separately both players’ ‘minutes played’ (ucl_90s) and ‘goals per 90’ (using a Poisson offset to achieve this), utilising team level bookmakers and Elo rating development information to provide variable weighting for remaining UCL matches (instead of applying a constant 0.60 x multiplier), and adding in an ‘xG’ sub-model (specifically developed for post-2017 data).
+
+## Ethics and Accountable Algorithms
+
+Whilst predicting which players score goals may seem less serious than algorithms used in areas such as healthcare and justice systems, predictions can still influence, for example, press coverage, and both transfer and betting markets. Analysing our approach using the Principles for Accountable Algorithms identifies key points to consider:
+
+**Fairness**: By focusing our analysis only on the top 5 European leagues (accounting for 57.4% of UCL players), players from well performing but non-top5 teams (for example Benfica, Sporting CP, Ajax and Galatasaray) are excluded from our Golden Boot predictions. Within a player scouting/recruitment process, this would perpetuate disparities in club finances by failing to recognize high quality players not from top performing leagues. Further, replacing absent league level data with the median value can disadvantage recently promoted and/or incoming players from lower division clubs.
+
+**Accuracy**: Regression models automatically ‘pull-in’ extreme values to more typical ones (for instance predicting 9.47 goals for Mbappé who scored 15 goals). They are unable to predict unexpected events such as player injuries, coach replacements and results in cup matches. Providing just point predictions (rather than providing measures of associated uncertainty) can give a false impression of accuracy, particularly if people then use these predictions to place bets on sports events (potentially leading to adverse financial impacts due to incorrect assumptions that predicted average values will always occur).
+
+**Explainability**: Opting for Poisson-Ridge regression (rather than a ‘black box’ approach) facilitates explanation of predictions. For each prediction it is possible to show how it has been calculated using well-defined variables (such as player position, percentageile of shots on target in their domestic league and type of competition) to identify why particular players are highly predicted to score. Differences in performance (for example older forwards playing fewer matches) can then be recognised as stemming from limitations in using historical variables, rather than being attributed to a ‘black box’ model.
+
+**Auditability**: All data used comes from publicly available sources relating to sport (FBref, and does not include any confidential personal information beyond what is publicly available about athletes). We have made available all data and code used (along with defined random number seeds and dates for data splits) enabling anyone to independently check our data processing steps. They can also re-examine our analysis using different data (for example analyzing players from non-top5 leagues) and re-validate our findings.
+
+**Accountability**: As the creators of this work we take accountability for defining this as a (non-official) experimental tool to support prediction, rather than using our algorithm to provide definitive assessments of player value, or to advise on placing sports bets.
