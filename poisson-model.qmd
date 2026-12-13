@@ -1,26 +1,77 @@
 ---
-title: "playerstat"
+title: "UEFA Champions League Golden Boot Winner Prediction"
 format: html
 editor: visual
+author: "Eudmarly Gedeon and Oscar Jimenez"
 ---
 
-## Quarto
-
-Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see <https://quarto.org>.
-
-## Running Code
-
-When you click the **Render** button a document will be generated that includes both content and the output of embedded code. You can embed code like this:
+## Get the data 
 
 ```{r}
-1 + 1
+library(tidyverse)
+```
+
+```{r}
+domestic_files <- list.files("Domestic data ", pattern = "^player_shooting_.*\\.csv$",
+                             recursive = TRUE, full.names = TRUE)
+
+domestic_shooting <- map_dfr(sort(domestic_files), function(path) {
+  read_csv(path, show_col_types = FALSE,
+           col_types = cols(Age = col_character(), .default = col_guess()))
+}) |>
+  mutate(Age = as.numeric(str_extract(Age, "^\\d+")))
+```
+
+```{r}
+ucl_player_files <- list.files("Data/player_shooting",
+                                pattern = "^UCL_Player_Shooting_.*\\.csv$",
+                                full.names = TRUE)
+
+ucl_player_shooting <- map_dfr(sort(ucl_player_files), function(path) {
+  read_csv(path, show_col_types = FALSE) |>
+    mutate(Season = str_extract(basename(path), "\\d{4}-\\d{4}"))
+})
+```
+
+```{r}
+ucl_team_files <- list.files("Data/Team_ucl",
+                             pattern = "^UCL_Team_Data_.*\\.csv$",
+                             full.names = TRUE)
+
+ucl_team <- map_dfr(sort(ucl_team_files), function(path) {
+  read_csv(path, show_col_types = FALSE) |>
+    mutate(Season = str_extract(basename(path), "\\d{4}-\\d{4}"))
+})
+```
+
+```{r}
+dim(domestic_shooting)
+dim(ucl_player_shooting)
+dim(ucl_team)
+names(domestic_shooting)
+names(ucl_player_shooting)
+names(ucl_team)
+glimpse(domestic_shooting)
 ```
 
 You can add options to executable code like this
 
 ```{r}
-#| echo: false
-2 * 2
+domestic_clean <- domestic_shooting |>
+  filter(Mins_Per_90 > 0) |>
+  mutate(
+    goals_per_90 = Gls_Standard / Mins_Per_90,
+    shots_per_90 = Sh_Standard / Mins_Per_90,
+    sot_per_90 = SoT_Standard / Mins_Per_90
+  )
+```
+
+```{r}
+colSums(is.na(domestic_clean))
+domestic_clean |> count(League)
+domestic_clean |> count(Season)
+ucl_player_shooting |> count(Season)
+ucl_team |> count(Season)
 ```
 
 The `echo: false` option disables the printing of code (only output is displayed).
