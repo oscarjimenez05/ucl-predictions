@@ -1,0 +1,704 @@
+Rk,Player,Nation,Pos,Squad,Age,Born,90s,Gls,Sh,SoT,SoT%,Sh/90,SoT/90,G/Sh,G/SoT,PK,PKatt,Matches,-9999
+1,Patrice Abanda,cm CMR,DF,cz Sparta Prague,22,1978,0.7,0,,0,,,0.00,,,0,0,Matches,be007621
+2,Eric Addo,gh GHA,DFMF,nl PSV,22,1978,1.0,0,,1,,,1.00,,0.00,0,0,Matches,2f37e4dc
+3,Victor Agali,ng NGA,FW,de Schalke 04,22,1978,3.0,0,,3,,,1.00,,0.00,0,0,Matches,3d3b9044
+4,Didier Agathe,fr FRA,DFFW,sct Celtic,25,1975,6.0,0,,3,,,0.50,,0.00,0,0,Matches,053d8b6e
+5,Hassan Ahamada,fr FRA,FWMF,fr Nantes,20,1981,5.2,1,,4,,,0.77,,0.25,0,0,Matches,63072d7a
+6,Ali Akdeniz,tr TUR,MF,tr Fenerbahçe,26,1975,3.8,0,,3,,,0.78,,0.00,0,0,Matches,2dd24dc6
+7,Bülent Akın,tr TUR,MF,tr Galatasaray,22,1978,6.5,0,,2,,,0.31,,0.00,0,0,Matches,e99fd5d6
+8,Serhat Akın,tr TUR,FWMF,tr Fenerbahçe,20,1981,1.8,0,,3,,,1.64,,0.00,0,0,Matches,8b65c62b
+9,Ayhan Akman,tr TUR,MF,tr Galatasaray,24,1977,4.4,0,,1,,,0.23,,0.00,0,0,Matches,695376c5
+10,Fatih Akyel,tr TUR,DF,es Mallorca,23,1977,2.9,0,,0,,,0.00,,,0,0,Matches,32588066
+11,Aldair,br BRA,DF,it Roma,35,1965,5.0,0,,1,,,0.20,,0.00,0,0,Matches,7b0ec088
+12,Dmitri Alenichev,ru RUS,MF,pt Porto,28,1972,1.0,0,,2,,,2.02,,0.00,0,0,Matches,aa2a111d
+13,Alexis Alexandris,gr GRE,FW,gr Olympiacos,32,1968,3.0,2,,2,,,0.67,,1.00,0,0,Matches,e7a7627a
+14,Gabriel Álvez,uy URU,FW,gr Olympiacos,26,1974,0.3,0,,0,,,0.00,,,0,0,Matches,d77f3f8c
+15,Georgios Amanatidis,gr GRE,DF,gr Olympiacos,31,1970,1.8,0,,0,,,0.00,,,0,0,Matches,4aeb54f0
+16,José Amavisca,es ESP,FWMF,es Dep. La Coruña,30,1971,5.8,0,,2,,,0.35,,0.00,0,0,Matches,2cf17c90
+17,Márcio Amoroso,br BRA,FW,de Dortmund,27,1974,2.9,2,,3,,,1.03,,0.67,0,0,Matches,1e1bf801
+18,Nicola Amoruso,it ITA,FW,it Juventus,26,1974,2.0,1,,1,,,0.49,,1.00,1,1,Matches,a65205a4
+19,Dmitri Ananko,ru RUS,DF,ru Spartak Moscow,27,1973,3.7,0,,1,,,0.27,,0.00,0,0,Matches,326fc3c2
+20,Georgios Anatolakis,gr GRE,DF,gr Olympiacos,27,1974,5.7,0,,4,,,0.70,,0.00,0,0,Matches,25904598
+21,Sonny Anderson,br BRA,FW,fr Lyon,30,1970,0.5,0,,0,,,0.00,,,0,0,Matches,27a82cca
+22,Kennet Andersson,se SWE,FW,tr Fenerbahçe,33,1967,0.5,0,,0,,,0.00,,,0,0,Matches,392ff830
+23,Patrik Andersson,se SWE,DF,es Barcelona,29,1971,4.0,1,,1,,,0.25,,1.00,0,0,Matches,95749f23
+24,Jorge Andrade,pt POR,DF,pt Porto,23,1978,12.0,0,,3,,,0.25,,0.00,0,0,Matches,8704272f
+25,Pierre-Yves André,fr FRA,FW,fr Nantes,27,1974,7.2,2,,8,,,1.11,,0.25,0,0,Matches,a8ab0bcd
+26,Miguel Ángel Nadal,es ESP,DFMF,es Mallorca,35,1966,5.3,0,,0,,,0.00,,,0,0,Matches,36d58178
+27,Francesco Antonioli,it ITA,GK,it Roma,31,1969,10.0,0,,0,,,0.00,,,0,0,Matches,0fa7ec78
+28,Carlos Aranda,es ESP,FW,es Real Madrid,21,1980,0.3,0,,1,,,3.00,,0.00,0,0,Matches,2b60c45d
+29,Pierre Aristouy,fr FRA,FW,fr Nantes,21,1979,0.0,0,,0,,,0.00,,,0,0,Matches,0458fd2b
+30,Sylvain Armand,fr FRA,DF,fr Nantes,20,1980,11.0,1,,4,,,0.36,,0.25,0,0,Matches,cfa036c3
+31,John Arne Riise,no NOR,DFMF,eng Liverpool,20,1980,12.9,0,,7,,,0.54,,0.00,0,0,Matches,9bf988c2
+32,Gerald Asamoah,de GER,FWMF,de Schalke 04,22,1978,2.9,1,,1,,,0.34,,1.00,0,0,Matches,2ce9172f
+33,Emre Aşık,tr TUR,DF,tr Galatasaray,27,1973,11.0,0,,2,,,0.18,,0.00,0,0,Matches,2e63ceee
+34,Marcos Assunção,br BRA,MF,it Roma,25,1976,3.9,0,,2,,,0.51,,0.00,0,0,Matches,2c563885
+35,Jean-Hugues Ateba,cm CMR,DFMF,fr Nantes,20,1981,2.5,0,,0,,,0.00,,,0,0,Matches,92422d30
+36,Fernando Ávalos,ar ARG,DF,pt Boavista,23,1978,2.0,0,,1,,,0.50,,0.00,0,0,Matches,de631474
+37,Serkan Aykut,tr TUR,FWMF,tr Galatasaray,26,1975,2.0,0,,1,,,0.51,,0.00,0,0,Matches,5f5628cc
+38,Marko Babić,hr CRO,DFMF,de Leverkusen,20,1981,0.1,1,,1,,,10.00,,1.00,0,0,Matches,1b4b049b
+39,Peter Babnič,sk SVK,FW,cz Sparta Prague,24,1977,1.6,1,,3,,,1.93,,0.33,0,0,Matches,bb200ccb
+40,Dino Baggio,it ITA,MF,it Lazio,30,1971,1.1,0,,0,,,0.00,,,0,0,Matches,0e351891
+41,Vítor Baía,pt POR,GK,pt Porto,31,1969,2.0,0,,0,,,0.00,,,0,0,Matches,a99fbdaa
+42,Serginho Baiano,br BRA,FWMF,pt Boavista,23,1978,2.0,0,,3,,,1.49,,0.00,0,0,Matches,8bcf9eb5
+43,Dagui Bakari,ci CIV,FW,fr Lille,26,1974,3.0,1,,4,,,1.33,,0.25,0,0,Matches,6aa8b491
+44,Abel Balbo,ar ARG,FW,it Roma,35,1966,0.3,0,,1,,,3.75,,0.00,0,0,Matches,1757d7bb
+45,Bobo Baldé,gn GUI,DF,sct Celtic,25,1975,6.0,0,,1,,,0.17,,0.00,0,0,Matches,60c76531
+46,Elvir Baljić,ba BIH,FWMF,es Real Madrid,27,1974,0.1,0,,0,,,0.00,,,0,0,Matches,037fc11a
+47,Michael Ballack,de GER,MF,de Leverkusen,24,1976,15.0,6,,13,,,0.87,,0.46,0,0,Matches,9d1b8b6b
+48,Vasili Baranov,by BLR,MF,ru Spartak Moscow,28,1972,6.0,1,,4,,,0.67,,0.25,0,0,Matches,2cc453fc
+49,Sergi Barjuán,es ESP,DF,es Barcelona,29,1971,3.8,0,,3,,,0.78,,0.00,0,0,Matches,906a398c
+50,Nick Barmby,eng ENG,FWMF,eng Liverpool,27,1974,1.5,0,,1,,,0.68,,0.00,0,0,Matches,4af0a400
+51,Milan Baroš,cz CZE,FW,eng Liverpool,19,1981,0.2,0,,0,,,0.00,,,0,0,Matches,f3a9a99b
+52,Fabien Barthez,fr FRA,GK,eng Manchester Utd,30,1971,15.0,0,,0,,,0.00,,,0,0,Matches,321646f0
+53,Walter Baseggio,be BEL,MF,be Anderlecht,22,1978,3.2,0,,3,,,0.95,,0.00,0,0,Matches,8acafeb5
+54,Angelos Basinas,gr GRE,MF,gr Panathinaikos,25,1976,11.7,2,,4,,,0.34,,0.50,1,2,Matches,0d9168da
+55,Christer Basma,no NOR,DF,no Rosenborg,28,1972,6.0,0,,0,,,0.00,,,0,0,Matches,352787bc
+56,Salaheddine Bassir,ma MAR,FW,fr Lille,28,1972,3.1,1,,3,,,0.96,,0.33,0,0,Matches,7f4652e5
+57,Yıldıray Baştürk,tr TUR,MF,de Leverkusen,22,1978,13.8,1,,8,,,0.58,,0.13,0,0,Matches,5d31c998
+58,Gabriel Batistuta,ar ARG,FW,it Roma,32,1969,9.1,0,,13,,,1.43,,0.00,0,0,Matches,792d83d1
+59,Hakan Bayraktar,tr TUR,MF,tr Fenerbahçe,25,1976,0.7,0,,0,,,0.00,,,0,0,Matches,8b5d0d6d
+60,Mikkel Beck,dk DEN,FW,fr Lille,28,1973,0.4,0,,0,,,0.00,,,0,0,Matches,e68ed370
+61,David Beckham,eng ENG,MF,eng Manchester Utd,26,1975,12.2,5,,12,,,0.98,,0.42,1,1,Matches,53539318
+62,Dimitar Berbatov,bg BUL,FW,de Leverkusen,20,1981,5.3,2,,6,,,1.13,,0.33,0,0,Matches,f5781978
+63,Héctor Berenguel,es ESP,DF,es Dep. La Coruña,26,1974,7.3,0,,0,,,0.00,,,0,0,Matches,ff6f0518
+64,Ørjan Berg,no NOR,MF,no Rosenborg,32,1968,5.8,0,,2,,,0.35,,0.00,0,0,Matches,03a6070f
+65,Patrik Berger,cz CZE,MF,eng Liverpool,27,1973,1.7,0,,1,,,0.58,,0.00,0,0,Matches,f16325b3
+66,Dennis Bergkamp,nl NED,FW,eng Arsenal,32,1969,3.5,2,,5,,,1.44,,0.40,0,0,Matches,d8703fda
+67,Jorge Bermúdez,co COL,DF,gr Olympiacos,30,1971,3.5,0,,2,,,0.57,,0.00,0,0,Matches,5fd4fe62
+68,Mathieu Berson,fr FRA,MF,fr Nantes,21,1980,7.8,0,,3,,,0.39,,0.00,0,0,Matches,31d48214
+69,Vladimir Beschastnykh,ru RUS,FWMF,ru Spartak Moscow,27,1974,6.0,4,,10,,,1.67,,0.40,0,0,Matches,e4f60b89
+70,Artyom Bezrodny,ru RUS,MF,ru Spartak Moscow,22,1979,1.1,0,,1,,,0.89,,0.00,0,0,Matches,189a6ae3
+71,Leonardo Biagini,ar ARG,FW,es Mallorca,24,1977,1.1,1,,1,,,0.87,,1.00,0,0,Matches,44793331
+72,Alessandro Birindelli,it ITA,DF,it Juventus,26,1974,6.5,0,,2,,,0.31,,0.00,0,0,Matches,3c388958
+73,Igor Bišćan,hr CRO,DFMF,eng Liverpool,23,1978,0.1,0,,0,,,0.00,,,0,0,Matches,3597a728
+74,Laurent Blanc,fr FRA,DFMF,eng Manchester Utd,35,1965,14.6,2,,5,,,0.34,,0.40,0,0,Matches,51a9b34c
+75,Derek Boateng,gh GHA,MF,gr Panathinaikos,18,1983,1.8,0,,2,,,1.08,,0.00,0,0,Matches,e9ef3a0d
+76,Fredi Bobic,de GER,FW,de Dortmund,29,1971,0.8,0,,0,,,0.00,,,0,0,Matches,e3f9d3e8
+77,László Bodnár,hu HUN,DF,ua Dynamo Kyiv,22,1979,1.2,0,,0,,,0.00,,,0,0,Matches,9e15c4f9
+78,Frank de Boer,nl NED,DF,es Barcelona,31,1970,12.3,0,,2,,,0.16,,0.00,0,0,Matches,777eaa16
+79,Jörg Böhme,de GER,MF,de Schalke 04,27,1974,3.8,0,,2,,,0.52,,0.00,0,0,Matches,c60a637c
+80,Mark van Bommel,nl NED,MF,nl PSV,24,1977,1.7,0,,4,,,2.38,,0.00,0,0,Matches,f23bcfa3
+81,Roberto Bonano,ar ARG,GK,es Barcelona,31,1970,12.9,0,,0,,,0.00,,,0,0,Matches,7b2d75ba
+82,José Bosingwa,pt POR,DF,pt Boavista,18,1982,3.8,0,,2,,,0.52,,0.00,0,0,Matches,13dd442f
+83,Paul Bosvelt,nl NED,DFMF,nl Feyenoord,31,1970,6.0,1,,2,,,0.33,,0.50,0,0,Matches,56d1e956
+84,Wilfred Bouma,nl NED,DF,nl PSV,23,1978,5.5,0,,4,,,0.72,,0.00,0,0,Matches,fc2b357f
+85,Djézon Boutoille,fr FRA,FW,fr Lille,25,1975,1.5,0,,2,,,1.29,,0.00,0,0,Matches,29ab567a
+86,Harald Brattbakk,no NOR,FW,no Rosenborg,30,1971,5.1,2,,4,,,0.79,,0.50,0,0,Matches,dc3171d1
+87,Raúl Bravo,es ESP,DF,es Real Madrid,20,1981,3.8,0,,2,,,0.52,,0.00,0,0,Matches,65b9e56b
+88,Thomas Brdarić,de GER,FW,de Leverkusen,26,1975,4.4,1,,7,,,1.60,,0.14,0,0,Matches,71863c9b
+89,Jérémie Bréchet,fr FRA,DFMF,fr Lyon,21,1979,4.1,0,,1,,,0.24,,0.00,0,0,Matches,2a13c80b
+90,Giovanni van Bronckhorst,nl NED,DFMF,eng Arsenal,26,1975,6.3,0,,2,,,0.32,,0.00,0,0,Matches,7e4e7dea
+91,Wes Brown,eng ENG,DF,eng Manchester Utd,21,1979,6.4,0,,0,,,0.00,,,0,0,Matches,659ccc97
+92,Arnold Bruggink,nl NED,FWMF,nl PSV,24,1977,3.2,1,,8,,,2.50,,0.13,0,0,Matches,419725a2
+93,Gianluigi Buffon,it ITA,GK,it Juventus,23,1978,10.0,0,,0,,,0.00,,,0,0,Matches,e40d028b
+94,Francis Bugri,de GER,MF,de Dortmund,20,1980,0.1,0,,0,,,0.00,,,0,0,Matches,85220b59
+95,Viktor Bulatov,ru RUS,MF,ru Spartak Moscow,29,1972,6.0,0,,2,,,0.33,,0.00,0,0,Matches,7c4327d6
+96,Mike Büskens,de GER,MF,de Schalke 04,33,1968,0.5,0,,0,,,0.00,,,0,0,Matches,b8c2909d
+97,Hans-Jörg Butt,de GER,GK,de Leverkusen,27,1974,17.0,1,,2,,,0.12,,0.50,1,2,Matches,5c6a124a
+98,Nicky Butt,eng ENG,DFMF,eng Manchester Utd,26,1975,7.6,0,,5,,,0.65,,0.00,0,0,Matches,616b3f9a
+99,Maksim Buznikin,ru RUS,FW,ru Loko Moscow,24,1977,2.5,3,,4,,,1.61,,0.75,0,0,Matches,b91863e1
+100,Valyantsin Byalkevich,by BLR,MF,ua Dynamo Kyiv,28,1973,5.9,0,,3,,,0.51,,0.00,0,0,Matches,c95a5af4
+101,Kasper Bøgelund,dk DEN,DF,nl PSV,20,1980,0.1,0,,0,,,0.00,,,0,0,Matches,78d62eb2
+102,Caçapa,br BRA,DFMF,fr Lyon,25,1976,2.0,0,,3,,,1.48,,0.00,0,0,Matches,887c3af5
+103,Cafú,br BRA,DF,it Roma,31,1970,9.6,2,,10,,,1.05,,0.20,0,0,Matches,f0ee7526
+104,Alejandro Campano,es ESP,MF,es Mallorca,22,1978,4.6,0,,2,,,0.43,,0.00,0,0,Matches,42a8f3e1
+105,Sol Campbell,eng ENG,DFFW,eng Arsenal,26,1974,9.7,0,,1,,,0.10,,0.00,0,0,Matches,3e3b2fbd
+106,Iván Campo,es ESP,DFMF,es Real Madrid,27,1974,1.0,0,,0,,,0.00,,,0,0,Matches,b655e58d
+107,Vincent Candela,fr FRA,DFMF,it Roma,27,1973,10.0,0,,2,,,0.20,,0.00,0,0,Matches,489d2628
+108,Joan Capdevila,es ESP,DF,es Dep. La Coruña,23,1978,3.7,1,,1,,,0.27,,1.00,0,0,Matches,69697a6d
+109,Capone,br BRA,DF,tr Galatasaray,29,1972,4.7,0,,1,,,0.21,,0.00,0,0,Matches,ffa3e44f
+110,Capucho,pt POR,MF,pt Porto,29,1972,11.5,1,,6,,,0.52,,0.17,0,0,Matches,9b54153d
+111,Fabián Carini,uy URU,GK,it Juventus,21,1979,2.0,0,,0,,,0.00,,,0,0,Matches,d1c6cd3b
+112,Antônio Carlos,br BRA,DF,it Roma,32,1969,4.5,0,,0,,,0.00,,,0,0,Matches,bc73bbd3
+113,Roberto Carlos,br BRA,DF,es Real Madrid,28,1973,12.3,2,,6,,,0.49,,0.33,0,0,Matches,6a3aaf62
+114,Juan Carlos Valerón,es ESP,MF,es Dep. La Coruña,26,1975,9.3,3,,4,,,0.43,,0.75,0,0,Matches,71e8d6b0
+115,Jamie Carragher,eng ENG,DFMF,eng Liverpool,23,1978,13.7,0,,0,,,0.00,,,0,0,Matches,d0ebce19
+116,Éric Carrière,fr FRA,MF,fr Lyon,28,1973,4.5,4,,6,,,1.33,,0.67,0,0,Matches,011f56f1
+117,Roy Carroll,nir NIR,GK,eng Manchester Utd,23,1977,1.0,0,,0,,,0.00,,,0,0,Matches,0e880937
+118,Ricardo Carvalho,pt POR,DF,pt Porto,23,1978,8.0,0,,2,,,0.25,,0.00,0,0,Matches,57e7081e
+119,Iker Casillas,es ESP,GK,es Real Madrid,20,1981,8.3,0,,0,,,0.00,,,0,0,Matches,1ddbb0da
+120,Antonio Cassano,it ITA,FW,it Roma,19,1982,2.0,0,,2,,,1.02,,0.00,0,0,Matches,d0ed4d32
+121,Petr Čech,cz CZE,GK,cz Sparta Prague,19,1982,12.0,0,,0,,,0.00,,,0,0,Matches,71672fa0
+122,Albert Celades,es ESP,MF,es Real Madrid,25,1975,7.7,1,,2,,,0.26,,0.50,0,0,Matches,61796b1f
+123,Florin Cernat,ro ROU,MF,ua Dynamo Kyiv,21,1980,3.8,0,,4,,,1.04,,0.00,0,0,Matches,33d5d8a6
+124,César,br BRA,DFMF,it Lazio,26,1974,2.2,0,,1,,,0.45,,0.00,0,0,Matches,ee160833
+125,Mauro Cetto,ar ARG,DF,fr Nantes,19,1982,4.0,0,,1,,,0.25,,0.00,0,0,Matches,d530ac16
+126,Jean-Marc Chanelet,fr FRA,DF,fr Lyon,33,1968,2.6,0,,0,,,0.00,,,0,0,Matches,70610acf
+127,Igor Cherevchenko,tj TJK,DF,ru Loko Moscow,26,1974,4.9,1,,1,,,0.21,,1.00,0,0,Matches,bc9b29b2
+128,Benoît Cheyrou,fr FRA,MF,fr Lille,20,1981,1.1,0,,0,,,0.00,,,0,0,Matches,683e9dbc
+129,Bruno Cheyrou,fr FRA,MF,fr Lille,23,1978,4.5,3,,5,,,1.11,,0.60,1,1,Matches,9655ab80
+130,Philippe Christanval,fr FRA,DF,es Barcelona,22,1978,10.2,0,,1,,,0.10,,0.00,0,0,Matches,2b1074c4
+131,Igor Chugainov,xc CIS,DFFW,ru Loko Moscow,31,1970,5.3,0,,0,,,0.00,,,0,0,Matches,b0bb25fe
+132,Tomáš Čížek,cz CZE,MF,cz Sparta Prague,22,1978,3.5,0,,1,,,0.29,,0.00,0,0,Matches,290240ff
+133,Francesco Coco,it ITA,DF,es Barcelona,24,1977,8.4,0,,2,,,0.24,,0.00,0,0,Matches,70f1f304
+134,Phillip Cocu,nl NED,DFFW,es Barcelona,30,1970,13.4,0,,4,,,0.30,,0.00,0,0,Matches,75522231
+135,Andy Cole,eng ENG,FW,eng Manchester Utd,29,1971,1.3,1,,2,,,1.57,,0.50,0,0,Matches,b6638a2c
+136,Ashley Cole,eng ENG,DF,eng Arsenal,20,1980,5.2,0,,2,,,0.38,,0.00,0,0,Matches,be091289
+137,Jürgen Colin,nl NED,DF,nl PSV,20,1981,1.4,0,,2,,,1.46,,0.00,0,0,Matches,649508b1
+138,Pieter Collen,be BEL,DF,nl Feyenoord,21,1980,3.6,0,,0,,,0.00,,,0,0,Matches,57852693
+139,Patrick Collot,fr FRA,FWMF,fr Lille,34,1967,0.0,0,,0,,,0.00,,,0,0,Matches,da481b0b
+140,Francesco Colonnese,it ITA,DF,it Lazio,29,1971,1.0,0,,0,,,0.00,,,0,0,Matches,57d6ff32
+141,Flávio Conceição,br BRA,MF,es Real Madrid,27,1974,5.6,0,,2,,,0.35,,0.00,0,0,Matches,8783b7ca
+142,Antonio Conte,it ITA,MF,it Juventus,32,1969,2.9,0,,4,,,1.40,,0.00,0,0,Matches,6d3e0d09
+143,Cândido Costa,pt POR,DF,pt Porto,20,1981,1.1,0,,1,,,0.90,,0.00,0,0,Matches,7a8cccf7
+144,Jorge Costa,pt POR,DF,pt Porto,29,1971,2.0,0,,0,,,0.00,,,0,0,Matches,0635b219
+145,Paulo Costa,pt POR,MF,pt Porto,21,1979,0.6,0,,0,,,0.00,,,0,0,Matches,aca60c39
+146,Costinha,pt POR,MF,pt Porto,26,1974,8.9,0,,1,,,0.11,,0.00,0,0,Matches,88e9ba29
+147,Grégory Coupet,fr FRA,GK,fr Lyon,28,1972,6.0,0,,0,,,0.00,,,0,0,Matches,80e389fb
+148,Fernando Couto,pt POR,DF,it Lazio,31,1969,4.0,1,,1,,,0.25,,1.00,0,0,Matches,fa2e0b8a
+149,Jorge Couto,pt POR,FWMF,pt Boavista,31,1970,0.7,0,,0,,,0.00,,,0,0,Matches,132805b4
+150,Bertrand Crasson,be BEL,DF,be Anderlecht,29,1971,5.5,0,,4,,,0.73,,0.00,0,0,Matches,985b2e6e
+151,Hernán Crespo,ar ARG,FW,it Lazio,26,1975,4.2,0,,4,,,0.96,,0.00,0,0,Matches,09089343
+152,Pascal Cygan,fr FRA,DF,fr Lille,27,1974,5.0,0,,0,,,0.00,,,0,0,Matches,96d186cf
+153,Fernando D'Amico,ar ARG,MF,fr Lille,26,1975,6.0,0,,2,,,0.33,,0.00,0,0,Matches,b09f32a1
+154,Frédéric Da Rocha,fr FRA,MF,fr Nantes,26,1974,5.9,1,,6,,,1.02,,0.17,0,0,Matches,be2110c6
+155,Jon Dahl Tomasson,dk DEN,FWMF,nl Feyenoord,24,1976,4.0,3,,4,,,1.00,,0.75,0,0,Matches,4af3fb59
+156,Stéphane Dalmat,fr FRA,MF,fr Nantes,22,1979,2.4,1,,2,,,0.82,,0.50,0,0,Matches,d5fe3aa1
+157,Aleksandr Danishevsky,ru RUS,FW,ru Spartak Moscow,17,1984,0.2,0,,0,,,0.00,,,0,0,Matches,c00f516f
+158,Markus Daun,de GER,FW,de Leverkusen,20,1980,0.2,0,,0,,,0.00,,,0,0,Matches,55180189
+159,Ümit Davala,tr TUR,DFMF,tr Galatasaray,28,1973,1.0,0,,1,,,1.00,,0.00,0,0,Matches,cbc67137
+160,Edgar Davids,nl NED,MF,it Juventus,28,1973,7.0,0,,3,,,0.43,,0.00,0,0,Matches,19d5e43e
+161,Gilles De Bilde,be BEL,FW,be Anderlecht,30,1971,2.0,0,,2,,,1.02,,0.00,0,0,Matches,a0339c85
+162,Glen De Boeck,be BEL,DF,be Anderlecht,29,1971,5.0,0,,4,,,0.80,,0.00,0,0,Matches,098e8c58
+163,Daniele De Rossi,it ITA,DFMF,it Roma,18,1983,0.2,0,,0,,,0.00,,,0,0,Matches,532d2690
+164,Filip De Wilde,be BEL,GK,be Anderlecht,37,1964,6.0,0,,0,,,0.00,,,0,0,Matches,45935c8e
+165,Deco,pt POR,MF,pt Porto,23,1977,11.5,2,,16,,,1.39,,0.13,0,0,Matches,a8a2f283
+166,Dedê,br BRA,DF,de Dortmund,23,1978,6.0,0,,5,,,0.83,,0.00,0,0,Matches,823fb255
+167,Éric Deflandre,be BEL,DF,fr Lyon,27,1973,4.0,0,,0,,,0.00,,,0,0,Matches,771cda4f
+168,Alessandro Del Piero,it ITA,FWMF,it Juventus,26,1974,9.3,4,,13,,,1.40,,0.31,0,0,Matches,80bc263c
+169,Pascal Delhommeau,fr FRA,DF,fr Nantes,22,1978,5.0,0,,0,,,0.00,,,0,0,Matches,be71c254
+170,Christophe Delmotte,fr FRA,DFMF,fr Lyon,32,1969,3.6,2,,2,,,0.55,,1.00,0,0,Matches,087ec3cb
+171,Matthieu Delpierre,fr FRA,DF,fr Lille,20,1981,2.3,0,,2,,,0.88,,0.00,0,0,Matches,40019289
+172,Marco Delvecchio,it ITA,FW,it Roma,28,1973,4.0,1,,4,,,0.99,,0.25,0,0,Matches,f7a94520
+173,Oktay Derelioğlu,tr TUR,FW,tr Fenerbahçe,25,1975,2.5,2,,2,,,0.80,,1.00,0,0,Matches,fa8cf4c6
+174,Yves Deroff,fr FRA,DF,fr Nantes,22,1978,5.1,0,,1,,,0.19,,0.00,0,0,Matches,47187985
+175,Charles Devineau,fr FRA,MF,fr Nantes,21,1979,2.6,0,,1,,,0.38,,0.00,0,0,Matches,6a391d1e
+176,Christian Díaz,ar ARG,DFMF,es Mallorca,25,1976,2.6,0,,1,,,0.39,,0.00,0,0,Matches,4c6f6ef4
+177,Aruna Dindane,ci CIV,FW,be Anderlecht,20,1980,4.7,1,,5,,,1.07,,0.20,0,0,Matches,80d687ee
+178,Lee Dixon,eng ENG,DF,eng Arsenal,37,1964,2.0,0,,0,,,0.00,,,0,0,Matches,b6ba1615
+179,Djalminha,br BRA,FWMF,es Dep. La Coruña,30,1970,4.1,2,,5,,,1.21,,0.40,0,0,Matches,1dce6791
+180,Eric Djemba-Djemba,cm CMR,MF,fr Nantes,20,1981,5.9,0,,1,,,0.17,,0.00,0,0,Matches,f7c35434
+181,Mustafa Doğan,de GER,DF,tr Fenerbahçe,25,1976,4.3,0,,0,,,0.00,,,0,0,Matches,9fe497f0
+182,Carlos Domínguez,es ESP,FW,es Mallorca,24,1976,0.8,0,,1,,,1.18,,0.00,0,0,Matches,c008c1c3
+183,Donato,es ESP,DFMF,es Dep. La Coruña,38,1962,7.6,0,,4,,,0.53,,0.00,0,0,Matches,78f034ac
+184,Robert Douglas,sct SCO,GK,sct Celtic,29,1972,6.0,0,,0,,,0.00,,,0,0,Matches,f8c81346
+185,Yuri Drozdov,ru RUS,DFMF,ru Loko Moscow,29,1972,3.3,0,,3,,,0.91,,0.00,0,0,Matches,b7cbd944
+186,Duda,br BRA,FW,pt Boavista,27,1974,10.1,1,,6,,,0.59,,0.17,0,0,Matches,6cbbe905
+187,Jerzy Dudek,pl POL,GK,eng Liverpool,28,1973,12.0,0,,0,,,0.00,,,0,0,Matches,1064659d
+188,Aldo Duscher,ar ARG,MF,es Dep. La Coruña,22,1979,5.2,0,,3,,,0.57,,0.00,0,0,Matches,44944ca7
+189,Johnny Ecker,fr FRA,DF,fr Lille,28,1973,6.0,0,,2,,,0.33,,0.00,0,0,Matches,85e34e43
+190,Edmílson,br BRA,DFMF,fr Lyon,25,1976,4.0,0,,3,,,0.76,,0.00,0,0,Matches,13853c88
+191,Stefan Effenberg,de GER,MF,de Bayern Munich,32,1968,6.2,1,,4,,,0.64,,0.25,0,1,Matches,c0e1708c
+192,Giovane Élber,br BRA,FW,de Bayern Munich,29,1972,8.1,6,,16,,,1.97,,0.38,0,0,Matches,c0f9667c
+193,Dimitrios Eleftheropoulos,gr GRE,GK,gr Olympiacos,24,1976,5.0,0,,0,,,0.00,,,0,0,Matches,2a224b36
+194,Zé Elias,br BRA,MF,gr Olympiacos,24,1976,1.0,0,,1,,,1.00,,0.00,0,0,Matches,f9fca7f0
+195,Johan Elmander,se SWE,FW,nl Feyenoord,20,1981,2.0,2,,4,,,2.03,,0.50,0,0,Matches,3438cef9
+196,Pedro Emanuel,pt POR,DF,pt Boavista,26,1975,10.9,0,,1,,,0.09,,0.00,0,0,Matches,f835b975
+197,Emerson,br BRA,MF,es Dep. La Coruña,29,1972,5.2,0,,2,,,0.39,,0.00,0,0,Matches,7b167dbb
+198,Emerson,br BRA,MF,it Roma,25,1976,11.0,2,,6,,,0.55,,0.33,0,0,Matches,67d57df1
+199,Brett Emerton,au AUS,DFMF,nl Feyenoord,22,1979,6.0,0,,3,,,0.50,,0.00,0,0,Matches,a1866af0
+200,Dagfinn Enerly,no NOR,MF,no Rosenborg,28,1972,1.9,0,,1,,,0.51,,0.00,0,0,Matches,94f8d2b2
+201,Vicente Engonga,es ESP,MF,es Mallorca,35,1965,2.7,1,,1,,,0.37,,1.00,1,1,Matches,1c3dec1d
+202,Luis Enrique,es ESP,FWMF,es Barcelona,31,1970,11.3,5,,12,,,1.06,,0.42,0,0,Matches,b9407435
+203,Abdullah Ercan,tr TUR,DFMF,tr Fenerbahçe,29,1971,4.8,0,,1,,,0.21,,0.00,0,0,Matches,a0a603bf
+204,Arif Erdem,tr TUR,FW,tr Galatasaray,29,1972,5.4,1,,9,,,1.66,,0.11,0,0,Matches,3aca91f5
+205,Ceyhun Eriş,tr TUR,MF,tr Fenerbahçe,24,1977,0.4,0,,0,,,0.00,,,0,0,Matches,ffa5731b
+206,Erivan,br BRA,DF,pt Boavista,26,1975,10.0,0,,6,,,0.60,,0.00,0,0,Matches,3f218ea5
+207,Juan Esnáider,ar ARG,FW,pt Porto,28,1973,0.3,0,,1,,,3.91,,0.00,0,0,Matches,a9bdc347
+208,Samuel Eto'o,cm CMR,FW,es Mallorca,20,1981,4.3,1,,5,,,1.17,,0.20,0,0,Matches,06420c93
+209,Evanílson,br BRA,DFFW,de Dortmund,25,1975,6.0,0,,1,,,0.17,,0.00,0,0,Matches,69c9cdaf
+210,Néstor Fabbri,ar ARG,DF,fr Nantes,33,1968,10.0,1,,2,,,0.20,,0.50,0,0,Matches,0c658595
+211,Ernest Faber,nl NED,DF,nl PSV,29,1971,5.0,1,,1,,,0.20,,1.00,0,0,Matches,3112e5d3
+212,Abdelilah Fahmi,ma MAR,DF,fr Lille,27,1973,6.0,0,,2,,,0.33,,0.00,0,0,Matches,e0277721
+213,Hassan El Fakiri,no NOR,DFMF,no Rosenborg,24,1977,0.7,0,,0,,,0.00,,,0,0,Matches,b33aaad1
+214,Giuseppe Favalli,it ITA,DF,it Lazio,29,1972,4.8,0,,1,,,0.21,,0.00,0,0,Matches,4e960f0f
+215,Serhiy Fedorov,ua UKR,DF,ua Dynamo Kyiv,26,1975,4.4,0,,1,,,0.23,,0.00,0,0,Matches,6db948d9
+216,Abelardo Fernández,es ESP,DF,es Barcelona,31,1970,4.8,0,,0,,,0.00,,,0,0,Matches,fd6cdf88
+217,Vicente Fernández,es ESP,MF,es Mallorca,25,1975,0.8,0,,0,,,0.00,,,0,0,Matches,3d4ad6ca
+218,Ciro Ferrara,it ITA,DF,it Juventus,34,1967,4.0,0,,1,,,0.25,,0.00,0,0,Matches,d31cea40
+219,Clayton Ferreira Cruz,br BRA,FWMF,pt Porto,26,1975,7.0,3,,8,,,1.14,,0.38,0,0,Matches,d0fe81d1
+220,Markus Feulner,de GER,MF,de Bayern Munich,19,1982,1.2,0,,0,,,0.00,,,0,0,Matches,ee08880b
+221,Luís Figo,pt POR,FWMF,es Real Madrid,28,1972,9.5,3,,12,,,1.26,,0.25,2,2,Matches,f20f347f
+222,Aleksandr Filimonov,ru RUS,GK,ua Dynamo Kyiv,27,1973,3.0,0,,0,,,0.00,,,0,0,Matches,557a23a5
+223,Thorsten Fink,de GER,MF,de Bayern Munich,33,1967,8.2,0,,1,,,0.12,,0.00,0,0,Matches,8987c418
+224,Stefano Fiore,it ITA,MF,it Lazio,26,1975,5.5,1,,6,,,1.09,,0.17,0,0,Matches,2eb707d3
+225,Jan Flachbart,cz CZE,DF,cz Sparta Prague,23,1978,6.0,0,,3,,,0.50,,0.00,0,0,Matches,a2904ac9
+226,Andrés Fleurquin,uy URU,MF,tr Galatasaray,26,1975,8.0,1,,2,,,0.25,,0.50,0,0,Matches,bf3705e6
+227,Marc-Vivien Foé,cm CMR,MF,fr Lyon,26,1975,5.0,0,,3,,,0.60,,0.00,0,0,Matches,f98e429e
+228,Diego Forlán,uy URU,FWMF,eng Manchester Utd,22,1979,1.6,0,,3,,,1.82,,0.00,0,0,Matches,d87d0dfc
+229,Quinton Fortune,za RSA,MF,eng Manchester Utd,24,1977,3.6,0,,2,,,0.56,,0.00,0,0,Matches,fa706d7f
+230,Robbie Fowler,eng ENG,FW,eng Liverpool,26,1975,1.7,0,,2,,,1.15,,0.00,0,0,Matches,7cd34266
+231,Fran,es ESP,MF,es Dep. La Coruña,32,1969,6.5,1,,2,,,0.31,,0.50,0,0,Matches,5a8170c0
+232,Leo Franco,ar ARG,GK,es Mallorca,24,1977,3.0,0,,0,,,0.00,,,0,0,Matches,c39a5c6b
+233,Alessandro Frara,it ITA,MF,it Juventus,18,1982,0.1,0,,0,,,0.00,,,0,0,Matches,9ad115ba
+234,Nuno Frechaut,pt POR,DFMF,pt Boavista,23,1977,10.0,0,,2,,,0.20,,0.00,0,0,Matches,78d0f1b0
+235,Diego Fuser,it ITA,MF,it Roma,32,1968,0.3,0,,0,,,0.00,,,0,0,Matches,8467e7f0
+236,Takis Fyssas,gr GRE,DF,gr Panathinaikos,28,1973,12.0,0,,1,,,0.08,,0.00,0,0,Matches,87964c0a
+237,Giorgi Gakhokidze,ge GEO,MF,nl PSV,25,1975,0.7,0,,1,,,1.50,,0.00,0,0,Matches,929b461f
+238,Fernando Galetto,ar ARG,MF,gr Panathinaikos,30,1971,2.2,0,,0,,,0.00,,,0,0,Matches,3e0b7794
+239,Dani García,es ESP,FW,es Barcelona,26,1974,0.2,0,,0,,,0.00,,,0,0,Matches,68411ed5
+240,Gabri García,es ESP,DFMF,es Barcelona,22,1979,6.6,0,,6,,,0.92,,0.00,0,0,Matches,ed94a7aa
+241,Miki Garro,es ESP,GK,es Mallorca,25,1975,1.0,0,,0,,,0.00,,,0,0,Matches,d95befde
+242,Edu Gaspar,br BRA,MF,eng Arsenal,23,1978,2.4,0,,1,,,0.41,,0.00,0,0,Matches,0471f2a2
+243,Jean-Paul van Gastel,nl NED,MF,nl Feyenoord,29,1972,2.8,0,,0,,,0.00,,,0,0,Matches,4b1f6bda
+244,Árni Gautur Arason,is ISL,GK,no Rosenborg,26,1975,6.0,0,,0,,,0.00,,,0,0,Matches,231c8599
+245,Goran Gavrančić,rs SRB,DF,ua Dynamo Kyiv,22,1978,5.0,0,,2,,,0.40,,0.00,0,0,Matches,d13770c8
+246,Christer George,no NOR,MF,no Rosenborg,21,1979,1.7,0,,1,,,0.57,,0.00,0,0,Matches,07bd582b
+247,Angelos Georgiou,gr GRE,GK,gr Olympiacos,26,1974,1.0,0,,0,,,0.00,,,0,0,Matches,066b5ddf
+248,Geovanni,br BRA,FWMF,es Barcelona,21,1980,3.2,0,,3,,,0.94,,0.00,0,0,Matches,ffeaaebe
+249,Geremi,cm CMR,DFMF,es Real Madrid,22,1978,3.2,1,,2,,,0.63,,0.50,0,0,Matches,3571f3d1
+250,Steven Gerrard,eng ENG,MF,eng Liverpool,21,1980,11.5,1,,12,,,1.04,,0.08,0,0,Matches,caeb5442
+251,Tiberiu Ghioane,ro ROU,MF,ua Dynamo Kyiv,20,1981,6.0,2,,3,,,0.50,,0.67,0,0,Matches,163d85a3
+252,Stelios Giannakopoulos,gr GRE,FWMF,gr Olympiacos,27,1974,4.9,2,,6,,,1.22,,0.33,0,0,Matches,29a5f7d3
+253,Giuliano Giannichedda,it ITA,MF,it Lazio,26,1974,4.0,0,,0,,,0.00,,,0,0,Matches,1bfa94c1
+254,Ryan Giggs,wls WAL,FWMF,eng Manchester Utd,27,1973,12.8,2,,9,,,0.70,,0.22,0,0,Matches,561de8d0
+255,Nicolas Gillet,fr FRA,DF,fr Nantes,24,1976,8.0,0,,1,,,0.12,,0.00,0,0,Matches,f44c1aca
+256,Giovanni,br BRA,FWMF,gr Olympiacos,29,1972,3.4,0,,10,,,2.95,,0.00,0,0,Matches,fecb9b7c
+257,Glauber,br BRA,MF,pt Boavista,26,1975,2.8,0,,2,,,0.71,,0.00,0,0,Matches,a37a8c86
+258,Ulrich van Gobbel,nl NED,DF,nl Feyenoord,30,1971,1.9,0,,0,,,0.00,,,0,0,Matches,859fce4f
+259,Berkant Göktan,tr TUR,FW,tr Galatasaray,20,1980,4.8,0,,6,,,1.26,,0.00,0,0,Matches,9dc6ce11
+260,Alexandre Goulart,br BRA,FW,pt Boavista,25,1976,8.2,1,,3,,,0.37,,0.33,0,0,Matches,6b99b90b
+261,Giannis Goumas,gr GRE,DF,gr Panathinaikos,26,1975,7.3,1,,1,,,0.14,,1.00,0,0,Matches,70667566
+262,Filipe Gouveia,pt POR,MF,pt Boavista,28,1973,0.2,0,,0,,,0.00,,,0,0,Matches,48981420
+263,Sidney Govou,fr FRA,FWMF,fr Lyon,22,1979,5.2,2,,9,,,1.73,,0.22,0,0,Matches,05428bc9
+264,Gilles Grimandi,fr FRA,DF,eng Arsenal,30,1970,4.7,0,,1,,,0.21,,0.00,0,0,Matches,4eae5f8d
+265,Zdeněk Grygera,cz CZE,DF,cz Sparta Prague,21,1980,7.0,0,,0,,,0.00,,,0,0,Matches,a00c9b66
+266,Gianni Guigou,uy URU,MF,it Roma,26,1975,3.0,0,,2,,,0.67,,0.00,0,0,Matches,7c495f42
+267,Ali Güneş,tr TUR,DFFW,tr Fenerbahçe,22,1978,3.1,1,,3,,,0.96,,0.33,0,0,Matches,b3bb9061
+268,Ole Gunnar Solskjær,no NOR,FW,eng Manchester Utd,28,1973,7.0,7,,12,,,1.71,,0.58,0,0,Matches,65cb97b8
+269,Steve Guppy,eng ENG,MF,sct Celtic,32,1969,0.3,0,,0,,,0.00,,,0,0,Matches,3c05bb47
+270,Guti,es ESP,FWMF,es Real Madrid,24,1976,6.2,3,,5,,,0.81,,0.60,0,0,Matches,dd0a0fa1
+271,Tomás Guzmán,py PAR,FWMF,it Juventus,19,1982,0.7,0,,1,,,1.50,,0.00,0,0,Matches,6755e384
+272,Christian Gyan,gh GHA,DF,nl Feyenoord,22,1978,1.5,0,,0,,,0.00,,,0,0,Matches,c6bcf54e
+273,Ferry de Haan,nl NED,DF,nl Feyenoord,28,1972,4.8,0,,2,,,0.42,,0.00,0,0,Matches,fbf9a4a6
+274,Ramon van Haaren,nl NED,DF,nl Feyenoord,28,1972,0.3,0,,0,,,0.00,,,0,0,Matches,3ba83da1
+275,Tomasz Hajto,pl POL,DF,de Schalke 04,28,1972,6.0,1,,3,,,0.50,,0.33,1,1,Matches,5c1bed6b
+276,Dietmar Hamann,de GER,MF,eng Liverpool,27,1973,10.7,0,,4,,,0.37,,0.00,0,0,Matches,01c05efb
+277,Owen Hargreaves,eng ENG,MF,de Bayern Munich,20,1981,10.3,0,,5,,,0.49,,0.00,0,0,Matches,1b2b5b86
+278,Lukáš Hartig,cz CZE,FW,cz Sparta Prague,24,1976,6.6,1,,3,,,0.45,,0.33,0,0,Matches,3823c329
+279,John Hartson,wls WAL,FW,sct Celtic,26,1975,1.1,0,,5,,,4.55,,0.00,0,0,Matches,10d28fb8
+280,Martin Hašek,cz CZE,MF,cz Sparta Prague,31,1969,7.5,0,,4,,,0.53,,0.00,0,0,Matches,9c6afb53
+281,Besnik Hasi,al ALB,DFMF,be Anderlecht,29,1971,4.6,0,,2,,,0.43,,0.00,0,0,Matches,d9accb8c
+282,Jan Heintze,dk DEN,DF,nl PSV,37,1963,3.9,0,,1,,,0.25,,0.00,0,0,Matches,85783c6f
+283,Hélder,pt POR,DF,es Dep. La Coruña,30,1971,2.0,0,,0,,,0.00,,,0,0,Matches,18231c7e
+284,Iván Helguera,es ESP,DFMF,es Real Madrid,26,1975,11.2,3,,4,,,0.36,,0.75,0,0,Matches,44151558
+285,Stéphane Henchoz,ch SUI,DF,eng Liverpool,26,1974,14.0,0,,1,,,0.07,,0.00,0,0,Matches,17476497
+286,Marc Hendrikx,be BEL,MF,be Anderlecht,27,1974,5.5,1,,2,,,0.36,,0.50,0,0,Matches,5e380395
+287,René Henriksen,dk DEN,DF,gr Panathinaikos,31,1969,13.0,0,,0,,,0.00,,,0,0,Matches,3936c2b0
+288,Thierry Henry,fr FRA,FW,eng Arsenal,23,1977,10.9,7,,14,,,1.28,,0.50,2,2,Matches,c0c5ee74
+289,Heiko Herrlich,de GER,FW,de Dortmund,29,1971,0.1,0,,0,,,0.00,,,0,0,Matches,c5c8e9ca
+290,Emile Heskey,eng ENG,FW,eng Liverpool,23,1978,13.0,2,,12,,,0.92,,0.17,0,0,Matches,30184789
+291,Jan Vennegoor of Hesselink,nl NED,FW,nl PSV,22,1978,1.8,0,,5,,,2.74,,0.00,0,0,Matches,13a250bb
+292,Fernando Hierro,es ESP,DFMF,es Real Madrid,33,1968,12.7,0,,2,,,0.16,,0.00,0,0,Matches,2f926dd0
+293,Kevin Hofland,nl NED,DF,nl PSV,22,1979,5.0,1,,2,,,0.40,,0.50,0,0,Matches,9c26b434
+294,Erik Hoftun,no NOR,DF,no Rosenborg,32,1969,5.5,0,,1,,,0.18,,0.00,0,0,Matches,ce01c37b
+295,Oleksandr Holovko,ua UKR,DF,ua Dynamo Kyiv,29,1972,3.3,0,,1,,,0.31,,0.00,0,0,Matches,106a271f
+296,Radim Holub,cz CZE,FW,cz Sparta Prague,25,1975,1.0,1,,1,,,1.05,,1.00,0,0,Matches,1f4b2a8a
+297,Marco van Hoogdalem,nl NED,DF,de Schalke 04,29,1972,4.4,2,,2,,,0.45,,1.00,0,0,Matches,683c4ff1
+298,Pierre van Hooijdonk,nl NED,FW,nl Feyenoord,31,1969,3.7,1,,9,,,2.41,,0.11,0,0,Matches,ba534926
+299,Tomáš Hübschman,cz CZE,DFMF,cz Sparta Prague,19,1981,10.9,0,,1,,,0.09,,0.00,0,0,Matches,2c8b7022
+300,Andriy Husin,ua UKR,MF,ua Dynamo Kyiv,28,1972,2.4,0,,1,,,0.42,,0.00,0,0,Matches,5f665d4d
+301,Sami Hyypiä,fi FIN,DF,eng Liverpool,27,1973,12.1,1,,3,,,0.25,,0.33,0,0,Matches,087b932d
+302,Ariel Ibagaza,ar ARG,MF,es Mallorca,24,1976,0.5,0,,0,,,0.00,,,0,0,Matches,bd513ca4
+303,Hugo Ibarra,ar ARG,DF,pt Porto,27,1974,8.5,0,,1,,,0.12,,0.00,0,0,Matches,d3873193
+304,Lucky Idahor,ng NGA,FW,ua Dynamo Kyiv,20,1980,3.1,1,,2,,,0.65,,0.50,0,0,Matches,f0d11f4a
+305,Sergei Ignashevich,ru RUS,DF,ru Loko Moscow,22,1979,5.0,0,,2,,,0.40,,0.00,0,0,Matches,04f2ed4d
+306,Junichi Inamoto,jp JPN,MF,eng Arsenal,21,1979,0.2,0,,0,,,0.00,,,0,0,Matches,ca74b294
+307,Vedat İnceefe,tr TUR,DF,tr Galatasaray,27,1974,1.2,0,,0,,,0.00,,,0,0,Matches,99d4ced5
+308,Bent Inge Johnsen,no NOR,DFFW,no Rosenborg,29,1972,4.1,0,,0,,,0.00,,,0,0,Matches,fd224eff
+309,Odd Inge Olsen,no NOR,MF,no Rosenborg,31,1969,3.4,0,,3,,,0.87,,0.00,0,0,Matches,9ea0a0b0
+310,Simone Inzaghi,it ITA,FW,it Lazio,25,1976,2.7,0,,3,,,1.12,,0.00,0,0,Matches,5e479984
+311,Denis Irwin,ie IRL,DF,eng Manchester Utd,35,1965,7.8,0,,1,,,0.13,,0.00,0,0,Matches,9d080c30
+312,Mark Iuliano,it ITA,DF,it Juventus,27,1973,7.3,0,,2,,,0.27,,0.00,0,0,Matches,9385eaee
+313,Marat Izmailov,ru RUS,MF,ru Loko Moscow,18,1982,6.0,1,,4,,,0.67,,0.25,0,0,Matches,79bc5159
+314,Zaza Janashia,ge GEO,FW,ru Loko Moscow,25,1976,0.2,0,,0,,,0.00,,,0,0,Matches,81265a3b
+315,Carsten Jancker,de GER,FW,de Bayern Munich,26,1974,2.2,0,,2,,,0.91,,0.00,0,0,Matches,20570c32
+316,Robert Jarni,hr CRO,DFFW,gr Panathinaikos,32,1968,0.8,0,,2,,,2.47,,0.00,0,0,Matches,fad25a58
+317,Jiří Jarošík,cz CZE,DFMF,cz Sparta Prague,23,1977,12.0,2,,10,,,0.83,,0.20,0,0,Matches,55ea6bb4
+318,Francis Jeffers,eng ENG,FW,eng Arsenal,20,1981,0.5,0,,1,,,2.09,,0.00,0,0,Matches,21b2c885
+319,Jens Jeremies,de GER,MF,de Bayern Munich,27,1974,5.3,1,,1,,,0.19,,1.00,0,0,Matches,b4632c7c
+320,Nenad Jestrović,rs SRB,FW,be Anderlecht,25,1976,0.4,0,,1,,,2.25,,0.00,0,0,Matches,1c3dfc10
+321,Frode Johnsen,no NOR,FWMF,no Rosenborg,27,1974,3.2,0,,3,,,0.93,,0.00,0,0,Matches,a8a6f6d5
+322,Ronny Johnsen,no NOR,DF,eng Manchester Utd,32,1969,6.2,0,,2,,,0.32,,0.00,0,0,Matches,02f25c21
+323,Samuel Johnson,gh GHA,DFMF,tr Fenerbahçe,28,1973,4.4,0,,2,,,0.45,,0.00,0,0,Matches,20a304cf
+324,John de Jong,nl NED,MF,nl PSV,24,1977,2.6,1,,2,,,0.77,,0.50,0,0,Matches,4f514764
+325,Rubens Júnior,br BRA,DF,pt Porto,26,1975,1.4,0,,1,,,0.71,,0.00,0,0,Matches,7f3fd317
+326,Maksim Kabanov,ru RUS,GK,ru Spartak Moscow,18,1982,2.0,0,,0,,,0.00,,,0,0,Matches,0f7ad4fa
+327,Oliver Kahn,de GER,GK,de Bayern Munich,32,1969,12.0,0,,0,,,0.00,,,0,0,Matches,c53142b5
+328,Bonaventure Kalou,ci CIV,FWMF,nl Feyenoord,23,1978,3.1,0,,3,,,0.97,,0.00,0,0,Matches,30eeb24a
+329,Nwankwo Kanu,ng NGA,FW,eng Arsenal,24,1976,4.5,0,,4,,,0.88,,0.00,0,0,Matches,12578cde
+330,Yasin Karaca,tr TUR,FWMF,be Anderlecht,17,1983,0.4,0,,0,,,0.00,,,0,0,Matches,196e6a00
+331,Giorgos Karagounis,gr GRE,MF,gr Panathinaikos,24,1977,11.6,2,,11,,,0.95,,0.18,0,0,Matches,ed2192d0
+332,Ümit Karan,tr TUR,FW,tr Galatasaray,24,1976,8.9,4,,14,,,1.57,,0.29,0,0,Matches,af8a0f37
+333,Aitor Karanka,es ESP,DF,es Real Madrid,27,1973,4.9,0,,0,,,0.00,,,0,0,Matches,f3bf77fc
+334,Christian Karembeu,fr FRA,DFMF,gr Olympiacos,30,1970,6.0,0,,4,,,0.67,,0.00,0,0,Matches,0ddfd24a
+335,Roy Keane,ie IRL,MF,eng Manchester Utd,29,1971,10.4,1,,6,,,0.58,,0.17,0,0,Matches,8f218498
+336,Ibra Kébé,sn SEN,DFMF,ru Spartak Moscow,22,1978,1.0,0,,0,,,0.00,,,0,0,Matches,782ae0b7
+337,Martin Keown,eng ENG,DFMF,eng Arsenal,35,1966,4.3,0,,1,,,0.23,,0.00,0,0,Matches,b844a204
+338,Mateja Kežman,rs SRB,FW,nl PSV,22,1979,6.0,2,,5,,,0.83,,0.40,0,0,Matches,41985204
+339,Alyaksandr Khatskevich,by BLR,MF,ua Dynamo Kyiv,27,1973,4.3,0,,4,,,0.93,,0.00,0,0,Matches,a09163d9
+340,Seol Ki-hyeon,kr KOR,FWMF,be Anderlecht,22,1979,0.0,0,,0,,,0.00,,,0,0,Matches,cd5cfcd5
+341,Marek Kincl,cz CZE,FW,cz Sparta Prague,28,1973,11.5,2,,6,,,0.52,,0.33,0,0,Matches,625b8039
+342,Chris Kirkland,eng ENG,GK,eng Liverpool,20,1981,2.0,0,,0,,,0.00,,,0,0,Matches,710265d2
+343,Ulf Kirsten,de GER,FW,de Leverkusen,35,1965,8.4,3,,6,,,0.71,,0.50,0,0,Matches,618e53cb
+344,Martin Klein,cz CZE,DF,cz Sparta Prague,17,1984,1.6,1,,1,,,0.62,,1.00,0,0,Matches,2a3980a2
+345,Thomas Kleine,de GER,DF,de Leverkusen,23,1977,0.0,0,,0,,,0.00,,,0,0,Matches,8c3b0ace
+346,Patrick Kluivert,nl NED,FW,es Barcelona,25,1976,14.4,6,,12,,,0.83,,0.50,0,0,Matches,6c3b0583
+347,Sven Kmetsch,de GER,MF,de Schalke 04,30,1970,1.5,0,,1,,,0.69,,0.00,0,0,Matches,5a84c9e8
+348,Jürgen Kohler,de GER,DF,de Dortmund,35,1965,2.7,0,,2,,,0.74,,0.00,0,0,Matches,06c613b9
+349,Joonas Kolkka,fi FIN,MF,gr Panathinaikos,26,1974,4.7,1,,2,,,0.42,,0.50,0,0,Matches,e5a99524
+350,Jan Koller,cz CZE,FW,de Dortmund,28,1973,6.0,2,,5,,,0.83,,0.40,0,0,Matches,f540788d
+351,Michalis Konstantinou,cy CYP,FW,gr Panathinaikos,23,1978,10.6,6,,18,,,1.70,,0.33,0,0,Matches,856b3752
+352,Christos Kontis,gr GRE,DF,gr Olympiacos,26,1975,2.0,0,,2,,,1.00,,0.00,0,0,Matches,fc37944a
+353,Bülent Korkmaz,tr TUR,DF,tr Galatasaray,32,1968,8.0,0,,1,,,0.12,,0.00,0,0,Matches,f4c6d227
+354,Athanasios Kostoulas,gr GRE,DF,gr Olympiacos,25,1976,1.5,0,,0,,,0.00,,,0,0,Matches,af063ae7
+355,Niko Kovač,hr CRO,MF,de Bayern Munich,29,1971,2.6,0,,2,,,0.77,,0.00,0,0,Matches,0670ad93
+356,Robert Kovač,hr CRO,DF,de Bayern Munich,27,1974,12.9,0,,1,,,0.08,,0.00,0,0,Matches,cc19ca30
+357,Darko Kovačević,rs SRB,FW,it Lazio,27,1973,1.2,0,,1,,,0.82,,0.00,0,0,Matches,12c6ec44
+358,Yuri Kovtun,ru RUS,DF,ru Spartak Moscow,31,1970,6.0,0,,2,,,0.33,,0.00,0,0,Matches,7e6d9867
+359,Ivica Kralj,rs SRB,GK,nl PSV,28,1973,1.0,0,,0,,,0.00,,,0,0,Matches,1dd22fdd
+360,Samuel Kuffour,gh GHA,DF,de Bayern Munich,24,1976,13.8,1,,5,,,0.36,,0.20,0,0,Matches,a7221cc1
+361,Sotirios Kyrgiakos,gr GRE,DF,gr Panathinaikos,22,1979,12.0,0,,3,,,0.25,,0.00,0,0,Matches,2bc82fdc
+362,Vladimír Labant,sk SVK,DF,cz Sparta Prague,27,1974,8.0,1,,4,,,0.50,,0.25,1,1,Matches,4841987f
+363,Pierre Laigle,fr FRA,DFMF,fr Lyon,30,1970,3.1,0,,3,,,0.97,,0.00,0,0,Matches,1f4e7f1b
+364,Paul Lambert,sct SCO,MF,sct Celtic,31,1969,6.0,0,,1,,,0.17,,0.00,0,0,Matches,d6c6fa17
+365,Mickaël Landreau,fr FRA,GK,fr Nantes,22,1979,11.0,0,,0,,,0.00,,,0,0,Matches,12bf5523
+366,Christophe Landrin,fr FRA,MF,fr Lille,24,1977,2.7,0,,3,,,1.10,,0.00,0,0,Matches,06fdad54
+367,Henrik Larsson,se SWE,FW,sct Celtic,29,1971,6.0,3,,7,,,1.17,,0.43,2,2,Matches,05ae7d22
+368,Nicolas Laspalles,fr FRA,DF,fr Nantes,29,1971,5.7,0,,5,,,0.87,,0.00,0,0,Matches,0ad0383b
+369,Lauren,cm CMR,DF,eng Arsenal,24,1977,10.8,0,,1,,,0.09,,0.00,0,0,Matches,0c662413
+370,Florent Laville,fr FRA,DF,fr Lyon,27,1973,1.0,0,,0,,,0.00,,,0,0,Matches,49909716
+371,Nikola Lazetić,rs SRB,MF,tr Fenerbahçe,23,1978,5.3,0,,1,,,0.19,,0.00,0,0,Matches,f8a83e49
+372,Jens Lehmann,de GER,GK,de Dortmund,31,1969,6.0,0,,0,,,0.00,,,0,0,Matches,d1ca1129
+373,Jacob Lekgetho,za RSA,DF,ru Loko Moscow,27,1974,5.9,0,,1,,,0.17,,0.00,0,0,Matches,83d52da4
+374,Neil Lennon,nir NIR,MF,sct Celtic,30,1971,6.0,0,,0,,,0.00,,,0,0,Matches,ad2d42ae
+375,Leonardo,br BRA,FWMF,nl Feyenoord,18,1983,0.6,0,,0,,,0.00,,,0,0,Matches,b4884493
+376,Leonardo,br BRA,MF,nl Feyenoord,24,1976,0.3,0,,0,,,0.00,,,0,0,Matches,71e6047d
+377,Maksym Levytskyi,ua UKR,GK,ru Spartak Moscow,28,1972,4.0,0,,0,,,0.00,,,0,0,Matches,bac0b14e
+378,Nikos Liberopoulos,gr GRE,FWMF,gr Panathinaikos,25,1975,6.2,1,,8,,,1.28,,0.13,0,0,Matches,2c9b4baa
+379,Francisco Lima,br BRA,MF,it Roma,30,1971,9.6,0,,2,,,0.21,,0.00,0,0,Matches,01721c93
+380,Rui Lima,pt POR,MF,pt Boavista,23,1978,0.6,0,,1,,,1.55,,0.00,0,0,Matches,a18f2e28
+381,David Linarès,fr FRA,MF,fr Lyon,25,1975,2.0,0,,1,,,0.51,,0.00,0,0,Matches,088df245
+382,Thomas Linke,de GER,DF,de Bayern Munich,31,1969,4.1,0,,1,,,0.25,,0.00,0,0,Matches,f8ca1b7e
+383,Jari Litmanen,fi FIN,FWMF,eng Liverpool,30,1971,3.5,3,,5,,,1.42,,0.60,1,1,Matches,ee47d4fd
+384,Bixente Lizarazu,fr FRA,DF,de Bayern Munich,31,1969,11.5,0,,2,,,0.17,,0.00,0,0,Matches,2ab8a20e
+385,Freddie Ljungberg,se SWE,FWMF,eng Arsenal,24,1977,7.7,3,,5,,,0.65,,0.60,0,0,Matches,5d9e8825
+386,Patrick Lodewijks,nl NED,GK,nl PSV,34,1967,3.0,0,,0,,,0.00,,,0,0,Matches,ff8907c8
+387,Mário Loja,pt POR,DF,pt Boavista,23,1977,5.0,0,,0,,,0.00,,,0,0,Matches,8c11e51c
+388,Claudio López,ar ARG,FW,it Lazio,27,1974,4.6,1,,5,,,1.09,,0.20,1,1,Matches,ce8a4e4c
+389,Gerard López,es ESP,MF,es Barcelona,22,1979,3.5,1,,2,,,0.58,,0.50,0,0,Matches,403b0279
+390,Dmitri Loskov,ru RUS,MF,ru Loko Moscow,27,1974,5.0,0,,7,,,1.40,,0.00,0,0,Matches,29b34dfb
+391,German Lovchev,ru RUS,FW,ru Spartak Moscow,20,1981,0.3,0,,0,,,0.00,,,0,0,Matches,65cdfc71
+392,Lúcio,br BRA,DF,de Leverkusen,23,1978,16.0,3,,4,,,0.25,,0.75,0,0,Matches,8abd0414
+393,Theo Lucius,nl NED,DFMF,nl PSV,24,1976,2.6,0,,2,,,0.77,,0.00,0,0,Matches,aeb264d0
+394,Albert Luque,es ESP,FWMF,es Mallorca,23,1978,4.3,0,,8,,,1.86,,0.00,0,0,Matches,80a6b1d8
+395,Péguy Luyindula,fr FRA,FWMF,fr Lyon,22,1979,3.6,1,,4,,,1.11,,0.25,0,0,Matches,cedc0a16
+396,Oleh Luzhny,ua UKR,DF,eng Arsenal,32,1968,2.2,0,,0,,,0.00,,,0,0,Matches,d39e96f7
+397,Roy Makaay,nl NED,FW,es Dep. La Coruña,26,1975,5.3,1,,11,,,2.08,,0.09,0,0,Matches,22cd2356
+398,Claude Makélélé,fr FRA,MF,es Real Madrid,28,1973,12.5,0,,3,,,0.24,,0.00,0,0,Matches,c27d01de
+399,Vladimir Maminov,uz UZB,MF,ru Loko Moscow,26,1974,6.0,1,,3,,,0.50,,0.33,0,0,Matches,24158b48
+400,José Manuel,es ESP,MF,es Dep. La Coruña,27,1973,1.0,0,,1,,,1.00,,0.00,0,0,Matches,1d6f3570
+401,Marcos,es ESP,MF,es Mallorca,32,1968,5.7,0,,1,,,0.17,,0.00,0,0,Matches,7e5d2eb1
+402,Pavel Mareš,cz CZE,DF,cz Sparta Prague,25,1976,1.0,0,,0,,,0.00,,,0,0,Matches,b98ddcf6
+403,Enzo Maresca,it ITA,MF,it Juventus,21,1980,4.2,0,,5,,,1.19,,0.00,0,0,Matches,1a899d99
+404,Martelinho,pt POR,MF,pt Boavista,26,1974,5.7,1,,6,,,1.04,,0.17,0,0,Matches,a1f69c2d
+405,César Martín,es ESP,DF,es Dep. La Coruña,24,1977,5.4,0,,3,,,0.56,,0.00,0,0,Matches,f29d6eb0
+406,Aníbal Matellán,ar ARG,DF,de Schalke 04,24,1977,2.5,0,,0,,,0.00,,,0,0,Matches,82945b54
+407,Dimitris Mavrogenidis,gr GRE,DF,gr Olympiacos,24,1976,3.5,0,,2,,,0.57,,0.00,0,0,Matches,66ecfbc2
+408,David May,eng ENG,DF,eng Manchester Utd,31,1970,0.8,0,,0,,,0.00,,,0,0,Matches,1c719a79
+409,Gary McAllister,sct SCO,MF,eng Liverpool,36,1964,4.4,0,,3,,,0.68,,0.00,0,0,Matches,19f7edbc
+410,Steve McManaman,eng ENG,MF,es Real Madrid,29,1972,6.4,2,,3,,,0.47,,0.67,0,0,Matches,9be05f40
+411,Jackie McNamara,sct SCO,DFMF,sct Celtic,27,1973,0.0,0,,0,,,0.00,,,0,0,Matches,3e4ef2f0
+412,Oleksandr Melaschenko,ua UKR,FW,ua Dynamo Kyiv,22,1978,5.9,2,,8,,,1.36,,0.25,0,0,Matches,a28b4637
+413,Gaizka Mendieta,es ESP,MF,it Lazio,27,1974,4.8,0,,4,,,0.83,,0.00,0,0,Matches,c5589415
+414,Christoph Metzelder,de GER,DF,de Dortmund,20,1980,3.0,0,,2,,,0.67,,0.00,0,0,Matches,3f866377
+415,Jan Michaelsen,dk DEN,MF,gr Panathinaikos,30,1970,8.3,0,,3,,,0.36,,0.00,0,0,Matches,39bdf077
+416,Rastislav Michalík,sk SVK,MF,cz Sparta Prague,27,1974,9.7,2,,8,,,0.82,,0.25,0,0,Matches,32fa348c
+417,Óscar Miñambres,es ESP,DFMF,es Real Madrid,20,1981,3.3,0,,0,,,0.00,,,0,0,Matches,8e27322b
+418,Miško Mirković,tr TUR,DF,tr Fenerbahçe,35,1966,5.2,0,,1,,,0.19,,0.00,0,0,Matches,e36fa59b
+419,Zoran Mirković,rs SRB,DF,tr Fenerbahçe,29,1971,3.0,0,,0,,,0.00,,,0,0,Matches,b724d6c6
+420,Márcio Mixirica,br BRA,FW,pt Boavista,26,1975,3.1,0,,5,,,1.59,,0.00,0,0,Matches,c3db22dc
+421,Johan Mjällby,se SWE,DFMF,sct Celtic,30,1971,6.0,0,,0,,,0.00,,,0,0,Matches,c2f225df
+422,Viorel Moldovan,ro ROU,FW,fr Nantes,29,1972,1.6,2,,3,,,1.82,,0.67,0,0,Matches,cc1b9a50
+423,José Molina,es ESP,GK,es Dep. La Coruña,30,1970,10.5,0,,0,,,0.00,,,0,0,Matches,b0d136e8
+424,Andreas Möller,de GER,MF,de Schalke 04,33,1967,4.4,1,,2,,,0.45,,0.50,0,0,Matches,2ea0fe2e
+425,Faryd Mondragón,co COL,GK,tr Galatasaray,30,1971,12.0,0,,0,,,0.00,,,0,0,Matches,cbd99275
+426,Vincenzo Montella,it ITA,FW,it Roma,27,1974,2.7,1,,5,,,1.85,,0.20,0,0,Matches,e817154c
+427,Paolo Montero,uy URU,DF,it Juventus,29,1971,6.5,1,,1,,,0.15,,1.00,0,0,Matches,ca09be9a
+428,Ľubomír Moravčík,sk SVK,MF,sct Celtic,36,1965,1.4,0,,3,,,2.21,,0.00,0,0,Matches,224bcdd5
+429,Fernando Morientes,es ESP,FW,es Real Madrid,25,1976,7.5,3,,7,,,0.94,,0.43,0,0,Matches,bceebb25
+430,Ivica Mornar,hr CRO,FWMF,be Anderlecht,27,1974,4.6,1,,2,,,0.44,,0.50,0,0,Matches,69355205
+431,Thiago Motta,it ITA,MF,es Barcelona,18,1982,4.4,0,,3,,,0.68,,0.00,0,0,Matches,57ef0d97
+432,Émile Mpenza,be BEL,FW,de Schalke 04,23,1978,3.0,1,,4,,,1.33,,0.25,0,0,Matches,4745cfd0
+433,Youri Mulder,nl NED,FW,de Schalke 04,32,1969,1.5,1,,2,,,1.36,,0.50,0,0,Matches,ae882fff
+434,Patrick Müller,ch SUI,DF,fr Lyon,24,1976,6.0,0,,1,,,0.17,,0.00,0,0,Matches,83430692
+435,Pedro Munitis,es ESP,FW,es Real Madrid,26,1975,4.9,1,,8,,,1.65,,0.13,0,0,Matches,61b5cd53
+436,Edvin Murati,al ALB,FWMF,fr Lille,25,1975,1.2,0,,1,,,0.83,,0.00,0,0,Matches,760a5806
+437,Danny Murphy,eng ENG,MF,eng Liverpool,24,1977,12.8,2,,4,,,0.31,,0.50,0,0,Matches,03a97c40
+438,Kakhaber Mzhavanadze,ge GEO,DF,ru Spartak Moscow,22,1978,0.9,0,,0,,,0.00,,,0,0,Matches,5866297c
+439,Sylvain N'Diaye,sn SEN,DFMF,fr Lille,25,1976,4.8,0,,2,,,0.41,,0.00,0,0,Matches,fb5f3505
+440,Shiva N'Zigou,ga GAB,FWMF,fr Nantes,17,1983,0.3,0,,1,,,3.33,,0.00,0,0,Matches,eeac39c2
+441,Noureddine Naybet,ma MAR,DF,es Dep. La Coruña,31,1970,12.0,2,,3,,,0.25,,0.67,0,0,Matches,fa01d80f
+442,Pavel Nedvěd,cz CZE,MF,it Juventus,28,1972,6.6,0,,9,,,1.36,,0.00,0,0,Matches,ab059f29
+443,Frédéric Née,fr FRA,FW,fr Lyon,26,1975,1.9,1,,4,,,2.13,,0.25,0,0,Matches,cbccacd4
+444,Paolo Negro,it ITA,DF,it Lazio,29,1972,2.2,0,,0,,,0.00,,,0,0,Matches,2538335b
+445,Jiří Němec,cz CZE,MF,de Schalke 04,35,1966,2.8,0,,1,,,0.36,,0.00,0,0,Matches,dd9cc71a
+446,Andriy Nesmachniy,ua UKR,DF,ua Dynamo Kyiv,22,1979,6.0,0,,2,,,0.33,,0.00,0,0,Matches,ddc141e7
+447,Alessandro Nesta,it ITA,DF,it Lazio,25,1976,4.0,0,,1,,,0.25,,0.00,0,0,Matches,16cabe2a
+448,Oliver Neuville,de GER,FW,de Leverkusen,28,1973,12.3,5,,12,,,0.98,,0.42,0,0,Matches,8181d015
+449,Gary Neville,eng ENG,DF,eng Manchester Utd,26,1975,12.2,0,,0,,,0.00,,,0,0,Matches,1b013e33
+450,Phil Neville,eng ENG,DFMF,eng Manchester Utd,24,1977,4.0,0,,0,,,0.00,,,0,0,Matches,3db5e0ec
+451,Radu Niculescu,ro ROU,FW,tr Galatasaray,26,1975,1.2,1,,3,,,2.43,,0.33,0,0,Matches,ed1fb7da
+452,Ruslan Nigmatullin,ru RUS,GK,ru Loko Moscow,26,1974,6.0,0,,0,,,0.00,,,0,0,Matches,ca700b67
+453,Yuriy Nikiforov,ru RUS,DFMF,nl PSV,30,1970,2.4,0,,0,,,0.00,,,0,0,Matches,792ed7fb
+454,Antonios Nikopolidis,gr GRE,GK,gr Panathinaikos,30,1971,14.0,0,,0,,,0.00,,,0,0,Matches,0f67f4bb
+455,Andreas Niniadis,gr GRE,DFMF,gr Olympiacos,30,1971,1.4,1,,1,,,0.72,,1.00,0,0,Matches,10efc1c4
+456,Fernando Niño,es ESP,DF,es Mallorca,26,1974,4.0,0,,2,,,0.50,,0.00,0,0,Matches,13cdd971
+457,Ruud van Nistelrooy,nl NED,FW,eng Manchester Utd,25,1976,13.4,10,,22,,,1.64,,0.45,3,4,Matches,80a30989
+458,Gennadiy Nizhegorodov,ru RUS,DF,ru Loko Moscow,24,1977,0.1,0,,0,,,0.00,,,0,0,Matches,08017ea5
+459,Álvaro Novo,es ESP,MF,es Mallorca,23,1978,3.6,1,,2,,,0.56,,0.50,0,0,Matches,e2b88098
+460,Jiří Novotný,cz CZE,DFMF,cz Sparta Prague,31,1970,12.0,1,,3,,,0.25,,0.33,0,0,Matches,78183fb5
+461,Jens Nowotny,de GER,DF,de Leverkusen,27,1974,10.9,0,,1,,,0.09,,0.00,0,0,Matches,ddae6a6e
+462,Nuno,pt POR,GK,es Dep. La Coruña,27,1974,3.5,0,,0,,,0.00,,,0,0,Matches,82ebfa09
+463,Fabián O'Neill,uy URU,MF,it Juventus,27,1973,1.0,0,,2,,,2.07,,0.00,0,0,Matches,e3c47d46
+464,John O'Shea,ie IRL,DFMF,eng Manchester Utd,20,1981,0.6,0,,0,,,0.00,,,0,0,Matches,7c1f4685
+465,James Obiorah,ng NGA,FWMF,ru Loko Moscow,22,1978,2.4,0,,3,,,1.23,,0.00,0,0,Matches,694b9928
+466,Milan Obradović,rs SRB,DF,ru Loko Moscow,23,1977,4.7,1,,1,,,0.21,,1.00,0,0,Matches,7d019c50
+467,Peter Ofori-Quaye,gh GHA,FW,gr Olympiacos,21,1980,4.3,1,,4,,,0.93,,0.25,0,0,Matches,d56450fa
+468,Pascal Ojigwe,ng NGA,DFMF,de Leverkusen,24,1976,0.8,0,,0,,,0.00,,,0,0,Matches,6e99b723
+469,Uche Okechukwu,ng NGA,DF,tr Fenerbahçe,33,1967,1.7,0,,0,,,0.00,,,0,0,Matches,7e698f34
+470,Javier Olaizola,es ESP,DF,es Mallorca,31,1969,5.0,0,,0,,,0.00,,,0,0,Matches,023fc776
+471,Salomon Olembé,cm CMR,MF,fr Nantes,20,1980,4.3,0,,3,,,0.70,,0.00,0,0,Matches,d7ac4a47
+472,Emmanuel Olisadebe,pl POL,FW,gr Panathinaikos,22,1978,6.3,2,,5,,,0.79,,0.40,0,0,Matches,abb6edb2
+473,Sunday Oliseh,ng NGA,DFMF,de Dortmund,26,1974,2.5,0,,1,,,0.40,,0.00,0,0,Matches,77502ae4
+474,Adékambi Olufadé,tg TOG,FW,fr Lille,21,1980,0.9,1,,2,,,2.25,,0.50,0,0,Matches,706acd3b
+475,Shinji Ono,jp JPN,MF,nl Feyenoord,21,1979,3.2,0,,3,,,0.94,,0.00,0,0,Matches,9ec23044
+476,André Ooijer,nl NED,DF,nl PSV,27,1974,3.0,0,,1,,,0.33,,0.00,0,0,Matches,49fd46a1
+477,Rui Óscar,pt POR,DF,pt Boavista,25,1975,2.5,0,,2,,,0.80,,0.00,0,0,Matches,32e21e83
+478,Niels Oude Kamphuis,nl NED,DFMF,de Schalke 04,23,1977,3.0,0,,2,,,0.67,,0.00,0,0,Matches,bc522dfd
+479,Sergei Ovchinnikov,ru RUS,GK,pt Porto,30,1970,5.0,0,,0,,,0.00,,,0,0,Matches,79f348a7
+480,Marc Overmars,nl NED,FWMF,es Barcelona,28,1973,7.1,1,,7,,,0.98,,0.14,0,0,Matches,c9cc6332
+481,Michael Owen,eng ENG,FW,eng Liverpool,21,1979,8.6,2,,4,,,0.47,,0.50,0,0,Matches,88b3f52c
+482,Davy Oyen,be BEL,DF,be Anderlecht,26,1975,0.5,0,,0,,,0.00,,,0,0,Matches,6b1e28c3
+483,Ümit Özat,tr TUR,DFMF,tr Fenerbahçe,24,1976,4.0,0,,1,,,0.25,,0.00,0,0,Matches,c36a45a4
+484,Patrick Paauwe,nl NED,DFMF,nl Feyenoord,25,1975,6.0,0,,5,,,0.83,,0.00,0,0,Matches,0839191a
+485,Manuel Pablo,es ESP,DF,es Dep. La Coruña,25,1976,2.0,0,,0,,,0.00,,,0,0,Matches,c1776cef
+486,Loïc Pailleres,fr FRA,MF,fr Nantes,21,1980,1.0,0,,0,,,0.00,,,0,0,Matches,f15b8c66
+487,Giuseppe Pancaro,it ITA,DF,it Lazio,29,1971,3.6,0,,0,,,0.00,,,0,0,Matches,804dd34f
+488,Walter Pandiani,uy URU,FW,es Dep. La Coruña,25,1976,4.4,1,,5,,,1.15,,0.20,0,0,Matches,11899bb1
+489,Christian Panucci,it ITA,DF,it Roma,28,1973,4.0,1,,1,,,0.25,,1.00,0,0,Matches,b0d1a3a8
+490,Petr Papoušek,cz CZE,MF,cz Sparta Prague,24,1977,0.3,0,,1,,,3.46,,0.00,0,0,Matches,2c268b5b
+491,Michele Paramatti,it ITA,DF,it Juventus,33,1968,3.4,0,,1,,,0.30,,0.00,0,0,Matches,80c56d35
+492,Carlos Paredes,py PAR,MF,pt Porto,25,1976,10.4,0,,7,,,0.67,,0.00,0,0,Matches,30af1e95
+493,Dmytro Parfenov,ua UKR,DF,ru Spartak Moscow,26,1974,5.5,0,,2,,,0.36,,0.00,0,0,Matches,460448d6
+494,Ray Parlour,eng ENG,MF,eng Arsenal,28,1973,4.8,0,,2,,,0.42,,0.00,0,0,Matches,d567e937
+495,Christos Patsatzoglou,gr GRE,DFMF,gr Olympiacos,22,1979,5.2,0,,2,,,0.39,,0.00,0,0,Matches,9d47a152
+496,Veljko Paunović,es ESP,FWMF,es Mallorca,23,1977,4.1,0,,4,,,0.97,,0.00,0,0,Matches,7d0ae66f
+497,Aleksandr Pavlenko,ru RUS,FWMF,ru Spartak Moscow,16,1985,0.1,0,,0,,,0.00,,,0,0,Matches,9a13e110
+498,Miran Pavlin,si SVN,MF,pt Porto,29,1971,1.1,0,,1,,,0.93,,0.00,0,0,Matches,3bf3eb84
+499,Francisco Pavón,es ESP,DF,es Real Madrid,21,1980,9.0,0,,2,,,0.22,,0.00,0,0,Matches,a222a596
+500,Georgi Peev,bg BUL,MF,ua Dynamo Kyiv,22,1979,1.1,0,,0,,,0.00,,,0,0,Matches,8ef793cd
+501,Ivan Pelizzoli,it ITA,GK,it Roma,20,1980,2.0,0,,0,,,0.00,,,0,0,Matches,f1679973
+502,Pena,br BRA,FW,pt Porto,27,1974,9.1,3,,11,,,1.21,,0.27,0,0,Matches,58ad4fb3
+503,Ergün Penbe,tr TUR,DFMF,tr Galatasaray,29,1972,11.0,0,,6,,,0.55,,0.00,0,0,Matches,e7c5c5a9
+504,Jermaine Pennant,eng ENG,MF,eng Arsenal,18,1983,0.2,0,,0,,,0.00,,,0,0,Matches,c6043950
+505,Alfonso Pérez,es ESP,FW,es Barcelona,28,1972,0.1,0,,0,,,0.00,,,0,0,Matches,22a2f25e
+506,Sébastien Pérez,fr FRA,DFMF,tr Galatasaray,27,1973,10.0,1,,1,,,0.10,,1.00,0,0,Matches,934f32bf
+507,Vincent Péricard,fr FRA,FW,it Juventus,18,1982,0.3,0,,0,,,0.00,,,0,0,Matches,c6fd72ac
+508,Juninho Pernambucano,br BRA,MF,fr Lyon,26,1975,2.7,0,,5,,,1.87,,0.00,0,0,Matches,622922eb
+509,Angelo Peruzzi,it ITA,GK,it Lazio,31,1970,6.0,0,,0,,,0.00,,,0,0,Matches,bcd5e1ca
+510,Gianluca Pessotto,it ITA,DFMF,it Juventus,30,1970,8.6,0,,2,,,0.23,,0.00,0,0,Matches,a4bf5d1f
+511,Petit,pt POR,MF,pt Boavista,24,1976,8.5,0,,6,,,0.71,,0.00,0,0,Matches,27f6dd2e
+512,Stiliyan Petrov,bg BUL,MF,sct Celtic,22,1979,4.7,0,,2,,,0.42,,0.00,0,0,Matches,61e5c1a8
+513,Bobby Petta,nl NED,MF,sct Celtic,26,1974,2.1,0,,1,,,0.47,,0.00,0,0,Matches,d86f5a68
+514,Stéphane Pichot,fr FRA,DF,fr Lille,24,1976,5.3,0,,1,,,0.19,,0.00,0,0,Matches,37dd8343
+515,Ruslan Pimenov,ru RUS,DFFW,ru Loko Moscow,19,1981,5.3,1,,6,,,1.14,,0.17,0,0,Matches,4e384ccb
+516,Emmanuel Pirard,be BEL,DF,be Anderlecht,27,1974,1.0,0,,0,,,0.00,,,0,0,Matches,289e8898
+517,Robert Pirès,fr FRA,FWMF,eng Arsenal,27,1973,11.5,3,,9,,,0.78,,0.33,0,0,Matches,59bfafcf
+518,Minas Pitsos,gr GRE,DF,gr Panathinaikos,20,1980,1.8,0,,0,,,0.00,,,0,0,Matches,f55e4a05
+519,Claudio Pizarro,pe PER,FW,de Bayern Munich,22,1978,9.0,4,,13,,,1.45,,0.31,0,0,Matches,54b6ee79
+520,Diego Placente,ar ARG,DF,de Leverkusen,24,1977,15.5,0,,1,,,0.06,,0.00,0,0,Matches,f6bcca5d
+521,Karel Poborský,cz CZE,MF,it Lazio,29,1972,1.0,0,,1,,,0.97,,0.00,0,0,Matches,bcff20dc
+522,Javier Portillo,es ESP,FW,es Real Madrid,19,1982,0.3,1,,1,,,2.90,,1.00,0,0,Matches,99058498
+523,Hélder Postiga,pt POR,FW,pt Porto,18,1982,3.0,0,,5,,,1.65,,0.00,0,0,Matches,c8504093
+524,Ilias Poursanidis,gr GRE,DFMF,gr Olympiacos,29,1972,0.8,0,,0,,,0.00,,,0,0,Matches,6f6d2cc2
+525,Grégory Pujol,fr FRA,FW,fr Nantes,21,1980,0.0,0,,0,,,0.00,,,0,0,Matches,fa669152
+526,Carles Puyol,es ESP,DF,es Barcelona,23,1978,13.5,0,,1,,,0.07,,0.00,0,0,Matches,7c0bda9b
+527,Olivier Quint,fr FRA,MF,fr Nantes,29,1971,6.9,1,,3,,,0.43,,0.33,1,1,Matches,839104a1
+528,Rafael,br BRA,MF,pt Porto,27,1974,0.6,0,,2,,,3.60,,0.00,0,0,Matches,bd2cf737
+529,Aleksandar Railić,ba BIH,MF,be Anderlecht,21,1979,5.0,1,,1,,,0.20,,1.00,0,0,Matches,f8fd0148
+530,Carsten Ramelow,de GER,DFMF,de Leverkusen,27,1974,13.8,2,,3,,,0.22,,0.67,0,0,Matches,3c0a5007
+531,Adil Ramzi,ma MAR,FWMF,nl PSV,24,1977,2.5,0,,1,,,0.40,,0.00,0,0,Matches,48316f9e
+532,Milan Rapaić,hr CRO,FWMF,tr Fenerbahçe,27,1973,3.5,0,,3,,,0.86,,0.00,0,0,Matches,d457c6a7
+533,Raúl,es ESP,FW,es Real Madrid,24,1977,12.0,6,,17,,,1.42,,0.35,0,0,Matches,2b81295d
+534,Rüştü Reçber,tr TUR,GK,tr Fenerbahçe,28,1973,6.0,0,,0,,,0.00,,,0,0,Matches,7a09afda
+535,Oliver Reck,de GER,GK,de Schalke 04,36,1965,6.0,0,,0,,,0.00,,,0,0,Matches,09bef3ad
+536,Ahmed Reda Madouni,dz ALG,DF,de Dortmund,20,1980,0.0,0,,0,,,0.00,,,0,0,Matches,442d361d
+537,Pepe Reina,es ESP,GK,es Barcelona,18,1982,3.1,0,,0,,,0.00,,,0,0,Matches,e358587b
+538,Michael Reiziger,nl NED,DF,es Barcelona,28,1973,2.4,0,,0,,,0.00,,,0,0,Matches,6e75ab56
+539,Stefan Reuter,de GER,DFMF,de Dortmund,34,1966,6.0,0,,1,,,0.17,,0.00,0,0,Matches,72ed91c2
+540,Vitaliy Reva,ua UKR,GK,ua Dynamo Kyiv,26,1974,3.0,0,,0,,,0.00,,,0,0,Matches,d7532b01
+541,Haim Revivo,il ISR,FWMF,tr Fenerbahçe,29,1972,4.5,1,,3,,,0.67,,0.33,0,0,Matches,f55491d2
+542,Ricardo,pt POR,GK,pt Boavista,25,1976,12.0,0,,0,,,0.00,,,0,0,Matches,14086c90
+543,Lars Ricken,de GER,FWMF,de Dortmund,25,1976,4.3,1,,6,,,1.38,,0.17,0,0,Matches,0ce743a7
+544,Albert Riera,es ESP,DFFW,es Mallorca,19,1982,0.1,0,,0,,,0.00,,,0,0,Matches,3a0a5056
+545,Rivaldo,br BRA,FWMF,es Barcelona,29,1972,9.9,3,,21,,,2.11,,0.14,1,1,Matches,5c7f3153
+546,Carlos Roa,ar ARG,GK,es Mallorca,31,1969,2.0,0,,0,,,0.00,,,0,0,Matches,eb148b07
+547,Zé Roberto,br BRA,DFMF,de Leverkusen,27,1974,14.9,1,,13,,,0.87,,0.08,0,0,Matches,c332aacf
+548,Zizi Roberts,lr LBR,FW,gr Olympiacos,22,1979,0.9,0,,1,,,1.07,,0.00,0,0,Matches,d6e64054
+549,Julián Robles,es ESP,MF,es Mallorca,20,1981,0.4,0,,0,,,0.00,,,0,0,Matches,a9b429a7
+550,Luis Robson,br BRA,FW,ru Spartak Moscow,26,1974,5.5,2,,5,,,0.91,,0.40,0,0,Matches,977b47ef
+551,Fábio Rochemback,br BRA,DFMF,es Barcelona,19,1981,7.0,1,,6,,,0.86,,0.17,0,0,Matches,808296db
+552,Enrique Romero,es ESP,DF,es Dep. La Coruña,30,1971,10.9,0,,1,,,0.09,,0.00,0,0,Matches,7714c21a
+553,Dennis Rommedahl,dk DEN,FWMF,nl PSV,23,1978,4.8,0,,3,,,0.63,,0.00,0,0,Matches,5cf3dd42
+554,Tomáš Rosický,cz CZE,MF,de Dortmund,20,1980,5.9,1,,3,,,0.51,,0.33,0,0,Matches,dbb688e3
+555,Rubén,es ESP,DF,es Real Madrid,19,1982,1.6,0,,0,,,0.00,,,0,0,Matches,d0c06281
+556,Goran Rubil,hr CRO,DFMF,fr Nantes,20,1981,1.0,0,,0,,,0.00,,,0,0,Matches,575f630b
+557,Sigurd Rushfeldt,no NOR,FW,no Rosenborg,28,1972,4.8,1,,2,,,0.41,,0.50,0,0,Matches,dcc4043b
+558,Tomasz Rząsa,pl POL,DF,nl Feyenoord,28,1973,5.7,0,,1,,,0.17,,0.00,0,0,Matches,b2f8589e
+559,Janne Saarinen,fi FIN,DFMF,no Rosenborg,24,1977,4.8,0,,0,,,0.00,,,0,0,Matches,7c992ac6
+560,Willy Sagnol,fr FRA,DF,de Bayern Munich,24,1977,9.7,0,,4,,,0.41,,0.00,0,0,Matches,bc932987
+561,Tarek El-Said,eg EGY,MF,be Anderlecht,23,1978,1.3,0,,1,,,0.75,,0.00,0,0,Matches,a2a0894b
+562,Marcelo Salas,cl CHI,FW,it Juventus,26,1974,2.0,0,,3,,,1.47,,0.00,0,0,Matches,0836ac1e
+563,Míchel Salgado,es ESP,DF,es Real Madrid,25,1975,12.9,0,,2,,,0.15,,0.00,0,0,Matches,68f36bc6
+564,Hasan Salihamidžić,ba BIH,DFMF,de Bayern Munich,24,1977,7.5,1,,6,,,0.80,,0.17,0,0,Matches,f1366d68
+565,Walter Samuel,ar ARG,DF,it Roma,23,1978,12.0,0,,2,,,0.17,,0.00,0,0,Matches,ceb6c79d
+566,César Sánchez,es ESP,GK,es Real Madrid,29,1971,8.7,0,,0,,,0.00,,,0,0,Matches,c6e6e5d6
+567,Erwin Sánchez,bo BOL,MF,pt Boavista,31,1969,10.5,3,,14,,,1.33,,0.21,0,0,Matches,701f3633
+568,Víctor Sánchez,es ESP,MF,es Dep. La Coruña,25,1976,7.4,0,,10,,,1.36,,0.00,0,0,Matches,811bc23c
+569,Ebbe Sand,dk DEN,FW,de Schalke 04,29,1972,3.0,1,,3,,,1.00,,0.33,0,0,Matches,24654dcb
+570,Roque Santa Cruz,py PAR,FW,de Bayern Munich,19,1981,8.1,3,,9,,,1.11,,0.33,0,0,Matches,7f2107eb
+571,Paulo Santos,pt POR,GK,pt Porto,28,1972,5.0,0,,0,,,0.00,,,0,0,Matches,e324f752
+572,Pedro Jorge Santos Santos,pt POR,MF,pt Boavista,25,1976,1.6,0,,1,,,0.62,,0.00,0,0,Matches,bc7ee80d
+573,Daniel Šarić,hr CRO,DFMF,gr Panathinaikos,28,1972,6.3,0,,1,,,0.16,,0.00,0,0,Matches,62fd0521
+574,Hasan Şaş,tr TUR,MF,tr Galatasaray,24,1976,10.9,0,,10,,,0.92,,0.00,0,0,Matches,7a5fc42d
+575,Nicolas Savinaud,fr FRA,DFMF,fr Nantes,25,1975,3.3,0,,1,,,0.30,,0.00,0,0,Matches,eba6e66a
+576,Sávio,br BRA,MF,es Real Madrid,27,1974,2.5,2,,3,,,1.22,,0.67,0,0,Matches,4abe5c93
+577,Javier Saviola,ar ARG,FW,es Barcelona,19,1981,8.6,4,,7,,,0.82,,0.57,0,0,Matches,de544fdb
+578,Lionel Scaloni,ar ARG,DFMF,es Dep. La Coruña,23,1978,8.6,0,,5,,,0.58,,0.00,0,0,Matches,6cc4990c
+579,Rafael Schmitz,br BRA,DF,fr Lille,20,1980,0.1,0,,0,,,0.00,,,0,0,Matches,148e746e
+580,Bernd Schneider,de GER,DFMF,de Leverkusen,27,1973,15.9,2,,7,,,0.44,,0.29,0,0,Matches,5487a63d
+581,Paul Scholes,eng ENG,MF,eng Manchester Utd,26,1974,12.2,1,,9,,,0.74,,0.11,0,0,Matches,24a3a72c
+582,Mehmet Scholl,de GER,MF,de Bayern Munich,30,1970,1.7,0,,3,,,1.73,,0.00,0,0,Matches,8da38495
+583,David Seaman,eng ENG,GK,eng Arsenal,37,1963,7.0,0,,0,,,0.00,,,0,0,Matches,2d578837
+584,Juan Sebastián Verón,ar ARG,MF,eng Manchester Utd,26,1975,12.4,0,,11,,,0.89,,0.00,0,0,Matches,f11a57c1
+585,Zoltán Sebescen,de GER,DFMF,de Leverkusen,25,1975,10.5,2,,4,,,0.38,,0.50,0,0,Matches,81541d99
+586,Carlos Secretário,pt POR,DF,pt Porto,31,1970,2.9,0,,1,,,0.35,,0.00,0,0,Matches,9da12cce
+587,Giourkas Seitaridis,gr GRE,DF,gr Panathinaikos,20,1981,5.9,0,,1,,,0.17,,0.00,0,0,Matches,2dd41560
+588,Dmitri Sennikov,ru RUS,DF,ru Loko Moscow,25,1976,3.0,1,,1,,,0.33,,1.00,0,0,Matches,2d208cc5
+589,Serhiy Serebrennikov,ua UKR,MF,ua Dynamo Kyiv,24,1976,0.6,0,,1,,,1.61,,0.00,0,0,Matches,433665fb
+590,Sergio,es ESP,MF,es Dep. La Coruña,24,1976,7.4,1,,5,,,0.68,,0.20,0,0,Matches,c6ed9815
+591,Paulo Sérgio,br BRA,FWMF,de Bayern Munich,32,1969,8.4,2,,5,,,0.59,,0.40,0,0,Matches,d5ec9762
+592,Ciriaco Sforza,ch SUI,DFMF,de Bayern Munich,31,1970,2.1,0,,1,,,0.48,,0.00,0,0,Matches,132c2f20
+593,Maksim Shatskikh,uz UZB,FW,ua Dynamo Kyiv,22,1978,1.0,0,,1,,,1.01,,0.00,0,0,Matches,ceb25b3e
+594,Elpídio Silva,br BRA,FW,pt Boavista,26,1975,7.2,4,,10,,,1.39,,0.40,0,0,Matches,19c1d2a4
+595,Jorge Pinto da Silva,pt POR,MF,pt Boavista,25,1975,4.3,0,,1,,,0.23,,0.00,0,0,Matches,b5bd7e48
+596,Mário Silva,pt POR,DF,pt Porto,24,1977,10.4,1,,7,,,0.67,,0.14,0,0,Matches,f5f7fa5f
+597,Mauro Silva,br BRA,MF,es Dep. La Coruña,33,1968,9.7,0,,2,,,0.21,,0.00,0,0,Matches,0c2beece
+598,Ricardo Emídio Ramalho Silva,pt POR,DF,pt Porto,25,1975,3.8,0,,1,,,0.26,,0.00,0,0,Matches,2ffcf188
+599,Mikaël Silvestre,fr FRA,DF,eng Manchester Utd,23,1977,11.4,1,,4,,,0.35,,0.25,0,0,Matches,4dde97ea
+600,Diego Simeone,ar ARG,MF,it Lazio,31,1970,2.4,0,,2,,,0.83,,0.00,0,0,Matches,4b58d1e3
+601,Yusuf Şimşek,tr TUR,MF,tr Fenerbahçe,26,1975,1.7,0,,5,,,2.94,,0.00,0,0,Matches,3f848aa9
+602,Libor Sionko,cz CZE,MF,cz Sparta Prague,24,1977,11.8,4,,13,,,1.10,,0.31,0,0,Matches,eb00b80c
+603,Sebastiano Siviglia,it ITA,DF,it Roma,28,1973,1.0,0,,0,,,0.00,,,0,0,Matches,d8c086d3
+604,Bent Skammelsrud,no NOR,MF,no Rosenborg,35,1966,6.0,1,,3,,,0.50,,0.33,1,2,Matches,bb1e8507
+605,Radek Slončík,cz CZE,MF,cz Sparta Prague,28,1973,0.5,0,,0,,,0.00,,,0,0,Matches,d54c66ad
+606,Vladimír Šmicer,cz CZE,FWMF,eng Liverpool,28,1973,7.6,1,,4,,,0.53,,0.25,0,0,Matches,134c46b4
+607,Euzebiusz Smolarek,pl POL,FWMF,nl Feyenoord,20,1981,0.2,0,,0,,,0.00,,,0,0,Matches,cbb68ce7
+608,Fredrik Söderström,se SWE,MF,pt Porto,28,1973,4.9,0,,2,,,0.41,,0.00,0,0,Matches,4a09c714
+609,Santiago Solari,ar ARG,MF,es Real Madrid,24,1976,9.5,4,,10,,,1.05,,0.40,0,0,Matches,e34c6e97
+610,Miquel Soler,es ESP,DFMF,es Mallorca,36,1965,6.0,0,,1,,,0.17,,0.00,0,0,Matches,258ef5f1
+611,Paco Soler,es ESP,MF,es Mallorca,31,1970,0.4,0,,0,,,0.00,,,0,0,Matches,1d07ab0a
+612,Paulo Sousa,pt POR,MF,gr Panathinaikos,30,1970,6.2,0,,2,,,0.32,,0.00,0,0,Matches,a1c45794
+613,Murat Sözkesen,tr TUR,FWMF,tr Galatasaray,26,1975,0.1,0,,0,,,0.00,,,0,0,Matches,8b728d3a
+614,Jaap Stam,nl NED,DF,it Lazio,29,1972,4.3,0,,3,,,0.70,,0.00,0,0,Matches,7c48a3ec
+615,Dejan Stanković,rs SRB,MF,it Lazio,22,1978,2.4,1,,3,,,1.23,,0.33,0,0,Matches,167d7dd3
+616,Ståle Stensaas,no NOR,DF,no Rosenborg,30,1971,1.2,0,,0,,,0.00,,,0,0,Matches,fc681713
+617,Igors Stepanovs,lv LVA,DF,eng Arsenal,25,1976,3.3,0,,1,,,0.31,,0.00,0,0,Matches,3216f38a
+618,Mile Sterjovski,au AUS,FWMF,fr Lille,22,1979,4.8,0,,3,,,0.63,,0.00,0,0,Matches,48bbaea2
+619,Miroslav Stević,rs SRB,MF,de Dortmund,31,1970,3.3,0,,1,,,0.30,,0.00,0,0,Matches,323ef7e4
+620,Michael Stewart,sct SCO,MF,eng Manchester Utd,20,1981,0.4,0,,0,,,0.00,,,0,0,Matches,58db0909
+621,Alin Stoica,ro ROU,MF,be Anderlecht,21,1979,2.8,0,,3,,,1.08,,0.00,0,0,Matches,0c0a2b8f
+622,Roar Strand,no NOR,MF,no Rosenborg,31,1970,5.4,0,,3,,,0.56,,0.00,0,0,Matches,0b07c41c
+623,Chris Sutton,eng ENG,DFFW,sct Celtic,28,1973,5.0,3,,6,,,1.20,,0.50,0,0,Matches,83c38e36
+624,Mohammed Sylla,gn GUI,MF,sct Celtic,24,1977,0.3,0,,0,,,0.00,,,0,0,Matches,92047aad
+625,Jan-Derek Sørensen,no NOR,FWMF,de Dortmund,29,1971,4.3,0,,1,,,0.23,,0.00,0,0,Matches,d2bb0d7c
+626,Alessio Tacchinardi,it ITA,MF,it Juventus,26,1975,9.4,0,,8,,,0.85,,0.00,0,0,Matches,b99799e5
+627,Grégory Tafforeau,fr FRA,DF,fr Lille,24,1976,1.1,1,,1,,,0.90,,1.00,0,0,Matches,d749a013
+628,Michael Tarnat,de GER,DFMF,de Bayern Munich,31,1969,2.5,0,,2,,,0.80,,0.00,0,0,Matches,2572fceb
+629,Stuart Taylor,eng ENG,GK,eng Arsenal,20,1980,1.5,0,,0,,,0.00,,,0,0,Matches,30871c08
+630,Jerry-Christian Tchuissé,cm CMR,DF,ru Spartak Moscow,26,1975,1.8,0,,0,,,0.00,,,0,0,Matches,05cd12e8
+631,Ogün Temizkanoğlu,tr TUR,DFMF,tr Fenerbahçe,31,1969,4.1,0,,6,,,1.46,,0.00,0,0,Matches,a5529fb8
+632,Pablo Thiam,gn GUI,DFMF,de Bayern Munich,27,1974,2.6,0,,1,,,0.39,,0.00,0,0,Matches,9044d2e5
+633,Alan Thompson,eng ENG,MF,sct Celtic,27,1973,3.1,1,,2,,,0.65,,0.50,0,0,Matches,2eaac012
+634,Ode Thompson,ng NGA,FW,be Anderlecht,20,1980,0.5,0,,1,,,2.00,,0.00,0,0,Matches,71a5b3f0
+635,Olaf Thon,de GER,DFMF,de Schalke 04,35,1966,1.3,0,,1,,,0.78,,0.00,0,0,Matches,89afc102
+636,Lilian Thuram,fr FRA,DF,it Juventus,29,1972,8.0,0,,0,,,0.00,,,0,0,Matches,643ca22c
+637,Henk Timmer,nl NED,GK,nl Feyenoord,29,1971,1.0,0,,0,,,0.00,,,0,0,Matches,1f43dcdd
+638,Yegor Titov,ru RUS,FWMF,ru Spartak Moscow,25,1976,6.0,0,,4,,,0.67,,0.00,0,0,Matches,a7f188f6
+639,Ivan Tomić,rs SRB,MF,it Roma,25,1976,0.8,0,,1,,,1.29,,0.00,0,0,Matches,dff4f3f2
+640,Damiano Tommasi,it ITA,MF,it Roma,27,1974,6.9,1,,2,,,0.29,,0.50,0,0,Matches,46361093
+641,Francesco Totti,it ITA,FWMF,it Roma,24,1976,10.8,3,,11,,,1.02,,0.27,1,1,Matches,ed75b6c7
+642,Jérémy Toulalan,fr FRA,DFMF,fr Nantes,17,1983,1.0,0,,1,,,1.00,,0.00,0,0,Matches,7adea561
+643,Lamine Traoré,bf BFA,DF,be Anderlecht,19,1982,2.0,0,,1,,,0.50,,0.00,0,0,Matches,5d4c3f50
+644,David Trezeguet,fr FRA,FW,it Juventus,23,1977,9.3,8,,14,,,1.50,,0.57,0,0,Matches,80183cb2
+645,Diego Tristán,es ESP,FW,es Dep. La Coruña,25,1976,8.9,6,,15,,,1.69,,0.40,1,1,Matches,e63209c5
+646,Eduard Tsykhmeystruk,ua UKR,MF,ru Spartak Moscow,28,1973,4.4,0,,1,,,0.23,,0.00,0,0,Matches,abb70d6b
+647,Igor Tudor,hr CRO,DF,it Juventus,23,1978,4.7,2,,3,,,0.64,,0.67,0,0,Matches,565d4832
+648,Paulo Turra,br BRA,DF,pt Boavista,27,1973,10.0,0,,3,,,0.30,,0.00,0,0,Matches,2b927c2d
+649,Hakan Ünsal,tr TUR,DF,tr Galatasaray,28,1973,5.7,0,,8,,,1.41,,0.00,0,0,Matches,0d5d71c6
+650,Matt Upson,eng ENG,DF,eng Arsenal,22,1979,4.7,0,,1,,,0.21,,0.00,0,0,Matches,1a6e6d03
+651,Suat Usta,tr TUR,DF,tr Galatasaray,19,1981,4.2,0,,2,,,0.47,,0.00,0,0,Matches,37829ff7
+652,Marama Vahirua,pf TAH,FWMF,fr Nantes,21,1980,2.2,1,,4,,,1.82,,0.25,0,0,Matches,a7c98968
+653,Valdo,cv CPV,FWMF,es Real Madrid,20,1981,0.5,0,,0,,,0.00,,,0,0,Matches,5d34e206
+654,Joos Valgaeren,be BEL,DF,sct Celtic,25,1976,6.0,1,,1,,,0.17,,1.00,0,0,Matches,75edf1a6
+655,Joris Van Hout,be BEL,FWMF,be Anderlecht,24,1977,2.5,0,,1,,,0.40,,0.00,0,0,Matches,33a7f6f4
+656,Nico Van Kerckhoven,be BEL,DFFW,de Schalke 04,30,1970,5.0,0,,1,,,0.20,,0.00,0,0,Matches,a0860436
+657,Yves Vanderhaeghe,be BEL,MF,be Anderlecht,31,1970,6.0,0,,1,,,0.17,,0.00,0,0,Matches,c03ffe3a
+658,Vladyslav Vashchuk,ua UKR,DF,ua Dynamo Kyiv,26,1975,6.0,0,,1,,,0.17,,0.00,0,0,Matches,cf70ca10
+659,Stylianos Venetidis,gr GRE,DF,gr Olympiacos,24,1976,4.0,0,,0,,,0.00,,,0,0,Matches,10019ee1
+660,Sven Vermant,be BEL,MF,de Schalke 04,28,1973,3.3,1,,2,,,0.61,,0.50,0,0,Matches,51896d23
+661,Gustavo Victoria,co COL,DFMF,tr Galatasaray,21,1980,5.2,0,,8,,,1.53,,0.00,0,0,Matches,a0a919dc
+662,Patrick Vieira,fr FRA,MF,eng Arsenal,25,1976,11.0,1,,3,,,0.27,,0.33,0,0,Matches,f90f1086
+663,Grégory Vignal,fr FRA,DF,eng Liverpool,20,1981,3.0,0,,2,,,0.67,,0.00,0,0,Matches,5027d998
+664,Philippe Violeau,fr FRA,MF,fr Lyon,30,1970,4.2,0,,3,,,0.72,,0.00,0,0,Matches,fba5d09e
+665,Jan de Visser,nl NED,MF,nl Feyenoord,33,1968,0.3,0,,0,,,0.00,,,0,0,Matches,2ada99a1
+666,Goran Vlaović,hr CRO,FW,gr Panathinaikos,28,1972,5.6,2,,7,,,1.24,,0.29,0,0,Matches,f0466c1c
+667,Johann Vogel,ch SUI,MF,nl PSV,24,1977,5.9,0,,3,,,0.51,,0.00,0,0,Matches,6b002e31
+668,Leonidas Vokolos,gr GRE,DF,gr Panathinaikos,30,1970,5.2,0,,1,,,0.19,,0.00,0,0,Matches,8b4bd03a
+669,Jurica Vranješ,hr CRO,MF,de Leverkusen,21,1980,2.8,0,,0,,,0.00,,,0,0,Matches,62889ae9
+670,Nemanja Vučićević,rs SRB,FWMF,ru Loko Moscow,21,1979,0.5,0,,0,,,0.00,,,0,0,Matches,6bd29aba
+671,Krzysztof Warzycha,pl POL,FW,gr Panathinaikos,36,1964,0.2,0,,0,,,0.00,,,0,0,Matches,7c372e0e
+672,Ronald Waterreus,nl NED,GK,nl PSV,30,1970,2.0,0,,0,,,0.00,,,0,0,Matches,02be3da0
+673,Tomasz Wałdoch,pl POL,DF,de Schalke 04,30,1971,5.8,0,,1,,,0.17,,0.00,0,0,Matches,1c57784d
+674,Stefan Wessels,de GER,GK,de Bayern Munich,22,1979,2.0,0,,0,,,0.00,,,0,0,Matches,b405f32d
+675,Rob Wielaert,nl NED,DF,nl PSV,22,1978,1.0,0,,0,,,0.00,,,0,0,Matches,b9a22ae0
+676,Marc Wilmots,be BEL,FWMF,de Schalke 04,32,1969,1.9,0,,1,,,0.53,,0.00,0,0,Matches,4d08c800
+677,Sylvain Wiltord,fr FRA,FWMF,eng Arsenal,27,1974,7.7,1,,6,,,0.78,,0.17,0,0,Matches,cdccf255
+678,Grégory Wimbée,fr FRA,GK,fr Lille,29,1971,6.0,0,,0,,,0.00,,,0,0,Matches,c6e3ff84
+679,Fredrik Winsnes,no NOR,MF,no Rosenborg,25,1975,0.3,0,,0,,,0.00,,,0,0,Matches,b063b709
+680,Kees van Wonderen,nl NED,DF,nl Feyenoord,32,1969,3.0,0,,1,,,0.33,,0.00,0,0,Matches,dc5ec77a
+681,Christian Wörns,de GER,DF,de Dortmund,29,1972,6.0,0,,1,,,0.17,,0.00,0,0,Matches,3a1a98a2
+682,Richard Wright,eng ENG,GK,eng Arsenal,23,1977,3.5,0,,0,,,0.00,,,0,0,Matches,d9e2e2ae
+683,Stephen Wright,eng ENG,DF,eng Liverpool,21,1980,1.9,1,,1,,,0.51,,1.00,0,0,Matches,4722b94a
+684,Xavi,es ESP,MF,es Barcelona,21,1980,10.8,0,,6,,,0.56,,0.00,0,0,Matches,c1b4188c
+685,Abel Xavier,pt POR,DF,eng Liverpool,28,1972,4.8,1,,1,,,0.21,,1.00,0,0,Matches,1c4eb067
+686,Sergen Yalçın,tr TUR,MF,tr Galatasaray,28,1972,5.6,2,,6,,,1.08,,0.33,0,0,Matches,d2cdc262
+687,Oleg Yashchuk,ua UKR,FW,be Anderlecht,23,1977,2.4,0,,4,,,1.64,,0.00,0,0,Matches,297ec653
+688,Mario Yepes,co COL,DF,fr Nantes,25,1976,2.0,0,,0,,,0.00,,,0,0,Matches,a7562b55
+689,Dwight Yorke,tt TRI,FWMF,eng Manchester Utd,29,1971,1.2,0,,1,,,0.81,,0.00,0,0,Matches,2d0a99d3
+690,Marcelo Zalayeta,uy URU,FW,it Juventus,22,1978,1.7,1,,3,,,1.74,,0.33,0,0,Matches,707e472c
+691,Gianluca Zambrotta,it ITA,DF,it Juventus,24,1977,8.6,0,,5,,,0.58,,0.00,0,0,Matches,94508225
+692,Pavel Zavadil,cz CZE,MF,cz Sparta Prague,23,1978,1.9,0,,0,,,0.00,,,0,0,Matches,a13db419
+693,Jonathan Zebina,fr FRA,DF,it Roma,23,1978,9.4,0,,5,,,0.53,,0.00,0,0,Matches,5b48889f
+694,Lukáš Zelenka,cz CZE,FWMF,cz Sparta Prague,21,1979,3.2,0,,2,,,0.63,,0.00,0,0,Matches,8c345793
+695,Cristian Zenoni,it ITA,DF,it Juventus,24,1977,5.5,0,,3,,,0.55,,0.00,0,0,Matches,e5f3120a
+696,Pär Zetterberg,se SWE,MF,gr Olympiacos,30,1970,1.9,0,,2,,,1.07,,0.00,0,0,Matches,fe67ca14
+697,Stéphane Ziani,fr FRA,MF,fr Nantes,29,1971,7.8,1,,2,,,0.26,,0.50,0,0,Matches,e5e2f44f
+698,Alexander Zickler,de GER,FW,de Bayern Munich,27,1974,2.0,0,,2,,,1.02,,0.00,0,0,Matches,702be2ae
+699,Zinédine Zidane,fr FRA,MF,es Real Madrid,29,1972,8.5,3,,6,,,0.71,,0.50,0,0,Matches,654f4e63
+700,Boris Živković,hr CRO,DF,de Leverkusen,25,1975,9.3,0,,2,,,0.21,,0.00,0,0,Matches,f6338bc4
+701,Edwin Zoetebier,nl NED,GK,nl Feyenoord,31,1970,5.0,0,,0,,,0.00,,,0,0,Matches,4a8e82c9
+702,Kristijan Đorđević,rs SRB,MF,de Schalke 04,25,1976,0.5,0,,1,,,1.84,,0.00,0,0,Matches,5524079a
+703,Predrag Đorđević,rs SRB,MF,gr Olympiacos,28,1972,4.9,0,,4,,,0.82,,0.00,0,0,Matches,74137544
