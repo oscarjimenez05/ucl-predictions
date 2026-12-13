@@ -62,7 +62,7 @@ ucl_team <- map_dfr(sort(ucl_team_files), function(path) {
 ucl_team_clean <- ucl_team |>
   mutate(
     season_end = as.integer(str_extract(Season, "\\d{4}$")),
-    Squad      = str_squish(Squad),
+    Squad = str_squish(Squad),
     # Unify all 27 years of UCL stage labels (handles both "1"/"2" and "W"/"F")
     stage_depth = case_when(
       Rk %in% c("1", "W")          ~ 6,
@@ -72,8 +72,8 @@ ucl_team_clean <- ucl_team |>
       Rk %in% c("R16", "GR2", "KO") ~ 2,
       TRUE                         ~ 1   # GR, GR1, Lg
     ),
-    team_gf_per_mp  = GF / MP,
-    team_ga_per_mp  = GA / MP,
+    team_gf_per_mp = GF / MP,
+    team_ga_per_mp = GA / MP,
     team_pts_per_mp = Pts / MP
   ) |>
   select(
@@ -86,16 +86,16 @@ ucl_team_clean <- ucl_team |>
 ```{r}
 ucl_player_clean <- ucl_player_shooting |>
   mutate(
-    season_end    = as.integer(str_extract(Season, "\\d{4}$")),
+    season_end = as.integer(str_extract(Season, "\\d{4}$")),
     # Unify split ID and Country columns across the 27 seasons
-    fbref_id      = coalesce(Player_ID, `-9999`),
-    Country       = coalesce(Country, str_extract(Squad, "^[a-z]{2,3}(?=\\s)")),
-    is_top5       = Country %in% c("eng", "es", "de", "it", "fr"),
-    Squad         = Squad |> str_remove("^[a-z]{2,3}\\s+") |> str_squish(),
-    Pos_clean     = str_remove_all(Pos, ","),
-    primary_pos   = str_sub(Pos_clean, 1, 2),
-    is_fw         = as.integer(str_detect(Pos_clean, "FW")),
-    is_mf         = as.integer(str_detect(Pos_clean, "MF")),
+    fbref_id = coalesce(Player_ID, `-9999`),
+    Country = coalesce(Country, str_extract(Squad, "^[a-z]{2,3}(?=\\s)")),
+    is_top5 = Country %in% c("eng", "es", "de", "it", "fr"),
+    Squad = Squad |> str_remove("^[a-z]{2,3}\\s+") |> str_squish(),
+    Pos_clean = str_remove_all(Pos, ","),
+    primary_pos = str_sub(Pos_clean, 1, 2),
+    is_fw = as.integer(str_detect(Pos_clean, "FW")),
+    is_mf = as.integer(str_detect(Pos_clean, "MF")),
     format_max_mp = if_else(season_end <= 2003 | season_end >= 2025, 17, 13)
   ) |>
   # Drop goalkeepers and 0-minute appearances
@@ -103,28 +103,28 @@ ucl_player_clean <- ucl_player_shooting |>
   # Aggregate to 1 row per (Player, Season) to handle mid-season transfers
   group_by(fbref_id, Player, season_end, Season) |>
   summarise(
-    Squad         = Squad[which.max(`90s`)],
-    Country       = Country[which.max(`90s`)],
-    is_top5       = any(is_top5),
-    Age           = first(Age),
-    primary_pos   = first(primary_pos),
-    is_fw         = max(is_fw),
-    is_mf         = max(is_mf),
+    Squad = Squad[which.max(`90s`)],
+    Country = Country[which.max(`90s`)],
+    is_top5 = any(is_top5),
+    Age = first(Age),
+    primary_pos = first(primary_pos),
+    is_fw = max(is_fw),
+    is_mf = max(is_mf),
     format_max_mp = first(format_max_mp),
-    ucl_90s       = sum(`90s`, na.rm = TRUE),
-    ucl_gls       = sum(Gls, na.rm = TRUE),
-    ucl_sot       = sum(SoT, na.rm = TRUE),
-    ucl_pk        = sum(PK, na.rm = TRUE),
-    ucl_pkatt     = sum(PKatt, na.rm = TRUE),
-    .groups       = "drop"
+    ucl_90s = sum(`90s`, na.rm = TRUE),
+    ucl_gls = sum(Gls, na.rm = TRUE),
+    ucl_sot = sum(SoT, na.rm = TRUE),
+    ucl_pk = sum(PK, na.rm = TRUE),
+    ucl_pkatt = sum(PKatt, na.rm = TRUE),
+    .groups = "drop"
   ) |>
   # Compute per-90 rates and within-season ranks/percentiles
   group_by(season_end) |>
   mutate(
     ucl_gls_per90 = ucl_gls / ucl_90s,
     ucl_sot_per90 = ucl_sot / ucl_90s,
-    ucl_gls_rank  = min_rank(desc(ucl_gls)),
-    ucl_gls_pct   = percent_rank(ucl_gls)
+    ucl_gls_rank = min_rank(desc(ucl_gls)),
+    ucl_gls_pct = percent_rank(ucl_gls)
   ) |>
   ungroup()
 ```
@@ -133,9 +133,9 @@ ucl_player_clean <- ucl_player_shooting |>
 domestic_clean <- domestic_shooting |>
   filter(Mins_Per_90 > 0) |>
   mutate(
-    season_end  = as.integer(str_extract(Season, "\\d{4}$")),
-    Squad       = str_squish(Squad),
-    Pos_clean   = str_remove_all(Pos, ","),
+    season_end = as.integer(str_extract(Season, "\\d{4}$")),
+    Squad = str_squish(Squad),
+    Pos_clean = str_remove_all(Pos, ","),
     primary_pos = str_sub(Pos_clean, 1, 2)
   ) |>
   filter(primary_pos != "GK", !is.na(primary_pos)) |>
@@ -143,22 +143,22 @@ domestic_clean <- domestic_shooting |>
   group_by(Player, season_end, Season) |>
   summarise(
     dom_league = League[which.max(Mins_Per_90)],
-    dom_squad  = Squad[which.max(Mins_Per_90)],
-    dom_90s    = sum(Mins_Per_90, na.rm = TRUE),
-    dom_gls    = sum(Gls_Standard, na.rm = TRUE),
-    dom_sot    = sum(SoT_Standard, na.rm = TRUE),
-    dom_pk     = sum(PK_Standard, na.rm = TRUE),
-    dom_pkatt  = sum(PKatt_Standard, na.rm = TRUE),
-    .groups    = "drop"
+    dom_squad = Squad[which.max(Mins_Per_90)],
+    dom_90s = sum(Mins_Per_90, na.rm = TRUE),
+    dom_gls = sum(Gls_Standard, na.rm = TRUE),
+    dom_sot = sum(SoT_Standard, na.rm = TRUE),
+    dom_pk = sum(PK_Standard, na.rm = TRUE),
+    dom_pkatt = sum(PKatt_Standard, na.rm = TRUE),
+    .groups = "drop"
   ) |>
   # Compute per-90 rates and within-league ordinal/percentile features
   group_by(season_end, dom_league) |>
   mutate(
     dom_gls_per90 = dom_gls / dom_90s,
     dom_sot_per90 = dom_sot / dom_90s,
-    dom_np_gls    = dom_gls - dom_pk,
-    dom_gls_rank  = min_rank(desc(dom_gls)),
-    dom_gls_pct   = percent_rank(dom_gls),
+    dom_np_gls = dom_gls - dom_pk,
+    dom_gls_rank = min_rank(desc(dom_gls)),
+    dom_gls_pct = percent_rank(dom_gls),
     dom_sot90_pct = percent_rank(dom_sot_per90)
   ) |>
   ungroup()
@@ -166,16 +166,115 @@ domestic_clean <- domestic_shooting |>
 
 ```{r}
 tibble(
-  table    = c("ucl_team_clean", "ucl_player_clean", "domestic_clean"),
-  rows     = c(nrow(ucl_team_clean), nrow(ucl_player_clean), nrow(domestic_clean)),
-  seasons  = c(n_distinct(ucl_team_clean$season_end),
+  table = c("ucl_team_clean", "ucl_player_clean", "domestic_clean"),
+  rows = c(nrow(ucl_team_clean), nrow(ucl_player_clean), nrow(domestic_clean)),
+  seasons = c(n_distinct(ucl_team_clean$season_end),
                n_distinct(ucl_player_clean$season_end),
                n_distinct(domestic_clean$season_end))
 )
 
 ucl_player_clean |> summarise(
-  na_id      = sum(is.na(fbref_id)),
+  na_id = sum(is.na(fbref_id)),
   na_country = sum(is.na(Country)),
-  pct_top5   = mean(is_top5)
+  pct_top5 = mean(is_top5)
 )
+```
+
+## Split data
+
+```{r}
+library(tidymodels)
+library(lubridate)
+
+# Shift prior-season (t - 1) features forward by +1 year
+prior_ucl <- ucl_player_clean |>
+  transmute(
+    fbref_id,
+    season_end = season_end + 1L,
+    prev_ucl_90s = ucl_90s,
+    prev_ucl_gls = ucl_gls,
+    prev_ucl_sot90 = ucl_sot_per90,
+    prev_ucl_pkatt = ucl_pkatt,
+    prev_ucl_rank = ucl_gls_rank,
+    prev_ucl_pct = ucl_gls_pct
+  )
+
+prior_dom <- domestic_clean |>
+  mutate(season_end = season_end + 1L) |>
+  select(
+    Player, season_end,
+    prev_dom_90s = dom_90s,
+    prev_dom_gls = dom_gls,
+    prev_dom_np_gls = dom_np_gls,
+    prev_dom_gls90 = dom_gls_per90,
+    prev_dom_sot90 = dom_sot_per90,
+    prev_dom_pkatt = dom_pkatt,
+    prev_dom_rank = dom_gls_rank,
+    prev_dom_pct = dom_gls_pct,
+    prev_dom_sot_pct = dom_sot90_pct
+  )
+
+prior_team <- ucl_team_clean |>
+  mutate(season_end = season_end + 1L) |>
+  select(
+    Squad, season_end,
+    prev_stage_depth = stage_depth,
+    prev_team_gf_mp = team_gf_per_mp,
+    prev_team_pts_mp = team_pts_per_mp
+  )
+
+# Join everything onto the target season t
+full_panel <- ucl_player_clean |>
+  filter(season_end >= 2001, is_top5) |>   # 2001-02 onward (needs t-1) & Top-5 clubs
+  left_join(prior_ucl,  by = c("fbref_id", "season_end")) |>
+  left_join(prior_dom,  by = c("Player", "season_end")) |>
+  left_join(prior_team, by = c("Squad", "season_end")) |>
+  mutate(
+    season_date = make_date(season_end, 6, 1),
+    # Flag players who didn't play in UCL last year & fill their prior UCL stats with 0
+    played_ucl_prev = as.integer(!is.na(prev_ucl_gls)),
+    across(
+      c(prev_ucl_90s, prev_ucl_gls, prev_ucl_sot90, prev_ucl_pkatt, prev_ucl_pct),
+      ~ replace_na(.x, 0)
+    ),
+    prev_ucl_rank = replace_na(prev_ucl_rank, 500),
+    prev_stage_depth = replace_na(prev_stage_depth, 0),
+    prev_team_gf_mp = replace_na(prev_team_gf_mp, 1.0),
+    prev_team_pts_mp = replace_na(prev_team_pts_mp, 1.0)
+  ) |>
+  arrange(season_date)  # initial_time_split() splits by row order
+
+# Separate completed historical seasons (for ML) from in-progress 2026-27
+model_data <- full_panel |> filter(season_end <= 2026)
+predict_2027 <- full_panel |> filter(season_end == 2027)
+
+nrow(model_data)
+nrow(predict_2027)
+```
+
+```{r}
+# Split at the 2021-22 / 2022-23 boundary (~80% train, last 5 seasons test)
+split_prop <- mean(model_data$season_end <= 2021)
+
+ucl_split <- initial_time_split(model_data, prop = split_prop)
+ucl_train <- training(ucl_split)
+ucl_test <- testing(ucl_split)
+
+# Verify no season overlaps between train and test
+range(ucl_train$season_end)
+range(ucl_test$season_end)
+```
+
+```{r}
+ucl_folds <- sliding_period(
+  ucl_train,
+  index = season_date,
+  period = "year",
+  lookback = Inf, # Include all prior seasons
+  assess_stop = 1, # Validate on 1 season ahead
+  step = 1, # Move forward 1 season per fold
+  skip = 10 # Start first fold with 10+ seasons of training data
+)
+
+ucl_folds
 ```
