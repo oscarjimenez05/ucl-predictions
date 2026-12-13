@@ -1,0 +1,490 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2011-2012,2012,Augsburg,Bundesliga,Akaki Gogia,GER,"FW,MF",19,1992.0,5.8,0.0,,3.0,,,0.52,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/deee6467/Akaki-Gogia
+2011-2012,2012,Augsburg,Bundesliga,Andrew Sinkala,ZAM,MF,32,1979.0,6.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/676808bb/Andrew-Sinkala
+2011-2012,2012,Augsburg,Bundesliga,Axel Bellinghausen,GER,MF,28,1983.0,21.2,2.0,,16.0,,,0.76,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/d456db7b/Axel-Bellinghausen
+2011-2012,2012,Augsburg,Bundesliga,Daniel Baier,GER,MF,27,1984.0,31.1,0.0,,9.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f261abcb/Daniel-Baier
+2011-2012,2012,Augsburg,Bundesliga,Daniel Brinkmann,GER,MF,25,1986.0,9.0,1.0,,4.0,,,0.45,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f4b3eba/Daniel-Brinkmann
+2011-2012,2012,Augsburg,Bundesliga,Dawda Bah,GAM,"FW,MF",27,1983.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/de43047d/Dawda-Bah
+2011-2012,2012,Augsburg,Bundesliga,Dominik Reinhardt,GER,DF,26,1984.0,8.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b1eebd3/Dominik-Reinhardt
+2011-2012,2012,Augsburg,Bundesliga,Edmond Kapllani,ALB,"FW,MF",29,1982.0,0.6,1.0,,4.0,,,6.55,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/611ac07b/Edmond-Kapllani
+2011-2012,2012,Augsburg,Bundesliga,Gibril Sankoh,SLE,DF,28,1983.0,18.6,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/08a298be/Gibril-Sankoh
+2011-2012,2012,Augsburg,Bundesliga,Hajime Hosogai,JPN,"DF,MF",25,1986.0,30.3,3.0,,5.0,,,0.17,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/de147b42/Hajime-Hosogai
+2011-2012,2012,Augsburg,Bundesliga,Jan Morávek,CZE,"FW,MF",21,1989.0,0.9,0.0,,1.0,,,1.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e7d22eae/Jan-Moravek
+2011-2012,2012,Augsburg,Bundesliga,Jan-Ingwer Callsen-Bracker,GER,DF,26,1984.0,25.7,4.0,,8.0,,,0.31,,0.25,,2.0,2.0,,,,,,,https://fbref.com/en/players/0999a593/Jan-Ingwer-Callsen-Bracker
+2011-2012,2012,Augsburg,Bundesliga,Jonas De Roeck,BEL,DF,31,1979.0,5.4,0.0,,2.0,,,0.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5aafdf8/Jonas-De-Roeck
+2011-2012,2012,Augsburg,Bundesliga,Koo Ja-cheol,KOR,MF,22,1989.0,13.8,5.0,,10.0,,,0.72,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c05e082/Koo-Ja-cheol
+2011-2012,2012,Augsburg,Bundesliga,Lorenzo Davids,NED,MF,24,1986.0,16.5,0.0,,2.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9e81085/Lorenzo-Davids
+2011-2012,2012,Augsburg,Bundesliga,Marcel Ndjeng,CMR,MF,29,1982.0,10.8,1.0,,8.0,,,0.74,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/b93ae324/Marcel-Ndjeng
+2011-2012,2012,Augsburg,Bundesliga,Marcel de Jong,CAN,"DF,MF",24,1986.0,9.9,1.0,,2.0,,,0.2,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff89334e/Marcel-de-Jong
+2011-2012,2012,Augsburg,Bundesliga,Matthias Ostrzolek,GER,"DF,MF",21,1990.0,11.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1cd87320/Matthias-Ostrzolek
+2011-2012,2012,Augsburg,Bundesliga,Mohamed Amsif,MAR,GK,22,1989.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c3f2927/Mohamed-Amsif
+2011-2012,2012,Augsburg,Bundesliga,Nando Rafael,ANG,FW,27,1984.0,4.0,2.0,,2.0,,,0.5,,0.0,,2.0,2.0,,,,,,,https://fbref.com/en/players/44d50502/Nando-Rafael
+2011-2012,2012,Augsburg,Bundesliga,Patrick Mayer,GER,FW,23,1988.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/34014cc0/Patrick-Mayer
+2011-2012,2012,Augsburg,Bundesliga,Paul Verhaegh,NED,DF,27,1983.0,25.9,1.0,,3.0,,,0.12,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/97655ccd/Paul-Verhaegh
+2011-2012,2012,Augsburg,Bundesliga,Sascha Mölders,GER,FW,26,1985.0,21.7,5.0,,22.0,,,1.02,,0.23,,0.0,1.0,,,,,,,https://fbref.com/en/players/9ddae0f4/Sascha-Molders
+2011-2012,2012,Augsburg,Bundesliga,Sebastian Langkamp,GER,DF,23,1988.0,24.0,4.0,,6.0,,,0.25,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/74d70fb5/Sebastian-Langkamp
+2011-2012,2012,Augsburg,Bundesliga,Simon Jentzsch,GER,GK,35,1976.0,28.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f1318de/Simon-Jentzsch
+2011-2012,2012,Augsburg,Bundesliga,Stephan Hain,GER,FW,22,1988.0,4.2,1.0,,1.0,,,0.24,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5bf23bd0/Stephan-Hain
+2011-2012,2012,Augsburg,Bundesliga,Tobias Werner,GER,MF,26,1985.0,12.6,1.0,,14.0,,,1.11,,0.07,,0.0,0.0,,,,,,,https://fbref.com/en/players/882d02a7/Tobias-Werner
+2011-2012,2012,Augsburg,Bundesliga,Torsten Oehrl,GER,FW,25,1986.0,14.5,4.0,,13.0,,,0.9,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/56b50161/Torsten-Oehrl
+2011-2012,2012,Augsburg,Bundesliga,Uwe Möhrle,GER,DF,31,1979.0,6.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/01b6e7bd/Uwe-Mohrle
+2011-2012,2012,Bayern Munich,Bundesliga,Anatoliy Tymoshchuk,UKR,"DF,MF",32,1979.0,17.3,0.0,,3.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/48c971c4/Anatoliy-Tymoshchuk
+2011-2012,2012,Bayern Munich,Bundesliga,Arjen Robben,NED,"FW,MF",27,1984.0,18.9,12.0,,35.0,,,1.85,,0.2,,5.0,6.0,,,,,,,https://fbref.com/en/players/09586899/Arjen-Robben
+2011-2012,2012,Bayern Munich,Bundesliga,Bastian Schweinsteiger,GER,"DF,MF",26,1984.0,19.2,3.0,,9.0,,,0.47,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ccc22fea/Bastian-Schweinsteiger
+2011-2012,2012,Bayern Munich,Bundesliga,Daniel Van Buyten,BEL,DF,33,1978.0,11.7,4.0,,7.0,,,0.6,,0.57,,0.0,0.0,,,,,,,https://fbref.com/en/players/18a7d190/Daniel-Van-Buyten
+2011-2012,2012,Bayern Munich,Bundesliga,Danijel Pranjić,CRO,"DF,MF",29,1981.0,3.0,0.0,,1.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/38929ff9/Danijel-Pranjic
+2011-2012,2012,Bayern Munich,Bundesliga,David Alaba,AUT,"DF,MF",19,1992.0,17.2,2.0,,5.0,,,0.29,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/05439de2/David-Alaba
+2011-2012,2012,Bayern Munich,Bundesliga,Diego Contento,GER,DF,21,1990.0,5.5,0.0,,1.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/15a21c79/Diego-Contento
+2011-2012,2012,Bayern Munich,Bundesliga,Franck Ribéry,FRA,"FW,MF",28,1983.0,26.4,12.0,,27.0,,,1.02,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/f61c7c4e/Franck-Ribery
+2011-2012,2012,Bayern Munich,Bundesliga,Hans-Jörg Butt,GER,GK,37,1974.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c6a124a/Hans-Jorg-Butt
+2011-2012,2012,Bayern Munich,Bundesliga,Holger Badstuber,GER,DF,22,1989.0,32.2,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/45b7edae/Holger-Badstuber
+2011-2012,2012,Bayern Munich,Bundesliga,Ivica Olić,CRO,FW,31,1979.0,6.3,2.0,,6.0,,,0.95,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1bb54bef/Ivica-Olic
+2011-2012,2012,Bayern Munich,Bundesliga,Jérôme Boateng,GER,DF,22,1988.0,24.2,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2db2fd7b/Jerome-Boateng
+2011-2012,2012,Bayern Munich,Bundesliga,Luiz Gustavo,BRA,"DF,MF",24,1987.0,18.9,1.0,,5.0,,,0.26,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/82671804/Luiz-Gustavo
+2011-2012,2012,Bayern Munich,Bundesliga,Manuel Neuer,GER,GK,25,1986.0,33.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8778c910/Manuel-Neuer
+2011-2012,2012,Bayern Munich,Bundesliga,Mario Gómez,GER,FW,26,1985.0,27.4,26.0,,54.0,,,1.97,,0.41,,4.0,5.0,,,,,,,https://fbref.com/en/players/71a20ce8/Mario-Gomez
+2011-2012,2012,Bayern Munich,Bundesliga,Nils Petersen,GER,FW,22,1988.0,2.4,2.0,,5.0,,,2.06,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/f93e6e94/Nils-Petersen
+2011-2012,2012,Bayern Munich,Bundesliga,Philipp Lahm,GER,"DF,MF",27,1983.0,30.5,0.0,,5.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/de491a33/Philipp-Lahm
+2011-2012,2012,Bayern Munich,Bundesliga,Rafinha,BRA,DF,25,1985.0,19.8,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d003e213/Rafinha
+2011-2012,2012,Bayern Munich,Bundesliga,Takashi Usami,JPN,"FW,MF",19,1992.0,1.9,0.0,,2.0,,,1.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2bed2986/Takashi-Usami
+2011-2012,2012,Bayern Munich,Bundesliga,Thomas Müller,GER,"FW,MF",21,1989.0,29.8,7.0,,24.0,,,0.8,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c6089ab/Thomas-Muller
+2011-2012,2012,Bayern Munich,Bundesliga,Toni Kroos,GER,MF,21,1990.0,26.0,4.0,,16.0,,,0.61,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ce1f46f/Toni-Kroos
+2011-2012,2012,Dortmund,Bundesliga,Antônio da Silva,BRA,MF,33,1978.0,2.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e87b31ae/Antonio-da-Silva
+2011-2012,2012,Dortmund,Bundesliga,Chris Löwe,GER,"DF,MF",22,1989.0,6.3,0.0,,3.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6896eab/Chris-Lowe
+2011-2012,2012,Dortmund,Bundesliga,Felipe Santana,BRA,DF,25,1986.0,10.5,1.0,,3.0,,,0.29,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/156527c0/Felipe-Santana
+2011-2012,2012,Dortmund,Bundesliga,Florian Kringe,GER,"DF,MF",28,1982.0,0.2,0.0,,1.0,,,6.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cbb4a154/Florian-Kringe
+2011-2012,2012,Dortmund,Bundesliga,Ivan Perišić,CRO,"DF,FW",22,1989.0,10.8,7.0,,17.0,,,1.57,,0.41,,0.0,0.0,,,,,,,https://fbref.com/en/players/6fe90922/Ivan-Perisic
+2011-2012,2012,Dortmund,Bundesliga,Jakub Błaszczykowski,POL,MF,25,1985.0,21.8,6.0,,14.0,,,0.64,,0.36,,1.0,1.0,,,,,,,https://fbref.com/en/players/2b350e6b/Jakub-Blaszczykowski
+2011-2012,2012,Dortmund,Bundesliga,Kevin Großkreutz,GER,"DF,FW",23,1988.0,25.9,7.0,,17.0,,,0.66,,0.41,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbeee546/Kevin-Grosskreutz
+2011-2012,2012,Dortmund,Bundesliga,Lucas Barrios,PAR,FW,26,1984.0,4.8,4.0,,12.0,,,2.52,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/618feb69/Lucas-Barrios
+2011-2012,2012,Dortmund,Bundesliga,Marcel Schmelzer,GER,DF,23,1988.0,27.0,1.0,,4.0,,,0.15,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/89565ac5/Marcel-Schmelzer
+2011-2012,2012,Dortmund,Bundesliga,Mario Götze,GER,"FW,MF",19,1992.0,13.1,6.0,,14.0,,,1.07,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/9efa1d25/Mario-Gotze
+2011-2012,2012,Dortmund,Bundesliga,Mats Hummels,GER,DF,22,1988.0,32.8,1.0,,7.0,,,0.21,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/05d548d8/Mats-Hummels
+2011-2012,2012,Dortmund,Bundesliga,Mitchell Langerak,AUS,GK,22,1988.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2a184cc/Mitchell-Langerak
+2011-2012,2012,Dortmund,Bundesliga,Mohamed Zidan,EGY,FW,29,1981.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/858ecfad/Mohamed-Zidan
+2011-2012,2012,Dortmund,Bundesliga,Moritz Leitner,GER,MF,18,1992.0,5.3,0.0,,2.0,,,0.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9460aaed/Moritz-Leitner
+2011-2012,2012,Dortmund,Bundesliga,Neven Subotić,SRB,DF,22,1988.0,24.5,0.0,,3.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/821233cc/Neven-Subotic
+2011-2012,2012,Dortmund,Bundesliga,Patrick Owomoyela,GER,"DF,MF",31,1979.0,3.1,1.0,,1.0,,,0.32,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/58825dc5/Patrick-Owomoyela
+2011-2012,2012,Dortmund,Bundesliga,Robert Lewandowski,POL,FW,22,1988.0,31.9,22.0,,59.0,,,1.85,,0.37,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d78e732/Robert-Lewandowski
+2011-2012,2012,Dortmund,Bundesliga,Roman Weidenfeller,GER,GK,30,1980.0,32.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/16b8fabd/Roman-Weidenfeller
+2011-2012,2012,Dortmund,Bundesliga,Sebastian Kehl,GER,"DF,MF",31,1980.0,21.7,3.0,,4.0,,,0.18,,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/6167875f/Sebastian-Kehl
+2011-2012,2012,Dortmund,Bundesliga,Shinji Kagawa,JPN,"FW,MF",22,1989.0,26.7,13.0,,32.0,,,1.2,,0.41,,0.0,0.0,,,,,,,https://fbref.com/en/players/5afafbfe/Shinji-Kagawa
+2011-2012,2012,Dortmund,Bundesliga,Sven Bender,GER,"DF,MF",22,1989.0,17.6,1.0,,3.0,,,0.17,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/070ec0b1/Sven-Bender
+2011-2012,2012,Dortmund,Bundesliga,İlkay Gündoğan,GER,MF,20,1990.0,21.2,3.0,,10.0,,,0.47,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/819b3158/Ilkay-Gundogan
+2011-2012,2012,Dortmund,Bundesliga,Łukasz Piszczek,POL,"DF,MF",26,1985.0,31.1,4.0,,8.0,,,0.26,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe2db476/Lukasz-Piszczek
+2011-2012,2012,Freiburg,Bundesliga,Andreas Hinkel,GER,DF,29,1982.0,4.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d56817e/Andreas-Hinkel
+2011-2012,2012,Freiburg,Bundesliga,Anton Putsila,BLR,MF,24,1987.0,14.4,0.0,,6.0,,,0.42,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f367ca1/Anton-Putsila
+2011-2012,2012,Freiburg,Bundesliga,Beg Ferati,SUI,DF,24,1986.0,3.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2591e750/Beg-Ferati
+2011-2012,2012,Freiburg,Bundesliga,Cédric Makiadi,COD,MF,27,1984.0,31.3,6.0,,16.0,,,0.51,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/9abe7f8c/Cedric-Makiadi
+2011-2012,2012,Freiburg,Bundesliga,Daniel Batz,GER,GK,20,1991.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ec759ba1/Daniel-Batz
+2011-2012,2012,Freiburg,Bundesliga,Daniel Caligiuri,ITA,"DF,FW",23,1988.0,18.8,6.0,,14.0,,,0.75,,0.29,,2.0,2.0,,,,,,,https://fbref.com/en/players/d1273f09/Daniel-Caligiuri
+2011-2012,2012,Freiburg,Bundesliga,Danny Williams,USA,"DF,MF",22,1989.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ec9a28ce/Danny-Williams
+2011-2012,2012,Freiburg,Bundesliga,Erik Jendrišek,SVK,"FW,MF",24,1986.0,7.6,2.0,,4.0,,,0.53,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd79e557/Erik-Jendrisek
+2011-2012,2012,Freiburg,Bundesliga,Fallou Diagne,SEN,DF,21,1989.0,12.9,1.0,,1.0,,,0.08,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd387ff4/Fallou-Diagne
+2011-2012,2012,Freiburg,Bundesliga,Felix Bastians,GER,"DF,MF",23,1988.0,15.7,0.0,,2.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/89063b3e/Felix-Bastians
+2011-2012,2012,Freiburg,Bundesliga,Garra Dembélé,MLI,"FW,MF",25,1986.0,4.2,1.0,,5.0,,,1.2,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc535cb9/Garra-Dembele
+2011-2012,2012,Freiburg,Bundesliga,Heiko Butscher,GER,DF,31,1980.0,6.3,0.0,,3.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ca1e00e5/Heiko-Butscher
+2011-2012,2012,Freiburg,Bundesliga,Immanuel Höhn,GER,DF,19,1991.0,6.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/52994fd9/Immanuel-Hohn
+2011-2012,2012,Freiburg,Bundesliga,Ivan Santini,CRO,FW,22,1989.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/086d7db3/Ivan-Santini
+2011-2012,2012,Freiburg,Bundesliga,Jan Rosenthal,GER,"FW,MF",25,1986.0,12.3,2.0,,9.0,,,0.73,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/feff3bb7/Jan-Rosenthal
+2011-2012,2012,Freiburg,Bundesliga,Johannes Flum,GER,MF,23,1987.0,27.6,3.0,,11.0,,,0.4,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/3cb3aa2a/Johannes-Flum
+2011-2012,2012,Freiburg,Bundesliga,Jonathan Schmid,FRA,"DF,MF",21,1990.0,21.5,1.0,,6.0,,,0.28,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/088ca1bd/Jonathan-Schmid
+2011-2012,2012,Freiburg,Bundesliga,Julian Schuster,GER,MF,26,1985.0,19.1,1.0,,11.0,,,0.58,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0421d25/Julian-Schuster
+2011-2012,2012,Freiburg,Bundesliga,Karim Guédé,SVK,MF,26,1985.0,7.3,2.0,,5.0,,,0.68,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/79fa1799/Karim-Guede
+2011-2012,2012,Freiburg,Bundesliga,Matthias Ginter,GER,"DF,MF",17,1994.0,11.3,1.0,,1.0,,,0.09,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f521b80a/Matthias-Ginter
+2011-2012,2012,Freiburg,Bundesliga,Maximilian Nicu,ROU,"DF,MF",28,1982.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd7cf413/Maximilian-Nicu
+2011-2012,2012,Freiburg,Bundesliga,Mensur Mujdža,BIH,"DF,MF",27,1984.0,13.0,1.0,,1.0,,,0.08,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ebfbf66/Mensur-Mujdza
+2011-2012,2012,Freiburg,Bundesliga,Michael Lumb,DEN,DF,23,1988.0,4.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0c0508dc/Michael-Lumb
+2011-2012,2012,Freiburg,Bundesliga,Oliver Barth,GER,DF,31,1979.0,11.5,1.0,,2.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/aef37fbb/Oliver-Barth
+2011-2012,2012,Freiburg,Bundesliga,Oliver Baumann,GER,GK,21,1990.0,33.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/47064058/Oliver-Baumann
+2011-2012,2012,Freiburg,Bundesliga,Oliver Sorg,GER,DF,21,1990.0,17.0,0.0,,2.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/541cdd20/Oliver-Sorg
+2011-2012,2012,Freiburg,Bundesliga,Papiss Cissé,SEN,FW,26,1985.0,17.0,9.0,,21.0,,,1.24,,0.38,,1.0,2.0,,,,,,,https://fbref.com/en/players/40f3ff51/Papiss-Cisse
+2011-2012,2012,Freiburg,Bundesliga,Pavel Krmaš,CZE,"DF,MF",31,1980.0,18.0,1.0,,1.0,,,0.06,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2b5134f/Pavel-Krmas
+2011-2012,2012,Freiburg,Bundesliga,Sebastian Freis,GER,"FW,MF",26,1985.0,11.1,3.0,,5.0,,,0.45,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/6da334cc/Sebastian-Freis
+2011-2012,2012,Freiburg,Bundesliga,Stefan Reisinger,GER,FW,29,1981.0,9.6,3.0,,14.0,,,1.46,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1248246/Stefan-Reisinger
+2011-2012,2012,Freiburg,Bundesliga,Yacine Abdessadki,MAR,MF,30,1981.0,6.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc6a1641/Yacine-Abdessadki
+2011-2012,2012,Hamburger SV,Bundesliga,David Jarolím,CZE,MF,32,1979.0,17.6,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f3c32c8/David-Jarolim
+2011-2012,2012,Hamburger SV,Bundesliga,Dennis Aogo,GER,"DF,MF",24,1987.0,30.0,0.0,,10.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c311243f/Dennis-Aogo
+2011-2012,2012,Hamburger SV,Bundesliga,Dennis Diekmeier,GER,"DF,MF",21,1989.0,22.3,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6873f3bc/Dennis-Diekmeier
+2011-2012,2012,Hamburger SV,Bundesliga,Eljero Elia,NED,"FW,MF",24,1987.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/05cb19c5/Eljero-Elia
+2011-2012,2012,Hamburger SV,Bundesliga,Gojko Kačar,SRB,"DF,MF",24,1987.0,13.0,1.0,,7.0,,,0.54,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc58c4ea/Gojko-Kacar
+2011-2012,2012,Hamburger SV,Bundesliga,Gökhan Töre,TUR,"FW,MF",19,1992.0,16.4,0.0,,5.0,,,0.31,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/51960957/Gokhan-Tore
+2011-2012,2012,Hamburger SV,Bundesliga,Heiko Westermann,GER,"DF,MF",27,1983.0,33.0,1.0,,10.0,,,0.3,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/7beecde1/Heiko-Westermann
+2011-2012,2012,Hamburger SV,Bundesliga,Ivo Iličević,CRO,MF,24,1986.0,11.7,2.0,,9.0,,,0.77,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e3e4138/Ivo-Ilicevic
+2011-2012,2012,Hamburger SV,Bundesliga,Jacopo Sala,ITA,"DF,FW",19,1991.0,7.9,1.0,,3.0,,,0.38,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/da5a981b/Jacopo-Sala
+2011-2012,2012,Hamburger SV,Bundesliga,Jaroslav Drobný,CZE,GK,31,1979.0,31.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4a30d8c/Jaroslav-Drobny
+2011-2012,2012,Hamburger SV,Bundesliga,Jeffrey Bruma,NED,DF,19,1991.0,21.5,2.0,,5.0,,,0.23,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbffc4b1/Jeffrey-Bruma
+2011-2012,2012,Hamburger SV,Bundesliga,Marcell Jansen,GER,"DF,MF",25,1985.0,25.6,5.0,,18.0,,,0.7,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/8686c780/Marcell-Jansen
+2011-2012,2012,Hamburger SV,Bundesliga,Marcus Berg,SWE,FW,24,1986.0,9.1,1.0,,6.0,,,0.66,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/b39bf63f/Marcus-Berg
+2011-2012,2012,Hamburger SV,Bundesliga,Michael Mancienne,SEY,"DF,MF",23,1988.0,14.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2db3ae0a/Michael-Mancienne
+2011-2012,2012,Hamburger SV,Bundesliga,Mladen Petrić,CRO,FW,30,1981.0,21.1,7.0,,30.0,,,1.42,,0.13,,3.0,3.0,,,,,,,https://fbref.com/en/players/2cc63c53/Mladen-Petric
+2011-2012,2012,Hamburger SV,Bundesliga,Paolo Guerrero,PER,FW,27,1984.0,19.2,6.0,,23.0,,,1.2,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae6657a1/Paolo-Guerrero
+2011-2012,2012,Hamburger SV,Bundesliga,Per Ciljan Skjelbred,NOR,MF,24,1987.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ecab64a0/Per-Ciljan-Skjelbred
+2011-2012,2012,Hamburger SV,Bundesliga,Robert Tesche,GER,MF,24,1987.0,12.2,2.0,,3.0,,,0.25,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/037130ca/Robert-Tesche
+2011-2012,2012,Hamburger SV,Bundesliga,Romeo Castelen,NED,"FW,MF",28,1983.0,0.3,0.0,,1.0,,,3.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b64ea98c/Romeo-Castelen
+2011-2012,2012,Hamburger SV,Bundesliga,Slobodan Rajković,SRB,DF,22,1989.0,12.8,1.0,,3.0,,,0.23,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/9686fc54/Slobodan-Rajkovic
+2011-2012,2012,Hamburger SV,Bundesliga,Son Heung-min,KOR,"FW,MF",19,1992.0,13.6,5.0,,11.0,,,0.81,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/92e7e919/Son-Heung-min
+2011-2012,2012,Hamburger SV,Bundesliga,Sven Neuhaus,GER,GK,33,1978.0,2.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/761d6dcd/Sven-Neuhaus
+2011-2012,2012,Hamburger SV,Bundesliga,Tolgay Arslan,GER,MF,20,1990.0,4.3,1.0,,4.0,,,0.93,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/963a328b/Tolgay-Arslan
+2011-2012,2012,Hamburger SV,Bundesliga,Tomás Rincón,VEN,MF,23,1988.0,23.5,0.0,,4.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1cfc209/Tomas-Rincon
+2011-2012,2012,Hamburger SV,Bundesliga,Zhi-Gin Lam,GER,"DF,MF",20,1991.0,3.5,0.0,,2.0,,,0.57,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/91f15114/Zhi-Gin-Lam
+2011-2012,2012,Hamburger SV,Bundesliga,Änis Ben-Hatira,TUN,MF,23,1988.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/132e4111/Anis-Ben-Hatira
+2011-2012,2012,Hannover 96,Bundesliga,Altin Lala,ALB,MF,35,1975.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f8335d3b/Altin-Lala
+2011-2012,2012,Hannover 96,Bundesliga,Artur Sobiech,POL,FW,21,1990.0,2.5,1.0,,1.0,,,0.4,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/73d30c88/Artur-Sobiech
+2011-2012,2012,Hannover 96,Bundesliga,Carlitos,POR,"FW,MF",28,1982.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a57850b/Carlitos
+2011-2012,2012,Hannover 96,Bundesliga,Christian Pander,GER,DF,27,1983.0,21.6,2.0,,9.0,,,0.42,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/7754b865/Christian-Pander
+2011-2012,2012,Hannover 96,Bundesliga,Christian Schulz,GER,"DF,MF",28,1983.0,22.3,1.0,,4.0,,,0.18,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8699f1e/Christian-Schulz
+2011-2012,2012,Hannover 96,Bundesliga,Christopher Avevor,GER,"DF,MF",19,1992.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9fc140dd/Christopher-Avevor
+2011-2012,2012,Hannover 96,Bundesliga,Daniel Royer,AUT,"FW,MF",21,1990.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a92a4407/Daniel-Royer
+2011-2012,2012,Hannover 96,Bundesliga,Didier Ya Konan,CIV,"FW,MF",27,1984.0,19.5,6.0,,17.0,,,0.87,,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f73c654/Didier-Ya-Konan
+2011-2012,2012,Hannover 96,Bundesliga,Emanuel Pogatetz,AUT,DF,28,1983.0,27.4,1.0,,3.0,,,0.11,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b08d120/Emanuel-Pogatetz
+2011-2012,2012,Hannover 96,Bundesliga,Henning Hauger,NOR,MF,26,1985.0,1.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d600b99/Henning-Hauger
+2011-2012,2012,Hannover 96,Bundesliga,Jan Schlaudraff,GER,"FW,MF",28,1983.0,26.3,3.0,,16.0,,,0.61,,0.13,,1.0,1.0,,,,,,,https://fbref.com/en/players/d6028d5e/Jan-Schlaudraff
+2011-2012,2012,Hannover 96,Bundesliga,Karim Haggui,TUN,DF,27,1984.0,26.0,3.0,,8.0,,,0.31,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/214d88dd/Karim-Haggui
+2011-2012,2012,Hannover 96,Bundesliga,Konstantin Rausch,RUS,"DF,MF",21,1990.0,22.9,1.0,,15.0,,,0.65,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/6435e737/Konstantin-Rausch
+2011-2012,2012,Hannover 96,Bundesliga,Lars Stindl,GER,"FW,MF",22,1988.0,27.7,2.0,,16.0,,,0.58,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cd6badb/Lars-Stindl
+2011-2012,2012,Hannover 96,Bundesliga,Mame Biram Diouf,SEN,"FW,MF",23,1987.0,8.6,6.0,,8.0,,,0.93,,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f4f3e49/Mame-Biram-Diouf
+2011-2012,2012,Hannover 96,Bundesliga,Manuel Schmiedebach,GER,MF,22,1988.0,26.4,0.0,,6.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d8f5dc3d/Manuel-Schmiedebach
+2011-2012,2012,Hannover 96,Bundesliga,Mario Eggimann,SUI,DF,30,1981.0,13.1,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/505fad72/Mario-Eggimann
+2011-2012,2012,Hannover 96,Bundesliga,Mohammed Abdellaoue,NOR,FW,25,1985.0,22.1,11.0,,24.0,,,1.09,,0.33,,3.0,3.0,,,,,,,https://fbref.com/en/players/7b068bd2/Mohammed-Abdellaoue
+2011-2012,2012,Hannover 96,Bundesliga,Moritz Stoppelkamp,GER,"FW,MF",24,1986.0,6.4,0.0,,5.0,,,0.79,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/042cac2d/Moritz-Stoppelkamp
+2011-2012,2012,Hannover 96,Bundesliga,Ron-Robert Zieler,GER,GK,22,1989.0,34.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0606ae8/Ron-Robert-Zieler
+2011-2012,2012,Hannover 96,Bundesliga,Sofian Chahed,TUN,"DF,MF",28,1983.0,12.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2d7531f1/Sofian-Chahed
+2011-2012,2012,Hannover 96,Bundesliga,Steve Cherundolo,USA,DF,32,1979.0,21.7,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e32a24a/Steve-Cherundolo
+2011-2012,2012,Hannover 96,Bundesliga,Sérgio Pinto,POR,"FW,MF",30,1980.0,27.8,1.0,,9.0,,,0.32,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/85ecb7ea/Sergio-Pinto
+2011-2012,2012,Hertha BSC,Bundesliga,Adrián Ramos,COL,FW,25,1986.0,25.9,6.0,,20.0,,,0.77,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/c693cf7c/Adrian-Ramos
+2011-2012,2012,Hertha BSC,Bundesliga,Alfredo Morales,USA,"DF,MF",21,1990.0,3.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff45add5/Alfredo-Morales
+2011-2012,2012,Hertha BSC,Bundesliga,Andre Mijatović,CRO,DF,31,1979.0,19.5,1.0,,3.0,,,0.15,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/e68351e1/Andre-Mijatovic
+2011-2012,2012,Hertha BSC,Bundesliga,Andreas Ottl,GER,MF,26,1985.0,24.7,0.0,,5.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a90c465/Andreas-Ottl
+2011-2012,2012,Hertha BSC,Bundesliga,Christian Lell,GER,DF,26,1984.0,26.7,1.0,,2.0,,,0.07,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/37d7f47d/Christian-Lell
+2011-2012,2012,Hertha BSC,Bundesliga,Christoph Janker,GER,DF,26,1985.0,12.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf01fe3a/Christoph-Janker
+2011-2012,2012,Hertha BSC,Bundesliga,Fabian Holland,GER,"DF,MF",21,1990.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/017018d1/Fabian-Holland
+2011-2012,2012,Hertha BSC,Bundesliga,Fabian Lustenberger,SUI,"DF,MF",23,1988.0,5.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a63a995f/Fabian-Lustenberger
+2011-2012,2012,Hertha BSC,Bundesliga,Fanol Perdedaj,KVX,"DF,MF",20,1991.0,5.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4388390/Fanol-Perdedaj
+2011-2012,2012,Hertha BSC,Bundesliga,Felix Bastians,GER,"DF,MF",23,1988.0,12.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/89063b3e/Felix-Bastians
+2011-2012,2012,Hertha BSC,Bundesliga,Levan Kobiashvili,GEO,"DF,MF",34,1977.0,30.6,2.0,,6.0,,,0.2,,0.17,,1.0,2.0,,,,,,,https://fbref.com/en/players/b9196983/Levan-Kobiashvili
+2011-2012,2012,Hertha BSC,Bundesliga,Maik Franz,GER,DF,29,1981.0,5.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2755d34b/Maik-Franz
+2011-2012,2012,Hertha BSC,Bundesliga,Marco Djuricin,AUT,FW,18,1992.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a7f600c5/Marco-Djuricin
+2011-2012,2012,Hertha BSC,Bundesliga,Nikita Rukavytsya,AUS,"FW,MF",24,1987.0,15.1,1.0,,6.0,,,0.4,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/12e7ac0a/Nikita-Rukavytsya
+2011-2012,2012,Hertha BSC,Bundesliga,Patrick Ebert,GER,"FW,MF",24,1987.0,20.2,0.0,,8.0,,,0.4,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/92d24319/Patrick-Ebert
+2011-2012,2012,Hertha BSC,Bundesliga,Peter Niemeyer,GER,"DF,MF",27,1983.0,27.6,3.0,,7.0,,,0.25,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/a8c27b5b/Peter-Niemeyer
+2011-2012,2012,Hertha BSC,Bundesliga,Pierre-Michel Lasogga,GER,FW,19,1991.0,20.4,8.0,,16.0,,,0.79,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/130444f9/Pierre-Michel-Lasogga
+2011-2012,2012,Hertha BSC,Bundesliga,Raffael,BRA,"FW,MF",26,1985.0,29.5,6.0,,20.0,,,0.68,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/791af558/Raffael
+2011-2012,2012,Hertha BSC,Bundesliga,Roman Hubník,CZE,DF,27,1984.0,26.7,2.0,,9.0,,,0.34,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/4cc82fe1/Roman-Hubnik
+2011-2012,2012,Hertha BSC,Bundesliga,Ronny,BRA,"DF,MF",25,1986.0,3.4,0.0,,4.0,,,1.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b4031fbb/Ronny
+2011-2012,2012,Hertha BSC,Bundesliga,Sascha Burchert,GER,GK,21,1989.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/25bdea4b/Sascha-Burchert
+2011-2012,2012,Hertha BSC,Bundesliga,Sebastian Neumann,GER,DF,20,1991.0,1.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/682086b7/Sebastian-Neumann
+2011-2012,2012,Hertha BSC,Bundesliga,Thomas Kraft,GER,GK,23,1988.0,32.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb25c778/Thomas-Kraft
+2011-2012,2012,Hertha BSC,Bundesliga,Tunay Torun,TUR,"FW,MF",21,1990.0,9.5,4.0,,5.0,,,0.53,,0.8,,0.0,0.0,,,,,,,https://fbref.com/en/players/d46ce637/Tunay-Torun
+2011-2012,2012,Hertha BSC,Bundesliga,Änis Ben-Hatira,TUN,MF,23,1988.0,9.9,3.0,,7.0,,,0.71,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/132e4111/Anis-Ben-Hatira
+2011-2012,2012,Hoffenheim,Bundesliga,Andreas Beck,GER,"DF,MF",24,1987.0,31.0,1.0,,6.0,,,0.19,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/00a6485f/Andreas-Beck
+2011-2012,2012,Hoffenheim,Bundesliga,Andreas Ibertsberger,AUT,DF,29,1982.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f5e6201/Andreas-Ibertsberger
+2011-2012,2012,Hoffenheim,Bundesliga,Boris Vukčević,GER,MF,21,1990.0,14.8,2.0,,10.0,,,0.67,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/1972bcbb/Boris-Vukcevic
+2011-2012,2012,Hoffenheim,Bundesliga,Chinedu Obasi,NGA,FW,25,1986.0,9.3,0.0,,6.0,,,0.64,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/be26f25e/Chinedu-Obasi
+2011-2012,2012,Hoffenheim,Bundesliga,Daniel Haas,GER,GK,27,1983.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/52d54062/Daniel-Haas
+2011-2012,2012,Hoffenheim,Bundesliga,Danny Williams,USA,"DF,MF",22,1989.0,17.6,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ec9a28ce/Danny-Williams
+2011-2012,2012,Hoffenheim,Bundesliga,Dominik Kaiser,GER,MF,22,1988.0,5.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/733fecf1/Dominik-Kaiser
+2011-2012,2012,Hoffenheim,Bundesliga,Edson Braafheid,NED,DF,28,1983.0,16.2,1.0,,2.0,,,0.12,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f8e3660d/Edson-Braafheid
+2011-2012,2012,Hoffenheim,Bundesliga,Fabian Johnson,USA,"DF,MF",23,1987.0,26.0,2.0,,6.0,,,0.23,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/76e5da9d/Fabian-Johnson
+2011-2012,2012,Hoffenheim,Bundesliga,Gylfi Sigurðsson,ISL,"FW,MF",21,1989.0,6.4,0.0,,5.0,,,0.79,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/76dd1480/Gylfi-Sigurdsson
+2011-2012,2012,Hoffenheim,Bundesliga,Isaac Vorsah,GHA,"DF,MF",23,1988.0,19.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f4ff44a/Isaac-Vorsah
+2011-2012,2012,Hoffenheim,Bundesliga,Jannik Vestergaard,DEN,DF,18,1992.0,19.7,2.0,,6.0,,,0.31,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1900032e/Jannik-Vestergaard
+2011-2012,2012,Hoffenheim,Bundesliga,Knowledge Musona,ZIM,"FW,MF",21,1990.0,4.3,0.0,,2.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/059a0231/Knowledge-Musona
+2011-2012,2012,Hoffenheim,Bundesliga,Marvin Compper,GER,DF,26,1985.0,30.0,2.0,,5.0,,,0.17,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e99c613/Marvin-Compper
+2011-2012,2012,Hoffenheim,Bundesliga,Peniel Mlapa,TOG,FW,20,1991.0,11.5,1.0,,5.0,,,0.44,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/aaa5e955/Peniel-Mlapa
+2011-2012,2012,Hoffenheim,Bundesliga,Prince Tagoe,GHA,FW,24,1986.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d0fce16/Prince-Tagoe
+2011-2012,2012,Hoffenheim,Bundesliga,Roberto Firmino,BRA,"FW,MF",19,1991.0,24.2,7.0,,25.0,,,1.03,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c370d81/Roberto-Firmino
+2011-2012,2012,Hoffenheim,Bundesliga,Ryan Babel,NED,"FW,MF",24,1986.0,27.1,4.0,,14.0,,,0.52,,0.21,,1.0,1.0,,,,,,,https://fbref.com/en/players/6438d426/Ryan-Babel
+2011-2012,2012,Hoffenheim,Bundesliga,Sandro Wieser,LIE,MF,18,1993.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1d546e2/Sandro-Wieser
+2011-2012,2012,Hoffenheim,Bundesliga,Sebastian Rudy,GER,MF,21,1990.0,25.9,0.0,,5.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/80f36c88/Sebastian-Rudy
+2011-2012,2012,Hoffenheim,Bundesliga,Sejad Salihović,BIH,"DF,MF",26,1984.0,20.0,9.0,,22.0,,,1.1,,0.09,,7.0,8.0,,,,,,,https://fbref.com/en/players/a4e14205/Sejad-Salihovic
+2011-2012,2012,Hoffenheim,Bundesliga,Srđan Lakić,CRO,FW,27,1983.0,3.7,0.0,,2.0,,,0.54,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed3438d7/Srdjan-Lakic
+2011-2012,2012,Hoffenheim,Bundesliga,Sven Schipplock,GER,FW,22,1988.0,8.0,2.0,,7.0,,,0.88,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/53eeaf6a/Sven-Schipplock
+2011-2012,2012,Hoffenheim,Bundesliga,Tobias Strobl,GER,"DF,MF",21,1990.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/17780d2b/Tobias-Strobl
+2011-2012,2012,Hoffenheim,Bundesliga,Tobias Weis,GER,MF,26,1985.0,10.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e7dcf8b9/Tobias-Weis
+2011-2012,2012,Hoffenheim,Bundesliga,Tom Starke,GER,GK,30,1981.0,33.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b52d1f7/Tom-Starke
+2011-2012,2012,Hoffenheim,Bundesliga,Vedad Ibišević,BIH,FW,26,1984.0,7.4,5.0,,11.0,,,1.49,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3fd9887/Vedad-Ibisevic
+2011-2012,2012,Kaiserslautern,Bundesliga,Adam Nemec,SVK,FW,25,1985.0,1.0,1.0,,1.0,,,1.05,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9e6bcbad/Adam-Nemec
+2011-2012,2012,Kaiserslautern,Bundesliga,Alexander Bugera,GER,DF,32,1978.0,19.6,1.0,,5.0,,,0.26,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/497859aa/Alexander-Bugera
+2011-2012,2012,Kaiserslautern,Bundesliga,Andrew Wooten,USA,"FW,MF",21,1989.0,3.4,1.0,,5.0,,,1.48,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/dacc061c/Andrew-Wooten
+2011-2012,2012,Kaiserslautern,Bundesliga,Antar Yahia,ALG,DF,29,1982.0,9.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c999806/Antar-Yahia
+2011-2012,2012,Kaiserslautern,Bundesliga,Ariel Borysiuk,POL,MF,20,1991.0,10.8,0.0,,3.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7a56d317/Ariel-Borysiuk
+2011-2012,2012,Kaiserslautern,Bundesliga,Christian Tiffert,GER,MF,29,1982.0,29.6,2.0,,13.0,,,0.44,,0.08,,1.0,1.0,,,,,,,https://fbref.com/en/players/e6f3a40a/Christian-Tiffert
+2011-2012,2012,Kaiserslautern,Bundesliga,Clemens Walch,AUT,MF,24,1987.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c88d4ab4/Clemens-Walch
+2011-2012,2012,Kaiserslautern,Bundesliga,Dominique Heintz,GER,DF,17,1993.0,0.2,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/699fb8db/Dominique-Heintz
+2011-2012,2012,Kaiserslautern,Bundesliga,Dorge Kouemaha,CMR,FW,28,1983.0,12.8,2.0,,18.0,,,1.4,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/4884733f/Dorge-Kouemaha
+2011-2012,2012,Kaiserslautern,Bundesliga,Florian Dick,GER,DF,26,1984.0,32.0,2.0,,8.0,,,0.25,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/d012eb0c/Florian-Dick
+2011-2012,2012,Kaiserslautern,Bundesliga,Gil Vermouth,ISR,MF,25,1985.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a9741599/Gil-Vermouth
+2011-2012,2012,Kaiserslautern,Bundesliga,Itay Shechter,ISR,FW,24,1987.0,15.0,3.0,,12.0,,,0.8,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/adfc4cc1/Itay-Shechter
+2011-2012,2012,Kaiserslautern,Bundesliga,Ivo Iličević,CRO,MF,24,1986.0,4.0,1.0,,1.0,,,0.25,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e3e4138/Ivo-Ilicevic
+2011-2012,2012,Kaiserslautern,Bundesliga,Jakub Świerczok,POL,FW,18,1992.0,3.2,0.0,,2.0,,,0.63,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc89c822/Jakub-Swierczok
+2011-2012,2012,Kaiserslautern,Bundesliga,Jan Šimůnek,CZE,DF,24,1987.0,6.0,0.0,,3.0,,,0.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/526c3a7d/Jan-Simunek
+2011-2012,2012,Kaiserslautern,Bundesliga,Julian Derstroff,GER,"FW,MF",19,1992.0,8.1,1.0,,8.0,,,0.99,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/5325cf2b/Julian-Derstroff
+2011-2012,2012,Kaiserslautern,Bundesliga,Kevin Trapp,GER,GK,21,1990.0,23.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce17b5eb/Kevin-Trapp
+2011-2012,2012,Kaiserslautern,Bundesliga,Kostas Fortounis,GRE,"FW,MF",18,1992.0,19.8,0.0,,9.0,,,0.46,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/715e5b0e/Kostas-Fortounis
+2011-2012,2012,Kaiserslautern,Bundesliga,Leon Jessen,DEN,"DF,MF",25,1986.0,13.3,1.0,,1.0,,,0.08,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f28aa8a/Leon-Jessen
+2011-2012,2012,Kaiserslautern,Bundesliga,Martin Amedick,GER,DF,28,1982.0,13.1,0.0,,3.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d04916fb/Martin-Amedick
+2011-2012,2012,Kaiserslautern,Bundesliga,Mathias Abel,GER,DF,30,1981.0,20.4,0.0,,3.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b0157081/Mathias-Abel
+2011-2012,2012,Kaiserslautern,Bundesliga,Nicolai Jørgensen,DEN,"FW,MF",20,1991.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dff19848/Nicolai-Jorgensen
+2011-2012,2012,Kaiserslautern,Bundesliga,Olcay Şahan,TUR,"FW,MF",24,1987.0,21.9,1.0,,10.0,,,0.46,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/b05eeb7b/Olcay-Sahan
+2011-2012,2012,Kaiserslautern,Bundesliga,Oliver Kirch,GER,"DF,MF",28,1982.0,18.4,1.0,,2.0,,,0.11,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/5764c4fc/Oliver-Kirch
+2011-2012,2012,Kaiserslautern,Bundesliga,Pierre de Wit,GER,MF,23,1987.0,20.2,3.0,,13.0,,,0.64,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f3201ef/Pierre-de-Wit
+2011-2012,2012,Kaiserslautern,Bundesliga,Richard Sukuta-Pasu,GER,FW,21,1990.0,12.5,0.0,,8.0,,,0.64,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/422f17b8/Richard-Sukuta-Pasu
+2011-2012,2012,Kaiserslautern,Bundesliga,Rodnei,BRA,DF,25,1985.0,20.2,1.0,,4.0,,,0.2,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/86aab4db/Rodnei
+2011-2012,2012,Kaiserslautern,Bundesliga,Sandro Wagner,GER,FW,23,1987.0,9.0,0.0,,5.0,,,0.55,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/61b0b44d/Sandro-Wagner
+2011-2012,2012,Kaiserslautern,Bundesliga,Steven Zellner,GER,"DF,FW",20,1991.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/03ac019e/Steven-Zellner
+2011-2012,2012,Kaiserslautern,Bundesliga,Thanos Petsos,GRE,"DF,MF",20,1991.0,9.4,0.0,,4.0,,,0.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e40815f3/Thanos-Petsos
+2011-2012,2012,Kaiserslautern,Bundesliga,Tobias Sippel,GER,GK,23,1988.0,11.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d8a37c2/Tobias-Sippel
+2011-2012,2012,Kaiserslautern,Bundesliga,Willi Orban,HUN,DF,18,1992.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/20030c06/Willi-Orban
+2011-2012,2012,Köln,Bundesliga,Adam Matuszczyk,POL,MF,22,1989.0,3.1,0.0,,1.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed07855f/Adam-Matuszczyk
+2011-2012,2012,Köln,Bundesliga,Adil Chihi,MAR,"FW,MF",23,1988.0,8.3,2.0,,6.0,,,0.72,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1891864b/Adil-Chihi
+2011-2012,2012,Köln,Bundesliga,Ammar Jemal,TUN,DF,24,1987.0,12.8,1.0,,2.0,,,0.16,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/aaf30840/Ammar-Jemal
+2011-2012,2012,Köln,Bundesliga,Andrezinho,BRA,DF,29,1981.0,4.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/69e775e8/Andrezinho
+2011-2012,2012,Köln,Bundesliga,Christian Clemens,GER,"FW,MF",19,1991.0,23.1,5.0,,12.0,,,0.52,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/612cb8d3/Christian-Clemens
+2011-2012,2012,Köln,Bundesliga,Christian Eichner,GER,DF,28,1982.0,23.1,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0a9df801/Christian-Eichner
+2011-2012,2012,Köln,Bundesliga,Christopher Buchtmann,GER,"DF,MF",19,1992.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9cd10dea/Christopher-Buchtmann
+2011-2012,2012,Köln,Bundesliga,Henrique Sereno,POR,DF,26,1985.0,23.0,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/70b198d8/Henrique-Sereno
+2011-2012,2012,Köln,Bundesliga,Jong Tae-se,PRK,FW,27,1984.0,1.7,0.0,,1.0,,,0.59,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/99215031/Jong-Tae-se
+2011-2012,2012,Köln,Bundesliga,Kevin McKenna,CAN,"DF,FW",31,1980.0,15.7,1.0,,1.0,,,0.06,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8f61657/Kevin-McKenna
+2011-2012,2012,Köln,Bundesliga,Kevin Pezzoni,GER,"DF,MF",22,1989.0,5.1,1.0,,2.0,,,0.39,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5dc8b1c/Kevin-Pezzoni
+2011-2012,2012,Köln,Bundesliga,Lukas Podolski,GER,"FW,MF",26,1985.0,28.1,18.0,,39.0,,,1.39,,0.38,,3.0,3.0,,,,,,,https://fbref.com/en/players/88f0a9a0/Lukas-Podolski
+2011-2012,2012,Köln,Bundesliga,Martin Lanig,GER,MF,27,1984.0,25.5,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/31e81d8a/Martin-Lanig
+2011-2012,2012,Köln,Bundesliga,Mato Jajalo,BIH,MF,23,1988.0,24.9,3.0,,12.0,,,0.48,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c65eb5f/Mato-Jajalo
+2011-2012,2012,Köln,Bundesliga,Michael Rensing,GER,GK,27,1984.0,32.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c476b0c0/Michael-Rensing
+2011-2012,2012,Köln,Bundesliga,Mikael Ishak,SWE,FW,18,1993.0,3.6,0.0,,2.0,,,0.55,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0c3057a9/Mikael-Ishak
+2011-2012,2012,Köln,Bundesliga,Milivoje Novaković,SVN,FW,32,1979.0,17.9,5.0,,16.0,,,0.89,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/716148b4/Milivoje-Novakovic
+2011-2012,2012,Köln,Bundesliga,Miro Varvodić,CRO,GK,22,1989.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb79c11a/Miro-Varvodic
+2011-2012,2012,Köln,Bundesliga,Mitchell Weiser,GER,"DF,MF",17,1994.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/30c220c3/Mitchell-Weiser
+2011-2012,2012,Köln,Bundesliga,Mišo Brečko,SVN,"DF,MF",27,1984.0,24.1,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b9eca7f/Miso-Brecko
+2011-2012,2012,Köln,Bundesliga,Odise Roshi,ALB,MF,20,1991.0,6.4,1.0,,3.0,,,0.47,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd56b151/Odise-Roshi
+2011-2012,2012,Köln,Bundesliga,Pedro Geromel,BRA,DF,25,1985.0,27.2,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/78f81520/Pedro-Geromel
+2011-2012,2012,Köln,Bundesliga,Sascha Riether,GER,"DF,MF",28,1983.0,32.8,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3cb009c5/Sascha-Riether
+2011-2012,2012,Köln,Bundesliga,Sebastian Freis,GER,"FW,MF",26,1985.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6da334cc/Sebastian-Freis
+2011-2012,2012,Köln,Bundesliga,Sławomir Peszko,POL,MF,26,1985.0,25.4,2.0,,6.0,,,0.24,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/0629adab/Slawomir-Peszko
+2011-2012,2012,Köln,Bundesliga,Tomoaki Makino,JPN,DF,24,1987.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b0b6462/Tomoaki-Makino
+2011-2012,2012,Leverkusen,Bundesliga,André Schürrle,GER,"FW,MF",20,1990.0,29.1,7.0,,27.0,,,0.93,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/ecbb3fdf/Andre-Schurrle
+2011-2012,2012,Leverkusen,Bundesliga,Bastian Oczipka,GER,"DF,FW",22,1989.0,2.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d1661819/Bastian-Oczipka
+2011-2012,2012,Leverkusen,Bundesliga,Bernd Leno,GER,GK,19,1992.0,33.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2628fd2b/Bernd-Leno
+2011-2012,2012,Leverkusen,Bundesliga,Daniel Schwaab,GER,DF,22,1988.0,21.2,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/824bd41a/Daniel-Schwaab
+2011-2012,2012,Leverkusen,Bundesliga,Danny da Costa,GER,"DF,FW",18,1993.0,3.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ddb8f9f/Danny-da-Costa
+2011-2012,2012,Leverkusen,Bundesliga,Dominik Kohr,GER,MF,17,1994.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0fbecd11/Dominik-Kohr
+2011-2012,2012,Leverkusen,Bundesliga,Eren Derdiyok,SUI,FW,23,1988.0,13.6,7.0,,17.0,,,1.25,,0.41,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e133a88/Eren-Derdiyok
+2011-2012,2012,Leverkusen,Bundesliga,Fabian Giefer,GER,GK,21,1990.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbefefdb/Fabian-Giefer
+2011-2012,2012,Leverkusen,Bundesliga,Gonzalo Castro,GER,"DF,MF",24,1987.0,30.1,2.0,,8.0,,,0.27,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/68829001/Gonzalo-Castro
+2011-2012,2012,Leverkusen,Bundesliga,Hanno Balitsch,GER,MF,30,1981.0,5.0,0.0,,1.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b48fa93/Hanno-Balitsch
+2011-2012,2012,Leverkusen,Bundesliga,Karim Bellarabi,GER,"FW,MF",21,1990.0,2.0,1.0,,2.0,,,1.0,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/bee0bab1/Karim-Bellarabi
+2011-2012,2012,Leverkusen,Bundesliga,Lars Bender,GER,"DF,MF",22,1989.0,26.4,4.0,,11.0,,,0.42,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/c50281a0/Lars-Bender
+2011-2012,2012,Leverkusen,Bundesliga,Manuel Friedrich,GER,DF,31,1979.0,19.3,1.0,,2.0,,,0.1,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/789b80e9/Manuel-Friedrich
+2011-2012,2012,Leverkusen,Bundesliga,Michael Ballack,GER,MF,34,1976.0,13.4,2.0,,11.0,,,0.82,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d1b8b6b/Michael-Ballack
+2011-2012,2012,Leverkusen,Bundesliga,Michael Ortega,COL,MF,20,1991.0,3.1,0.0,,1.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e5d46564/Michael-Ortega
+2011-2012,2012,Leverkusen,Bundesliga,Michal Kadlec,CZE,DF,26,1984.0,27.3,1.0,,14.0,,,0.51,,0.07,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0e46b73/Michal-Kadlec
+2011-2012,2012,Leverkusen,Bundesliga,Nicolai Jørgensen,DEN,"FW,MF",20,1991.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dff19848/Nicolai-Jorgensen
+2011-2012,2012,Leverkusen,Bundesliga,Renato Augusto,BRA,MF,23,1988.0,14.9,0.0,,7.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/83a6367a/Renato-Augusto
+2011-2012,2012,Leverkusen,Bundesliga,Samed Yeşil,GER,FW,17,1994.0,0.1,0.0,,1.0,,,9.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c10ac66a/Samed-Yesil
+2011-2012,2012,Leverkusen,Bundesliga,Sidney Sam,GER,"FW,MF",23,1988.0,15.6,4.0,,13.0,,,0.83,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/988d81bd/Sidney-Sam
+2011-2012,2012,Leverkusen,Bundesliga,Simon Rolfes,GER,MF,29,1982.0,20.3,3.0,,10.0,,,0.49,,0.2,,1.0,2.0,,,,,,,https://fbref.com/en/players/be7e7400/Simon-Rolfes
+2011-2012,2012,Leverkusen,Bundesliga,Stefan Kießling,GER,"FW,MF",27,1984.0,29.1,16.0,,38.0,,,1.3,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/c419e035/Stefan-Kiessling
+2011-2012,2012,Leverkusen,Bundesliga,Stefan Reinartz,GER,"DF,MF",22,1989.0,26.1,3.0,,7.0,,,0.27,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/768cdec1/Stefan-Reinartz
+2011-2012,2012,Leverkusen,Bundesliga,Tranquillo Barnetta,SUI,MF,26,1985.0,3.9,0.0,,3.0,,,0.76,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b594e37/Tranquillo-Barnetta
+2011-2012,2012,Leverkusen,Bundesliga,Vedran Ćorluka,CRO,DF,25,1986.0,6.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ceef869/Vedran-Corluka
+2011-2012,2012,Leverkusen,Bundesliga,Ömer Toprak,TUR,DF,22,1989.0,25.3,0.0,,3.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5fd13e9/Omer-Toprak
+2011-2012,2012,M'Gladbach,Bundesliga,Alexander Ring,FIN,MF,20,1991.0,2.5,0.0,,1.0,,,0.39,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6c1221d6/Alexander-Ring
+2011-2012,2012,M'Gladbach,Bundesliga,Amin Younes,GER,"FW,MF",17,1993.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/228f73ae/Amin-Younes
+2011-2012,2012,M'Gladbach,Bundesliga,Dante,BRA,DF,27,1983.0,33.0,0.0,,4.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd2bc67d/Dante
+2011-2012,2012,M'Gladbach,Bundesliga,Filip Daems,BEL,DF,32,1978.0,31.0,3.0,,6.0,,,0.19,,0.0,,3.0,3.0,,,,,,,https://fbref.com/en/players/90484146/Filip-Daems
+2011-2012,2012,M'Gladbach,Bundesliga,Håvard Nordtveit,NOR,"DF,MF",21,1990.0,26.6,1.0,,7.0,,,0.26,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cafd68d/Havard-Nordtveit
+2011-2012,2012,M'Gladbach,Bundesliga,Igor de Camargo,BEL,"FW,MF",28,1983.0,13.7,5.0,,11.0,,,0.8,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/341a40ef/Igor-de-Camargo
+2011-2012,2012,M'Gladbach,Bundesliga,Joshua King,NOR,"FW,MF",19,1992.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/43458538/Joshua-King
+2011-2012,2012,M'Gladbach,Bundesliga,Juan Arango,VEN,MF,31,1980.0,33.6,6.0,,30.0,,,0.89,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/49c057c9/Juan-Arango
+2011-2012,2012,M'Gladbach,Bundesliga,Julian Korb,GER,"DF,MF",19,1992.0,0.2,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/3dffff26/Julian-Korb
+2011-2012,2012,M'Gladbach,Bundesliga,Lukas Rupp,GER,MF,20,1991.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3faa1780/Lukas-Rupp
+2011-2012,2012,M'Gladbach,Bundesliga,Marc-André ter Stegen,GER,GK,19,1992.0,34.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f51e382/Marc-Andre-ter-Stegen
+2011-2012,2012,M'Gladbach,Bundesliga,Marco Reus,GER,"FW,MF",22,1989.0,30.7,18.0,,50.0,,,1.63,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/36a3ff67/Marco-Reus
+2011-2012,2012,M'Gladbach,Bundesliga,Martin Stranzl,AUT,"DF,MF",31,1980.0,19.8,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4786c8d5/Martin-Stranzl
+2011-2012,2012,M'Gladbach,Bundesliga,Mathew Leckie,AUS,"FW,MF",20,1991.0,1.4,0.0,,2.0,,,1.44,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b93b7882/Mathew-Leckie
+2011-2012,2012,M'Gladbach,Bundesliga,Matthias Zimmermann,GER,"DF,MF",19,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e199d5b0/Matthias-Zimmermann
+2011-2012,2012,M'Gladbach,Bundesliga,Mike Hanke,GER,FW,27,1983.0,25.8,8.0,,20.0,,,0.78,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5b438f8/Mike-Hanke
+2011-2012,2012,M'Gladbach,Bundesliga,Oscar Wendt,SWE,"DF,MF",25,1985.0,5.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b69261a0/Oscar-Wendt
+2011-2012,2012,M'Gladbach,Bundesliga,Patrick Herrmann,GER,"FW,MF",20,1991.0,19.2,6.0,,12.0,,,0.63,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/dfb6490a/Patrick-Herrmann
+2011-2012,2012,M'Gladbach,Bundesliga,Raúl Bobadilla,PAR,FW,24,1987.0,5.9,1.0,,8.0,,,1.36,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b285700/Raul-Bobadilla
+2011-2012,2012,M'Gladbach,Bundesliga,Roel Brouwers,NED,DF,29,1981.0,18.1,0.0,,3.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/82f61d83/Roel-Brouwers
+2011-2012,2012,M'Gladbach,Bundesliga,Roman Neustädter,RUS,"DF,MF",23,1988.0,32.1,0.0,,6.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/98d5ecc2/Roman-Neustadter
+2011-2012,2012,M'Gladbach,Bundesliga,Thorben Marx,GER,MF,30,1981.0,7.1,0.0,,1.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/515f7a10/Thorben-Marx
+2011-2012,2012,M'Gladbach,Bundesliga,Tolga Ciğerci,TUR,MF,19,1992.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e17c802/Tolga-Cigerci
+2011-2012,2012,M'Gladbach,Bundesliga,Tony Jantschke,GER,"DF,MF",21,1990.0,31.3,1.0,,4.0,,,0.13,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/34b54da7/Tony-Jantschke
+2011-2012,2012,M'Gladbach,Bundesliga,Yūki Ōtsu,JPN,"FW,MF",21,1990.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2299c35/Yuki-Otsu
+2011-2012,2012,Mainz 05,Bundesliga,Andreas Ivanschitz,AUT,MF,27,1983.0,15.3,6.0,,23.0,,,1.51,,0.13,,3.0,3.0,,,,,,,https://fbref.com/en/players/d045ccb2/Andreas-Ivanschitz
+2011-2012,2012,Mainz 05,Bundesliga,Anthony Ujah,NGA,FW,20,1990.0,4.3,2.0,,5.0,,,1.15,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/99be8fb5/Anthony-Ujah
+2011-2012,2012,Mainz 05,Bundesliga,Bo Svensson,DEN,DF,31,1979.0,6.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/169e872c/Bo-Svensson
+2011-2012,2012,Mainz 05,Bundesliga,Christian Wetklo,GER,GK,31,1980.0,22.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9567b6e2/Christian-Wetklo
+2011-2012,2012,Mainz 05,Bundesliga,Deniz Yılmaz,AZE,FW,23,1988.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f8450e74/Deniz-Yilmaz
+2011-2012,2012,Mainz 05,Bundesliga,Elkin Soto,COL,MF,30,1980.0,29.7,1.0,,6.0,,,0.2,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/47bf23f2/Elkin-Soto
+2011-2012,2012,Mainz 05,Bundesliga,Eric Maxim Choupo-Moting,CMR,"FW,MF",22,1989.0,25.7,10.0,,24.0,,,0.94,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e6bc38c/Eric-Maxim-Choupo-Moting
+2011-2012,2012,Mainz 05,Bundesliga,Eugen Polanski,POL,MF,25,1986.0,21.8,3.0,,6.0,,,0.28,,0.17,,2.0,2.0,,,,,,,https://fbref.com/en/players/fb2a63bb/Eugen-Polanski
+2011-2012,2012,Mainz 05,Bundesliga,Fabian Schönheim,GER,DF,24,1987.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbb16208/Fabian-Schonheim
+2011-2012,2012,Mainz 05,Bundesliga,Heinz Müller,GER,GK,33,1978.0,12.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b983673/Heinz-Muller
+2011-2012,2012,Mainz 05,Bundesliga,Jan Kirchhoff,GER,"DF,MF",20,1990.0,23.7,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a14d04e3/Jan-Kirchhoff
+2011-2012,2012,Mainz 05,Bundesliga,Julian Baumgartlinger,AUT,"DF,MF",23,1988.0,16.5,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/69374ff5/Julian-Baumgartlinger
+2011-2012,2012,Mainz 05,Bundesliga,Malik Fathi,GER,DF,27,1983.0,14.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/067e58bc/Malik-Fathi
+2011-2012,2012,Mainz 05,Bundesliga,Marcel Risse,GER,"DF,FW",21,1989.0,8.0,1.0,,6.0,,,0.75,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/140afefb/Marcel-Risse
+2011-2012,2012,Mainz 05,Bundesliga,Marco Caligiuri,GER,"DF,MF",27,1984.0,23.9,2.0,,12.0,,,0.5,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab417d5f/Marco-Caligiuri
+2011-2012,2012,Mainz 05,Bundesliga,Mario Gavranović,SUI,FW,21,1989.0,1.5,0.0,,1.0,,,0.68,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/aad9c3f3/Mario-Gavranovic
+2011-2012,2012,Mainz 05,Bundesliga,Mohamed Zidan,EGY,FW,29,1981.0,10.0,7.0,,13.0,,,1.3,,0.54,,0.0,0.0,,,,,,,https://fbref.com/en/players/858ecfad/Mohamed-Zidan
+2011-2012,2012,Mainz 05,Bundesliga,Nicolai Müller,GER,"FW,MF",23,1987.0,15.8,4.0,,6.0,,,0.38,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e1df051/Nicolai-Muller
+2011-2012,2012,Mainz 05,Bundesliga,Niko Bungert,GER,DF,24,1986.0,26.9,3.0,,7.0,,,0.26,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e0ab524/Niko-Bungert
+2011-2012,2012,Mainz 05,Bundesliga,Nikolče Noveski,MKD,DF,32,1979.0,23.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7d03597/Nikolce-Noveski
+2011-2012,2012,Mainz 05,Bundesliga,Petar Slišković,CRO,FW,20,1991.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d91aed65/Petar-Sliskovic
+2011-2012,2012,Mainz 05,Bundesliga,Radoslav Zabavník,SVK,"DF,MF",30,1980.0,13.5,0.0,,2.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0778184/Radoslav-Zabavnik
+2011-2012,2012,Mainz 05,Bundesliga,Sami Allagui,TUN,"FW,MF",25,1986.0,12.8,4.0,,13.0,,,1.01,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/96d9f642/Sami-Allagui
+2011-2012,2012,Mainz 05,Bundesliga,Yunus Mallı,TUR,"FW,MF",19,1992.0,5.2,0.0,,5.0,,,0.96,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3722c97/Yunus-Malli
+2011-2012,2012,Mainz 05,Bundesliga,Zdeněk Pospěch,CZE,DF,32,1978.0,23.6,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b69769a6/Zdenek-Pospech
+2011-2012,2012,Mainz 05,Bundesliga,Zoltán Stieber,HUN,"FW,MF",22,1988.0,3.9,0.0,,1.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/495b10e2/Zoltan-Stieber
+2011-2012,2012,Mainz 05,Bundesliga,Ádám Szalai,HUN,FW,23,1987.0,11.8,3.0,,8.0,,,0.68,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/53e07d0b/Adam-Szalai
+2011-2012,2012,Nürnberg,Bundesliga,Adam Hloušek,CZE,"DF,FW",22,1988.0,10.5,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/54e217e3/Adam-Hlousek
+2011-2012,2012,Nürnberg,Bundesliga,Albert Bunjaku,KVX,FW,27,1983.0,6.3,1.0,,7.0,,,1.11,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/3af964c3/Albert-Bunjaku
+2011-2012,2012,Nürnberg,Bundesliga,Alexander Esswein,GER,"FW,MF",21,1990.0,20.2,4.0,,14.0,,,0.69,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/b48215cd/Alexander-Esswein
+2011-2012,2012,Nürnberg,Bundesliga,Alexander Stephan,GER,GK,24,1986.0,7.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f81a9826/Alexander-Stephan
+2011-2012,2012,Nürnberg,Bundesliga,Almog Cohen,ISR,MF,22,1988.0,12.1,0.0,,5.0,,,0.41,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b37ba7a/Almog-Cohen
+2011-2012,2012,Nürnberg,Bundesliga,Christian Eigler,GER,FW,27,1984.0,13.4,1.0,,6.0,,,0.45,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/84a56158/Christian-Eigler
+2011-2012,2012,Nürnberg,Bundesliga,Daniel Didavi,GER,"FW,MF",21,1990.0,17.1,9.0,,20.0,,,1.17,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3096421/Daniel-Didavi
+2011-2012,2012,Nürnberg,Bundesliga,Dominic Maroh,SVN,DF,24,1987.0,19.5,1.0,,4.0,,,0.21,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f30b506/Dominic-Maroh
+2011-2012,2012,Nürnberg,Bundesliga,Hanno Balitsch,GER,MF,30,1981.0,9.8,1.0,,2.0,,,0.2,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b48fa93/Hanno-Balitsch
+2011-2012,2012,Nürnberg,Bundesliga,Javier Pinola,ARG,DF,28,1983.0,16.5,0.0,,4.0,,,0.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/faa5ffa8/Javier-Pinola
+2011-2012,2012,Nürnberg,Bundesliga,Jens Hegeler,GER,"DF,MF",23,1988.0,20.2,1.0,,6.0,,,0.3,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/959d5963/Jens-Hegeler
+2011-2012,2012,Nürnberg,Bundesliga,Julian Wießmeier,GER,"DF,FW",18,1992.0,2.0,0.0,,1.0,,,0.49,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bee54a20/Julian-Wiessmeier
+2011-2012,2012,Nürnberg,Bundesliga,Juri Judt,GER,"DF,MF",25,1986.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e054856a/Juri-Judt
+2011-2012,2012,Nürnberg,Bundesliga,Markus Feulner,GER,MF,29,1982.0,23.5,1.0,,7.0,,,0.3,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee08880b/Markus-Feulner
+2011-2012,2012,Nürnberg,Bundesliga,Markus Mendler,GER,"FW,MF",18,1993.0,3.2,0.0,,2.0,,,0.63,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/068fa372/Markus-Mendler
+2011-2012,2012,Nürnberg,Bundesliga,Marvin Plattenhardt,GER,DF,19,1992.0,8.2,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7aa75bd/Marvin-Plattenhardt
+2011-2012,2012,Nürnberg,Bundesliga,Mike Frantz,GER,"FW,MF",24,1986.0,6.4,1.0,,1.0,,,0.16,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/482b70ad/Mike-Frantz
+2011-2012,2012,Nürnberg,Bundesliga,Patrick Rakovsky,GER,GK,18,1993.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf9bf817/Patrick-Rakovsky
+2011-2012,2012,Nürnberg,Bundesliga,Per Nilsson,SWE,DF,28,1982.0,3.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fea4dba4/Per-Nilsson
+2011-2012,2012,Nürnberg,Bundesliga,Philipp Wollscheid,GER,DF,22,1989.0,32.4,2.0,,8.0,,,0.25,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4cca587/Philipp-Wollscheid
+2011-2012,2012,Nürnberg,Bundesliga,Raphael Schäfer,GER,GK,32,1979.0,24.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ceb3ae23/Raphael-Schafer
+2011-2012,2012,Nürnberg,Bundesliga,Róbert Mak,SVK,"FW,MF",20,1991.0,9.6,2.0,,6.0,,,0.63,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/73fc8cc3/Robert-Mak
+2011-2012,2012,Nürnberg,Bundesliga,Timm Klose,SUI,DF,23,1988.0,12.5,0.0,,2.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f1d07f6/Timm-Klose
+2011-2012,2012,Nürnberg,Bundesliga,Timmy Simons,BEL,"DF,MF",34,1976.0,33.8,4.0,,6.0,,,0.18,,0.17,,3.0,3.0,,,,,,,https://fbref.com/en/players/0b3bd1fc/Timmy-Simons
+2011-2012,2012,Nürnberg,Bundesliga,Timothy Chandler,USA,"DF,MF",21,1990.0,27.9,1.0,,7.0,,,0.25,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/b3b7f5a6/Timothy-Chandler
+2011-2012,2012,Nürnberg,Bundesliga,Tomáš Pekhart,CZE,FW,22,1989.0,28.2,9.0,,27.0,,,0.96,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/20dbf9e0/Tomas-Pekhart
+2011-2012,2012,Nürnberg,Bundesliga,Wilson Kamavuaka,COD,"DF,MF",21,1990.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ee5ef41/Wilson-Kamavuaka
+2011-2012,2012,Schalke 04,Bundesliga,Alexander Baumjohann,GER,MF,24,1987.0,3.5,0.0,,1.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0300e2dc/Alexander-Baumjohann
+2011-2012,2012,Schalke 04,Bundesliga,Atsuto Uchida,JPN,DF,23,1988.0,16.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c81e887/Atsuto-Uchida
+2011-2012,2012,Schalke 04,Bundesliga,Benedikt Höwedes,GER,DF,23,1988.0,20.1,1.0,,4.0,,,0.2,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/d5c04323/Benedikt-Howedes
+2011-2012,2012,Schalke 04,Bundesliga,Chinedu Obasi,NGA,FW,25,1986.0,6.7,1.0,,3.0,,,0.44,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/be26f25e/Chinedu-Obasi
+2011-2012,2012,Schalke 04,Bundesliga,Christian Fuchs,AUT,"DF,MF",25,1986.0,29.0,2.0,,8.0,,,0.28,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/a67a09fb/Christian-Fuchs
+2011-2012,2012,Schalke 04,Bundesliga,Christoph Metzelder,GER,DF,30,1980.0,11.2,1.0,,3.0,,,0.27,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f866377/Christoph-Metzelder
+2011-2012,2012,Schalke 04,Bundesliga,Christoph Moritz,GER,MF,21,1990.0,4.1,0.0,,2.0,,,0.49,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/08a41cc9/Christoph-Moritz
+2011-2012,2012,Schalke 04,Bundesliga,Ciprian Marica,ROU,FW,25,1985.0,4.4,2.0,,5.0,,,1.13,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/3953ae4a/Ciprian-Marica
+2011-2012,2012,Schalke 04,Bundesliga,Edu,BRA,FW,29,1981.0,0.3,0.0,,1.0,,,3.46,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/97e543df/Edu
+2011-2012,2012,Schalke 04,Bundesliga,Jan Morávek,CZE,"FW,MF",21,1989.0,1.6,0.0,,2.0,,,1.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e7d22eae/Jan-Moravek
+2011-2012,2012,Schalke 04,Bundesliga,Jefferson Farfán,PER,"FW,MF",26,1984.0,19.3,4.0,,14.0,,,0.72,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/c886b062/Jefferson-Farfan
+2011-2012,2012,Schalke 04,Bundesliga,Jermaine Jones,USA,MF,29,1981.0,18.3,0.0,,5.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0c577541/Jermaine-Jones
+2011-2012,2012,Schalke 04,Bundesliga,José Manuel Jurado,ESP,MF,25,1986.0,10.9,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/71d4e271/Jose-Manuel-Jurado
+2011-2012,2012,Schalke 04,Bundesliga,Joël Matip,CMR,"DF,MF",19,1991.0,29.2,3.0,,5.0,,,0.17,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/b217ef29/Joel-Matip
+2011-2012,2012,Schalke 04,Bundesliga,Julian Draxler,GER,"FW,MF",17,1993.0,19.6,2.0,,12.0,,,0.61,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a992676/Julian-Draxler
+2011-2012,2012,Schalke 04,Bundesliga,Klaas-Jan Huntelaar,NED,FW,27,1983.0,31.1,29.0,,51.0,,,1.64,,0.45,,6.0,7.0,,,,,,,https://fbref.com/en/players/5042e5c2/Klaas-Jan-Huntelaar
+2011-2012,2012,Schalke 04,Bundesliga,Kyriakos Papadopoulos,GRE,"DF,MF",19,1992.0,28.3,2.0,,10.0,,,0.35,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/931b7c30/Kyriakos-Papadopoulos
+2011-2012,2012,Schalke 04,Bundesliga,Lars Unnerstall,GER,GK,21,1990.0,20.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b1793b0/Lars-Unnerstall
+2011-2012,2012,Schalke 04,Bundesliga,Lewis Holtby,GER,MF,20,1990.0,21.4,6.0,,11.0,,,0.51,,0.55,,0.0,0.0,,,,,,,https://fbref.com/en/players/410ab123/Lewis-Holtby
+2011-2012,2012,Schalke 04,Bundesliga,Marco Höger,GER,"DF,MF",21,1989.0,19.2,1.0,,1.0,,,0.05,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4114f306/Marco-Hoger
+2011-2012,2012,Schalke 04,Bundesliga,Mathias Schober,GER,GK,35,1976.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c171840/Mathias-Schober
+2011-2012,2012,Schalke 04,Bundesliga,Peer Kluge,GER,MF,30,1980.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b448ea2/Peer-Kluge
+2011-2012,2012,Schalke 04,Bundesliga,Ralf Fährmann,GER,GK,22,1988.0,8.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e43fad8/Ralf-Fahrmann
+2011-2012,2012,Schalke 04,Bundesliga,Raúl,ESP,FW,34,1977.0,31.0,15.0,,32.0,,,1.03,,0.47,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b81295d/Raul
+2011-2012,2012,Schalke 04,Bundesliga,Sergio Escudero,ESP,"DF,MF",21,1989.0,4.5,0.0,,1.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b0616e3d/Sergio-Escudero
+2011-2012,2012,Schalke 04,Bundesliga,Teemu Pukki,FIN,FW,21,1990.0,6.8,5.0,,14.0,,,2.06,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/0745b37d/Teemu-Pukki
+2011-2012,2012,Schalke 04,Bundesliga,Tim Hoogland,GER,"DF,MF",26,1985.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/84590c27/Tim-Hoogland
+2011-2012,2012,Schalke 04,Bundesliga,Timo Hildebrand,GER,GK,32,1979.0,5.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/672b5171/Timo-Hildebrand
+2011-2012,2012,Stuttgart,Bundesliga,Antonio Rüdiger,GER,DF,18,1993.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/18b896d6/Antonio-Rudiger
+2011-2012,2012,Stuttgart,Bundesliga,Arthur Boka,CIV,DF,28,1983.0,9.4,0.0,,2.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3abb0642/Arthur-Boka
+2011-2012,2012,Stuttgart,Bundesliga,Cacau,GER,FW,30,1981.0,22.9,8.0,,31.0,,,1.36,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d006974/Cacau
+2011-2012,2012,Stuttgart,Bundesliga,Christian Gentner,GER,MF,25,1985.0,16.1,5.0,,11.0,,,0.68,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/a4f94a0d/Christian-Gentner
+2011-2012,2012,Stuttgart,Bundesliga,Christoph Hemlein,GER,"FW,MF",20,1990.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/83aea392/Christoph-Hemlein
+2011-2012,2012,Stuttgart,Bundesliga,Cristian Molinaro,ITA,"DF,MF",28,1983.0,19.3,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c8c5aed/Cristian-Molinaro
+2011-2012,2012,Stuttgart,Bundesliga,Francisco Javier Rodríguez,MEX,DF,29,1981.0,24.4,2.0,,4.0,,,0.16,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f913875f/Francisco-Javier-Rodriguez
+2011-2012,2012,Stuttgart,Bundesliga,Georg Niedermeier,GER,DF,25,1986.0,14.8,0.0,,2.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8290c915/Georg-Niedermeier
+2011-2012,2012,Stuttgart,Bundesliga,Gōtoku Sakai,JPN,"DF,MF",20,1991.0,14.0,0.0,,2.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c8e25f78/Gotoku-Sakai
+2011-2012,2012,Stuttgart,Bundesliga,Ibrahima Traoré,GUI,MF,23,1988.0,2.9,1.0,,5.0,,,1.74,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/096a77c4/Ibrahima-Traore
+2011-2012,2012,Stuttgart,Bundesliga,Julian Schieber,GER,FW,22,1989.0,10.7,3.0,,10.0,,,0.93,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/37c213cf/Julian-Schieber
+2011-2012,2012,Stuttgart,Bundesliga,Khalid Boulahrouz,NED,DF,29,1981.0,20.4,2.0,,7.0,,,0.34,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/9ccceabb/Khalid-Boulahrouz
+2011-2012,2012,Stuttgart,Bundesliga,Mamadou Bah,GUI,MF,23,1988.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4248e7f/Mamadou-Bah
+2011-2012,2012,Stuttgart,Bundesliga,Martin Harnik,AUT,"FW,MF",24,1987.0,30.8,17.0,,30.0,,,0.97,,0.57,,0.0,0.0,,,,,,,https://fbref.com/en/players/99b7584f/Martin-Harnik
+2011-2012,2012,Stuttgart,Bundesliga,Matthieu Delpierre,FRA,DF,30,1981.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/40019289/Matthieu-Delpierre
+2011-2012,2012,Stuttgart,Bundesliga,Pavel Pogrebnyak,RUS,FW,27,1983.0,6.3,1.0,,3.0,,,0.48,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/f1085969/Pavel-Pogrebnyak
+2011-2012,2012,Stuttgart,Bundesliga,Raphael Holzhauser,AUT,"FW,MF",18,1993.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f9c21da/Raphael-Holzhauser
+2011-2012,2012,Stuttgart,Bundesliga,Serdar Tasci,GER,DF,24,1987.0,27.9,3.0,,6.0,,,0.22,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f5ca4f8/Serdar-Tasci
+2011-2012,2012,Stuttgart,Bundesliga,Shinji Okazaki,JPN,"FW,MF",25,1986.0,17.3,7.0,,18.0,,,1.04,,0.39,,0.0,0.0,,,,,,,https://fbref.com/en/players/68796d61/Shinji-Okazaki
+2011-2012,2012,Stuttgart,Bundesliga,Stefano Celozzi,GER,DF,22,1988.0,1.7,0.0,,1.0,,,0.6,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a3a54f6d/Stefano-Celozzi
+2011-2012,2012,Stuttgart,Bundesliga,Sven Ulreich,GER,GK,22,1988.0,34.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7d3e7da6/Sven-Ulreich
+2011-2012,2012,Stuttgart,Bundesliga,Tamás Hajnal,HUN,MF,30,1981.0,27.4,1.0,,19.0,,,0.69,,0.05,,0.0,0.0,,,,,,,https://fbref.com/en/players/f063492a/Tamas-Hajnal
+2011-2012,2012,Stuttgart,Bundesliga,Timo Gebhart,GER,MF,22,1989.0,3.4,0.0,,3.0,,,0.88,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f2f689cf/Timo-Gebhart
+2011-2012,2012,Stuttgart,Bundesliga,Vedad Ibišević,BIH,FW,26,1984.0,15.0,8.0,,20.0,,,1.33,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3fd9887/Vedad-Ibisevic
+2011-2012,2012,Stuttgart,Bundesliga,William Kvist,DEN,MF,26,1985.0,31.7,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c639185/William-Kvist
+2011-2012,2012,Stuttgart,Bundesliga,Zdravko Kuzmanović,SRB,MF,23,1987.0,20.0,5.0,,17.0,,,0.85,,0.06,,4.0,4.0,,,,,,,https://fbref.com/en/players/6df0dc74/Zdravko-Kuzmanovic
+2011-2012,2012,Werder Bremen,Bundesliga,Aaron Hunt,GER,"FW,MF",24,1986.0,17.7,3.0,,10.0,,,0.56,,0.2,,1.0,1.0,,,,,,,https://fbref.com/en/players/5f9f0531/Aaron-Hunt
+2011-2012,2012,Werder Bremen,Bundesliga,Aleksandar Ignjovski,SRB,"DF,MF",20,1991.0,22.2,0.0,,3.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/63b08315/Aleksandar-Ignjovski
+2011-2012,2012,Werder Bremen,Bundesliga,Aleksandar Stevanović,GER,MF,19,1992.0,1.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/83b7105e/Aleksandar-Stevanovic
+2011-2012,2012,Werder Bremen,Bundesliga,Andreas Wolf,GER,DF,29,1982.0,13.6,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/69758d30/Andreas-Wolf
+2011-2012,2012,Werder Bremen,Bundesliga,Claudio Pizarro,PER,FW,32,1978.0,28.0,18.0,,38.0,,,1.36,,0.42,,2.0,2.0,,,,,,,https://fbref.com/en/players/54b6ee79/Claudio-Pizarro
+2011-2012,2012,Werder Bremen,Bundesliga,Clemens Fritz,GER,"DF,MF",30,1980.0,31.8,1.0,,3.0,,,0.09,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c739b3ad/Clemens-Fritz
+2011-2012,2012,Werder Bremen,Bundesliga,Felix Kroos,GER,"DF,FW",20,1991.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d7faad1/Felix-Kroos
+2011-2012,2012,Werder Bremen,Bundesliga,Florian Hartherz,GER,DF,18,1993.0,9.7,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2644819e/Florian-Hartherz
+2011-2012,2012,Werder Bremen,Bundesliga,Florian Trinks,GER,MF,19,1992.0,2.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bc0b0c06/Florian-Trinks
+2011-2012,2012,Werder Bremen,Bundesliga,François Affolter,SUI,DF,20,1991.0,12.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3bab978e/Francois-Affolter
+2011-2012,2012,Werder Bremen,Bundesliga,Lennart Thy,GER,FW,19,1992.0,1.7,0.0,,1.0,,,0.58,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/af31925d/Lennart-Thy
+2011-2012,2012,Werder Bremen,Bundesliga,Lukas Schmitz,GER,"DF,MF",22,1988.0,21.2,0.0,,4.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f11a5b76/Lukas-Schmitz
+2011-2012,2012,Werder Bremen,Bundesliga,Marko Arnautović,AUT,"FW,MF",22,1989.0,10.7,6.0,,16.0,,,1.49,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/00459419/Marko-Arnautovic
+2011-2012,2012,Werder Bremen,Bundesliga,Marko Marin,GER,"FW,MF",22,1989.0,14.9,1.0,,10.0,,,0.67,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/a022e78c/Marko-Marin
+2011-2012,2012,Werder Bremen,Bundesliga,Markus Rosenberg,SWE,FW,28,1982.0,26.2,10.0,,36.0,,,1.37,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/5faa73aa/Markus-Rosenberg
+2011-2012,2012,Werder Bremen,Bundesliga,Mehmet Ekici,TUR,MF,21,1990.0,10.5,1.0,,9.0,,,0.86,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/2bdde229/Mehmet-Ekici
+2011-2012,2012,Werder Bremen,Bundesliga,Mikaël Silvestre,FRA,DF,33,1977.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4dde97ea/Mikael-Silvestre
+2011-2012,2012,Werder Bremen,Bundesliga,Naldo,BRA,DF,28,1982.0,13.1,3.0,,8.0,,,0.61,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/03bd0bf4/Naldo
+2011-2012,2012,Werder Bremen,Bundesliga,Niclas Füllkrug,GER,FW,18,1993.0,3.6,1.0,,3.0,,,0.84,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f16405e/Niclas-Fullkrug
+2011-2012,2012,Werder Bremen,Bundesliga,Per Mertesacker,GER,DF,26,1984.0,4.0,0.0,,1.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5be28712/Per-Mertesacker
+2011-2012,2012,Werder Bremen,Bundesliga,Philipp Bargfrede,GER,MF,22,1989.0,20.6,0.0,,3.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f7cd8f1/Philipp-Bargfrede
+2011-2012,2012,Werder Bremen,Bundesliga,Sandro Wagner,GER,FW,23,1987.0,1.6,0.0,,3.0,,,1.91,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/61b0b44d/Sandro-Wagner
+2011-2012,2012,Werder Bremen,Bundesliga,Sebastian Boenisch,POL,DF,24,1987.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6a25eeb/Sebastian-Boenisch
+2011-2012,2012,Werder Bremen,Bundesliga,Sebastian Mielitz,GER,GK,22,1989.0,6.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/51d90d26/Sebastian-Mielitz
+2011-2012,2012,Werder Bremen,Bundesliga,Sebastian Prödl,AUT,"DF,MF",24,1987.0,11.8,2.0,,3.0,,,0.25,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5e6d08d/Sebastian-Prodl
+2011-2012,2012,Werder Bremen,Bundesliga,Sokratis Papastathopoulos,GRE,DF,23,1988.0,28.2,1.0,,3.0,,,0.11,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/b682dcf6/Sokratis-Papastathopoulos
+2011-2012,2012,Werder Bremen,Bundesliga,Tim Borowski,GER,MF,31,1980.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc595d51/Tim-Borowski
+2011-2012,2012,Werder Bremen,Bundesliga,Tim Wiese,GER,GK,29,1981.0,27.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f676dd8/Tim-Wiese
+2011-2012,2012,Werder Bremen,Bundesliga,Tom Trybull,GER,"DF,MF",18,1993.0,12.2,1.0,,3.0,,,0.25,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/552aa16c/Tom-Trybull
+2011-2012,2012,Werder Bremen,Bundesliga,Wesley,BRA,MF,24,1987.0,2.0,1.0,,1.0,,,0.51,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea3f3bfd/Wesley
+2011-2012,2012,Werder Bremen,Bundesliga,Zlatko Junuzović,AUT,"FW,MF",23,1987.0,13.2,0.0,,4.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/dba67bc4/Zlatko-Junuzovic
+2011-2012,2012,Wolfsburg,Bundesliga,Alexander Hleb,BLR,MF,30,1981.0,2.0,1.0,,1.0,,,0.49,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/35cf43aa/Alexander-Hleb
+2011-2012,2012,Wolfsburg,Bundesliga,Alexander Madlung,GER,DF,29,1982.0,16.8,1.0,,6.0,,,0.36,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/aea3d481/Alexander-Madlung
+2011-2012,2012,Wolfsburg,Bundesliga,Ashkan Dejagah,IRN,"FW,MF",25,1986.0,22.1,3.0,,10.0,,,0.45,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/5171db60/Ashkan-Dejagah
+2011-2012,2012,Wolfsburg,Bundesliga,Bjarne Thoelke,GER,DF,19,1992.0,4.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4597502/Bjarne-Thoelke
+2011-2012,2012,Wolfsburg,Bundesliga,Chris,BRA,"DF,MF",32,1978.0,6.4,1.0,,3.0,,,0.47,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e5ecc12/Chris
+2011-2012,2012,Wolfsburg,Bundesliga,Christian Träsch,GER,"DF,MF",23,1987.0,29.2,0.0,,6.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/21aa2700/Christian-Trasch
+2011-2012,2012,Wolfsburg,Bundesliga,Diego Benaglio,SUI,GK,27,1983.0,32.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7e7937d/Diego-Benaglio
+2011-2012,2012,Wolfsburg,Bundesliga,Felipe Aliste Lopes,BRA,DF,23,1987.0,13.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ffc33b67/Felipe-Aliste-Lopes
+2011-2012,2012,Wolfsburg,Bundesliga,Giovanni Sio,CIV,"FW,MF",22,1989.0,3.4,0.0,,6.0,,,1.78,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0fe7f7bc/Giovanni-Sio
+2011-2012,2012,Wolfsburg,Bundesliga,Hasan Salihamidžić,BIH,"DF,MF",34,1977.0,8.8,3.0,,5.0,,,0.57,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1366d68/Hasan-Salihamidzic
+2011-2012,2012,Wolfsburg,Bundesliga,Hrvoje Čale,CRO,DF,26,1985.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/daa35a40/Hrvoje-Cale
+2011-2012,2012,Wolfsburg,Bundesliga,Ibrahim Sissoko,CIV,FW,19,1991.0,1.0,0.0,,2.0,,,2.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/77ac4b7a/Ibrahim-Sissoko
+2011-2012,2012,Wolfsburg,Bundesliga,Jan Polák,CZE,MF,30,1981.0,12.2,0.0,,4.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c36c5174/Jan-Polak
+2011-2012,2012,Wolfsburg,Bundesliga,Josué,BRA,MF,32,1979.0,22.4,0.0,,3.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7f8dc27/Josue
+2011-2012,2012,Wolfsburg,Bundesliga,Koo Ja-cheol,KOR,MF,22,1989.0,6.2,0.0,,1.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c05e082/Koo-Ja-cheol
+2011-2012,2012,Wolfsburg,Bundesliga,Makoto Hasebe,JPN,"DF,MF",27,1984.0,19.4,1.0,,2.0,,,0.1,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9ab16552/Makoto-Hasebe
+2011-2012,2012,Wolfsburg,Bundesliga,Marcel Schäfer,GER,"DF,MF",27,1984.0,33.5,5.0,,12.0,,,0.36,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/11b349cf/Marcel-Schafer
+2011-2012,2012,Wolfsburg,Bundesliga,Marco Russ,GER,"DF,MF",25,1985.0,21.9,1.0,,4.0,,,0.18,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/e26c4233/Marco-Russ
+2011-2012,2012,Wolfsburg,Bundesliga,Mario Mandžukić,CRO,"FW,MF",25,1986.0,30.2,12.0,,43.0,,,1.42,,0.26,,1.0,1.0,,,,,,,https://fbref.com/en/players/afa0d4e0/Mario-Mandzukic
+2011-2012,2012,Wolfsburg,Bundesliga,Marwin Hitz,SUI,GK,23,1987.0,1.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e7ff968/Marwin-Hitz
+2011-2012,2012,Wolfsburg,Bundesliga,Maximilian Arnold,GER,MF,17,1994.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/86e119e0/Maximilian-Arnold
+2011-2012,2012,Wolfsburg,Bundesliga,Michael Schulze,GER,DF,22,1989.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8bccadbe/Michael-Schulze
+2011-2012,2012,Wolfsburg,Bundesliga,Patrick Helmes,GER,FW,27,1984.0,14.4,12.0,,25.0,,,1.73,,0.44,,1.0,1.0,,,,,,,https://fbref.com/en/players/0bbc9101/Patrick-Helmes
+2011-2012,2012,Wolfsburg,Bundesliga,Patrick Ochs,GER,"DF,MF",27,1984.0,8.4,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/20eb7a41/Patrick-Ochs
+2011-2012,2012,Wolfsburg,Bundesliga,Petr Jiráček,CZE,MF,25,1986.0,8.7,2.0,,3.0,,,0.35,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/81b013ec/Petr-Jiracek
+2011-2012,2012,Wolfsburg,Bundesliga,Rasmus Jönsson,SWE,"FW,MF",21,1990.0,4.1,0.0,,4.0,,,0.97,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bc7f2706/Rasmus-Jonsson
+2011-2012,2012,Wolfsburg,Bundesliga,Ricardo Rodríguez,SUI,"DF,MF",18,1992.0,17.0,0.0,,5.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f78ad23/Ricardo-Rodriguez
+2011-2012,2012,Wolfsburg,Bundesliga,Robin Knoche,GER,DF,19,1992.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6bd5cd5d/Robin-Knoche
+2011-2012,2012,Wolfsburg,Bundesliga,Sebastian Polter,GER,FW,20,1991.0,3.9,2.0,,10.0,,,2.55,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/3745e8bd/Sebastian-Polter
+2011-2012,2012,Wolfsburg,Bundesliga,Sebastian Schindzielorz,GER,MF,32,1979.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b813dfd2/Sebastian-Schindzielorz
+2011-2012,2012,Wolfsburg,Bundesliga,Simon Kjær,DEN,DF,22,1989.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b8a56ce/Simon-Kjaer
+2011-2012,2012,Wolfsburg,Bundesliga,Sotirios Kyrgiakos,GRE,DF,32,1979.0,6.5,0.0,,1.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2bc82fdc/Sotirios-Kyrgiakos
+2011-2012,2012,Wolfsburg,Bundesliga,Srđan Lakić,CRO,FW,27,1983.0,5.9,0.0,,3.0,,,0.51,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed3438d7/Srdjan-Lakic
+2011-2012,2012,Wolfsburg,Bundesliga,Thomas Hitzlsperger,GER,MF,29,1982.0,3.1,0.0,,1.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2757060a/Thomas-Hitzlsperger
+2011-2012,2012,Wolfsburg,Bundesliga,Vieirinha,POR,"DF,FW",25,1986.0,5.7,0.0,,3.0,,,0.53,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/779fe525/Vieirinha
+2011-2012,2012,Wolfsburg,Bundesliga,Yohandry Orozco,VEN,"FW,MF",20,1991.0,3.3,0.0,,2.0,,,0.6,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c8d4f5e/Yohandry-Orozco

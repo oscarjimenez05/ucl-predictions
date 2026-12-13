@@ -1,0 +1,545 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2009-2010,2010,Almería,La Liga,Albert Crusat,ESP,"FW,MF",27,1982.0,28.8,7.0,,18.0,,,0.63,,0.39,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba027002/Albert-Crusat
+2009-2010,2010,Almería,La Liga,Chico,ESP,DF,22,1987.0,25.8,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/95825cf2/Chico
+2009-2010,2010,Almería,La Liga,Corona,ESP,MF,28,1981.0,13.6,1.0,,6.0,,,0.44,,0.0,,1.0,2.0,,,,,,,https://fbref.com/en/players/4798bc33/Corona
+2009-2010,2010,Almería,La Liga,David Rodríguez,ESP,FW,23,1986.0,2.6,1.0,,3.0,,,1.17,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/bae862bf/David-Rodriguez
+2009-2010,2010,Almería,La Liga,Diego Alves,BRA,GK,24,1985.0,36.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/12421a7c/Diego-Alves
+2009-2010,2010,Almería,La Liga,Domingo Cisma,ESP,DF,27,1982.0,28.8,3.0,,12.0,,,0.42,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d85b73c/Domingo-Cisma
+2009-2010,2010,Almería,La Liga,Esteban,ESP,GK,34,1975.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4fc2638/Esteban
+2009-2010,2010,Almería,La Liga,Esteban Solari,ARG,FW,29,1980.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f02b56b/Esteban-Solari
+2009-2010,2010,Almería,La Liga,Fabián Vargas,COL,MF,29,1980.0,5.2,0.0,,2.0,,,0.39,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/37a8a372/Fabian-Vargas
+2009-2010,2010,Almería,La Liga,Fernando Soriano,ESP,MF,29,1979.0,31.8,7.0,,33.0,,,1.04,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/1aa72854/Fernando-Soriano
+2009-2010,2010,Almería,La Liga,Guilherme Santos,BRA,"DF,MF",21,1988.0,11.2,1.0,,3.0,,,0.27,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ffd78d3d/Guilherme-Santos
+2009-2010,2010,Almería,La Liga,Henok Goitom,ERI,FW,24,1984.0,11.5,1.0,,5.0,,,0.43,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3680236/Henok-Goitom
+2009-2010,2010,Almería,La Liga,Hernán Bernardello,ARG,MF,22,1986.0,33.7,0.0,,4.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/dec04537/Hernan-Bernardello
+2009-2010,2010,Almería,La Liga,Hernán Pellerano,ARG,DF,25,1984.0,17.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/027f513e/Hernan-Pellerano
+2009-2010,2010,Almería,La Liga,José Ortiz Bernal,ESP,"FW,MF",31,1977.0,2.5,1.0,,3.0,,,1.19,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/60393076/Jose-Ortiz-Bernal
+2009-2010,2010,Almería,La Liga,Juan Manuel Ortiz,ESP,"DF,MF",27,1982.0,23.3,2.0,,8.0,,,0.34,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/77513881/Juan-Manuel-Ortiz
+2009-2010,2010,Almería,La Liga,Kalu Uche,NGA,"FW,MF",26,1982.0,22.7,9.0,,34.0,,,1.5,,0.24,,1.0,1.0,,,,,,,https://fbref.com/en/players/6cc97b1d/Kalu-Uche
+2009-2010,2010,Almería,La Liga,Leonardo Borzani,ARG,MF,27,1982.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c61d56c1/Leonardo-Borzani
+2009-2010,2010,Almería,La Liga,Michel,BRA,DF,19,1990.0,26.2,1.0,,2.0,,,0.08,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/05384ea1/Michel
+2009-2010,2010,Almería,La Liga,Miguel Ángel Nieto,ESP,MF,23,1986.0,4.6,0.0,,2.0,,,0.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3a935b70/Miguel-Angel-Nieto
+2009-2010,2010,Almería,La Liga,Modeste M'bami,CMR,MF,26,1982.0,26.6,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/82ec2963/Modeste-Mbami
+2009-2010,2010,Almería,La Liga,Pablo Piatti,ARG,"FW,MF",20,1989.0,27.6,6.0,,24.0,,,0.87,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/48e89655/Pablo-Piatti
+2009-2010,2010,Almería,La Liga,Santiago Acasiete,PER,DF,31,1977.0,30.4,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/39168d69/Santiago-Acasiete
+2009-2010,2010,Almería,La Liga,Álex Quillo,ESP,MF,22,1986.0,0.2,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/3110aa90/Alex-Quillo
+2009-2010,2010,Athletic Club,La Liga,Aitor Ocio,ESP,DF,32,1976.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1c8639b/Aitor-Ocio
+2009-2010,2010,Athletic Club,La Liga,Ander Iturraspe,ESP,MF,20,1989.0,9.7,0.0,,3.0,,,0.31,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6dce77a5/Ander-Iturraspe
+2009-2010,2010,Athletic Club,La Liga,Andoni Iraola,ESP,"DF,MF",27,1982.0,35.8,2.0,,5.0,,,0.14,,0.2,,1.0,2.0,,,,,,,https://fbref.com/en/players/f4bbed41/Andoni-Iraola
+2009-2010,2010,Athletic Club,La Liga,Armando,ESP,GK,38,1971.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/af8f7643/Armando
+2009-2010,2010,Athletic Club,La Liga,Carlos Gurpegui,ESP,"DF,MF",28,1980.0,27.0,1.0,,5.0,,,0.18,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/6920be59/Carlos-Gurpegui
+2009-2010,2010,Athletic Club,La Liga,David López,ESP,MF,26,1982.0,7.2,0.0,,4.0,,,0.56,,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/a698164e/David-Lopez
+2009-2010,2010,Athletic Club,La Liga,Eneko Bóveda,ESP,DF,20,1988.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1771f2c1/Eneko-Boveda
+2009-2010,2010,Athletic Club,La Liga,Fernando Amorebieta,VEN,DF,24,1985.0,33.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2bbc0ec/Fernando-Amorebieta
+2009-2010,2010,Athletic Club,La Liga,Fernando Llorente,ESP,FW,24,1985.0,31.6,14.0,,61.0,,,1.93,,0.16,,4.0,5.0,,,,,,,https://fbref.com/en/players/82dbf623/Fernando-Llorente
+2009-2010,2010,Athletic Club,La Liga,Francisco Yeste,ESP,MF,29,1979.0,12.4,2.0,,4.0,,,0.32,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b3e6045/Francisco-Yeste
+2009-2010,2010,Athletic Club,La Liga,Gaizka Toquero,ESP,"FW,MF",24,1984.0,24.4,8.0,,30.0,,,1.23,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/b78144a6/Gaizka-Toquero
+2009-2010,2010,Athletic Club,La Liga,Gorka Iraizoz,ESP,GK,28,1981.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/26f2473f/Gorka-Iraizoz
+2009-2010,2010,Athletic Club,La Liga,Igor Gabilondo,ESP,MF,30,1979.0,14.9,3.0,,10.0,,,0.67,,0.3,,0.0,1.0,,,,,,,https://fbref.com/en/players/4ce0dff0/Igor-Gabilondo
+2009-2010,2010,Athletic Club,La Liga,Iker Muniain,ESP,"FW,MF",16,1992.0,9.9,4.0,,12.0,,,1.22,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c05dfb74/Iker-Muniain
+2009-2010,2010,Athletic Club,La Liga,Ion Vélez,ESP,FW,24,1985.0,1.2,0.0,,2.0,,,1.62,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3a6c16de/Ion-Velez
+2009-2010,2010,Athletic Club,La Liga,Isaac Aketxe,ESP,"FW,MF",20,1989.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a2085323/Isaac-Aketxe
+2009-2010,2010,Athletic Club,La Liga,Iñaki Muñoz,ESP,MF,31,1978.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/47a19ca1/Inaki-Munoz
+2009-2010,2010,Athletic Club,La Liga,Iñigo Díaz de Cerio,ESP,FW,25,1984.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/757bd109/Inigo-Diaz-de-Cerio
+2009-2010,2010,Athletic Club,La Liga,Iñigo Pérez,ESP,MF,21,1988.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bc61cc65/Inigo-Perez
+2009-2010,2010,Athletic Club,La Liga,Javi Martínez,ESP,"DF,MF",20,1988.0,33.2,6.0,,22.0,,,0.66,,0.27,,0.0,1.0,,,,,,,https://fbref.com/en/players/7f97771d/Javi-Martinez
+2009-2010,2010,Athletic Club,La Liga,Joseba Etxeberria,ESP,"FW,MF",31,1977.0,3.0,0.0,,1.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/756aa908/Joseba-Etxeberria
+2009-2010,2010,Athletic Club,La Liga,Koikili Lertxundi,ESP,DF,28,1980.0,19.2,0.0,,3.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/066272e4/Koikili-Lertxundi
+2009-2010,2010,Athletic Club,La Liga,Markel Susaeta,ESP,"FW,MF",21,1987.0,25.8,4.0,,20.0,,,0.77,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/6fd1ba62/Markel-Susaeta
+2009-2010,2010,Athletic Club,La Liga,Mikel San José,ESP,"DF,MF",20,1989.0,24.0,1.0,,3.0,,,0.12,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/003a5c72/Mikel-San-Jose
+2009-2010,2010,Athletic Club,La Liga,Pablo Orbaiz,ESP,MF,30,1979.0,14.9,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3654d355/Pablo-Orbaiz
+2009-2010,2010,Athletic Club,La Liga,Ustaritz,ESP,DF,26,1983.0,13.9,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/49f85a05/Ustaritz
+2009-2010,2010,Athletic Club,La Liga,Xabier Castillo,CRO,DF,23,1986.0,17.7,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/638dc43b/Xabier-Castillo
+2009-2010,2010,Athletic Club,La Liga,Xabier Etxeita,ESP,DF,21,1987.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a895384/Xabier-Etxeita
+2009-2010,2010,Athletic Club,La Liga,Óscar de Marcos,ESP,"DF,FW",20,1989.0,10.3,1.0,,11.0,,,1.07,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f323c71/Oscar-de-Marcos
+2009-2010,2010,Atlético Madrid,La Liga,Antonio López,ESP,"DF,MF",27,1981.0,28.6,2.0,,6.0,,,0.21,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/e55190d5/Antonio-Lopez
+2009-2010,2010,Atlético Madrid,La Liga,Borja Bastón,ESP,FW,16,1992.0,0.2,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/8c44e37b/Borja-Baston
+2009-2010,2010,Atlético Madrid,La Liga,Cléber Santana,BRA,MF,28,1981.0,9.3,1.0,,9.0,,,0.97,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/bed73c6e/Cleber-Santana
+2009-2010,2010,Atlético Madrid,La Liga,David de Gea,ESP,GK,18,1990.0,19.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ba6d84e/David-de-Gea
+2009-2010,2010,Atlético Madrid,La Liga,Diego Forlán,URU,"FW,MF",30,1979.0,28.3,18.0,,60.0,,,2.12,,0.25,,3.0,5.0,,,,,,,https://fbref.com/en/players/d87d0dfc/Diego-Forlan
+2009-2010,2010,Atlético Madrid,La Liga,Eduardo Salvio,ARG,"FW,MF",19,1990.0,6.7,2.0,,9.0,,,1.35,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f424f35/Eduardo-Salvio
+2009-2010,2010,Atlético Madrid,La Liga,Florent Sinama Pongolle,FRA,FW,24,1984.0,3.4,0.0,,2.0,,,0.59,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f222974d/Florent-Sinama-Pongolle
+2009-2010,2010,Atlético Madrid,La Liga,Ibrahima Baldé,SEN,FW,20,1989.0,5.8,3.0,,5.0,,,0.87,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/573b6680/Ibrahima-Balde
+2009-2010,2010,Atlético Madrid,La Liga,Ignacio Camacho,ESP,MF,19,1990.0,6.0,0.0,,1.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ed9b33a/Ignacio-Camacho
+2009-2010,2010,Atlético Madrid,La Liga,Joel Robles,ESP,GK,19,1990.0,1.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cda0b317/Joel-Robles
+2009-2010,2010,Atlético Madrid,La Liga,John Heitinga,NED,"DF,MF",25,1983.0,1.0,0.0,,1.0,,,1.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2661360d/John-Heitinga
+2009-2010,2010,Atlético Madrid,La Liga,Jorge Molino,ESP,FW,21,1988.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/02d31c66/Jorge-Molino
+2009-2010,2010,Atlético Madrid,La Liga,José Antonio Reyes,ESP,MF,25,1983.0,18.9,2.0,,20.0,,,1.06,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/19058f02/Jose-Antonio-Reyes
+2009-2010,2010,Atlético Madrid,La Liga,José Manuel Jurado,ESP,MF,23,1986.0,30.0,7.0,,29.0,,,0.97,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/71d4e271/Jose-Manuel-Jurado
+2009-2010,2010,Atlético Madrid,La Liga,Juan Valera Espín,ESP,"DF,MF",24,1984.0,18.3,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/947fa33c/Juan-Valera-Espin
+2009-2010,2010,Atlético Madrid,La Liga,Juanito,ESP,DF,33,1976.0,15.7,2.0,,5.0,,,0.32,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/3a6a5b63/Juanito
+2009-2010,2010,Atlético Madrid,La Liga,Keko,ESP,"FW,MF",17,1991.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1512328c/Keko
+2009-2010,2010,Atlético Madrid,La Liga,Koke,ESP,MF,17,1992.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/55126f3b/Koke
+2009-2010,2010,Atlético Madrid,La Liga,Leandro Cabrera,URU,DF,18,1991.0,4.0,0.0,,1.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/69cbc8b6/Leandro-Cabrera
+2009-2010,2010,Atlético Madrid,La Liga,Luis Amaranto Perea,COL,DF,30,1979.0,27.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff1988a5/Luis-Amaranto-Perea
+2009-2010,2010,Atlético Madrid,La Liga,Mariano Pernía,ESP,DF,32,1977.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f28a2f7/Mariano-Pernia
+2009-2010,2010,Atlético Madrid,La Liga,Maxi Rodríguez,ARG,"FW,MF",28,1981.0,8.4,2.0,,5.0,,,0.6,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f06b1e0/Maxi-Rodriguez
+2009-2010,2010,Atlético Madrid,La Liga,Pablo Ibáñez,ESP,DF,27,1981.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/23ca89f2/Pablo-Ibanez
+2009-2010,2010,Atlético Madrid,La Liga,Paulo Assunção,BRA,MF,29,1980.0,27.6,1.0,,2.0,,,0.07,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/41b7a8cf/Paulo-Assuncao
+2009-2010,2010,Atlético Madrid,La Liga,Raúl García,ESP,"FW,MF",23,1986.0,11.5,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b418dbd4/Raul-Garcia
+2009-2010,2010,Atlético Madrid,La Liga,Roberto,ESP,GK,23,1986.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba3ca78f/Roberto
+2009-2010,2010,Atlético Madrid,La Liga,Rubén Pérez,ESP,MF,20,1989.0,0.1,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/3c7bc9bd/Ruben-Perez
+2009-2010,2010,Atlético Madrid,La Liga,Sergio Agüero,ARG,FW,21,1988.0,24.4,12.0,,45.0,,,1.84,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d034881/Sergio-Aguero
+2009-2010,2010,Atlético Madrid,La Liga,Sergio Asenjo,ESP,GK,20,1989.0,14.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f0ea33f/Sergio-Asenjo
+2009-2010,2010,Atlético Madrid,La Liga,Simão Sabrosa,POR,MF,29,1979.0,26.7,2.0,,16.0,,,0.6,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/76a65612/Simao-Sabrosa
+2009-2010,2010,Atlético Madrid,La Liga,Tiago Mendes,POR,MF,28,1981.0,16.1,2.0,,4.0,,,0.25,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e0f7b89/Tiago-Mendes
+2009-2010,2010,Atlético Madrid,La Liga,Tomáš Ujfaluši,CZE,DF,31,1978.0,26.3,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/37d34e0a/Tomas-Ujfalusi
+2009-2010,2010,Atlético Madrid,La Liga,Álvaro Domínguez,ESP,DF,20,1989.0,24.7,0.0,,3.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd0a9411/Alvaro-Dominguez
+2009-2010,2010,Barcelona,La Liga,Andreu Fontàs,ESP,DF,19,1989.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f138d5a/Andreu-Fontas
+2009-2010,2010,Barcelona,La Liga,Andrés Iniesta,ESP,MF,25,1984.0,21.2,1.0,,10.0,,,0.47,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfd65a29/Andres-Iniesta
+2009-2010,2010,Barcelona,La Liga,Bojan Krkić,ESP,"FW,MF",18,1990.0,11.4,8.0,,18.0,,,1.58,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/9fa0a0b8/Bojan-Krkic
+2009-2010,2010,Barcelona,La Liga,Carles Puyol,ESP,DF,31,1978.0,30.1,1.0,,2.0,,,0.07,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c0bda9b/Carles-Puyol
+2009-2010,2010,Barcelona,La Liga,Dani Alves,BRA,"DF,MF",26,1983.0,27.7,3.0,,5.0,,,0.18,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/c9e99e49/Dani-Alves
+2009-2010,2010,Barcelona,La Liga,Dmytro Chygrynskiy,UKR,DF,22,1986.0,9.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b20f5a66/Dmytro-Chygrynskiy
+2009-2010,2010,Barcelona,La Liga,Gabriel Milito,ARG,DF,28,1980.0,8.7,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/095009cc/Gabriel-Milito
+2009-2010,2010,Barcelona,La Liga,Gerard Piqué,ESP,DF,22,1987.0,28.2,2.0,,5.0,,,0.18,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/adfc9123/Gerard-Pique
+2009-2010,2010,Barcelona,La Liga,Jeffrén Suárez,VEN,"FW,MF",21,1988.0,4.5,2.0,,3.0,,,0.67,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/01e9c0a6/Jeffren-Suarez
+2009-2010,2010,Barcelona,La Liga,Jonathan dos Santos,MEX,MF,19,1990.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/91872dec/Jonathan-dos-Santos
+2009-2010,2010,Barcelona,La Liga,Lionel Messi,ARG,"FW,MF",22,1987.0,31.2,34.0,,104.0,,,3.34,,0.32,,1.0,1.0,,,,,,,https://fbref.com/en/players/d70ce98e/Lionel-Messi
+2009-2010,2010,Barcelona,La Liga,Marc Bartra,ESP,DF,18,1991.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b742cc0d/Marc-Bartra
+2009-2010,2010,Barcelona,La Liga,Maxwell,BRA,DF,27,1981.0,24.0,0.0,,3.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f08cece/Maxwell
+2009-2010,2010,Barcelona,La Liga,Pedro,ESP,"FW,MF",22,1987.0,23.2,12.0,,31.0,,,1.34,,0.39,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ca7254a/Pedro
+2009-2010,2010,Barcelona,La Liga,Rafael Márquez,MEX,"DF,MF",30,1979.0,8.6,1.0,,4.0,,,0.47,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce067ffe/Rafael-Marquez
+2009-2010,2010,Barcelona,La Liga,Sergio Busquets,ESP,MF,21,1988.0,25.8,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ab0ea87/Sergio-Busquets
+2009-2010,2010,Barcelona,La Liga,Seydou Keita,MLI,MF,29,1980.0,23.3,6.0,,16.0,,,0.69,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/500c4e9b/Seydou-Keita
+2009-2010,2010,Barcelona,La Liga,Thiago Alcántara,ESP,MF,18,1991.0,0.2,1.0,,1.0,,,6.0,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/77e84962/Thiago-Alcantara
+2009-2010,2010,Barcelona,La Liga,Thierry Henry,FRA,FW,31,1977.0,13.6,4.0,,21.0,,,1.55,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0c5ee74/Thierry-Henry
+2009-2010,2010,Barcelona,La Liga,Víctor Valdés,ESP,GK,27,1982.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e029e404/Victor-Valdes
+2009-2010,2010,Barcelona,La Liga,Xavi,ESP,MF,29,1980.0,31.1,3.0,,21.0,,,0.68,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1b4188c/Xavi
+2009-2010,2010,Barcelona,La Liga,Yaya Touré,CIV,MF,26,1983.0,16.5,1.0,,5.0,,,0.3,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/c204f844/Yaya-Toure
+2009-2010,2010,Barcelona,La Liga,Zlatan Ibrahimović,SWE,FW,27,1981.0,22.7,16.0,,60.0,,,2.65,,0.23,,2.0,2.0,,,,,,,https://fbref.com/en/players/4cde5509/Zlatan-Ibrahimovic
+2009-2010,2010,Barcelona,La Liga,Éric Abidal,FRA,DF,29,1979.0,15.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/016828bd/Eric-Abidal
+2009-2010,2010,Espanyol,La Liga,Azrack Mahamat,CHA,"DF,MF",21,1988.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/90240ceb/Azrack-Mahamat
+2009-2010,2010,Espanyol,La Liga,Ben Sahar,ISR,"FW,MF",19,1989.0,6.7,1.0,,5.0,,,0.75,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb87ec70/Ben-Sahar
+2009-2010,2010,Espanyol,La Liga,Carlos Kameni,CMR,GK,25,1984.0,30.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/867c7fb3/Carlos-Kameni
+2009-2010,2010,Espanyol,La Liga,Cristian Álvarez,ARG,GK,23,1985.0,7.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/87e89eb4/Cristian-Alvarez
+2009-2010,2010,Espanyol,La Liga,Dani Osvaldo,ITA,FW,23,1986.0,15.7,7.0,,26.0,,,1.65,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f0eba4f/Dani-Osvaldo
+2009-2010,2010,Espanyol,La Liga,David García,ESP,DF,28,1981.0,20.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f47bf593/David-Garcia
+2009-2010,2010,Espanyol,La Liga,Dídac Vilà,ESP,DF,20,1989.0,10.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bad38a94/Didac-Vila
+2009-2010,2010,Espanyol,La Liga,Facundo Roncaglia,ARG,DF,22,1987.0,16.0,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/51e3954c/Facundo-Roncaglia
+2009-2010,2010,Espanyol,La Liga,Fernando Marqués,ESP,MF,24,1984.0,10.2,1.0,,5.0,,,0.49,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/71cccc52/Fernando-Marques
+2009-2010,2010,Espanyol,La Liga,Ferran Corominas,ESP,"FW,MF",26,1983.0,11.8,1.0,,4.0,,,0.34,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/46d0c528/Ferran-Corominas
+2009-2010,2010,Espanyol,La Liga,Iván Alonso,URU,FW,30,1979.0,18.9,5.0,,19.0,,,1.0,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/80084c87/Ivan-Alonso
+2009-2010,2010,Espanyol,La Liga,Iván Pillud,ARG,DF,23,1986.0,7.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa07f770/Ivan-Pillud
+2009-2010,2010,Espanyol,La Liga,Iván de la Peña,ESP,MF,33,1976.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/96a4976d/Ivan-de-la-Pena
+2009-2010,2010,Espanyol,La Liga,Javi López,ESP,"DF,MF",23,1986.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ffad706e/Javi-Lopez
+2009-2010,2010,Espanyol,La Liga,Javi Márquez,ESP,MF,23,1986.0,12.9,1.0,,9.0,,,0.7,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/40c7cdd2/Javi-Marquez
+2009-2010,2010,Espanyol,La Liga,Javier Chica,ESP,DF,24,1985.0,26.8,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/991b2cec/Javier-Chica
+2009-2010,2010,Espanyol,La Liga,Joan Verdú,ESP,MF,26,1983.0,28.6,4.0,,12.0,,,0.42,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/61508522/Joan-Verdu
+2009-2010,2010,Espanyol,La Liga,Jordi Amat,IDN,DF,17,1992.0,4.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d70a2141/Jordi-Amat
+2009-2010,2010,Espanyol,La Liga,José Callejón,ESP,"FW,MF",22,1987.0,29.4,2.0,,22.0,,,0.75,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/78841da9/Jose-Callejon
+2009-2010,2010,Espanyol,La Liga,Juan Forlín,ARG,"DF,MF",21,1988.0,22.4,2.0,,4.0,,,0.18,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab9ca65d/Juan-Forlin
+2009-2010,2010,Espanyol,La Liga,Luis García,ESP,"FW,MF",28,1981.0,31.9,3.0,,15.0,,,0.47,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/70df8d7c/Luis-Garcia
+2009-2010,2010,Espanyol,La Liga,Marc Pedraza,ESP,MF,22,1987.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff8f26ef/Marc-Pedraza
+2009-2010,2010,Espanyol,La Liga,Moisés Hurtado,ESP,MF,28,1981.0,28.3,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ea7254b/Moises-Hurtado
+2009-2010,2010,Espanyol,La Liga,Nicolás Pareja,ARG,DF,25,1984.0,29.3,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a92669f6/Nicolas-Pareja
+2009-2010,2010,Espanyol,La Liga,Raúl Baena,ESP,MF,20,1989.0,11.7,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/df9c9276/Raul-Baena
+2009-2010,2010,Espanyol,La Liga,Raúl Tamudo,ESP,FW,31,1977.0,4.2,0.0,,4.0,,,0.96,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c026089c/Raul-Tamudo
+2009-2010,2010,Espanyol,La Liga,Shunsuke Nakamura,JPN,MF,31,1978.0,6.3,0.0,,3.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/72987abc/Shunsuke-Nakamura
+2009-2010,2010,Espanyol,La Liga,Víctor Ruiz,ESP,"DF,MF",20,1989.0,20.4,2.0,,3.0,,,0.15,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/b3dc6eca/Victor-Ruiz
+2009-2010,2010,Getafe,La Liga,Adrián González,ESP,MF,21,1988.0,18.2,1.0,,10.0,,,0.55,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/57ebd662/Adrian-Gonzalez
+2009-2010,2010,Getafe,La Liga,Alberto Escassi,ESP,"DF,MF",20,1989.0,0.1,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/154fe273/Alberto-Escassi
+2009-2010,2010,Getafe,La Liga,Cata Díaz,ARG,DF,30,1979.0,30.0,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c9112443/Cata-Diaz
+2009-2010,2010,Getafe,La Liga,Cosmin Contra,ROU,"DF,MF",33,1975.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9bdc0e80/Cosmin-Contra
+2009-2010,2010,Getafe,La Liga,Daniel Parejo,ESP,MF,20,1989.0,14.8,6.0,,21.0,,,1.42,,0.19,,2.0,2.0,,,,,,,https://fbref.com/en/players/7460ca0d/Daniel-Parejo
+2009-2010,2010,Getafe,La Liga,David Belenguer,ESP,DF,36,1972.0,7.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/68c448f7/David-Belenguer
+2009-2010,2010,Getafe,La Liga,David Cortés,ESP,DF,29,1979.0,17.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/99d15abd/David-Cortes
+2009-2010,2010,Getafe,La Liga,Derek Boateng,GHA,MF,26,1983.0,24.3,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9ef3a0d/Derek-Boateng
+2009-2010,2010,Getafe,La Liga,Fabio Celestini,SUI,MF,33,1975.0,21.5,0.0,,3.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c36ce86e/Fabio-Celestini
+2009-2010,2010,Getafe,La Liga,Jaime Gavilán,ESP,MF,24,1985.0,14.5,0.0,,9.0,,,0.62,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/95de0931/Jaime-Gavilan
+2009-2010,2010,Getafe,La Liga,Javier Casquero,ESP,MF,33,1976.0,24.2,5.0,,18.0,,,0.74,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab6daa16/Javier-Casquero
+2009-2010,2010,Getafe,La Liga,Jordi Codina,ESP,GK,27,1982.0,22.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/812088cd/Jordi-Codina
+2009-2010,2010,Getafe,La Liga,Juan Ángel Albín,URU,"FW,MF",23,1986.0,13.6,3.0,,16.0,,,1.18,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/6be43cc9/Juan-Angel-Albin
+2009-2010,2010,Getafe,La Liga,Kepa Blanco,ESP,FW,25,1984.0,0.5,0.0,,1.0,,,1.84,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e021d831/Kepa-Blanco
+2009-2010,2010,Getafe,La Liga,Manu del Moral,ESP,FW,25,1984.0,21.8,8.0,,38.0,,,1.74,,0.18,,1.0,1.0,,,,,,,https://fbref.com/en/players/1026f88d/Manu-del-Moral
+2009-2010,2010,Getafe,La Liga,Mané,ESP,"DF,MF",27,1981.0,34.0,2.0,,4.0,,,0.12,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b015a27/Mane
+2009-2010,2010,Getafe,La Liga,Mario,ESP,DF,27,1982.0,11.8,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6ede7f4/Mario
+2009-2010,2010,Getafe,La Liga,Miguel Torres,ESP,DF,23,1986.0,23.3,0.0,,3.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/44b61913/Miguel-Torres
+2009-2010,2010,Getafe,La Liga,Miku,VEN,FW,23,1985.0,11.7,5.0,,11.0,,,0.94,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/4eba9598/Miku
+2009-2010,2010,Getafe,La Liga,Pedro León,ESP,"FW,MF",22,1986.0,30.4,8.0,,41.0,,,1.35,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/d66b9872/Pedro-Leon
+2009-2010,2010,Getafe,La Liga,Pedro Ríos,ESP,MF,27,1981.0,6.7,1.0,,2.0,,,0.3,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/96ef8f9f/Pedro-Rios
+2009-2010,2010,Getafe,La Liga,Rafa,ESP,"DF,MF",24,1985.0,27.0,2.0,,3.0,,,0.11,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b89dbcc/Rafa
+2009-2010,2010,Getafe,La Liga,Roberto Soldado,ESP,FW,24,1985.0,25.0,16.0,,48.0,,,1.92,,0.27,,3.0,3.0,,,,,,,https://fbref.com/en/players/9d66fbe3/Roberto-Soldado
+2009-2010,2010,Getafe,La Liga,Óscar Ustari,ARG,GK,23,1986.0,16.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/40e417fa/Oscar-Ustari
+2009-2010,2010,La Coruña,La Liga,Adrián López,ESP,FW,21,1988.0,22.7,4.0,,13.0,,,0.57,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/88a359d4/Adrian-Lopez
+2009-2010,2010,La Coruña,La Liga,Adrián López,ESP,DF,22,1987.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/70392341/Adrian-Lopez
+2009-2010,2010,La Coruña,La Liga,Alberto Lopo,ESP,DF,29,1980.0,34.0,1.0,,5.0,,,0.15,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/17cd5bb7/Alberto-Lopo
+2009-2010,2010,La Coruña,La Liga,Andrés Guardado,MEX,"DF,FW",22,1986.0,22.2,3.0,,14.0,,,0.63,,0.07,,2.0,2.0,,,,,,,https://fbref.com/en/players/ef322658/Andres-Guardado
+2009-2010,2010,La Coruña,La Liga,Antonio Tomás,ESP,MF,24,1985.0,26.7,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/668d4e93/Antonio-Tomas
+2009-2010,2010,La Coruña,La Liga,Daniel Aranzubia,ESP,GK,29,1979.0,35.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e9ce3e0/Daniel-Aranzubia
+2009-2010,2010,La Coruña,La Liga,David Añón,ESP,FW,20,1989.0,1.1,0.0,,1.0,,,0.93,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b087dd0f/David-Anon
+2009-2010,2010,La Coruña,La Liga,David Rochela,ESP,DF,19,1990.0,3.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac3499f5/David-Rochela
+2009-2010,2010,La Coruña,La Liga,Diego Colotto,ARG,DF,28,1981.0,30.0,3.0,,10.0,,,0.33,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9d4e0c0/Diego-Colotto
+2009-2010,2010,La Coruña,La Liga,Diego Seoane,ESP,DF,21,1988.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/71c7d503/Diego-Seoane
+2009-2010,2010,La Coruña,La Liga,Filipe Luís,BRA,DF,23,1985.0,19.9,3.0,,6.0,,,0.3,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4ed2628/Filipe-Luis
+2009-2010,2010,La Coruña,La Liga,Iván Pérez Maceira,ESP,MF,23,1985.0,8.0,0.0,,4.0,,,0.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6772776e/Ivan-Perez-Maceira
+2009-2010,2010,La Coruña,La Liga,Juan Carlos Valerón,ESP,MF,34,1975.0,13.6,1.0,,2.0,,,0.15,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/71e8d6b0/Juan-Carlos-Valeron
+2009-2010,2010,La Coruña,La Liga,Juan Domínguez,ESP,MF,19,1990.0,8.7,0.0,,4.0,,,0.46,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b85adf53/Juan-Dominguez
+2009-2010,2010,La Coruña,La Liga,Juan Rodríguez,ESP,MF,27,1982.0,33.6,3.0,,12.0,,,0.36,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/25c3c939/Juan-Rodriguez
+2009-2010,2010,La Coruña,La Liga,Juca,BRA,MF,29,1979.0,12.5,3.0,,6.0,,,0.48,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/ecb0057e/Juca
+2009-2010,2010,La Coruña,La Liga,Lassad Nouioui,TUN,FW,23,1986.0,8.8,2.0,,10.0,,,1.14,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/fca860e6/Lassad-Nouioui
+2009-2010,2010,La Coruña,La Liga,Laure,ESP,DF,24,1985.0,19.1,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/256f3aa9/Laure
+2009-2010,2010,La Coruña,La Liga,Manu,ESP,GK,23,1986.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6c6988d/Manu
+2009-2010,2010,La Coruña,La Liga,Manuel Pablo,ESP,DF,33,1976.0,33.0,0.0,,3.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1776cef/Manuel-Pablo
+2009-2010,2010,La Coruña,La Liga,Mista,ESP,FW,30,1978.0,5.5,1.0,,6.0,,,1.09,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/257c27e2/Mista
+2009-2010,2010,La Coruña,La Liga,Pablo Álvarez,ESP,MF,29,1980.0,15.7,2.0,,5.0,,,0.32,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/08af8dbe/Pablo-Alvarez
+2009-2010,2010,La Coruña,La Liga,Raúl García,ESP,DF,20,1989.0,3.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a317a1b/Raul-Garcia
+2009-2010,2010,La Coruña,La Liga,Riki,ESP,FW,28,1980.0,16.5,8.0,,30.0,,,1.82,,0.23,,1.0,1.0,,,,,,,https://fbref.com/en/players/ab21507f/Riki
+2009-2010,2010,La Coruña,La Liga,Rodolfo Bodipo,EQG,FW,31,1977.0,5.7,0.0,,2.0,,,0.35,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cf2bc0e/Rodolfo-Bodipo
+2009-2010,2010,La Coruña,La Liga,Sergio,ESP,MF,32,1976.0,20.7,0.0,,7.0,,,0.34,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6ed9815/Sergio
+2009-2010,2010,La Coruña,La Liga,Zé Castro,POR,DF,26,1983.0,7.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea2434db/Ze-Castro
+2009-2010,2010,La Coruña,La Liga,Ángel Lafita,ESP,"FW,MF",24,1984.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b68c35a/Angel-Lafita
+2009-2010,2010,Mallorca,La Liga,Alhassane Keita,GUI,FW,26,1983.0,5.3,3.0,,8.0,,,1.5,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/7676df3f/Alhassane-Keita
+2009-2010,2010,Mallorca,La Liga,Aritz Aduriz,ESP,FW,28,1981.0,30.6,12.0,,40.0,,,1.31,,0.3,,0.0,1.0,,,,,,,https://fbref.com/en/players/293211e1/Aritz-Aduriz
+2009-2010,2010,Mallorca,La Liga,Ayoze Díaz Díaz,ESP,"DF,MF",27,1982.0,32.5,0.0,,4.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7209bcc/Ayoze-Diaz-Diaz
+2009-2010,2010,Mallorca,La Liga,Borja Valero,ESP,MF,24,1985.0,31.7,5.0,,15.0,,,0.47,,0.2,,2.0,2.0,,,,,,,https://fbref.com/en/players/0e21fc3c/Borja-Valero
+2009-2010,2010,Mallorca,La Liga,Bruno China,POR,"DF,MF",26,1982.0,2.6,0.0,,1.0,,,0.39,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d50f641c/Bruno-China
+2009-2010,2010,Mallorca,La Liga,Chory Castro,URU,"FW,MF",24,1984.0,31.7,6.0,,28.0,,,0.88,,0.21,,0.0,1.0,,,,,,,https://fbref.com/en/players/8cc3d96e/Chory-Castro
+2009-2010,2010,Mallorca,La Liga,Dudu Aouate,ISR,GK,31,1977.0,37.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d1b3701/Dudu-Aouate
+2009-2010,2010,Mallorca,La Liga,Enrique Corrales,ESP,DF,27,1982.0,5.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a8dbcf66/Enrique-Corrales
+2009-2010,2010,Mallorca,La Liga,Felipe Mattioni,BRA,DF,20,1988.0,14.8,1.0,,6.0,,,0.4,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/8dbe6343/Felipe-Mattioni
+2009-2010,2010,Mallorca,La Liga,Fernando Varela,ESP,"DF,MF",29,1979.0,9.1,0.0,,6.0,,,0.66,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7b759af/Fernando-Varela
+2009-2010,2010,Mallorca,La Liga,Germán Lux,ARG,GK,27,1982.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/14ed837f/German-Lux
+2009-2010,2010,Mallorca,La Liga,Iván Ramis,ESP,DF,24,1984.0,24.9,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2be40f2/Ivan-Ramis
+2009-2010,2010,Mallorca,La Liga,Josemi,ESP,DF,29,1979.0,24.9,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e85dd0fc/Josemi
+2009-2010,2010,Mallorca,La Liga,José Luis Martí,ESP,MF,34,1975.0,28.6,1.0,,8.0,,,0.28,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/111c668a/Jose-Luis-Marti
+2009-2010,2010,Mallorca,La Liga,José Nunes,POR,DF,32,1977.0,33.9,3.0,,11.0,,,0.32,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/adacff32/Jose-Nunes
+2009-2010,2010,Mallorca,La Liga,Julio Álvarez,VEN,MF,28,1981.0,19.1,6.0,,15.0,,,0.78,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/17b1a0ee/Julio-Alvarez
+2009-2010,2010,Mallorca,La Liga,Mario Suárez,ESP,MF,22,1987.0,26.5,5.0,,20.0,,,0.76,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/7106f0a0/Mario-Suarez
+2009-2010,2010,Mallorca,La Liga,Paulo Pezzolano,URU,"FW,MF",26,1983.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b1c343d4/Paulo-Pezzolano
+2009-2010,2010,Mallorca,La Liga,Pierre Webó,CMR,FW,27,1982.0,13.1,6.0,,17.0,,,1.3,,0.29,,1.0,1.0,,,,,,,https://fbref.com/en/players/3d6f05ea/Pierre-Webo
+2009-2010,2010,Mallorca,La Liga,Rubén,ESP,DF,27,1982.0,17.1,3.0,,5.0,,,0.29,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0c06281/Ruben
+2009-2010,2010,Mallorca,La Liga,Sergi Enrich,ESP,"FW,MF",19,1990.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb4b1242/Sergi-Enrich
+2009-2010,2010,Mallorca,La Liga,Tomás Pina Isla,ESP,MF,21,1987.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e54bd0a2/Tomas-Pina-Isla
+2009-2010,2010,Mallorca,La Liga,Tuni,ESP,"DF,MF",27,1982.0,5.9,2.0,,3.0,,,0.51,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/e77175c5/Tuni
+2009-2010,2010,Mallorca,La Liga,Víctor Casadesús,ESP,FW,24,1985.0,16.9,4.0,,19.0,,,1.13,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/73cd0a2a/Victor-Casadesus
+2009-2010,2010,Málaga,La Liga,Albert Luque,ESP,"FW,MF",31,1978.0,6.7,1.0,,7.0,,,1.04,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/80a6b1d8/Albert-Luque
+2009-2010,2010,Málaga,La Liga,Apoño,ESP,MF,25,1984.0,19.0,2.0,,5.0,,,0.26,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/02503ca3/Apono
+2009-2010,2010,Málaga,La Liga,Daniel Toribio,ESP,MF,20,1988.0,16.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ced6664/Daniel-Toribio
+2009-2010,2010,Málaga,La Liga,Duda,POR,"DF,FW",29,1980.0,32.0,8.0,,34.0,,,1.06,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/13d41642/Duda
+2009-2010,2010,Málaga,La Liga,Edinho,POR,"FW,MF",27,1982.0,3.9,2.0,,5.0,,,1.27,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/1955f68d/Edinho
+2009-2010,2010,Málaga,La Liga,Edu Ramos,ESP,MF,17,1992.0,1.5,0.0,,1.0,,,0.68,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6793b40/Edu-Ramos
+2009-2010,2010,Málaga,La Liga,Felipe Caicedo,ECU,"FW,MF",20,1988.0,12.4,4.0,,12.0,,,0.97,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/93b891d1/Felipe-Caicedo
+2009-2010,2010,Málaga,La Liga,Fernando,ESP,"FW,MF",30,1979.0,24.0,4.0,,16.0,,,0.67,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/2a81fa5d/Fernando
+2009-2010,2010,Málaga,La Liga,Fernando Forestieri,ITA,"FW,MF",19,1990.0,8.4,1.0,,3.0,,,0.36,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/d60c26fc/Fernando-Forestieri
+2009-2010,2010,Málaga,La Liga,Francisco Portillo,ESP,MF,19,1990.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e010ff4/Francisco-Portillo
+2009-2010,2010,Málaga,La Liga,Gustavo Munúa,URU,GK,31,1978.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7e384992/Gustavo-Munua
+2009-2010,2010,Málaga,La Liga,Hélder Rosário,POR,DF,29,1980.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0d5e080/Helder-Rosario
+2009-2010,2010,Málaga,La Liga,Ibán Cuadrado,ESP,DF,30,1979.0,3.5,0.0,,1.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8db7ef49/Iban-Cuadrado
+2009-2010,2010,Málaga,La Liga,Iván González,ESP,DF,21,1988.0,22.6,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/36587dc3/Ivan-Gonzalez
+2009-2010,2010,Málaga,La Liga,Javi López,ESP,MF,21,1988.0,7.6,2.0,,5.0,,,0.66,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/af3df69a/Javi-Lopez
+2009-2010,2010,Málaga,La Liga,Jesús Gámez,ESP,DF,24,1985.0,31.6,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd1d1cbb/Jesus-Gamez
+2009-2010,2010,Málaga,La Liga,Juanito,ESP,"DF,MF",29,1980.0,23.8,0.0,,4.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/47176127/Juanito
+2009-2010,2010,Málaga,La Liga,Juanmi,ESP,"FW,MF",16,1993.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/84399660/Juanmi
+2009-2010,2010,Málaga,La Liga,Manolo Gaspar,ESP,DF,28,1981.0,13.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/be800693/Manolo-Gaspar
+2009-2010,2010,Málaga,La Liga,Manu Torres,ESP,DF,19,1989.0,14.6,1.0,,2.0,,,0.14,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f4064d5/Manu-Torres
+2009-2010,2010,Málaga,La Liga,Milan Stepanov,SRB,DF,26,1983.0,10.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/af9f0baa/Milan-Stepanov
+2009-2010,2010,Málaga,La Liga,Nabil Baha,MAR,FW,27,1981.0,22.1,5.0,,18.0,,,0.82,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/32634b49/Nabil-Baha
+2009-2010,2010,Málaga,La Liga,Orozco,ESP,DF,22,1987.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5664e8dc/Orozco
+2009-2010,2010,Málaga,La Liga,Patrick Mtiliga,DEN,DF,28,1981.0,22.1,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/594ebb79/Patrick-Mtiliga
+2009-2010,2010,Málaga,La Liga,Pedro Pareja Duque,ESP,FW,20,1989.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/14215c64/Pedro-Pareja-Duque
+2009-2010,2010,Málaga,La Liga,Selim Benachour,TUN,MF,27,1981.0,15.8,0.0,,6.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d9a4c2f/Selim-Benachour
+2009-2010,2010,Málaga,La Liga,Valdo,CPV,"FW,MF",28,1981.0,11.9,2.0,,6.0,,,0.5,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d34e206/Valdo
+2009-2010,2010,Málaga,La Liga,Victor Obinna,NGA,FW,22,1987.0,17.9,4.0,,24.0,,,1.34,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/c21b9d9d/Victor-Obinna
+2009-2010,2010,Málaga,La Liga,Weligton Oliveira,BRA,DF,29,1979.0,18.4,3.0,,8.0,,,0.44,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce8c6861/Weligton-Oliveira
+2009-2010,2010,Málaga,La Liga,Xavi Torres,ESP,MF,22,1986.0,8.8,1.0,,2.0,,,0.23,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b51ad2f/Xavi-Torres
+2009-2010,2010,Osasuna,La Liga,Alan Baró,ESP,"DF,MF",24,1985.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/44bdd1f9/Alan-Baro
+2009-2010,2010,Osasuna,La Liga,Carlos Aranda,ESP,FW,29,1980.0,23.3,5.0,,23.0,,,0.99,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b60c45d/Carlos-Aranda
+2009-2010,2010,Osasuna,La Liga,César Azpilicueta,ESP,"DF,MF",19,1989.0,33.0,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/53cad200/Cesar-Azpilicueta
+2009-2010,2010,Osasuna,La Liga,Dady,CPV,FW,27,1981.0,3.8,1.0,,3.0,,,0.78,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/00d9c74d/Dady
+2009-2010,2010,Osasuna,La Liga,Francisco Puñal,ESP,MF,33,1975.0,27.2,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/408ec22e/Francisco-Punal
+2009-2010,2010,Osasuna,La Liga,Ion Echaide,ESP,DF,21,1988.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ad367bb/Ion-Echaide
+2009-2010,2010,Osasuna,La Liga,Javad Nekounam,IRN,MF,28,1980.0,28.9,3.0,,12.0,,,0.42,,0.08,,2.0,3.0,,,,,,,https://fbref.com/en/players/baccd726/Javad-Nekounam
+2009-2010,2010,Osasuna,La Liga,Javier Calleja,ESP,MF,31,1978.0,7.8,0.0,,2.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c99e7de/Javier-Calleja
+2009-2010,2010,Osasuna,La Liga,Javier Camuñas,ESP,"FW,MF",29,1980.0,33.7,3.0,,21.0,,,0.62,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/bbc1db07/Javier-Camunas
+2009-2010,2010,Osasuna,La Liga,Javier Portillo,ESP,FW,27,1982.0,0.5,0.0,,1.0,,,2.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/99058498/Javier-Portillo
+2009-2010,2010,Osasuna,La Liga,Jokin Esparza,ESP,"FW,MF",21,1988.0,1.1,0.0,,2.0,,,1.87,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/04db7b72/Jokin-Esparza
+2009-2010,2010,Osasuna,La Liga,Jorge Galán,ESP,FW,20,1989.0,4.3,1.0,,5.0,,,1.15,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/aeaee48a/Jorge-Galan
+2009-2010,2010,Osasuna,La Liga,Josetxo,ESP,DF,32,1977.0,18.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1a297b4/Josetxo
+2009-2010,2010,Osasuna,La Liga,Juanfran,ESP,"DF,MF",24,1985.0,28.8,4.0,,20.0,,,0.69,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfd8d664/Juanfran
+2009-2010,2010,Osasuna,La Liga,Krisztián Vadócz,HUN,MF,24,1985.0,11.7,4.0,,12.0,,,1.03,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/b4b0e333/Krisztian-Vadocz
+2009-2010,2010,Osasuna,La Liga,Masoud Shojaei,IRN,MF,25,1984.0,18.5,2.0,,15.0,,,0.81,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/a898d91e/Masoud-Shojaei
+2009-2010,2010,Osasuna,La Liga,Miguel Flaño,ESP,DF,24,1984.0,31.2,1.0,,3.0,,,0.1,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1662668d/Miguel-Flano
+2009-2010,2010,Osasuna,La Liga,Nacho Monreal,ESP,DF,23,1986.0,30.5,1.0,,4.0,,,0.13,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4cb83cc/Nacho-Monreal
+2009-2010,2010,Osasuna,La Liga,Oier Sanjurjo,ESP,"DF,MF",23,1986.0,8.2,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/466824fb/Oier-Sanjurjo
+2009-2010,2010,Osasuna,La Liga,Ricardo,ESP,GK,37,1971.0,36.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2fe713ed/Ricardo
+2009-2010,2010,Osasuna,La Liga,Roberto,ESP,GK,30,1979.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/95cf42ac/Roberto
+2009-2010,2010,Osasuna,La Liga,Rovérsio,BRA,DF,25,1984.0,2.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba50a22c/Roversio
+2009-2010,2010,Osasuna,La Liga,Rúper,ESP,MF,22,1987.0,12.4,0.0,,4.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/570c4db3/Ruper
+2009-2010,2010,Osasuna,La Liga,Sergio,ESP,DF,32,1977.0,23.3,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7688c579/Sergio
+2009-2010,2010,Osasuna,La Liga,Walter Pandiani,URU,FW,33,1976.0,26.7,11.0,,26.0,,,0.98,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/11899bb1/Walter-Pandiani
+2009-2010,2010,Racing Sant,La Liga,Alexandre Geijo,ESP,FW,27,1982.0,9.1,1.0,,10.0,,,1.1,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0787e61/Alexandre-Geijo
+2009-2010,2010,Racing Sant,La Liga,Christian,ESP,DF,23,1985.0,27.8,2.0,,6.0,,,0.22,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d5a68fe/Christian
+2009-2010,2010,Racing Sant,La Liga,Edu Bedia,ESP,MF,20,1989.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2dc8077c/Edu-Bedia
+2009-2010,2010,Racing Sant,La Liga,Fabio Coltorti,SUI,GK,28,1980.0,22.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6695cec2/Fabio-Coltorti
+2009-2010,2010,Racing Sant,La Liga,Gonzalo Colsa,ESP,MF,30,1979.0,28.2,3.0,,12.0,,,0.43,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/6fa12b44/Gonzalo-Colsa
+2009-2010,2010,Racing Sant,La Liga,Henrique,BRA,DF,22,1986.0,20.6,1.0,,4.0,,,0.19,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/429163de/Henrique
+2009-2010,2010,Racing Sant,La Liga,Iván Bolado,EQG,FW,20,1989.0,4.7,2.0,,6.0,,,1.27,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/5686e45d/Ivan-Bolado
+2009-2010,2010,Racing Sant,La Liga,José Moratón,ESP,DF,30,1979.0,9.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f197b95a/Jose-Moraton
+2009-2010,2010,Racing Sant,La Liga,José Ángel Crespo,ESP,DF,22,1987.0,13.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ec4c2f7/Jose-Angel-Crespo
+2009-2010,2010,Racing Sant,La Liga,Juanjo Expósito,ESP,FW,23,1985.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0a0b756/Juanjo-Exposito
+2009-2010,2010,Racing Sant,La Liga,Luis García,ESP,MF,31,1978.0,6.5,0.0,,1.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5c8d2b7/Luis-Garcia
+2009-2010,2010,Racing Sant,La Liga,Luisma,ESP,"FW,MF",19,1989.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b617e0a/Luisma
+2009-2010,2010,Racing Sant,La Liga,László Sepsi,ROU,DF,22,1987.0,4.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8bb2be61/Laszlo-Sepsi
+2009-2010,2010,Racing Sant,La Liga,Manuel Arana,ESP,MF,24,1984.0,19.7,4.0,,20.0,,,1.02,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/81fac4d9/Manuel-Arana
+2009-2010,2010,Racing Sant,La Liga,Marc Torrejón,ESP,DF,23,1986.0,26.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d7ff2c4/Marc-Torrejon
+2009-2010,2010,Racing Sant,La Liga,Mario Ortiz Ruiz,ESP,MF,20,1989.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/82661dc4/Mario-Ortiz-Ruiz
+2009-2010,2010,Racing Sant,La Liga,Mehdi Lacen,ALG,MF,25,1984.0,28.4,3.0,,7.0,,,0.25,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/a3a306f6/Mehdi-Lacen
+2009-2010,2010,Racing Sant,La Liga,Mohamed Tchité,BDI,FW,25,1984.0,23.5,11.0,,35.0,,,1.49,,0.2,,4.0,4.0,,,,,,,https://fbref.com/en/players/39b8619d/Mohamed-Tchite
+2009-2010,2010,Racing Sant,La Liga,Nasief Morris,RSA,DF,28,1981.0,11.1,1.0,,3.0,,,0.27,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e24ab98/Nasief-Morris
+2009-2010,2010,Racing Sant,La Liga,Oriol Lozano,ESP,DF,28,1981.0,16.1,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad23e858/Oriol-Lozano
+2009-2010,2010,Racing Sant,La Liga,Osmar,ESP,"DF,MF",21,1988.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8598175c/Osmar
+2009-2010,2010,Racing Sant,La Liga,Pablo Pinillos Caro,ESP,DF,35,1974.0,21.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d19d667/Pablo-Pinillos-Caro
+2009-2010,2010,Racing Sant,La Liga,Papakouli Diop,SEN,MF,23,1986.0,20.3,1.0,,2.0,,,0.1,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/7329018e/Papakouli-Diop
+2009-2010,2010,Racing Sant,La Liga,Pedro Munitis,ESP,FW,34,1975.0,24.2,0.0,,6.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/61b5cd53/Pedro-Munitis
+2009-2010,2010,Racing Sant,La Liga,Sergio Canales,ESP,"FW,MF",18,1991.0,18.0,6.0,,20.0,,,1.11,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6de370d/Sergio-Canales
+2009-2010,2010,Racing Sant,La Liga,Toni Moral,ESP,MF,27,1981.0,9.0,1.0,,7.0,,,0.78,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c3bf3f9/Toni-Moral
+2009-2010,2010,Racing Sant,La Liga,Toño,ESP,GK,29,1979.0,15.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ed4ea81/Tono
+2009-2010,2010,Racing Sant,La Liga,Xisco,ESP,FW,23,1986.0,10.3,3.0,,9.0,,,0.87,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2790f7a/Xisco
+2009-2010,2010,Racing Sant,La Liga,Óscar Serrano,ESP,MF,27,1981.0,24.1,3.0,,10.0,,,0.41,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/c862ecc5/Oscar-Serrano
+2009-2010,2010,Real Madrid,La Liga,Christoph Metzelder,GER,DF,28,1980.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f866377/Christoph-Metzelder
+2009-2010,2010,Real Madrid,La Liga,Cristiano Ronaldo,POR,"FW,MF",24,1985.0,27.3,26.0,,92.0,,,3.36,,0.24,,4.0,5.0,,,,,,,https://fbref.com/en/players/dea698d9/Cristiano-Ronaldo
+2009-2010,2010,Real Madrid,La Liga,Esteban Granero,ESP,MF,22,1987.0,20.7,3.0,,15.0,,,0.73,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b17ed86/Esteban-Granero
+2009-2010,2010,Real Madrid,La Liga,Ezequiel Garay,ARG,DF,22,1986.0,18.7,1.0,,3.0,,,0.16,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac3fb1be/Ezequiel-Garay
+2009-2010,2010,Real Madrid,La Liga,Fernando Gago,ARG,MF,23,1986.0,13.1,0.0,,4.0,,,0.31,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e86337bd/Fernando-Gago
+2009-2010,2010,Real Madrid,La Liga,Gonzalo Higuaín,ARG,"FW,MF",21,1987.0,26.1,27.0,,68.0,,,2.6,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a08491a/Gonzalo-Higuain
+2009-2010,2010,Real Madrid,La Liga,Guti,ESP,"FW,MF",32,1976.0,14.1,2.0,,9.0,,,0.64,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/dd0a0fa1/Guti
+2009-2010,2010,Real Madrid,La Liga,Iker Casillas,ESP,GK,28,1981.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ddbb0da/Iker-Casillas
+2009-2010,2010,Real Madrid,La Liga,Juanfran,ESP,"DF,FW",20,1988.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9ba48d64/Juanfran
+2009-2010,2010,Real Madrid,La Liga,Kaká,BRA,"FW,MF",27,1982.0,20.2,8.0,,30.0,,,1.49,,0.2,,2.0,2.0,,,,,,,https://fbref.com/en/players/b2d6ea70/Kaka
+2009-2010,2010,Real Madrid,La Liga,Karim Benzema,FRA,FW,21,1987.0,14.6,8.0,,31.0,,,2.13,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/70d74ece/Karim-Benzema
+2009-2010,2010,Real Madrid,La Liga,Lassana Diarra,FRA,MF,24,1985.0,18.6,1.0,,4.0,,,0.22,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/79584585/Lassana-Diarra
+2009-2010,2010,Real Madrid,La Liga,Mahamadou Diarra,MLI,MF,28,1981.0,5.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a6c3ade/Mahamadou-Diarra
+2009-2010,2010,Real Madrid,La Liga,Marcelo,BRA,"DF,MF",21,1988.0,33.3,4.0,,25.0,,,0.75,,0.16,,0.0,0.0,,,,,,,https://fbref.com/en/players/603116a7/Marcelo
+2009-2010,2010,Real Madrid,La Liga,Marcos Alonso,ESP,"DF,MF",18,1990.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4290206/Marcos-Alonso
+2009-2010,2010,Real Madrid,La Liga,Pedro Mosquera,ESP,MF,21,1988.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5fa58ea/Pedro-Mosquera
+2009-2010,2010,Real Madrid,La Liga,Pepe,POR,"DF,MF",26,1983.0,9.5,1.0,,3.0,,,0.32,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c906ce0f/Pepe
+2009-2010,2010,Real Madrid,La Liga,Rafael van der Vaart,NED,MF,26,1983.0,13.3,6.0,,25.0,,,1.88,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/41473b67/Rafael-van-der-Vaart
+2009-2010,2010,Real Madrid,La Liga,Raúl,ESP,FW,32,1977.0,11.8,5.0,,19.0,,,1.61,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b81295d/Raul
+2009-2010,2010,Real Madrid,La Liga,Raúl Albiol,ESP,DF,23,1985.0,31.6,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4bd414c1/Raul-Albiol
+2009-2010,2010,Real Madrid,La Liga,Royston Drenthe,NED,"DF,MF",22,1987.0,3.1,0.0,,3.0,,,0.96,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d512ff2/Royston-Drenthe
+2009-2010,2010,Real Madrid,La Liga,Ruud van Nistelrooy,NED,FW,33,1976.0,0.1,1.0,,1.0,,,6.92,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/80a30989/Ruud-van-Nistelrooy
+2009-2010,2010,Real Madrid,La Liga,Sergio Ramos,ESP,DF,23,1986.0,32.2,4.0,,14.0,,,0.43,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/08511d65/Sergio-Ramos
+2009-2010,2010,Real Madrid,La Liga,Xabi Alonso,ESP,MF,27,1981.0,33.4,3.0,,12.0,,,0.36,,0.17,,1.0,1.0,,,,,,,https://fbref.com/en/players/dc001a06/Xabi-Alonso
+2009-2010,2010,Real Madrid,La Liga,Álvaro Arbeloa,ESP,DF,26,1983.0,29.4,2.0,,4.0,,,0.14,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6dc73abd/Alvaro-Arbeloa
+2009-2010,2010,Sevilla,La Liga,Abdoulay Konko,FRA,"DF,MF",25,1984.0,15.6,1.0,,2.0,,,0.13,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/43857861/Abdoulay-Konko
+2009-2010,2010,Sevilla,La Liga,Adriano,BRA,"DF,MF",24,1984.0,23.1,0.0,,10.0,,,0.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d8586c4/Adriano
+2009-2010,2010,Sevilla,La Liga,Aldo Duscher,ARG,MF,30,1979.0,6.9,0.0,,1.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/44944ca7/Aldo-Duscher
+2009-2010,2010,Sevilla,La Liga,Andrés Palop,ESP,GK,35,1973.0,33.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9ab4e785/Andres-Palop
+2009-2010,2010,Sevilla,La Liga,Antonio Luna,ESP,DF,18,1991.0,1.0,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/ed239245/Antonio-Luna
+2009-2010,2010,Sevilla,La Liga,Arouna Koné,CIV,FW,25,1983.0,4.1,0.0,,1.0,,,0.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9a72ca4/Arouna-Kone
+2009-2010,2010,Sevilla,La Liga,Cala,ESP,DF,19,1989.0,5.0,3.0,,5.0,,,1.0,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe05804b/Cala
+2009-2010,2010,Sevilla,La Liga,Didier Zokora,CIV,MF,28,1980.0,25.1,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/23921ca7/Didier-Zokora
+2009-2010,2010,Sevilla,La Liga,Diego Capel,ESP,MF,21,1988.0,15.5,1.0,,4.0,,,0.26,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/4933a2f2/Diego-Capel
+2009-2010,2010,Sevilla,La Liga,Diego Perotti,ARG,"FW,MF",21,1988.0,20.1,4.0,,13.0,,,0.65,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/a40d5a0c/Diego-Perotti
+2009-2010,2010,Sevilla,La Liga,Enrique Carreño,ESP,FW,22,1986.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d5f7d1ea/Enrique-Carreno
+2009-2010,2010,Sevilla,La Liga,Federico Fazio,ARG,DF,22,1987.0,9.1,1.0,,3.0,,,0.33,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e358a2d/Federico-Fazio
+2009-2010,2010,Sevilla,La Liga,Fernando Navarro,ESP,DF,27,1982.0,25.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a3f6fae/Fernando-Navarro
+2009-2010,2010,Sevilla,La Liga,Frédéric Kanouté,MLI,FW,31,1977.0,19.8,12.0,,28.0,,,1.42,,0.36,,2.0,2.0,,,,,,,https://fbref.com/en/players/1a24d5b6/Frederic-Kanoute
+2009-2010,2010,Sevilla,La Liga,Ivica Dragutinović,SRB,DF,33,1975.0,19.9,2.0,,3.0,,,0.15,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ab82833/Ivica-Dragutinovic
+2009-2010,2010,Sevilla,La Liga,Javi Varas,ESP,GK,26,1982.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6db3da37/Javi-Varas
+2009-2010,2010,Sevilla,La Liga,Javier Chevantón,URU,FW,28,1980.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5824ef34/Javier-Chevanton
+2009-2010,2010,Sevilla,La Liga,Jesús Navas,ESP,"DF,FW",23,1985.0,31.4,4.0,,21.0,,,0.67,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f10bd22/Jesus-Navas
+2009-2010,2010,Sevilla,La Liga,José Carlos,ESP,"FW,MF",22,1987.0,2.8,1.0,,1.0,,,0.36,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6738f3c6/Jose-Carlos
+2009-2010,2010,Sevilla,La Liga,Julien Escudé,FRA,DF,29,1979.0,23.9,0.0,,5.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6aa5bd41/Julien-Escude
+2009-2010,2010,Sevilla,La Liga,Lautaro Acosta,ARG,"FW,MF",21,1988.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2a3af4d5/Lautaro-Acosta
+2009-2010,2010,Sevilla,La Liga,Lolo,ESP,"DF,MF",24,1984.0,10.6,1.0,,5.0,,,0.47,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/31c71140/Lolo
+2009-2010,2010,Sevilla,La Liga,Luís Fabiano,BRA,FW,28,1980.0,18.2,15.0,,46.0,,,2.52,,0.3,,1.0,1.0,,,,,,,https://fbref.com/en/players/eaaeef7b/Luis-Fabiano
+2009-2010,2010,Sevilla,La Liga,Marc Valiente,ESP,DF,22,1987.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd333066/Marc-Valiente
+2009-2010,2010,Sevilla,La Liga,Marius Stankevičius,LTU,"DF,MF",28,1981.0,13.8,0.0,,4.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c3a4a58/Marius-Stankevicius
+2009-2010,2010,Sevilla,La Liga,Renato,BRA,MF,30,1979.0,28.8,4.0,,12.0,,,0.42,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc4d83fe/Renato
+2009-2010,2010,Sevilla,La Liga,Rodri,ESP,FW,19,1990.0,0.1,1.0,,1.0,,,6.92,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5200dce9/Rodri
+2009-2010,2010,Sevilla,La Liga,Romaric,CIV,MF,26,1983.0,9.6,1.0,,4.0,,,0.42,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/9bb5c5e0/Romaric
+2009-2010,2010,Sevilla,La Liga,Sergio Sánchez,ESP,DF,23,1986.0,6.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/83a83b0a/Sergio-Sanchez
+2009-2010,2010,Sevilla,La Liga,Sébastien Squillaci,FRA,DF,28,1980.0,14.0,1.0,,5.0,,,0.36,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7ec06db/Sebastien-Squillaci
+2009-2010,2010,Sevilla,La Liga,Álvaro Negredo,ESP,FW,23,1985.0,22.5,11.0,,42.0,,,1.86,,0.21,,2.0,2.0,,,,,,,https://fbref.com/en/players/63b0ca6b/Alvaro-Negredo
+2009-2010,2010,Sporting Gijón,La Liga,Alberto Botía,ESP,DF,20,1989.0,25.7,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f6bff1f/Alberto-Botia
+2009-2010,2010,Sporting Gijón,La Liga,Alberto Lora,ESP,"DF,MF",22,1987.0,30.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/723cd8b7/Alberto-Lora
+2009-2010,2010,Sporting Gijón,La Liga,Alberto Rivera,ESP,MF,31,1978.0,34.0,1.0,,5.0,,,0.15,,0.2,,0.0,1.0,,,,,,,https://fbref.com/en/players/7002b605/Alberto-Rivera
+2009-2010,2010,Sporting Gijón,La Liga,Borja Navarro,ESP,FW,19,1990.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0f188c2/Borja-Navarro
+2009-2010,2010,Sporting Gijón,La Liga,Carmelo González,ESP,MF,26,1983.0,11.7,0.0,,9.0,,,0.77,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/27f4e837/Carmelo-Gonzalez
+2009-2010,2010,Sporting Gijón,La Liga,Cristian Portilla,ESP,MF,20,1988.0,2.7,0.0,,4.0,,,1.46,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f09542a/Cristian-Portilla
+2009-2010,2010,Sporting Gijón,La Liga,David Barral,ESP,FW,26,1983.0,22.0,4.0,,27.0,,,1.23,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/d99f9282/David-Barral
+2009-2010,2010,Sporting Gijón,La Liga,Diego Camacho,ESP,MF,32,1976.0,16.5,0.0,,7.0,,,0.42,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba4b3cf3/Diego-Camacho
+2009-2010,2010,Sporting Gijón,La Liga,Diego Castro,ESP,"FW,MF",27,1982.0,30.4,10.0,,28.0,,,0.92,,0.21,,4.0,4.0,,,,,,,https://fbref.com/en/players/3ddc0a25/Diego-Castro
+2009-2010,2010,Sporting Gijón,La Liga,Gerard Autet,ESP,DF,30,1978.0,7.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1bee98e6/Gerard-Autet
+2009-2010,2010,Sporting Gijón,La Liga,Grégory Arnolin,MTQ,DF,28,1980.0,34.3,2.0,,11.0,,,0.32,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/e35dba25/Gregory-Arnolin
+2009-2010,2010,Sporting Gijón,La Liga,Iván Hernández,ESP,DF,29,1980.0,7.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/09a1ed52/Ivan-Hernandez
+2009-2010,2010,Sporting Gijón,La Liga,José Ángel,ESP,DF,19,1989.0,10.7,0.0,,4.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3024e383/Jose-Angel
+2009-2010,2010,Sporting Gijón,La Liga,Juan Muñiz,ESP,MF,17,1992.0,0.5,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/1533d658/Juan-Muniz
+2009-2010,2010,Sporting Gijón,La Liga,Juan Pablo Colinas,ESP,GK,30,1978.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2cab8f4/Juan-Pablo-Colinas
+2009-2010,2010,Sporting Gijón,La Liga,Kike Mateo,ESP,MF,29,1979.0,4.5,0.0,,4.0,,,0.9,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/99508f00/Kike-Mateo
+2009-2010,2010,Sporting Gijón,La Liga,Luis Morán,ESP,MF,22,1987.0,20.3,4.0,,8.0,,,0.39,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f175a6ba/Luis-Moran
+2009-2010,2010,Sporting Gijón,La Liga,Marcos Landeira,ESP,MF,22,1987.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e016a91/Marcos-Landeira
+2009-2010,2010,Sporting Gijón,La Liga,Mate Bilić,CRO,FW,28,1980.0,18.2,5.0,,18.0,,,0.99,,0.28,,0.0,1.0,,,,,,,https://fbref.com/en/players/37e6a4eb/Mate-Bilic
+2009-2010,2010,Sporting Gijón,La Liga,Miguel de las Cuevas,ESP,MF,23,1986.0,28.8,8.0,,33.0,,,1.15,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e1cf3d2/Miguel-de-las-Cuevas
+2009-2010,2010,Sporting Gijón,La Liga,Milan Smiljanić,SRB,MF,22,1986.0,4.2,0.0,,1.0,,,0.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/646a5283/Milan-Smiljanic
+2009-2010,2010,Sporting Gijón,La Liga,Míchel,ESP,MF,23,1985.0,10.8,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d425e6e/Michel
+2009-2010,2010,Sporting Gijón,La Liga,Pedro,ESP,MF,25,1984.0,3.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/484acb34/Pedro
+2009-2010,2010,Sporting Gijón,La Liga,Rafel Sastre,ESP,DF,33,1975.0,11.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/477fc284/Rafel-Sastre
+2009-2010,2010,Sporting Gijón,La Liga,Roberto Canella,ESP,DF,21,1988.0,27.5,1.0,,2.0,,,0.07,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/18c74b8d/Roberto-Canella
+2009-2010,2010,Sporting Gijón,La Liga,Sergio Matabuena,ESP,MF,30,1979.0,6.0,0.0,,3.0,,,0.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/93faf8c3/Sergio-Matabuena
+2009-2010,2010,Sporting Gijón,La Liga,Sergio Álvarez,ESP,MF,17,1992.0,1.0,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/88d91621/Sergio-Alvarez
+2009-2010,2010,Sporting Gijón,La Liga,Tati Maldonado,ESP,FW,28,1981.0,6.3,0.0,,3.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/57dc3c00/Tati-Maldonado
+2009-2010,2010,Tenerife,La Liga,Aitor Núñez,ESP,DF,21,1987.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/511e3986/Aitor-Nunez
+2009-2010,2010,Tenerife,La Liga,Alejandro Alfaro,ESP,"FW,MF",22,1986.0,34.7,7.0,,42.0,,,1.21,,0.14,,1.0,1.0,,,,,,,https://fbref.com/en/players/7c293728/Alejandro-Alfaro
+2009-2010,2010,Tenerife,La Liga,Ayoze García,ESP,"DF,MF",23,1985.0,16.5,2.0,,13.0,,,0.79,,0.08,,1.0,1.0,,,,,,,https://fbref.com/en/players/e94dfdc6/Ayoze-Garcia
+2009-2010,2010,Tenerife,La Liga,Carlos Bellvís,ESP,DF,24,1985.0,14.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbe35ca3/Carlos-Bellvis
+2009-2010,2010,Tenerife,La Liga,Daniel N'Gom Kome,CMR,MF,29,1980.0,17.4,0.0,,3.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8076455d/Daniel-NGom-Kome
+2009-2010,2010,Tenerife,La Liga,Dinei,BRA,FW,25,1983.0,6.0,0.0,,4.0,,,0.67,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a9fbd03/Dinei
+2009-2010,2010,Tenerife,La Liga,Ezequiel Luna,ARG,DF,22,1986.0,22.1,1.0,,1.0,,,0.05,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/772e46d9/Ezequiel-Luna
+2009-2010,2010,Tenerife,La Liga,Gaizka Saizar,ESP,FW,29,1980.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a706676/Gaizka-Saizar
+2009-2010,2010,Tenerife,La Liga,Héctor,ESP,DF,24,1985.0,10.6,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/27ef490c/Hector
+2009-2010,2010,Tenerife,La Liga,José Antonio Culebras,ESP,DF,30,1979.0,15.7,1.0,,2.0,,,0.13,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/c8b270a2/Jose-Antonio-Culebras
+2009-2010,2010,Tenerife,La Liga,Juanlu,ESP,"FW,MF",25,1984.0,26.1,4.0,,11.0,,,0.42,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/431ac3e7/Juanlu
+2009-2010,2010,Tenerife,La Liga,Manolo Martínez,ESP,"DF,MF",29,1980.0,25.6,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b9876e4/Manolo-Martinez
+2009-2010,2010,Tenerife,La Liga,Marc Bertrán,ESP,DF,27,1982.0,20.4,1.0,,1.0,,,0.05,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/89a12cef/Marc-Bertran
+2009-2010,2010,Tenerife,La Liga,Mikel Alonso,ESP,MF,29,1980.0,21.8,1.0,,6.0,,,0.28,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/eab32eb2/Mikel-Alonso
+2009-2010,2010,Tenerife,La Liga,Nino,ESP,"FW,MF",29,1980.0,37.2,14.0,,54.0,,,1.45,,0.26,,0.0,2.0,,,,,,,https://fbref.com/en/players/03dc5b1f/Nino
+2009-2010,2010,Tenerife,La Liga,Omar Ramos,ESP,"FW,MF",21,1988.0,10.0,0.0,,2.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0657888a/Omar-Ramos
+2009-2010,2010,Tenerife,La Liga,Pablo Sicilia,ESP,DF,27,1981.0,33.4,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/56bdf1b5/Pablo-Sicilia
+2009-2010,2010,Tenerife,La Liga,Ricardo León Brito,ESP,MF,26,1983.0,27.9,1.0,,7.0,,,0.25,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/186c0d18/Ricardo-Leon-Brito
+2009-2010,2010,Tenerife,La Liga,Richi,ESP,"FW,MF",32,1977.0,14.8,1.0,,8.0,,,0.54,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/90517f8a/Richi
+2009-2010,2010,Tenerife,La Liga,Román Martínez,ARG,MF,26,1983.0,17.1,5.0,,21.0,,,1.23,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/936dd5b4/Roman-Martinez
+2009-2010,2010,Tenerife,La Liga,Sergio Aragoneses,ESP,GK,32,1977.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e8258f5/Sergio-Aragoneses
+2009-2010,2010,Tenerife,La Liga,Ángel Rodríguez,ESP,FW,22,1987.0,3.9,1.0,,2.0,,,0.51,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cfc2f69/Angel-Rodriguez
+2009-2010,2010,Valencia,La Liga,Alexis,ESP,DF,23,1985.0,21.2,1.0,,4.0,,,0.19,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/db0cd1ae/Alexis
+2009-2010,2010,Valencia,La Liga,Bruno,ESP,DF,28,1980.0,23.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/78803d03/Bruno
+2009-2010,2010,Valencia,La Liga,Carlos Marchena,ESP,"DF,MF",30,1979.0,16.6,2.0,,6.0,,,0.36,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/48ddb821/Carlos-Marchena
+2009-2010,2010,Valencia,La Liga,Chori Domínguez,ARG,"FW,MF",28,1981.0,5.1,0.0,,7.0,,,1.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bbb66f34/Chori-Dominguez
+2009-2010,2010,Valencia,La Liga,César Sánchez,ESP,GK,37,1971.0,30.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6e6e5d6/Cesar-Sanchez
+2009-2010,2010,Valencia,La Liga,David Albelda,ESP,"DF,MF",31,1977.0,22.6,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/def14f68/David-Albelda
+2009-2010,2010,Valencia,La Liga,David Navarro,ESP,DF,29,1980.0,17.9,2.0,,5.0,,,0.28,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/5dbdb37b/David-Navarro
+2009-2010,2010,Valencia,La Liga,David Silva,ESP,"FW,MF",23,1986.0,26.8,8.0,,31.0,,,1.16,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/e2716bd0/David-Silva
+2009-2010,2010,Valencia,La Liga,David Villa,ESP,"FW,MF",27,1981.0,30.0,21.0,,74.0,,,2.46,,0.24,,3.0,3.0,,,,,,,https://fbref.com/en/players/ade08a67/David-Villa
+2009-2010,2010,Valencia,La Liga,Hedwiges Maduro,NED,"DF,MF",24,1985.0,12.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5918cc84/Hedwiges-Maduro
+2009-2010,2010,Valencia,La Liga,Joaquín,ESP,"FW,MF",28,1981.0,18.0,2.0,,7.0,,,0.39,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c5b14d2/Joaquin
+2009-2010,2010,Valencia,La Liga,Joel Johnson,LBR,"DF,MF",16,1992.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/29a972e4/Joel-Johnson
+2009-2010,2010,Valencia,La Liga,Jordi Alba,ESP,"DF,MF",20,1989.0,12.5,1.0,,5.0,,,0.4,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/4601e194/Jordi-Alba
+2009-2010,2010,Valencia,La Liga,Juan Mata,ESP,"FW,MF",21,1988.0,28.6,9.0,,30.0,,,1.05,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/29733c72/Juan-Mata
+2009-2010,2010,Valencia,La Liga,Jérémy Mathieu,FRA,DF,25,1983.0,13.6,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b887c7a/Jeremy-Mathieu
+2009-2010,2010,Valencia,La Liga,Lillo,ESP,DF,20,1989.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/476ca810/Lillo
+2009-2010,2010,Valencia,La Liga,Manuel Fernandes,POR,MF,23,1986.0,8.9,0.0,,3.0,,,0.34,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/13ac19de/Manuel-Fernandes
+2009-2010,2010,Valencia,La Liga,Miguel Monteiro,POR,DF,29,1980.0,19.5,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/930ef69d/Miguel-Monteiro
+2009-2010,2010,Valencia,La Liga,Miguel Ángel Moyá,ESP,GK,25,1984.0,8.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/011d8c56/Miguel-Angel-Moya
+2009-2010,2010,Valencia,La Liga,Miku,VEN,FW,23,1985.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4eba9598/Miku
+2009-2010,2010,Valencia,La Liga,Míchel,ESP,MF,21,1988.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/418f8f61/Michel
+2009-2010,2010,Valencia,La Liga,Nikola Žigić,SRB,FW,28,1980.0,6.2,4.0,,15.0,,,2.41,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/aad584e0/Nikola-Zigic
+2009-2010,2010,Valencia,La Liga,Pablo Hernández,ESP,"FW,MF",24,1985.0,24.2,5.0,,22.0,,,0.91,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0398aca/Pablo-Hernandez
+2009-2010,2010,Valencia,La Liga,Rubén Baraja,ESP,MF,34,1975.0,8.7,0.0,,9.0,,,1.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/31a8e5c3/Ruben-Baraja
+2009-2010,2010,Valencia,La Liga,Vicente Rodríguez,ESP,"FW,MF",28,1981.0,5.6,0.0,,2.0,,,0.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/73b8c719/Vicente-Rodriguez
+2009-2010,2010,Valencia,La Liga,Ángel Dealbert,ESP,DF,26,1983.0,22.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8242a7ad/Angel-Dealbert
+2009-2010,2010,Valencia,La Liga,Éver Banega,ARG,MF,21,1988.0,31.2,2.0,,14.0,,,0.45,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/fa937f7a/Ever-Banega
+2009-2010,2010,Valladolid,La Liga,Alberto Bueno,ESP,"FW,MF",21,1988.0,9.6,1.0,,5.0,,,0.52,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b878773/Alberto-Bueno
+2009-2010,2010,Valladolid,La Liga,Alberto Marcos Rey,ESP,DF,35,1974.0,17.3,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7fd2179f/Alberto-Marcos-Rey
+2009-2010,2010,Valladolid,La Liga,Antonio Barragán,ESP,"DF,MF",22,1987.0,13.9,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/487d9b09/Antonio-Barragan
+2009-2010,2010,Valladolid,La Liga,Asier,ESP,MF,22,1987.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c599392e/Asier
+2009-2010,2010,Valladolid,La Liga,Asier del Horno,ESP,DF,28,1981.0,12.9,0.0,,2.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb525f4a/Asier-del-Horno
+2009-2010,2010,Valladolid,La Liga,Borja Fernández,ESP,MF,28,1981.0,27.3,0.0,,4.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9127f9ce/Borja-Fernandez
+2009-2010,2010,Valladolid,La Liga,Carlos Lázaro,ESP,MF,18,1990.0,6.4,0.0,,2.0,,,0.31,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/785894a8/Carlos-Lazaro
+2009-2010,2010,Valladolid,La Liga,César Arzo,ESP,"DF,MF",23,1986.0,19.1,1.0,,5.0,,,0.26,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ea37b10/Cesar-Arzo
+2009-2010,2010,Valladolid,La Liga,Diego Costa,ESP,FW,20,1988.0,31.8,8.0,,31.0,,,0.98,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/a190d597/Diego-Costa
+2009-2010,2010,Valladolid,La Liga,Fabián Canobbio,URU,MF,29,1980.0,19.8,1.0,,13.0,,,0.66,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/8a010a9b/Fabian-Canobbio
+2009-2010,2010,Valladolid,La Liga,Fabricio,ESP,GK,21,1987.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/af245161/Fabricio
+2009-2010,2010,Valladolid,La Liga,Haris Medunjanin,BIH,MF,24,1985.0,12.3,5.0,,12.0,,,0.98,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/de5d5d41/Haris-Medunjanin
+2009-2010,2010,Valladolid,La Liga,Henrique Sereno,POR,DF,24,1985.0,12.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/70b198d8/Henrique-Sereno
+2009-2010,2010,Valladolid,La Liga,Héctor Font,ESP,MF,25,1984.0,4.0,0.0,,2.0,,,0.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9982593d/Hector-Font
+2009-2010,2010,Valladolid,La Liga,Jacobo,ESP,GK,26,1983.0,14.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb575fe7/Jacobo
+2009-2010,2010,Valladolid,La Liga,Javier Baraja,ESP,"DF,MF",28,1980.0,18.4,2.0,,6.0,,,0.33,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6514cd55/Javier-Baraja
+2009-2010,2010,Valladolid,La Liga,Jonathan Sesma,ESP,"FW,MF",30,1978.0,11.0,1.0,,7.0,,,0.64,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/7484a7cc/Jonathan-Sesma
+2009-2010,2010,Valladolid,La Liga,Justo Villar,PAR,GK,32,1977.0,22.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/af30779d/Justo-Villar
+2009-2010,2010,Valladolid,La Liga,Keko,ESP,"FW,MF",17,1991.0,5.9,0.0,,2.0,,,0.34,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1512328c/Keko
+2009-2010,2010,Valladolid,La Liga,Luis Prieto Zalbidegoitia,ESP,DF,30,1979.0,17.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ae9541e/Luis-Prieto-Zalbidegoitia
+2009-2010,2010,Valladolid,La Liga,Manucho,ANG,FW,26,1983.0,19.2,4.0,,21.0,,,1.09,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/89b18034/Manucho
+2009-2010,2010,Valladolid,La Liga,Marquitos,ESP,"FW,MF",22,1987.0,9.0,2.0,,5.0,,,0.56,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/b5e3874c/Marquitos
+2009-2010,2010,Valladolid,La Liga,Nauzet Alemán,ESP,MF,24,1985.0,18.0,6.0,,16.0,,,0.89,,0.31,,1.0,1.0,,,,,,,https://fbref.com/en/players/4cf8242b/Nauzet-Aleman
+2009-2010,2010,Valladolid,La Liga,Nivaldo,BRA,DF,29,1980.0,21.9,3.0,,9.0,,,0.41,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5d83616/Nivaldo
+2009-2010,2010,Valladolid,La Liga,Pedro López Muñoz,ESP,DF,25,1983.0,28.9,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a60823a4/Pedro-Lopez-Munoz
+2009-2010,2010,Valladolid,La Liga,Pelé,POR,MF,21,1987.0,18.8,0.0,,15.0,,,0.8,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/54bf0bc3/Pele
+2009-2010,2010,Valladolid,La Liga,Raúl Navas,ESP,DF,21,1988.0,1.0,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/ad178594/Raul-Navas
+2009-2010,2010,Valladolid,La Liga,Sergio García,ESP,FW,19,1989.0,0.6,0.0,,1.0,,,1.58,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/caf2dc95/Sergio-Garcia
+2009-2010,2010,Valladolid,La Liga,Sisi,ESP,"FW,MF",23,1986.0,3.2,1.0,,2.0,,,0.62,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/add7ec92/Sisi
+2009-2010,2010,Valladolid,La Liga,Yuri Berchiche,ESP,DF,19,1990.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6e50615/Yuri-Berchiche
+2009-2010,2010,Valladolid,La Liga,Álvaro Rubio,ESP,"DF,MF",30,1979.0,14.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/149770b8/Alvaro-Rubio
+2009-2010,2010,Villarreal,La Liga,Ariel Ibagaza,ARG,MF,32,1976.0,13.8,2.0,,8.0,,,0.58,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd513ca4/Ariel-Ibagaza
+2009-2010,2010,Villarreal,La Liga,Bruno Soriano,ESP,MF,25,1984.0,31.0,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/09332647/Bruno-Soriano
+2009-2010,2010,Villarreal,La Liga,Cani,ESP,MF,27,1981.0,24.2,2.0,,11.0,,,0.45,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/b493db11/Cani
+2009-2010,2010,Villarreal,La Liga,Damián Escudero,ARG,MF,22,1987.0,3.9,1.0,,6.0,,,1.52,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c16b37a/Damian-Escudero
+2009-2010,2010,Villarreal,La Liga,David Fuster,ESP,MF,27,1982.0,12.5,3.0,,10.0,,,0.8,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/23cbf415/David-Fuster
+2009-2010,2010,Villarreal,La Liga,Diego Godín,URU,DF,23,1986.0,35.3,3.0,,8.0,,,0.23,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc4f85b1/Diego-Godin
+2009-2010,2010,Villarreal,La Liga,Diego López,ESP,GK,27,1981.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/73683fa9/Diego-Lopez
+2009-2010,2010,Villarreal,La Liga,Giuseppe Rossi,ITA,FW,22,1987.0,26.0,10.0,,43.0,,,1.66,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe48a073/Giuseppe-Rossi
+2009-2010,2010,Villarreal,La Liga,Gonzalo Rodríguez,ARG,DF,25,1984.0,18.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/46e6fea3/Gonzalo-Rodriguez
+2009-2010,2010,Villarreal,La Liga,Iván Marcano,ESP,DF,22,1987.0,14.4,1.0,,2.0,,,0.14,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/7a20d90a/Ivan-Marcano
+2009-2010,2010,Villarreal,La Liga,Javi Venta,ESP,DF,33,1975.0,15.7,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc3efd36/Javi-Venta
+2009-2010,2010,Villarreal,La Liga,Javier Matilla,ESP,MF,20,1988.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/35fa45cc/Javier-Matilla
+2009-2010,2010,Villarreal,La Liga,Joan Capdevila,ESP,DF,31,1978.0,36.8,5.0,,13.0,,,0.35,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/69697a6d/Joan-Capdevila
+2009-2010,2010,Villarreal,La Liga,Jonathan Pereira,ESP,FW,22,1987.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/806ab4b6/Jonathan-Pereira
+2009-2010,2010,Villarreal,La Liga,Joseba Llorente,ESP,FW,29,1979.0,19.6,9.0,,38.0,,,1.94,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/ddb98947/Joseba-Llorente
+2009-2010,2010,Villarreal,La Liga,Kiko Olivas,ESP,DF,20,1988.0,1.3,0.0,,1.0,,,0.78,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/72b07a9c/Kiko-Olivas
+2009-2010,2010,Villarreal,La Liga,Marco Ruben,ARG,FW,22,1986.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/30795728/Marco-Ruben
+2009-2010,2010,Villarreal,La Liga,Marcos Gullón,ESP,MF,20,1989.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/80a6cb7f/Marcos-Gullon
+2009-2010,2010,Villarreal,La Liga,Marcos Senna,ESP,MF,33,1976.0,24.3,1.0,,16.0,,,0.66,,0.06,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad6cbdbe/Marcos-Senna
+2009-2010,2010,Villarreal,La Liga,Mateo Musacchio,ARG,DF,18,1990.0,4.5,0.0,,2.0,,,0.44,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/91899ca8/Mateo-Musacchio
+2009-2010,2010,Villarreal,La Liga,Nilmar,BRA,FW,25,1984.0,27.4,11.0,,35.0,,,1.28,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/90a5a4aa/Nilmar
+2009-2010,2010,Villarreal,La Liga,Robert Pirès,FRA,"FW,MF",35,1973.0,14.7,4.0,,14.0,,,0.95,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/59bfafcf/Robert-Pires
+2009-2010,2010,Villarreal,La Liga,Santi Cazorla,ESP,MF,24,1984.0,16.6,5.0,,22.0,,,1.32,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/e2e9c250/Santi-Cazorla
+2009-2010,2010,Villarreal,La Liga,Sebastián Eguren,URU,MF,28,1981.0,9.6,0.0,,2.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/de07ca1e/Sebastian-Eguren
+2009-2010,2010,Villarreal,La Liga,Ángel López,ESP,"DF,MF",28,1981.0,22.0,1.0,,3.0,,,0.14,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/93cdc601/Angel-Lopez
+2009-2010,2010,Xerez,La Liga,Abel Gómez Moreno,ESP,MF,27,1982.0,9.0,0.0,,2.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b09801d8/Abel-Gomez-Moreno
+2009-2010,2010,Xerez,La Liga,Antoñito,ESP,FW,31,1978.0,8.1,3.0,,8.0,,,0.99,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/822723a6/Antonito
+2009-2010,2010,Xerez,La Liga,Aythami Artiles,ESP,DF,23,1986.0,29.0,2.0,,5.0,,,0.17,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/01ae64cd/Aythami-Artiles
+2009-2010,2010,Xerez,La Liga,Carlos Calvo,ESP,MF,23,1985.0,23.5,4.0,,13.0,,,0.55,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/a444d33f/Carlos-Calvo
+2009-2010,2010,Xerez,La Liga,Chema,ESP,GK,29,1980.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b628c9b/Chema
+2009-2010,2010,Xerez,La Liga,David Prieto,ESP,"DF,MF",26,1983.0,19.0,0.0,,5.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/aee8f24e/David-Prieto
+2009-2010,2010,Xerez,La Liga,Emiliano Armenteros,ARG,MF,23,1986.0,17.3,4.0,,10.0,,,0.58,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/66475fb9/Emiliano-Armenteros
+2009-2010,2010,Xerez,La Liga,Emilio Viqueira,ESP,MF,34,1974.0,7.6,0.0,,2.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c0b59d4/Emilio-Viqueira
+2009-2010,2010,Xerez,La Liga,Fabián Orellana,CHI,"FW,MF",23,1986.0,20.1,2.0,,10.0,,,0.5,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/c90977db/Fabian-Orellana
+2009-2010,2010,Xerez,La Liga,Francis,ESP,"DF,MF",27,1981.0,24.0,1.0,,3.0,,,0.13,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee4c7c24/Francis
+2009-2010,2010,Xerez,La Liga,Giancarlo Maldonado,VEN,FW,27,1982.0,4.3,0.0,,2.0,,,0.46,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/31b6c3b4/Giancarlo-Maldonado
+2009-2010,2010,Xerez,La Liga,Jesús Mendoza,ESP,"DF,MF",32,1977.0,10.0,0.0,,2.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9b41cbc/Jesus-Mendoza
+2009-2010,2010,Xerez,La Liga,José Manuel Casado,ESP,DF,22,1986.0,26.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0b6d20e/Jose-Manuel-Casado
+2009-2010,2010,Xerez,La Liga,Juan Redondo,ESP,DF,32,1977.0,11.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2bed898/Juan-Redondo
+2009-2010,2010,Xerez,La Liga,Leandro Gioda,ARG,DF,24,1984.0,27.9,2.0,,9.0,,,0.32,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d5642e7/Leandro-Gioda
+2009-2010,2010,Xerez,La Liga,Mario Bermejo,ESP,FW,30,1978.0,32.1,12.0,,38.0,,,1.18,,0.29,,1.0,1.0,,,,,,,https://fbref.com/en/players/c8dcfee8/Mario-Bermejo
+2009-2010,2010,Xerez,La Liga,Matías Alustiza,MEX,FW,25,1984.0,2.7,1.0,,2.0,,,0.73,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/b88beb53/Matias-Alustiza
+2009-2010,2010,Xerez,La Liga,Momo,ESP,MF,27,1982.0,19.6,2.0,,9.0,,,0.46,,0.11,,1.0,2.0,,,,,,,https://fbref.com/en/players/9857e65d/Momo
+2009-2010,2010,Xerez,La Liga,Míchel,ESP,FW,31,1977.0,6.6,2.0,,6.0,,,0.91,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f68b183/Michel
+2009-2010,2010,Xerez,La Liga,Renan Brito Soares,BRA,GK,24,1985.0,35.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ca409f2e/Renan-Brito-Soares
+2009-2010,2010,Xerez,La Liga,Sidi Yaya Keita,MLI,MF,24,1985.0,20.5,0.0,,4.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac242b1f/Sidi-Yaya-Keita
+2009-2010,2010,Xerez,La Liga,Vicente Moreno,ESP,MF,34,1974.0,14.8,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4b2f713/Vicente-Moreno
+2009-2010,2010,Xerez,La Liga,Víctor Sánchez,ESP,"DF,MF",21,1987.0,21.3,2.0,,6.0,,,0.28,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad4d0985/Victor-Sanchez
+2009-2010,2010,Xerez,La Liga,Álex Bergantiños,ESP,MF,24,1985.0,22.1,0.0,,5.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/65ea8868/Alex-Bergantinos
+2009-2010,2010,Zaragoza,La Liga,Abel Aguilar,COL,MF,24,1985.0,17.6,4.0,,10.0,,,0.57,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/6936b41b/Abel-Aguilar
+2009-2010,2010,Zaragoza,La Liga,Adrián Colunga,ESP,"FW,MF",24,1984.0,9.5,7.0,,16.0,,,1.68,,0.38,,1.0,1.0,,,,,,,https://fbref.com/en/players/2212dd4e/Adrian-Colunga
+2009-2010,2010,Zaragoza,La Liga,Ander Herrera,ESP,MF,19,1989.0,24.7,2.0,,8.0,,,0.32,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/436a9dd0/Ander-Herrera
+2009-2010,2010,Zaragoza,La Liga,Braulio Nóbrega,ESP,FW,23,1985.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e02869d/Braulio-Nobrega
+2009-2010,2010,Zaragoza,La Liga,Carlos Diogo,URU,"DF,MF",26,1983.0,13.4,2.0,,4.0,,,0.3,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/8da138d9/Carlos-Diogo
+2009-2010,2010,Zaragoza,La Liga,Edmílson,BRA,"DF,MF",33,1976.0,13.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/13853c88/Edmilson
+2009-2010,2010,Zaragoza,La Liga,Eliseu,POR,"DF,MF",25,1983.0,17.0,2.0,,16.0,,,0.94,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/981869fc/Eliseu
+2009-2010,2010,Zaragoza,La Liga,Ewerthon,BRA,FW,28,1981.0,4.5,2.0,,4.0,,,0.9,,0.0,,2.0,2.0,,,,,,,https://fbref.com/en/players/00e15acb/Ewerthon
+2009-2010,2010,Zaragoza,La Liga,Francisco Pavón,ESP,DF,29,1980.0,10.7,2.0,,4.0,,,0.37,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/a222a596/Francisco-Pavon
+2009-2010,2010,Zaragoza,La Liga,Franck Songo'o,CMR,"FW,MF",22,1987.0,1.0,0.0,,1.0,,,1.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/835c259d/Franck-Songoo
+2009-2010,2010,Zaragoza,La Liga,Gabi,ESP,MF,26,1983.0,27.7,1.0,,10.0,,,0.36,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/65d750b5/Gabi
+2009-2010,2010,Zaragoza,La Liga,Humberto Suazo,CHI,FW,28,1981.0,15.3,6.0,,17.0,,,1.11,,0.29,,1.0,1.0,,,,,,,https://fbref.com/en/players/c54d3799/Humberto-Suazo
+2009-2010,2010,Zaragoza,La Liga,Ikechukwu Uche,NGA,FW,25,1984.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba7c6d25/Ikechukwu-Uche
+2009-2010,2010,Zaragoza,La Liga,Ivan Obradović,SRB,DF,21,1988.0,6.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6ddac8f/Ivan-Obradovic
+2009-2010,2010,Zaragoza,La Liga,Javier Arizmendi,ESP,"FW,MF",25,1984.0,23.8,6.0,,28.0,,,1.18,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/14a6c075/Javier-Arizmendi
+2009-2010,2010,Zaragoza,La Liga,Javier López Vallejo,ESP,GK,33,1975.0,7.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/54562263/Javier-Lopez-Vallejo
+2009-2010,2010,Zaragoza,La Liga,Javier Paredes,ESP,DF,27,1982.0,16.4,0.0,,2.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/488a9ade/Javier-Paredes
+2009-2010,2010,Zaragoza,La Liga,Jermaine Pennant,ENG,MF,26,1983.0,13.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6043950/Jermaine-Pennant
+2009-2010,2010,Zaragoza,La Liga,Jiří Jarošík,CZE,"DF,MF",31,1977.0,20.0,2.0,,4.0,,,0.2,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/55ea6bb4/Jiri-Jarosik
+2009-2010,2010,Zaragoza,La Liga,Jorge López,ESP,MF,30,1978.0,19.8,2.0,,16.0,,,0.81,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf66479e/Jorge-Lopez
+2009-2010,2010,Zaragoza,La Liga,Juan Pablo Carrizo,ARG,GK,25,1984.0,16.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/04e6e152/Juan-Pablo-Carrizo
+2009-2010,2010,Zaragoza,La Liga,Kevin Lacruz,ESP,MF,17,1992.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b930ede6/Kevin-Lacruz
+2009-2010,2010,Zaragoza,La Liga,Leonardo Ponzio,ARG,MF,27,1982.0,33.3,1.0,,8.0,,,0.24,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f3a6343/Leonardo-Ponzio
+2009-2010,2010,Zaragoza,La Liga,Marko Babić,CRO,"DF,MF",28,1981.0,6.9,0.0,,4.0,,,0.58,,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/1b4b049b/Marko-Babic
+2009-2010,2010,Zaragoza,La Liga,Matteo Contini,ITA,DF,29,1980.0,14.6,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/dec20583/Matteo-Contini
+2009-2010,2010,Zaragoza,La Liga,Pablo Amo,ESP,DF,31,1978.0,7.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ee60d39/Pablo-Amo
+2009-2010,2010,Zaragoza,La Liga,Raúl Goni,ESP,DF,20,1988.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/03a4a101/Raul-Goni
+2009-2010,2010,Zaragoza,La Liga,Roberto,ESP,GK,23,1986.0,15.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba3ca78f/Roberto
+2009-2010,2010,Zaragoza,La Liga,Roberto Ayala,ARG,DF,36,1973.0,12.5,0.0,,2.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/561d182e/Roberto-Ayala
+2009-2010,2010,Zaragoza,La Liga,Rubén Pulido,ESP,DF,30,1979.0,18.7,2.0,,5.0,,,0.27,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/3a8be98c/Ruben-Pulido
+2009-2010,2010,Zaragoza,La Liga,Víctor Laguardia,ESP,DF,19,1989.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7c99b9b/Victor-Laguardia
+2009-2010,2010,Zaragoza,La Liga,Álex Sánchez,ESP,FW,20,1989.0,0.6,0.0,,1.0,,,1.7,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/927c7264/Alex-Sanchez
+2009-2010,2010,Zaragoza,La Liga,Ángel Lafita,ESP,"FW,MF",24,1984.0,18.3,3.0,,13.0,,,0.71,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b68c35a/Angel-Lafita

@@ -1,0 +1,597 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2022-2023,2023,Almería,La Liga,Adri Embarba,ESP,"FW,MF",30,1992.0,16.4,4.0,47.0,19.0,40.4,2.87,1.16,0.06,0.16,23.9,1.0,1.0,13.0,3.8,3.1,0.06,0.2,-0.1,https://fbref.com/en/players/db8f0eba/Adri-Embarba
+2022-2023,2023,Almería,La Liga,Alejandro Pozo Pozo,ESP,DF,23,1999.0,20.9,0.0,10.0,2.0,20.0,0.48,0.1,0.0,0.0,20.4,0.0,0.0,0.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/3c16d927/Alejandro-Pozo-Pozo
+2022-2023,2023,Almería,La Liga,Arnau Puigmal,ESP,"MF,FW",21,2001.0,8.5,1.0,17.0,6.0,35.3,2.01,0.71,0.06,0.17,18.1,0.0,0.0,0.0,1.1,1.1,0.07,-0.1,-0.1,https://fbref.com/en/players/39352da2/Arnau-Puigmal
+2022-2023,2023,Almería,La Liga,Curro,ESP,MF,26,1996.0,0.5,0.0,1.0,1.0,100.0,2.09,2.09,0.0,0.0,15.9,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/f9a225f5/Curro
+2022-2023,2023,Almería,La Liga,César de la Hoz,ESP,MF,30,1992.0,18.6,1.0,7.0,1.0,14.3,0.38,0.05,0.14,1.0,20.7,0.0,0.0,0.0,0.4,0.4,0.06,0.6,0.6,https://fbref.com/en/players/60abea75/Cesar-de-la-Hoz
+2022-2023,2023,Almería,La Liga,Diego Mariño,ESP,GK,32,1990.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d9235a45/Diego-Marino
+2022-2023,2023,Almería,La Liga,Dyego Sousa,POR,FW,32,1989.0,5.9,0.0,13.0,4.0,30.8,2.22,0.68,0.0,0.0,14.2,0.0,0.0,0.0,1.2,1.2,0.09,-1.2,-1.2,https://fbref.com/en/players/e4738e91/Dyego-Sousa
+2022-2023,2023,Almería,La Liga,El Bilal Touré,MLI,FW,20,2001.0,14.0,7.0,29.0,14.0,48.3,2.06,1.0,0.24,0.5,11.5,0.0,0.0,0.0,6.3,6.3,0.22,0.7,0.7,https://fbref.com/en/players/47c609d5/El-Bilal-Toure
+2022-2023,2023,Almería,La Liga,Fernando,ESP,GK,32,1990.0,36.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dabb2827/Fernando
+2022-2023,2023,Almería,La Liga,Fernando Pacheco,ESP,GK,30,1992.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/97852360/Fernando-Pacheco
+2022-2023,2023,Almería,La Liga,Francisco Portillo,ESP,"MF,FW",32,1990.0,8.0,2.0,5.0,2.0,40.0,0.62,0.25,0.4,1.0,17.4,0.0,0.0,0.0,0.7,0.7,0.14,1.3,1.3,https://fbref.com/en/players/8e010ff4/Francisco-Portillo
+2022-2023,2023,Almería,La Liga,Gonzalo Melero,ESP,MF,28,1994.0,20.6,4.0,23.0,10.0,43.5,1.12,0.49,0.13,0.3,17.2,1.0,1.0,0.0,3.0,2.3,0.1,1.0,0.7,https://fbref.com/en/players/3902e91b/Gonzalo-Melero
+2022-2023,2023,Almería,La Liga,Houboulang Mendes,FRA,DF,24,1998.0,9.8,0.0,1.0,0.0,0.0,0.1,0.0,0.0,,23.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/1545cf15/Houboulang-Mendes
+2022-2023,2023,Almería,La Liga,José Carlos Lazo,ESP,"MF,FW",26,1996.0,0.2,0.0,2.0,1.0,50.0,9.0,4.5,0.0,0.0,24.4,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/5b93209a/Jose-Carlos-Lazo
+2022-2023,2023,Almería,La Liga,Juan Brandáriz,ESP,DF,23,1999.0,16.5,1.0,3.0,1.0,33.3,0.18,0.06,0.33,1.0,10.2,0.0,0.0,0.0,0.4,0.4,0.13,0.6,0.6,https://fbref.com/en/players/2475cf9b/Juan-Brandariz
+2022-2023,2023,Almería,La Liga,Kaiky,BRA,DF,18,2004.0,6.5,0.0,1.0,0.0,0.0,0.15,0.0,0.0,,11.7,0.0,0.0,0.0,0.1,0.1,0.08,-0.1,-0.1,https://fbref.com/en/players/55634fb8/Kaiky
+2022-2023,2023,Almería,La Liga,Largie Ramazani,BEL,"FW,MF",21,2001.0,15.6,3.0,40.0,18.0,45.0,2.57,1.15,0.08,0.17,19.8,0.0,1.0,1.0,4.2,3.4,0.08,-1.2,-0.4,https://fbref.com/en/players/cc9256ef/Largie-Ramazani
+2022-2023,2023,Almería,La Liga,Lucas Robertone,ARG,MF,25,1997.0,31.6,2.0,37.0,7.0,18.9,1.17,0.22,0.05,0.29,25.4,0.0,0.0,4.0,2.6,2.6,0.07,-0.6,-0.6,https://fbref.com/en/players/a8981944/Lucas-Robertone
+2022-2023,2023,Almería,La Liga,Luis Javier Suárez,COL,FW,24,1997.0,16.6,4.0,41.0,13.0,31.7,2.48,0.79,0.1,0.31,15.9,0.0,0.0,0.0,4.4,4.4,0.11,-0.4,-0.4,https://fbref.com/en/players/eeba07f8/Luis-Javier-Suarez
+2022-2023,2023,Almería,La Liga,Lázaro,BRA,"FW,MF",20,2002.0,8.0,6.0,25.0,12.0,48.0,3.14,1.51,0.24,0.5,15.0,0.0,0.0,0.0,4.0,4.0,0.16,2.0,2.0,https://fbref.com/en/players/86ff856b/Lazaro
+2022-2023,2023,Almería,La Liga,Léo Baptistão,BRA,"FW,MF",29,1992.0,19.2,5.0,45.0,16.0,35.6,2.35,0.83,0.11,0.31,14.9,0.0,0.0,0.0,4.9,4.9,0.11,0.1,0.1,https://fbref.com/en/players/35f6db55/Leo-Baptistao
+2022-2023,2023,Almería,La Liga,Marko Milovanović,SRB,FW,18,2003.0,0.2,0.0,1.0,0.0,0.0,6.0,0.0,0.0,,9.4,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/1fda2b14/Marko-Milovanovic
+2022-2023,2023,Almería,La Liga,Rodrigo Ely,BRA,DF,28,1993.0,35.1,0.0,19.0,1.0,5.3,0.54,0.03,0.0,0.0,14.7,0.0,0.0,1.0,1.0,1.0,0.05,-1.0,-1.0,https://fbref.com/en/players/fd47b4f2/Rodrigo-Ely
+2022-2023,2023,Almería,La Liga,Samu Costa,POR,MF,21,2000.0,22.1,1.0,20.0,7.0,35.0,0.9,0.32,0.05,0.14,20.0,0.0,0.0,2.0,1.7,1.7,0.08,-0.7,-0.7,https://fbref.com/en/players/76c2a023/Samu-Costa
+2022-2023,2023,Almería,La Liga,Sergio Akieme,ESP,DF,24,1997.0,25.5,1.0,23.0,7.0,30.4,0.9,0.27,0.04,0.14,20.2,0.0,0.0,0.0,1.5,1.5,0.07,-0.5,-0.5,https://fbref.com/en/players/06efa9dc/Sergio-Akieme
+2022-2023,2023,Almería,La Liga,Srđan Babić,SRB,DF,26,1996.0,33.3,3.0,9.0,5.0,55.6,0.27,0.15,0.33,0.6,10.1,0.0,0.0,0.0,1.2,1.2,0.13,1.8,1.8,https://fbref.com/en/players/075fe5a3/Srdjan-Babic
+2022-2023,2023,Almería,La Liga,Umar Sadiq,NGA,FW,25,1997.0,2.7,2.0,7.0,3.0,42.9,2.62,1.13,0.29,0.67,14.5,0.0,0.0,0.0,1.5,1.5,0.21,0.5,0.5,https://fbref.com/en/players/686cbe7d/Umar-Sadiq
+2022-2023,2023,Almería,La Liga,Álex Centelles,ESP,DF,24,1997.0,12.5,1.0,5.0,2.0,40.0,0.4,0.16,0.2,0.5,21.2,0.0,0.0,0.0,0.4,0.4,0.08,0.6,0.6,https://fbref.com/en/players/ae852b7d/Alex-Centelles
+2022-2023,2023,Almería,La Liga,Íñigo Eguaras,ESP,MF,30,1992.0,10.7,1.0,8.0,3.0,37.5,0.74,0.28,0.13,0.33,21.2,0.0,0.0,0.0,1.0,1.0,0.13,0.0,0.0,https://fbref.com/en/players/3e93f8cf/Inigo-Eguaras
+2022-2023,2023,Athletic Club,La Liga,Aitor Paredes,ESP,DF,22,2000.0,9.5,0.0,8.0,3.0,37.5,0.84,0.31,0.0,0.0,12.6,0.0,0.0,0.0,0.5,0.5,0.06,-0.5,-0.5,https://fbref.com/en/players/b906757a/Aitor-Paredes
+2022-2023,2023,Athletic Club,La Liga,Ander Capa,ESP,DF,30,1992.0,1.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/37f1cf47/Ander-Capa
+2022-2023,2023,Athletic Club,La Liga,Ander Herrera,ESP,MF,32,1989.0,7.7,0.0,10.0,1.0,10.0,1.29,0.13,0.0,0.0,20.9,0.0,0.0,2.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/436a9dd0/Ander-Herrera
+2022-2023,2023,Athletic Club,La Liga,Asier Villalibre,ESP,FW,24,1997.0,1.1,0.0,4.0,1.0,25.0,3.71,0.93,0.0,0.0,11.6,0.0,0.0,0.0,0.3,0.3,0.08,-0.3,-0.3,https://fbref.com/en/players/57be54ec/Asier-Villalibre
+2022-2023,2023,Athletic Club,La Liga,Dani García,ESP,MF,32,1990.0,16.5,0.0,9.0,0.0,0.0,0.55,0.0,0.0,,18.2,0.0,0.0,0.0,1.4,1.4,0.16,-1.4,-1.4,https://fbref.com/en/players/240d3a0b/Dani-Garcia
+2022-2023,2023,Athletic Club,La Liga,Daniel Vivian,ESP,DF,23,1999.0,26.4,1.0,13.0,2.0,15.4,0.49,0.08,0.08,0.5,12.7,0.0,0.0,0.0,1.2,1.2,0.09,-0.2,-0.2,https://fbref.com/en/players/ab7bf91d/Daniel-Vivian
+2022-2023,2023,Athletic Club,La Liga,Gorka Guruzeta,ESP,FW,25,1996.0,15.8,6.0,51.0,17.0,33.3,3.23,1.08,0.12,0.35,12.7,0.0,0.0,2.0,6.1,6.1,0.12,-0.1,-0.1,https://fbref.com/en/players/6b5ea2f4/Gorka-Guruzeta
+2022-2023,2023,Athletic Club,La Liga,Iker Muniain,ESP,"MF,FW",29,1992.0,18.8,0.0,28.0,7.0,25.0,1.49,0.37,0.0,0.0,18.1,0.0,0.0,1.0,3.0,3.0,0.11,-3.0,-3.0,https://fbref.com/en/players/c05dfb74/Iker-Muniain
+2022-2023,2023,Athletic Club,La Liga,Iñaki Williams,GHA,FW,28,1994.0,31.5,10.0,83.0,32.0,38.6,2.63,1.02,0.11,0.28,15.1,1.0,2.0,0.0,10.7,9.1,0.11,-0.7,-0.1,https://fbref.com/en/players/6a99e0b1/Inaki-Williams
+2022-2023,2023,Athletic Club,La Liga,Iñigo Lekue,ESP,DF,29,1993.0,14.7,0.0,9.0,1.0,11.1,0.61,0.07,0.0,0.0,26.7,0.0,0.0,0.0,0.2,0.2,0.02,-0.2,-0.2,https://fbref.com/en/players/59b7d823/Inigo-Lekue
+2022-2023,2023,Athletic Club,La Liga,Iñigo Martínez,ESP,DF,31,1991.0,14.9,1.0,10.0,2.0,20.0,0.67,0.13,0.1,0.5,15.1,0.0,0.0,3.0,0.8,0.8,0.08,0.2,0.2,https://fbref.com/en/players/3fc45c73/Inigo-Martinez
+2022-2023,2023,Athletic Club,La Liga,Jon Morcillo,ESP,"FW,MF",23,1998.0,0.8,0.0,1.0,0.0,0.0,1.18,0.0,0.0,,10.3,0.0,0.0,0.0,0.1,0.1,0.15,-0.1,-0.1,https://fbref.com/en/players/b7d7f3bf/Jon-Morcillo
+2022-2023,2023,Athletic Club,La Liga,Julen Agirrezabala,ESP,GK,21,2000.0,7.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a2c1a8d3/Julen-Agirrezabala
+2022-2023,2023,Athletic Club,La Liga,Malcom Abdulai Ares Djalo,ESP,"FW,MF",20,2001.0,0.9,0.0,3.0,0.0,0.0,3.21,0.0,0.0,,21.3,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/a461f098/Malcom-Abdulai-Ares-Djalo
+2022-2023,2023,Athletic Club,La Liga,Mikel Balenziaga,ESP,DF,34,1988.0,1.3,0.0,1.0,0.0,0.0,0.78,0.0,0.0,,24.4,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/1fe67e86/Mikel-Balenziaga
+2022-2023,2023,Athletic Club,La Liga,Mikel Vesga,ESP,MF,29,1993.0,28.6,3.0,25.0,3.0,12.0,0.87,0.1,0.04,0.33,21.9,2.0,3.0,0.0,3.9,1.5,0.06,-0.9,-0.5,https://fbref.com/en/players/b0fce72c/Mikel-Vesga
+2022-2023,2023,Athletic Club,La Liga,Nico Williams,ESP,FW,20,2002.0,29.5,6.0,61.0,20.0,32.8,2.07,0.68,0.1,0.3,17.7,0.0,0.0,1.0,4.9,4.9,0.08,1.1,1.1,https://fbref.com/en/players/afdc14d7/Nico-Williams
+2022-2023,2023,Athletic Club,La Liga,Oier Zarraga,ESP,MF,23,1999.0,9.5,0.0,18.0,5.0,27.8,1.9,0.53,0.0,0.0,24.6,0.0,0.0,0.0,1.3,1.3,0.07,-1.3,-1.3,https://fbref.com/en/players/968a1c2f/Oier-Zarraga
+2022-2023,2023,Athletic Club,La Liga,Oihan Sancet,ESP,MF,22,2000.0,28.1,10.0,56.0,19.0,33.9,1.99,0.68,0.14,0.42,17.6,2.0,2.0,0.0,7.6,6.0,0.11,2.4,2.0,https://fbref.com/en/players/bdb624a3/Oihan-Sancet
+2022-2023,2023,Athletic Club,La Liga,Raúl García,ESP,"FW,MF",36,1986.0,10.7,2.0,52.0,14.0,26.9,4.84,1.3,0.04,0.14,14.6,0.0,0.0,0.0,5.2,5.2,0.1,-3.2,-3.2,https://fbref.com/en/players/b418dbd4/Raul-Garcia
+2022-2023,2023,Athletic Club,La Liga,Unai Simón,ESP,GK,25,1997.0,30.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5dcf3e90/Unai-Simon
+2022-2023,2023,Athletic Club,La Liga,Unai Vencedor Paris,ESP,MF,21,2000.0,2.1,0.0,3.0,1.0,33.3,1.4,0.47,0.0,0.0,16.3,0.0,0.0,0.0,0.5,0.5,0.16,-0.5,-0.5,https://fbref.com/en/players/4112ace5/Unai-Vencedor-Paris
+2022-2023,2023,Athletic Club,La Liga,Yeray Álvarez,ESP,DF,27,1995.0,25.9,1.0,8.0,1.0,12.5,0.31,0.04,0.13,1.0,16.0,0.0,0.0,0.0,0.8,0.8,0.1,0.2,0.2,https://fbref.com/en/players/3ecc11d8/Yeray-Alvarez
+2022-2023,2023,Athletic Club,La Liga,Yuri Berchiche,ESP,DF,32,1990.0,26.7,1.0,28.0,7.0,25.0,1.05,0.26,0.04,0.14,20.4,0.0,0.0,0.0,1.3,1.3,0.05,-0.3,-0.3,https://fbref.com/en/players/b6e50615/Yuri-Berchiche
+2022-2023,2023,Athletic Club,La Liga,Álex Berenguer,ESP,FW,27,1995.0,25.5,4.0,56.0,19.0,33.9,2.19,0.74,0.07,0.21,18.0,0.0,0.0,4.0,4.3,4.3,0.08,-0.3,-0.3,https://fbref.com/en/players/dc1c2fce/Alex-Berenguer
+2022-2023,2023,Athletic Club,La Liga,Óscar de Marcos,ESP,DF,33,1989.0,31.3,1.0,4.0,2.0,50.0,0.13,0.06,0.25,0.5,20.3,0.0,0.0,0.0,0.4,0.4,0.1,0.6,0.6,https://fbref.com/en/players/9f323c71/Oscar-de-Marcos
+2022-2023,2023,Atlético Madrid,La Liga,Antoine Griezmann,FRA,"FW,MF",31,1991.0,31.8,15.0,111.0,44.0,39.6,3.49,1.39,0.14,0.34,17.6,0.0,0.0,5.0,12.3,12.3,0.11,2.7,2.7,https://fbref.com/en/players/df69b544/Antoine-Griezmann
+2022-2023,2023,Atlético Madrid,La Liga,Antonio Gomis,ESP,GK,19,2003.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f0f4671c/Antonio-Gomis
+2022-2023,2023,Atlético Madrid,La Liga,Axel Witsel,BEL,"DF,MF",33,1989.0,25.1,0.0,9.0,0.0,0.0,0.36,0.0,0.0,,15.0,0.0,0.0,0.0,0.6,0.6,0.07,-0.6,-0.6,https://fbref.com/en/players/5dfc6ad5/Axel-Witsel
+2022-2023,2023,Atlético Madrid,La Liga,Carlos Martín,ESP,"FW,MF",20,2002.0,0.3,0.0,1.0,1.0,100.0,3.21,3.21,0.0,0.0,16.9,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/64035864/Carlos-Martin
+2022-2023,2023,Atlético Madrid,La Liga,Felipe,BRA,DF,33,1989.0,2.2,0.0,1.0,0.0,0.0,0.46,0.0,0.0,,10.6,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/51a3c4c8/Felipe
+2022-2023,2023,Atlético Madrid,La Liga,Geoffrey Kondogbia,CTA,MF,29,1993.0,11.2,0.0,11.0,0.0,0.0,0.98,0.0,0.0,,19.7,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/cce181df/Geoffrey-Kondogbia
+2022-2023,2023,Atlético Madrid,La Liga,Ivo Grbić,CRO,GK,26,1996.0,10.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3f034750/Ivo-Grbic
+2022-2023,2023,Atlético Madrid,La Liga,Jan Oblak,SVN,GK,29,1993.0,27.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ee8508c0/Jan-Oblak
+2022-2023,2023,Atlético Madrid,La Liga,José María Giménez,URU,DF,27,1995.0,26.9,2.0,22.0,8.0,36.4,0.82,0.3,0.09,0.25,14.1,0.0,0.0,0.0,2.0,2.0,0.09,0.0,0.0,https://fbref.com/en/players/f0da930c/Jose-Maria-Gimenez
+2022-2023,2023,Atlético Madrid,La Liga,João Félix,POR,"FW,MF",22,1999.0,7.2,4.0,26.0,12.0,46.2,3.6,1.66,0.15,0.33,18.9,0.0,0.0,1.0,2.8,2.8,0.11,1.2,1.2,https://fbref.com/en/players/8aafd64f/Joao-Felix
+2022-2023,2023,Atlético Madrid,La Liga,Koke,ESP,MF,30,1992.0,28.3,0.0,16.0,1.0,6.3,0.57,0.04,0.0,0.0,22.9,0.0,0.0,0.0,0.8,0.8,0.05,-0.8,-0.8,https://fbref.com/en/players/55126f3b/Koke
+2022-2023,2023,Atlético Madrid,La Liga,Marcos Llorente,ESP,"MF,DF",27,1995.0,18.9,1.0,24.0,9.0,37.5,1.27,0.48,0.04,0.11,17.9,0.0,0.0,0.0,2.1,2.1,0.09,-1.1,-1.1,https://fbref.com/en/players/02c15616/Marcos-Llorente
+2022-2023,2023,Atlético Madrid,La Liga,Mario Hermoso,ESP,DF,27,1995.0,23.4,3.0,15.0,5.0,33.3,0.64,0.21,0.2,0.6,16.1,0.0,0.0,0.0,2.1,2.1,0.15,0.9,0.9,https://fbref.com/en/players/555f3a0b/Mario-Hermoso
+2022-2023,2023,Atlético Madrid,La Liga,Matheus Cunha,BRA,"FW,MF",23,1999.0,4.2,0.0,12.0,8.0,66.7,2.86,1.91,0.0,0.0,16.1,0.0,0.0,0.0,1.4,1.4,0.12,-1.4,-1.4,https://fbref.com/en/players/dc62b55d/Matheus-Cunha
+2022-2023,2023,Atlético Madrid,La Liga,Matt Doherty,IRL,DF,30,1992.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d557d734/Matt-Doherty
+2022-2023,2023,Atlético Madrid,La Liga,Memphis,NED,FW,28,1994.0,3.0,4.0,11.0,5.0,45.5,3.67,1.67,0.36,0.8,11.8,0.0,0.0,0.0,3.0,3.0,0.27,1.0,1.0,https://fbref.com/en/players/8f696594/Memphis
+2022-2023,2023,Atlético Madrid,La Liga,Nahuel Molina,ARG,DF,24,1998.0,31.9,4.0,21.0,6.0,28.6,0.66,0.19,0.19,0.67,17.0,0.0,0.0,0.0,2.6,2.6,0.13,1.4,1.4,https://fbref.com/en/players/23610943/Nahuel-Molina
+2022-2023,2023,Atlético Madrid,La Liga,Pablo Barrios,ESP,MF,19,2003.0,8.0,0.0,12.0,3.0,25.0,1.49,0.37,0.0,0.0,21.7,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/45736cec/Pablo-Barrios
+2022-2023,2023,Atlético Madrid,La Liga,Reinildo Mandava,MOZ,DF,28,1994.0,20.6,0.0,6.0,0.0,0.0,0.29,0.0,0.0,,22.7,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/c20bdcd7/Reinildo-Mandava
+2022-2023,2023,Atlético Madrid,La Liga,Rodrigo De Paul,ARG,MF,28,1994.0,21.4,2.0,21.0,5.0,23.8,0.98,0.23,0.1,0.4,24.5,0.0,0.0,1.0,1.6,1.6,0.07,0.4,0.4,https://fbref.com/en/players/162efffd/Rodrigo-De-Paul
+2022-2023,2023,Atlético Madrid,La Liga,Saúl Ñíguez,ESP,"MF,DF",27,1994.0,12.2,3.0,21.0,9.0,42.9,1.72,0.74,0.14,0.33,17.2,0.0,0.0,0.0,2.4,2.4,0.11,0.6,0.6,https://fbref.com/en/players/c14bc029/Saul-Niguez
+2022-2023,2023,Atlético Madrid,La Liga,Sergio Reguilón,ESP,DF,25,1996.0,3.4,0.0,3.0,1.0,33.3,0.87,0.29,0.0,0.0,17.7,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/3353737a/Sergio-Reguilon
+2022-2023,2023,Atlético Madrid,La Liga,Stefan Savić,MNE,DF,31,1991.0,21.6,0.0,2.0,1.0,50.0,0.09,0.05,0.0,0.0,13.0,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/f6ac68c1/Stefan-Savic
+2022-2023,2023,Atlético Madrid,La Liga,Thomas Lemar,FRA,MF,26,1995.0,13.9,1.0,13.0,6.0,46.2,0.93,0.43,0.08,0.17,21.1,0.0,0.0,0.0,0.9,0.9,0.07,0.1,0.1,https://fbref.com/en/players/4dbd0916/Thomas-Lemar
+2022-2023,2023,Atlético Madrid,La Liga,Yannick Carrasco,BEL,"DF,MF",28,1993.0,25.7,7.0,66.0,21.0,31.8,2.56,0.82,0.09,0.29,17.2,1.0,1.0,2.0,8.0,7.2,0.11,-1.0,-1.2,https://fbref.com/en/players/de39485a/Yannick-Carrasco
+2022-2023,2023,Atlético Madrid,La Liga,Álvaro Morata,ESP,FW,29,1992.0,21.1,13.0,71.0,32.0,45.1,3.36,1.52,0.18,0.41,12.2,0.0,0.0,0.0,11.8,11.8,0.17,1.2,1.2,https://fbref.com/en/players/129af0db/Alvaro-Morata
+2022-2023,2023,Atlético Madrid,La Liga,Ángel Correa,ARG,"FW,MF",27,1995.0,16.2,9.0,43.0,18.0,41.9,2.66,1.11,0.21,0.5,15.3,0.0,0.0,0.0,7.2,7.2,0.17,1.8,1.8,https://fbref.com/en/players/01eb744d/Angel-Correa
+2022-2023,2023,Barcelona,La Liga,Aleix Garrido,ESP,FW,18,2004.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5757adc3/Aleix-Garrido
+2022-2023,2023,Barcelona,La Liga,Alejandro Balde,ESP,DF,18,2003.0,27.5,1.0,19.0,4.0,21.1,0.69,0.15,0.05,0.25,17.9,0.0,0.0,0.0,1.9,1.9,0.1,-0.9,-0.9,https://fbref.com/en/players/5ccc9672/Alejandro-Balde
+2022-2023,2023,Barcelona,La Liga,Andreas Christensen,DEN,DF,26,1996.0,19.6,1.0,10.0,5.0,50.0,0.51,0.26,0.1,0.2,12.2,0.0,0.0,0.0,1.0,1.0,0.1,0.0,0.0,https://fbref.com/en/players/1cb49278/Andreas-Christensen
+2022-2023,2023,Barcelona,La Liga,Ansu Fati,ESP,FW,19,2002.0,15.5,7.0,61.0,18.0,29.5,3.94,1.16,0.11,0.39,15.0,0.0,0.0,3.0,9.1,9.1,0.16,-2.1,-2.1,https://fbref.com/en/players/0ba976e4/Ansu-Fati
+2022-2023,2023,Barcelona,La Liga,Chadi Riad,MAR,MF,19,2003.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b3b9b8b8/Chadi-Riad
+2022-2023,2023,Barcelona,La Liga,Eric García,ESP,"DF,MF",21,2001.0,15.7,1.0,7.0,1.0,14.3,0.44,0.06,0.14,1.0,12.9,0.0,0.0,0.0,1.6,1.6,0.22,-0.6,-0.6,https://fbref.com/en/players/2bed3eab/Eric-Garcia
+2022-2023,2023,Barcelona,La Liga,Ferrán Torres,ESP,"FW,MF",22,2000.0,15.5,4.0,37.0,11.0,29.7,2.39,0.71,0.11,0.36,15.6,0.0,1.0,1.0,4.9,4.1,0.11,-0.9,-0.1,https://fbref.com/en/players/9e1035f8/Ferran-Torres
+2022-2023,2023,Barcelona,La Liga,Franck Kessié,CIV,MF,25,1996.0,11.0,1.0,15.0,3.0,20.0,1.36,0.27,0.07,0.33,15.9,0.0,0.0,0.0,1.8,1.8,0.12,-0.8,-0.8,https://fbref.com/en/players/05e19d6a/Franck-Kessie
+2022-2023,2023,Barcelona,La Liga,Frenkie de Jong,NED,MF,25,1997.0,28.2,2.0,18.0,10.0,55.6,0.64,0.36,0.11,0.2,17.8,0.0,0.0,0.0,2.4,2.4,0.13,-0.4,-0.4,https://fbref.com/en/players/1bacc518/Frenkie-de-Jong
+2022-2023,2023,Barcelona,La Liga,Gavi,ESP,"MF,FW",17,2004.0,28.1,2.0,28.0,8.0,28.6,1.0,0.28,0.07,0.25,16.6,0.0,0.0,0.0,3.2,3.2,0.11,-1.2,-1.2,https://fbref.com/en/players/19cae58d/Gavi
+2022-2023,2023,Barcelona,La Liga,Gerard Piqué,ESP,DF,35,1987.0,4.3,0.0,3.0,0.0,0.0,0.7,0.0,0.0,,8.9,0.0,0.0,0.0,0.4,0.4,0.13,-0.4,-0.4,https://fbref.com/en/players/adfc9123/Gerard-Pique
+2022-2023,2023,Barcelona,La Liga,Héctor Bellerín,ESP,DF,27,1995.0,1.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f874dd44/Hector-Bellerin
+2022-2023,2023,Barcelona,La Liga,Iñaki Peña,ESP,GK,23,1999.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cc1c5035/Inaki-Pena
+2022-2023,2023,Barcelona,La Liga,Jordi Alba,ESP,DF,33,1989.0,15.8,2.0,13.0,4.0,30.8,0.82,0.25,0.15,0.5,23.3,0.0,0.0,0.0,0.8,0.8,0.06,1.2,1.2,https://fbref.com/en/players/4601e194/Jordi-Alba
+2022-2023,2023,Barcelona,La Liga,Jules Koundé,FRA,DF,23,1998.0,27.0,1.0,14.0,1.0,7.1,0.52,0.04,0.07,1.0,14.3,0.0,0.0,0.0,1.1,1.1,0.08,-0.1,-0.1,https://fbref.com/en/players/4d1666ff/Jules-Kounde
+2022-2023,2023,Barcelona,La Liga,Lamine Yamal,ESP,FW,15,2007.0,0.1,0.0,1.0,1.0,100.0,11.25,11.25,0.0,0.0,10.9,0.0,0.0,0.0,0.4,0.4,0.35,-0.4,-0.4,https://fbref.com/en/players/82ec26c1/Lamine-Yamal
+2022-2023,2023,Barcelona,La Liga,Marc-André ter Stegen,GER,GK,30,1992.0,37.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6f51e382/Marc-Andre-ter-Stegen
+2022-2023,2023,Barcelona,La Liga,Marcos Alonso,ESP,DF,31,1990.0,13.0,1.0,6.0,2.0,33.3,0.46,0.15,0.17,0.5,12.0,0.0,0.0,0.0,0.9,0.9,0.15,0.1,0.1,https://fbref.com/en/players/f4290206/Marcos-Alonso
+2022-2023,2023,Barcelona,La Liga,Memphis,NED,FW,28,1994.0,1.3,1.0,6.0,3.0,50.0,4.74,2.37,0.17,0.33,11.6,0.0,0.0,0.0,0.9,0.9,0.14,0.1,0.1,https://fbref.com/en/players/8f696594/Memphis
+2022-2023,2023,Barcelona,La Liga,Ousmane Dembélé,FRA,FW,25,1997.0,15.7,5.0,49.0,16.0,32.7,3.13,1.02,0.1,0.31,16.7,0.0,0.0,0.0,3.9,3.9,0.08,1.1,1.1,https://fbref.com/en/players/b19db005/Ousmane-Dembele
+2022-2023,2023,Barcelona,La Liga,Pablo Torre,ESP,"FW,MF",19,2003.0,1.6,0.0,1.0,0.0,0.0,0.62,0.0,0.0,,25.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/04e531b6/Pablo-Torre
+2022-2023,2023,Barcelona,La Liga,Pedri,ESP,MF,19,2002.0,22.0,6.0,22.0,9.0,40.9,1.0,0.41,0.27,0.67,15.9,0.0,0.0,0.0,4.9,4.9,0.22,1.1,1.1,https://fbref.com/en/players/0d9b2d31/Pedri
+2022-2023,2023,Barcelona,La Liga,Pierre-Emerick Aubameyang,GAB,FW,33,1989.0,0.1,0.0,1.0,0.0,0.0,10.0,0.0,0.0,,12.4,0.0,0.0,0.0,0.1,0.1,0.12,-0.1,-0.1,https://fbref.com/en/players/d5dd5f1f/Pierre-Emerick-Aubameyang
+2022-2023,2023,Barcelona,La Liga,Raphinha,BRA,FW,25,1996.0,23.0,7.0,79.0,25.0,31.6,3.43,1.09,0.09,0.28,18.5,0.0,0.0,11.0,9.3,9.3,0.12,-2.3,-2.3,https://fbref.com/en/players/3423f250/Raphinha
+2022-2023,2023,Barcelona,La Liga,Robert Lewandowski,POL,FW,33,1988.0,31.6,23.0,134.0,56.0,41.8,4.24,1.77,0.17,0.41,13.8,0.0,1.0,5.0,24.3,23.5,0.18,-1.3,-0.5,https://fbref.com/en/players/8d78e732/Robert-Lewandowski
+2022-2023,2023,Barcelona,La Liga,Ronald Araújo,URU,DF,23,1999.0,20.0,0.0,18.0,1.0,5.6,0.9,0.05,0.0,0.0,13.1,0.0,0.0,0.0,2.1,2.1,0.12,-2.1,-2.1,https://fbref.com/en/players/2bef2bca/Ronald-Araujo
+2022-2023,2023,Barcelona,La Liga,Sergi Roberto,ESP,"DF,MF",30,1992.0,14.5,4.0,18.0,6.0,33.3,1.24,0.41,0.22,0.67,15.6,0.0,0.0,0.0,2.4,2.4,0.13,1.6,1.6,https://fbref.com/en/players/335fa267/Sergi-Roberto
+2022-2023,2023,Barcelona,La Liga,Sergio Busquets,ESP,MF,34,1988.0,26.0,0.0,9.0,2.0,22.2,0.35,0.08,0.0,0.0,23.5,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/5ab0ea87/Sergio-Busquets
+2022-2023,2023,Barcelona,La Liga,Ángel Alarcón,ESP,FW,18,2004.0,0.3,0.0,1.0,1.0,100.0,3.6,3.6,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/455c26a4/Angel-Alarcon
+2022-2023,2023,Betis,La Liga,Abner,BRA,DF,22,2000.0,6.7,0.0,5.0,1.0,20.0,0.74,0.15,0.0,0.0,13.6,0.0,0.0,0.0,1.7,1.7,0.34,-1.7,-1.7,https://fbref.com/en/players/7f9c5d2d/Abner
+2022-2023,2023,Betis,La Liga,Aitor Ruibal,ESP,"DF,FW",26,1996.0,16.2,0.0,15.0,6.0,40.0,0.93,0.37,0.0,0.0,19.8,0.0,0.0,0.0,0.8,0.8,0.06,-0.8,-0.8,https://fbref.com/en/players/a55d8df5/Aitor-Ruibal
+2022-2023,2023,Betis,La Liga,Andrés Guardado,MEX,MF,35,1986.0,15.3,1.0,8.0,3.0,37.5,0.52,0.2,0.13,0.33,23.2,0.0,0.0,1.0,0.3,0.3,0.04,0.7,0.7,https://fbref.com/en/players/ef322658/Andres-Guardado
+2022-2023,2023,Betis,La Liga,Ayoze Pérez,ESP,"FW,MF",29,1993.0,15.4,3.0,34.0,14.0,41.2,2.21,0.91,0.09,0.21,16.8,0.0,0.0,0.0,4.6,4.6,0.14,-1.6,-1.6,https://fbref.com/en/players/819aa8e7/Ayoze-Perez
+2022-2023,2023,Betis,La Liga,Borja Iglesias,ESP,FW,29,1993.0,26.3,15.0,58.0,21.0,36.2,2.21,0.8,0.17,0.48,15.2,5.0,6.0,0.0,14.9,10.2,0.18,0.1,-0.2,https://fbref.com/en/players/75645f0e/Borja-Iglesias
+2022-2023,2023,Betis,La Liga,Claudio Bravo,CHI,GK,39,1983.0,12.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/10072610/Claudio-Bravo
+2022-2023,2023,Betis,La Liga,Felix Garreta,ESP,DF,18,2004.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9a26fa06/Felix-Garreta
+2022-2023,2023,Betis,La Liga,Fran Delgado,ESP,DF,21,2001.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e7d2a50b/Fran-Delgado
+2022-2023,2023,Betis,La Liga,Germán Pezzella,ARG,DF,31,1991.0,27.9,0.0,10.0,0.0,0.0,0.36,0.0,0.0,,11.2,0.0,0.0,0.0,0.9,0.9,0.09,-0.9,-0.9,https://fbref.com/en/players/8c725b43/German-Pezzella
+2022-2023,2023,Betis,La Liga,Guido Rodríguez,ARG,MF,28,1994.0,31.9,1.0,22.0,6.0,27.3,0.69,0.19,0.05,0.17,24.0,0.0,0.0,0.0,1.2,1.2,0.06,-0.2,-0.2,https://fbref.com/en/players/34e393f2/Guido-Rodriguez
+2022-2023,2023,Betis,La Liga,Joaquín,ESP,"MF,FW",41,1981.0,5.5,0.0,8.0,3.0,37.5,1.45,0.54,0.0,0.0,15.0,0.0,0.0,0.0,0.7,0.7,0.09,-0.7,-0.7,https://fbref.com/en/players/4c5b14d2/Joaquin
+2022-2023,2023,Betis,La Liga,Juan Cruz,ESP,FW,22,2000.0,2.0,1.0,5.0,2.0,40.0,2.53,1.01,0.2,0.5,16.4,0.0,0.0,0.0,0.5,0.5,0.09,0.5,0.5,https://fbref.com/en/players/cc2dd8a5/Juan-Cruz
+2022-2023,2023,Betis,La Liga,Juan Miranda,ESP,DF,22,2000.0,16.4,3.0,21.0,8.0,38.1,1.28,0.49,0.14,0.38,18.8,0.0,0.0,3.0,2.4,2.4,0.11,0.6,0.6,https://fbref.com/en/players/ead61f73/Juan-Miranda
+2022-2023,2023,Betis,La Liga,Juanmi,ESP,FW,29,1993.0,10.3,4.0,18.0,8.0,44.4,1.75,0.78,0.22,0.5,12.8,0.0,0.0,0.0,3.7,3.7,0.2,0.3,0.3,https://fbref.com/en/players/84399660/Juanmi
+2022-2023,2023,Betis,La Liga,Loren Morón,ESP,FW,28,1993.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3aa4a3be/Loren-Moron
+2022-2023,2023,Betis,La Liga,Luiz Felipe,ITA,DF,25,1997.0,19.6,0.0,3.0,1.0,33.3,0.15,0.05,0.0,0.0,11.2,0.0,0.0,0.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/15d0c248/Luiz-Felipe
+2022-2023,2023,Betis,La Liga,Luiz Henrique,BRA,FW,21,2001.0,20.1,1.0,42.0,17.0,40.5,2.09,0.85,0.02,0.06,19.7,0.0,0.0,0.0,3.2,3.2,0.08,-2.2,-2.2,https://fbref.com/en/players/8059806f/Luiz-Henrique
+2022-2023,2023,Betis,La Liga,Martín Montoya,ESP,DF,31,1991.0,5.0,0.0,1.0,0.0,0.0,0.2,0.0,0.0,,21.3,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/5cec2487/Martin-Montoya
+2022-2023,2023,Betis,La Liga,Nabil Fekir,FRA,MF,29,1993.0,10.7,2.0,24.0,6.0,25.0,2.25,0.56,0.04,0.17,21.5,1.0,1.0,9.0,2.4,1.6,0.07,-0.4,-0.6,https://fbref.com/en/players/bece776f/Nabil-Fekir
+2022-2023,2023,Betis,La Liga,Paul Akouokou,CIV,"MF,DF",24,1997.0,5.0,0.0,3.0,1.0,33.3,0.6,0.2,0.0,0.0,19.2,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/31f5b89b/Paul-Akouokou
+2022-2023,2023,Betis,La Liga,Roberto González,ESP,"FW,MF",21,2001.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/56545648/Roberto-Gonzalez
+2022-2023,2023,Betis,La Liga,Rodri,ESP,"FW,MF",22,2000.0,17.8,2.0,15.0,6.0,40.0,0.84,0.34,0.13,0.33,17.4,0.0,0.0,0.0,1.4,1.4,0.1,0.6,0.6,https://fbref.com/en/players/85bed4ee/Rodri
+2022-2023,2023,Betis,La Liga,Rui Silva,POR,GK,28,1994.0,26.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ea83bfa6/Rui-Silva
+2022-2023,2023,Betis,La Liga,Sergio Canales,ESP,"FW,MF",31,1991.0,26.7,4.0,38.0,10.0,26.3,1.42,0.37,0.08,0.3,22.8,1.0,1.0,6.0,4.4,3.6,0.09,-0.4,-0.6,https://fbref.com/en/players/a6de370d/Sergio-Canales
+2022-2023,2023,Betis,La Liga,Víctor Ruiz,ESP,DF,33,1989.0,6.2,0.0,1.0,0.0,0.0,0.16,0.0,0.0,,8.6,0.0,0.0,0.0,0.1,0.1,0.11,-0.1,-0.1,https://fbref.com/en/players/b3dc6eca/Victor-Ruiz
+2022-2023,2023,Betis,La Liga,William Carvalho,POR,MF,30,1992.0,27.1,3.0,26.0,9.0,34.6,0.96,0.33,0.12,0.33,16.5,0.0,0.0,0.0,3.1,3.1,0.12,-0.1,-0.1,https://fbref.com/en/players/dee86451/William-Carvalho
+2022-2023,2023,Betis,La Liga,Willian José,BRA,FW,30,1991.0,8.1,2.0,20.0,6.0,30.0,2.46,0.74,0.05,0.17,18.7,1.0,1.0,2.0,2.9,2.2,0.11,-0.9,-1.2,https://fbref.com/en/players/d87e2cae/Willian-Jose
+2022-2023,2023,Betis,La Liga,Youssouf Sabaly,SEN,DF,29,1993.0,18.7,1.0,12.0,3.0,25.0,0.64,0.16,0.08,0.33,22.7,0.0,0.0,0.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/fbbb9269/Youssouf-Sabaly
+2022-2023,2023,Betis,La Liga,Álex Moreno,ESP,DF,29,1993.0,15.0,0.0,13.0,4.0,30.8,0.87,0.27,0.0,0.0,17.9,0.0,0.0,0.0,1.3,1.3,0.1,-1.3,-1.3,https://fbref.com/en/players/16e9d0ea/Alex-Moreno
+2022-2023,2023,Betis,La Liga,Édgar González,ESP,DF,25,1997.0,19.7,0.0,9.0,3.0,33.3,0.46,0.15,0.0,0.0,9.7,0.0,0.0,0.0,1.2,1.2,0.14,-1.2,-1.2,https://fbref.com/en/players/49d028db/Edgar-Gonzalez
+2022-2023,2023,Celta Vigo,La Liga,Agustín Marchesín,ARG,GK,34,1988.0,19.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/853b7c48/Agustin-Marchesin
+2022-2023,2023,Celta Vigo,La Liga,Augusto Solari,ARG,MF,30,1992.0,2.9,0.0,2.0,0.0,0.0,0.69,0.0,0.0,,14.4,0.0,0.0,0.0,0.3,0.3,0.14,-0.3,-0.3,https://fbref.com/en/players/3ca6106c/Augusto-Solari
+2022-2023,2023,Celta Vigo,La Liga,Carles Pérez,ESP,"MF,FW",24,1998.0,23.8,3.0,54.0,20.0,37.0,2.27,0.84,0.06,0.15,21.8,0.0,0.0,0.0,2.8,2.8,0.05,0.2,0.2,https://fbref.com/en/players/a8f21b9f/Carles-Perez
+2022-2023,2023,Celta Vigo,La Liga,Carlos Dominguez,ESP,DF,21,2001.0,1.2,0.0,1.0,1.0,100.0,0.83,0.83,0.0,0.0,21.5,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/3521abfe/Carlos-Dominguez
+2022-2023,2023,Celta Vigo,La Liga,Fernando Medrano,ESP,DF,22,2000.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d854c9d0/Fernando-Medrano
+2022-2023,2023,Celta Vigo,La Liga,Fran Beltrán,ESP,MF,23,1999.0,31.7,0.0,24.0,2.0,8.3,0.76,0.06,0.0,0.0,27.3,0.0,0.0,0.0,0.9,0.9,0.04,-0.9,-0.9,https://fbref.com/en/players/ed5c5fa3/Fran-Beltran
+2022-2023,2023,Celta Vigo,La Liga,Franco Cervi,ARG,"MF,DF",28,1994.0,21.0,0.0,23.0,6.0,26.1,1.09,0.29,0.0,0.0,19.4,0.0,0.0,0.0,2.3,2.3,0.1,-2.3,-2.3,https://fbref.com/en/players/5e1028e5/Franco-Cervi
+2022-2023,2023,Celta Vigo,La Liga,Gabriel Veiga,ESP,MF,20,2002.0,25.5,11.0,62.0,29.0,46.8,2.43,1.14,0.18,0.38,19.8,0.0,0.0,0.0,6.1,6.1,0.1,4.9,4.9,https://fbref.com/en/players/35a6e5c7/Gabriel-Veiga
+2022-2023,2023,Celta Vigo,La Liga,Gonçalo Paciência,POR,"FW,MF",27,1994.0,7.4,2.0,30.0,10.0,33.3,4.08,1.36,0.07,0.2,17.2,0.0,0.0,1.0,1.9,1.9,0.06,0.1,0.1,https://fbref.com/en/players/962e54cb/Goncalo-Paciencia
+2022-2023,2023,Celta Vigo,La Liga,Haris Seferović,SUI,FW,30,1992.0,9.9,3.0,13.0,7.0,53.8,1.32,0.71,0.23,0.43,11.0,0.0,0.0,0.0,1.8,1.8,0.14,1.2,1.2,https://fbref.com/en/players/a45eac1f/Haris-Seferovic
+2022-2023,2023,Celta Vigo,La Liga,Hugo Mallo,ESP,DF,31,1991.0,24.0,0.0,19.0,7.0,36.8,0.79,0.29,0.0,0.0,13.0,0.0,0.0,0.0,1.4,1.4,0.07,-1.4,-1.4,https://fbref.com/en/players/cb574619/Hugo-Mallo
+2022-2023,2023,Celta Vigo,La Liga,Hugo Sotelo,ESP,MF,18,2003.0,0.2,0.0,1.0,0.0,0.0,5.29,0.0,0.0,,20.8,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/3aa74860/Hugo-Sotelo
+2022-2023,2023,Celta Vigo,La Liga,Iago Aspas,ESP,FW,34,1987.0,31.9,12.0,75.0,29.0,38.7,2.35,0.91,0.13,0.34,19.5,2.0,3.0,7.0,11.1,8.7,0.12,0.9,1.3,https://fbref.com/en/players/7dcf86f6/Iago-Aspas
+2022-2023,2023,Celta Vigo,La Liga,Iván Villar,ESP,GK,25,1997.0,19.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cde52ef5/Ivan-Villar
+2022-2023,2023,Celta Vigo,La Liga,Javi Galán,ESP,DF,27,1994.0,35.1,0.0,13.0,1.0,7.7,0.37,0.03,0.0,0.0,22.4,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/a4b00319/Javi-Galan
+2022-2023,2023,Celta Vigo,La Liga,Joseph Aidoo,GHA,DF,26,1995.0,34.7,3.0,14.0,3.0,21.4,0.4,0.09,0.21,1.0,13.2,0.0,0.0,0.0,1.0,1.0,0.07,2.0,2.0,https://fbref.com/en/players/18abe173/Joseph-Aidoo
+2022-2023,2023,Celta Vigo,La Liga,Jørgen Strand Larsen,NOR,FW,22,2000.0,18.9,4.0,41.0,15.0,36.6,2.16,0.79,0.1,0.27,12.6,0.0,0.0,0.0,5.6,5.6,0.14,-1.6,-1.6,https://fbref.com/en/players/f553b2b3/Jorgen-Strand-Larsen
+2022-2023,2023,Celta Vigo,La Liga,Kevin Vázquez,ESP,"DF,MF",29,1993.0,4.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ee923664/Kevin-Vazquez
+2022-2023,2023,Celta Vigo,La Liga,Luca de la Torre,USA,MF,24,1998.0,16.5,0.0,17.0,3.0,17.6,1.03,0.18,0.0,0.0,19.7,0.0,0.0,0.0,1.1,1.1,0.06,-1.1,-1.1,https://fbref.com/en/players/e9241b40/Luca-de-la-Torre
+2022-2023,2023,Celta Vigo,La Liga,Miguel Rodríguez,ESP,"MF,FW",19,2003.0,2.8,1.0,3.0,2.0,66.7,1.07,0.71,0.33,0.5,18.8,0.0,0.0,0.0,0.2,0.2,0.07,0.8,0.8,https://fbref.com/en/players/958d67bb/Miguel-Rodriguez
+2022-2023,2023,Celta Vigo,La Liga,Pablo Durán,ESP,"MF,DF",21,2001.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6db116ec/Pablo-Duran
+2022-2023,2023,Celta Vigo,La Liga,Renato Tapia,PER,"MF,DF",27,1995.0,16.1,0.0,15.0,3.0,20.0,0.93,0.19,0.0,0.0,19.3,0.0,0.0,1.0,1.0,1.0,0.06,-1.0,-1.0,https://fbref.com/en/players/34269bdf/Renato-Tapia
+2022-2023,2023,Celta Vigo,La Liga,Unai Núñez,ESP,DF,25,1997.0,35.0,0.0,15.0,5.0,33.3,0.43,0.14,0.0,0.0,14.4,0.0,0.0,0.0,1.2,1.2,0.08,-1.2,-1.2,https://fbref.com/en/players/be170419/Unai-Nunez
+2022-2023,2023,Celta Vigo,La Liga,Williot Swedberg,SWE,MF,18,2004.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/184fe4b2/Williot-Swedberg
+2022-2023,2023,Celta Vigo,La Liga,Óscar Mingueza,ESP,DF,23,1999.0,14.3,0.0,5.0,0.0,0.0,0.35,0.0,0.0,,12.1,0.0,0.0,0.0,0.4,0.4,0.08,-0.4,-0.4,https://fbref.com/en/players/056269d7/Oscar-Mingueza
+2022-2023,2023,Celta Vigo,La Liga,Óscar Rodríguez Arnaiz,ESP,MF,24,1998.0,19.7,2.0,43.0,17.0,39.5,2.18,0.86,0.05,0.12,24.6,0.0,0.0,10.0,3.6,3.6,0.08,-1.6,-1.6,https://fbref.com/en/players/19709006/Oscar-Rodriguez-Arnaiz
+2022-2023,2023,Cádiz,La Liga,Alberto Perea,ESP,MF,31,1990.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5496cc91/Alberto-Perea
+2022-2023,2023,Cádiz,La Liga,Alfonso Espino,URU,DF,30,1992.0,34.7,0.0,20.0,1.0,5.0,0.58,0.03,0.0,0.0,28.9,0.0,0.0,0.0,1.5,1.5,0.08,-1.5,-1.5,https://fbref.com/en/players/db001fa9/Alfonso-Espino
+2022-2023,2023,Cádiz,La Liga,Anthony Lozano,HON,FW,29,1993.0,16.0,1.0,30.0,8.0,26.7,1.87,0.5,0.03,0.13,16.7,0.0,0.0,0.0,2.7,2.7,0.09,-1.7,-1.7,https://fbref.com/en/players/38699c72/Anthony-Lozano
+2022-2023,2023,Cádiz,La Liga,Awer Mabil,AUS,"MF,FW",26,1995.0,1.8,0.0,3.0,1.0,33.3,1.64,0.55,0.0,0.0,17.3,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/922da988/Awer-Mabil
+2022-2023,2023,Cádiz,La Liga,Blanco,,MF,22,2000.0,1.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e8deefd6/Blanco
+2022-2023,2023,Cádiz,La Liga,Brian Ocampo,URU,"MF,FW",23,1999.0,12.4,1.0,13.0,2.0,15.4,1.05,0.16,0.08,0.5,21.3,0.0,0.0,0.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/2e3995cd/Brian-Ocampo
+2022-2023,2023,Cádiz,La Liga,Cala,ESP,DF,32,1989.0,1.5,0.0,1.0,0.0,0.0,0.66,0.0,0.0,,13.2,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/fe05804b/Cala
+2022-2023,2023,Cádiz,La Liga,Carlos García,ESP,DF,22,2000.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/661e2822/Carlos-Garcia
+2022-2023,2023,Cádiz,La Liga,Chris Ramos,ESP,FW,25,1997.0,7.9,1.0,31.0,6.0,19.4,3.93,0.76,0.03,0.17,13.3,0.0,0.0,0.0,3.0,3.0,0.1,-2.0,-2.0,https://fbref.com/en/players/44e07fac/Chris-Ramos
+2022-2023,2023,Cádiz,La Liga,David Gil,ESP,GK,28,1994.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fea23125/David-Gil
+2022-2023,2023,Cádiz,La Liga,Fali,ESP,"DF,MF",28,1993.0,19.0,0.0,9.0,0.0,0.0,0.47,0.0,0.0,,16.6,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/72a84002/Fali
+2022-2023,2023,Cádiz,La Liga,Fede San Emeterio,ESP,MF,25,1997.0,20.5,0.0,6.0,1.0,16.7,0.29,0.05,0.0,0.0,18.3,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/efecd633/Fede-San-Emeterio
+2022-2023,2023,Cádiz,La Liga,Francisco Mwepu,ZAM,FW,22,2000.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dfe5caa2/Francisco-Mwepu
+2022-2023,2023,Cádiz,La Liga,Gonzalo Escalante,ARG,MF,29,1993.0,12.5,4.0,14.0,6.0,42.9,1.12,0.48,0.29,0.67,12.5,0.0,0.0,0.0,3.5,3.5,0.25,0.5,0.5,https://fbref.com/en/players/3f79a1c8/Gonzalo-Escalante
+2022-2023,2023,Cádiz,La Liga,Isaac Carcelen,ESP,DF,29,1993.0,24.4,0.0,7.0,1.0,14.3,0.29,0.04,0.0,0.0,27.9,0.0,0.0,3.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/c4b888df/Isaac-Carcelen
+2022-2023,2023,Cádiz,La Liga,Iván Alejo,ESP,"MF,FW",27,1995.0,14.6,0.0,23.0,6.0,26.1,1.58,0.41,0.0,0.0,21.3,0.0,0.0,0.0,1.2,1.2,0.05,-1.2,-1.2,https://fbref.com/en/players/3d7e48ce/Ivan-Alejo
+2022-2023,2023,Cádiz,La Liga,Jeremías Ledesma,ARG,GK,29,1993.0,34.0,0.0,1.0,0.0,0.0,0.03,0.0,0.0,,11.2,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/6c4776b1/Jeremias-Ledesma
+2022-2023,2023,Cádiz,La Liga,Jorge Meré,ESP,DF,25,1997.0,6.7,0.0,4.0,1.0,25.0,0.6,0.15,0.0,0.0,14.6,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/9f979eb2/Jorge-Mere
+2022-2023,2023,Cádiz,La Liga,Joseba Zaldúa,ESP,DF,30,1992.0,7.1,0.0,1.0,0.0,0.0,0.14,0.0,0.0,,32.7,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/5ca20b7a/Joseba-Zaldua
+2022-2023,2023,Cádiz,La Liga,José Antonio,ESP,"MF,DF",18,2004.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/62a583ee/Jose-Antonio
+2022-2023,2023,Cádiz,La Liga,José Mari,ESP,MF,34,1987.0,4.4,0.0,5.0,2.0,40.0,1.13,0.45,0.0,0.0,24.1,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/6f4c734d/Jose-Mari
+2022-2023,2023,Cádiz,La Liga,Lucas Pérez,ESP,FW,33,1988.0,7.0,3.0,17.0,6.0,35.3,2.44,0.86,0.18,0.5,18.8,0.0,0.0,4.0,2.0,2.0,0.12,1.0,1.0,https://fbref.com/en/players/a300ac7e/Lucas-Perez
+2022-2023,2023,Cádiz,La Liga,Luis Hernández,ESP,DF,33,1989.0,35.0,0.0,7.0,1.0,14.3,0.2,0.03,0.0,0.0,12.2,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/02d2c436/Luis-Hernandez
+2022-2023,2023,Cádiz,La Liga,Mamadou Mbaye,SEN,DF,24,1998.0,8.4,0.0,1.0,0.0,0.0,0.12,0.0,0.0,,6.5,0.0,0.0,0.0,0.1,0.1,0.1,-0.1,-0.1,https://fbref.com/en/players/8aae94b9/Mamadou-Mbaye
+2022-2023,2023,Cádiz,La Liga,Mamady Diarra,MLI,"MF,DF",22,2000.0,0.7,0.0,3.0,0.0,0.0,4.09,0.0,0.0,,16.5,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/80211dc5/Mamady-Diarra
+2022-2023,2023,Cádiz,La Liga,Raúl Parra,ESP,DF,22,1999.0,3.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/647d39d2/Raul-Parra
+2022-2023,2023,Cádiz,La Liga,Roger Martí,ESP,FW,31,1991.0,7.1,1.0,15.0,3.0,20.0,2.11,0.42,0.07,0.33,14.9,0.0,0.0,0.0,2.5,2.5,0.16,-1.5,-1.5,https://fbref.com/en/players/0ae4e09a/Roger-Marti
+2022-2023,2023,Cádiz,La Liga,Rubén Alcaraz,ESP,MF,31,1991.0,22.7,3.0,31.0,4.0,12.9,1.37,0.18,0.03,0.25,23.5,2.0,3.0,3.0,4.0,1.6,0.05,-1.0,-0.6,https://fbref.com/en/players/036bba5f/Ruben-Alcaraz
+2022-2023,2023,Cádiz,La Liga,Rubén Sobrino,ESP,"MF,FW",30,1992.0,27.4,3.0,33.0,12.0,36.4,1.2,0.44,0.09,0.25,13.6,0.0,0.0,0.0,4.9,4.9,0.15,-1.9,-1.9,https://fbref.com/en/players/19b776e9/Ruben-Sobrino
+2022-2023,2023,Cádiz,La Liga,Santiago Arzamendia,PAR,"DF,MF",24,1998.0,5.4,0.0,4.0,2.0,50.0,0.75,0.37,0.0,0.0,20.6,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/759d8dd7/Santiago-Arzamendia
+2022-2023,2023,Cádiz,La Liga,Sergi Guardiola,ESP,FW,31,1991.0,12.9,3.0,27.0,13.0,48.1,2.09,1.0,0.11,0.23,15.5,0.0,0.0,0.0,3.4,3.4,0.12,-0.4,-0.4,https://fbref.com/en/players/32974271/Sergi-Guardiola
+2022-2023,2023,Cádiz,La Liga,Theo Bongonda,COD,"MF,FW",26,1995.0,21.5,4.0,42.0,14.0,33.3,1.95,0.65,0.07,0.21,21.1,1.0,1.0,2.0,5.2,4.4,0.1,-1.2,-1.4,https://fbref.com/en/players/0da6a13e/Theo-Bongonda
+2022-2023,2023,Cádiz,La Liga,Tomás Alarcón,CHI,MF,23,1999.0,2.5,0.0,2.0,1.0,50.0,0.81,0.4,0.0,0.0,36.4,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/99ea2ddd/Tomas-Alarcon
+2022-2023,2023,Cádiz,La Liga,Víctor Chust,ESP,DF,22,2000.0,10.7,1.0,2.0,2.0,100.0,0.19,0.19,0.5,0.5,7.0,0.0,0.0,0.0,0.9,0.9,0.47,0.1,0.1,https://fbref.com/en/players/ec1a731e/Victor-Chust
+2022-2023,2023,Cádiz,La Liga,Youba Diarra,MLI,MF,24,1998.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d61759ec/Youba-Diarra
+2022-2023,2023,Cádiz,La Liga,Álex Fernández,ESP,"MF,FW",29,1992.0,17.5,3.0,16.0,8.0,50.0,0.91,0.46,0.13,0.25,12.9,1.0,1.0,0.0,2.7,1.9,0.12,0.3,0.1,https://fbref.com/en/players/aa677a35/Alex-Fernandez
+2022-2023,2023,Cádiz,La Liga,Álvaro Giménez,ESP,FW,31,1991.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/18017beb/Alvaro-Gimenez
+2022-2023,2023,Cádiz,La Liga,Álvaro Negredo,ESP,FW,36,1985.0,8.4,1.0,22.0,7.0,31.8,2.62,0.83,0.05,0.14,16.8,0.0,0.0,0.0,1.8,1.8,0.08,-0.8,-0.8,https://fbref.com/en/players/63b0ca6b/Alvaro-Negredo
+2022-2023,2023,Elche,La Liga,Alejandro Alfaro,ESP,MF,20,2002.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b907d169/Alejandro-Alfaro
+2022-2023,2023,Elche,La Liga,Axel Werner,ARG,GK,26,1996.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c0b1a6da/Axel-Werner
+2022-2023,2023,Elche,La Liga,Carlos Clerc,ESP,"DF,MF",30,1992.0,29.3,0.0,9.0,3.0,33.3,0.31,0.1,0.0,0.0,17.9,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/33a61a52/Carlos-Clerc
+2022-2023,2023,Elche,La Liga,Carmona,ESP,"MF,DF",20,2002.0,6.5,1.0,5.0,3.0,60.0,0.76,0.46,0.2,0.33,17.9,0.0,0.0,0.0,0.4,0.4,0.08,0.6,0.6,https://fbref.com/en/players/2dce876a/Carmona
+2022-2023,2023,Elche,La Liga,Diego González,ESP,DF,27,1995.0,10.6,0.0,6.0,0.0,0.0,0.56,0.0,0.0,,12.8,0.0,0.0,0.0,0.8,0.8,0.13,-0.8,-0.8,https://fbref.com/en/players/4ac7608e/Diego-Gonzalez
+2022-2023,2023,Elche,La Liga,Domingos Quina,POR,MF,22,1999.0,3.1,0.0,6.0,0.0,0.0,1.96,0.0,0.0,,33.0,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/41fb0f4e/Domingos-Quina
+2022-2023,2023,Elche,La Liga,Enzo Roco,CHI,DF,29,1992.0,18.4,0.0,10.0,3.0,30.0,0.54,0.16,0.0,0.0,10.3,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/37f827ec/Enzo-Roco
+2022-2023,2023,Elche,La Liga,Ezequiel Ponce,ARG,"FW,MF",25,1997.0,12.5,4.0,29.0,9.0,31.0,2.33,0.72,0.14,0.44,12.9,0.0,0.0,0.0,3.6,3.6,0.12,0.4,0.4,https://fbref.com/en/players/ccbbe661/Ezequiel-Ponce
+2022-2023,2023,Elche,La Liga,Federico Fernández,ARG,DF,33,1989.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f25b010f/Federico-Fernandez
+2022-2023,2023,Elche,La Liga,Fidel,ESP,"MF,FW",32,1989.0,19.0,3.0,13.0,2.0,15.4,0.68,0.11,0.15,1.0,15.6,1.0,1.0,0.0,2.3,1.5,0.11,0.7,0.5,https://fbref.com/en/players/eb82b6f1/Fidel
+2022-2023,2023,Elche,La Liga,Gerard Gumbau,ESP,MF,27,1994.0,30.4,1.0,47.0,18.0,38.3,1.55,0.59,0.02,0.06,25.5,0.0,0.0,6.0,2.3,2.3,0.05,-1.3,-1.3,https://fbref.com/en/players/ac454a4f/Gerard-Gumbau
+2022-2023,2023,Elche,La Liga,Gonzalo Verdú,ESP,DF,33,1988.0,7.8,1.0,9.0,2.0,22.2,1.15,0.26,0.11,0.5,12.2,0.0,0.0,1.0,0.6,0.6,0.07,0.4,0.4,https://fbref.com/en/players/1c2c55fc/Gonzalo-Verdu
+2022-2023,2023,Elche,La Liga,Helibelton Palacios,COL,DF,29,1993.0,21.3,0.0,4.0,3.0,75.0,0.19,0.14,0.0,0.0,13.8,0.0,0.0,0.0,0.4,0.4,0.09,-0.4,-0.4,https://fbref.com/en/players/ac8b2421/Helibelton-Palacios
+2022-2023,2023,Elche,La Liga,Javier Pastore,ARG,MF,33,1989.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/881ef58c/Javier-Pastore
+2022-2023,2023,Elche,La Liga,Johan Mojica,COL,"DF,MF",29,1992.0,3.0,0.0,3.0,0.0,0.0,1.0,0.0,0.0,,19.6,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/608f2092/Johan-Mojica
+2022-2023,2023,Elche,La Liga,John Donald,ESP,"MF,DF",21,2000.0,12.1,0.0,2.0,0.0,0.0,0.16,0.0,0.0,,11.1,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/5e95c000/John-Donald
+2022-2023,2023,Elche,La Liga,Josan,ESP,"DF,MF",32,1989.0,12.0,1.0,6.0,3.0,50.0,0.5,0.25,0.17,0.33,14.3,0.0,0.0,0.0,0.4,0.4,0.07,0.6,0.6,https://fbref.com/en/players/5b28b2f6/Josan
+2022-2023,2023,Elche,La Liga,Lautaro Blanco,ARG,"DF,MF",23,1999.0,9.7,0.0,1.0,1.0,100.0,0.1,0.1,0.0,0.0,21.7,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/1657f448/Lautaro-Blanco
+2022-2023,2023,Elche,La Liga,Lisandro Magallán,ARG,DF,28,1993.0,10.0,0.0,6.0,2.0,33.3,0.6,0.2,0.0,0.0,11.2,0.0,0.0,0.0,0.6,0.6,0.11,-0.6,-0.6,https://fbref.com/en/players/01a49bd2/Lisandro-Magallan
+2022-2023,2023,Elche,La Liga,Lucas Boyé,ARG,FW,26,1996.0,27.4,7.0,71.0,20.0,28.2,2.6,0.73,0.1,0.35,14.4,0.0,1.0,1.0,8.3,7.5,0.11,-1.3,-0.5,https://fbref.com/en/players/d49f3e6b/Lucas-Boye
+2022-2023,2023,Elche,La Liga,Nicolás Ezequiel Fernández,ARG,"MF,DF",22,2000.0,5.7,0.0,5.0,2.0,40.0,0.88,0.35,0.0,0.0,14.7,0.0,0.0,0.0,0.4,0.4,0.08,-0.4,-0.4,https://fbref.com/en/players/3409de86/Nicolas-Ezequiel-Fernandez
+2022-2023,2023,Elche,La Liga,Omar Mascarell,ESP,"MF,DF",29,1993.0,27.2,0.0,9.0,3.0,33.3,0.33,0.11,0.0,0.0,22.1,0.0,0.0,1.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/11fd2b75/Omar-Mascarell
+2022-2023,2023,Elche,La Liga,Pape Cheikh Diop,SEN,MF,24,1997.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/873ce3a2/Pape-Cheikh-Diop
+2022-2023,2023,Elche,La Liga,Pedro Bigas,ESP,DF,31,1990.0,22.4,0.0,22.0,8.0,36.4,0.98,0.36,0.0,0.0,15.5,0.0,0.0,0.0,1.8,1.8,0.08,-1.8,-1.8,https://fbref.com/en/players/697295b1/Pedro-Bigas
+2022-2023,2023,Elche,La Liga,Pere Milla,ESP,"FW,MF",29,1992.0,20.5,6.0,33.0,7.0,21.2,1.61,0.34,0.09,0.43,15.0,3.0,3.0,1.0,5.4,3.0,0.09,0.6,0.0,https://fbref.com/en/players/335039a2/Pere-Milla
+2022-2023,2023,Elche,La Liga,Pol Lirola,ESP,DF,24,1997.0,7.0,1.0,1.0,1.0,100.0,0.14,0.14,1.0,1.0,10.5,0.0,0.0,0.0,0.2,0.2,0.2,0.8,0.8,https://fbref.com/en/players/ff800ed8/Pol-Lirola
+2022-2023,2023,Elche,La Liga,Randy Ntekja,FRA,"FW,MF",24,1997.0,8.1,0.0,14.0,4.0,28.6,1.74,0.5,0.0,0.0,14.3,0.0,0.0,0.0,1.3,1.3,0.09,-1.3,-1.3,https://fbref.com/en/players/a6103274/Randy-Ntekja
+2022-2023,2023,Elche,La Liga,Raúl Guti,ESP,MF,25,1996.0,12.4,0.0,20.0,8.0,40.0,1.61,0.64,0.0,0.0,18.9,0.0,0.0,0.0,1.6,1.6,0.08,-1.6,-1.6,https://fbref.com/en/players/0b2c8585/Raul-Guti
+2022-2023,2023,Elche,La Liga,Roger Martí,ESP,FW,31,1991.0,7.3,0.0,6.0,2.0,33.3,0.82,0.27,0.0,0.0,15.6,0.0,0.0,0.0,0.6,0.6,0.09,-0.6,-0.6,https://fbref.com/en/players/0ae4e09a/Roger-Marti
+2022-2023,2023,Elche,La Liga,Tete Morente,ESP,"MF,DF",25,1996.0,23.0,4.0,46.0,14.0,30.4,2.0,0.61,0.09,0.29,16.1,0.0,0.0,0.0,4.2,4.2,0.09,-0.2,-0.2,https://fbref.com/en/players/004d185e/Tete-Morente
+2022-2023,2023,Elche,La Liga,Álex Collado,ESP,MF,23,1999.0,8.1,1.0,17.0,6.0,35.3,2.1,0.74,0.06,0.17,22.9,0.0,0.0,0.0,0.6,0.6,0.04,0.4,0.4,https://fbref.com/en/players/85dace26/Alex-Collado
+2022-2023,2023,Elche,La Liga,Édgar Badía,ESP,GK,30,1992.0,36.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e4346678/Edgar-Badia
+2022-2023,2023,Espanyol,La Liga,Adri Embarba,ESP,FW,30,1992.0,0.4,0.0,2.0,0.0,0.0,5.14,0.0,0.0,,29.8,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/db8f0eba/Adri-Embarba
+2022-2023,2023,Espanyol,La Liga,Aleix Vidal,ESP,"MF,FW",32,1989.0,11.4,0.0,3.0,2.0,66.7,0.26,0.18,0.0,0.0,17.4,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/04965583/Aleix-Vidal
+2022-2023,2023,Espanyol,La Liga,Benjamin Lecomte,FRA,GK,31,1991.0,10.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2fa2a875/Benjamin-Lecomte
+2022-2023,2023,Espanyol,La Liga,Brian Oliván,ESP,DF,28,1994.0,26.7,1.0,15.0,4.0,26.7,0.56,0.15,0.07,0.25,24.5,0.0,0.0,1.0,0.6,0.6,0.04,0.4,0.4,https://fbref.com/en/players/a3e4bf46/Brian-Olivan
+2022-2023,2023,Espanyol,La Liga,César Montes,MEX,DF,25,1997.0,17.7,3.0,13.0,6.0,46.2,0.74,0.34,0.23,0.5,12.9,0.0,0.0,0.0,0.9,0.9,0.07,2.1,2.1,https://fbref.com/en/players/28e957d7/Cesar-Montes
+2022-2023,2023,Espanyol,La Liga,Dani Gómez,ESP,"MF,FW",24,1998.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0e5ddc7c/Dani-Gomez
+2022-2023,2023,Espanyol,La Liga,Denis Suárez,ESP,"MF,FW",28,1994.0,10.5,0.0,4.0,2.0,50.0,0.38,0.19,0.0,0.0,19.4,0.0,0.0,0.0,0.5,0.5,0.12,-0.5,-0.5,https://fbref.com/en/players/12c50af5/Denis-Suarez
+2022-2023,2023,Espanyol,La Liga,Edu Expósito,ESP,MF,25,1996.0,12.9,2.0,19.0,7.0,36.8,1.47,0.54,0.11,0.29,24.7,0.0,0.0,2.0,0.9,0.9,0.05,1.1,1.1,https://fbref.com/en/players/283c7121/Edu-Exposito
+2022-2023,2023,Espanyol,La Liga,Fernando Calero,ESP,"DF,MF",26,1995.0,17.9,0.0,7.0,2.0,28.6,0.39,0.11,0.0,0.0,9.1,0.0,0.0,0.0,0.7,0.7,0.1,-0.7,-0.7,https://fbref.com/en/players/41b3069f/Fernando-Calero
+2022-2023,2023,Espanyol,La Liga,Fernando Pacheco,ESP,GK,30,1992.0,16.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/97852360/Fernando-Pacheco
+2022-2023,2023,Espanyol,La Liga,Javi Puado,ESP,"FW,MF",24,1998.0,26.0,7.0,57.0,23.0,40.4,2.19,0.88,0.12,0.3,14.2,0.0,0.0,0.0,7.8,7.8,0.14,-0.8,-0.8,https://fbref.com/en/players/2683eda7/Javi-Puado
+2022-2023,2023,Espanyol,La Liga,Joan García,ESP,GK,21,2001.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/87b498b0/Joan-Garcia
+2022-2023,2023,Espanyol,La Liga,Joselu,ESP,FW,32,1990.0,33.2,16.0,87.0,33.0,37.9,2.62,0.99,0.13,0.33,16.1,5.0,5.0,2.0,14.5,10.5,0.12,1.5,0.5,https://fbref.com/en/players/6265208f/Joselu
+2022-2023,2023,Espanyol,La Liga,José Carlos Lazo,ESP,"MF,FW",26,1996.0,1.8,1.0,4.0,1.0,25.0,2.26,0.57,0.25,1.0,21.1,0.0,0.0,1.0,0.2,0.2,0.06,0.8,0.8,https://fbref.com/en/players/5b93209a/Jose-Carlos-Lazo
+2022-2023,2023,Espanyol,La Liga,José Gragera,ESP,"MF,DF",21,2000.0,5.1,1.0,4.0,1.0,25.0,0.78,0.2,0.25,1.0,11.6,0.0,0.0,0.0,0.7,0.7,0.22,0.3,0.3,https://fbref.com/en/players/ee45d138/Jose-Gragera
+2022-2023,2023,Espanyol,La Liga,Keidi Bare,ALB,MF,24,1997.0,5.6,0.0,5.0,3.0,60.0,0.89,0.54,0.0,0.0,17.9,0.0,0.0,0.0,0.6,0.6,0.12,-0.6,-0.6,https://fbref.com/en/players/03049c8c/Keidi-Bare
+2022-2023,2023,Espanyol,La Liga,Leandro Cabrera,URU,DF,31,1991.0,29.7,0.0,23.0,6.0,26.1,0.78,0.2,0.0,0.0,11.2,0.0,0.0,0.0,2.3,2.3,0.1,-2.3,-2.3,https://fbref.com/en/players/69cbc8b6/Leandro-Cabrera
+2022-2023,2023,Espanyol,La Liga,Luca Koleosho,ITA,"FW,DF",17,2004.0,0.7,1.0,1.0,1.0,100.0,1.53,1.53,1.0,1.0,20.6,0.0,0.0,0.0,0.0,0.0,0.03,1.0,1.0,https://fbref.com/en/players/fc076f78/Luca-Koleosho
+2022-2023,2023,Espanyol,La Liga,Martin Braithwaite,DEN,"FW,MF",31,1991.0,27.3,10.0,58.0,25.0,43.1,2.13,0.92,0.17,0.4,16.0,0.0,0.0,4.0,9.2,9.2,0.16,0.8,0.8,https://fbref.com/en/players/fd771f95/Martin-Braithwaite
+2022-2023,2023,Espanyol,La Liga,Nabil Touaizi,MAR,MF,21,2001.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e96b2583/Nabil-Touaizi
+2022-2023,2023,Espanyol,La Liga,Nico Ribaudo,ESP,"MF,FW",21,2001.0,13.9,1.0,33.0,11.0,33.3,2.38,0.79,0.03,0.09,20.4,0.0,0.0,3.0,3.7,3.7,0.11,-2.7,-2.7,https://fbref.com/en/players/ce8039aa/Nico-Ribaudo
+2022-2023,2023,Espanyol,La Liga,Omar El Hilali,MAR,"DF,MF",18,2003.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/139560df/Omar-El-Hilali
+2022-2023,2023,Espanyol,La Liga,Pedrosa,ESP,"DF,MF",24,1998.0,2.5,0.0,1.0,0.0,0.0,0.39,0.0,0.0,,19.8,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/112521d1/Pedrosa
+2022-2023,2023,Espanyol,La Liga,Pol Lozano,ESP,MF,22,1999.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ea610f00/Pol-Lozano
+2022-2023,2023,Espanyol,La Liga,Roger Martínez,ESP,DF,18,2004.0,0.1,0.0,1.0,0.0,0.0,12.86,0.0,0.0,,26.5,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/937c6ae6/Roger-Martinez
+2022-2023,2023,Espanyol,La Liga,Ronaël Pierre-Gabriel,FRA,DF,24,1998.0,2.6,1.0,2.0,1.0,50.0,0.76,0.38,0.5,1.0,14.6,0.0,0.0,0.0,0.2,0.2,0.08,0.8,0.8,https://fbref.com/en/players/64ba07c0/Ronael-Pierre-Gabriel
+2022-2023,2023,Espanyol,La Liga,Rubén,ESP,"DF,MF",21,2001.0,9.9,0.0,9.0,0.0,0.0,0.91,0.0,0.0,,19.1,0.0,0.0,0.0,0.5,0.5,0.06,-0.5,-0.5,https://fbref.com/en/players/35d4f151/Ruben
+2022-2023,2023,Espanyol,La Liga,Sergi Darder,ESP,MF,28,1993.0,36.9,6.0,39.0,13.0,33.3,1.06,0.35,0.15,0.46,22.6,0.0,0.0,0.0,3.5,3.5,0.09,2.5,2.5,https://fbref.com/en/players/070a3904/Sergi-Darder
+2022-2023,2023,Espanyol,La Liga,Sergi Gómez,ESP,DF,30,1992.0,26.0,0.0,9.0,4.0,44.4,0.35,0.15,0.0,0.0,12.8,0.0,0.0,0.0,0.9,0.9,0.1,-0.9,-0.9,https://fbref.com/en/players/bc6f5f06/Sergi-Gomez
+2022-2023,2023,Espanyol,La Liga,Vinicius Souza,BRA,MF,23,1999.0,27.0,1.0,10.0,4.0,40.0,0.37,0.15,0.1,0.25,21.9,0.0,0.0,0.0,0.8,0.8,0.08,0.2,0.2,https://fbref.com/en/players/6a8a7af8/Vinicius-Souza
+2022-2023,2023,Espanyol,La Liga,Wassim Boullif,ESP,DF,17,2005.0,1.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7f271d74/Wassim-Boullif
+2022-2023,2023,Espanyol,La Liga,Álvaro Fernández,ESP,GK,24,1998.0,11.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f127d782/Alvaro-Fernandez
+2022-2023,2023,Espanyol,La Liga,Óscar Gil,ESP,DF,25,1997.0,28.4,0.0,11.0,2.0,18.2,0.39,0.07,0.0,0.0,18.9,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/6652cf96/Oscar-Gil
+2022-2023,2023,Getafe,La Liga,Alejandro Revuelta Montero,ESP,DF,22,2000.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/14d5b7ac/Alejandro-Revuelta-Montero
+2022-2023,2023,Getafe,La Liga,Borja Mayoral,ESP,FW,25,1997.0,30.7,8.0,50.0,19.0,38.0,1.63,0.62,0.16,0.42,14.6,0.0,2.0,0.0,7.9,6.3,0.13,0.1,1.7,https://fbref.com/en/players/64e8ed6d/Borja-Mayoral
+2022-2023,2023,Getafe,La Liga,Carles Aleñá,ESP,"MF,FW",24,1998.0,23.5,2.0,33.0,10.0,30.3,1.4,0.42,0.06,0.2,22.3,0.0,0.0,0.0,2.3,2.3,0.07,-0.3,-0.3,https://fbref.com/en/players/6c811eb7/Carles-Alena
+2022-2023,2023,Getafe,La Liga,Damián Suárez,URU,"DF,MF",34,1988.0,21.6,1.0,6.0,1.0,16.7,0.28,0.05,0.17,1.0,19.0,0.0,0.0,0.0,1.1,1.1,0.18,-0.1,-0.1,https://fbref.com/en/players/ba5004e1/Damian-Suarez
+2022-2023,2023,Getafe,La Liga,David Soria,ESP,GK,29,1993.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8f8c6934/David-Soria
+2022-2023,2023,Getafe,La Liga,Djené,TOG,DF,30,1991.0,31.6,0.0,9.0,1.0,11.1,0.29,0.03,0.0,0.0,15.3,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/a4971d84/Djene
+2022-2023,2023,Getafe,La Liga,Domingos Duarte,POR,DF,27,1995.0,29.5,0.0,16.0,4.0,25.0,0.54,0.14,0.0,0.0,11.0,0.0,0.0,0.0,1.3,1.3,0.08,-1.3,-1.3,https://fbref.com/en/players/93090f69/Domingos-Duarte
+2022-2023,2023,Getafe,La Liga,Enes Ünal,TUR,FW,25,1997.0,33.0,14.0,82.0,31.0,37.8,2.48,0.94,0.11,0.29,18.8,5.0,6.0,16.0,11.7,7.1,0.09,2.3,1.9,https://fbref.com/en/players/f8eca1b6/Enes-Unal
+2022-2023,2023,Getafe,La Liga,Fabrizio Angileri,ARG,DF,28,1994.0,6.5,0.0,3.0,0.0,0.0,0.46,0.0,0.0,,23.6,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/fdd26d71/Fabrizio-Angileri
+2022-2023,2023,Getafe,La Liga,Gastón Álvarez,URU,DF,22,2000.0,16.7,2.0,5.0,2.0,40.0,0.3,0.12,0.4,1.0,16.9,0.0,0.0,0.0,0.5,0.5,0.11,1.5,1.5,https://fbref.com/en/players/852ddfb8/Gaston-Alvarez
+2022-2023,2023,Getafe,La Liga,Gonzalo Villar,ESP,MF,24,1998.0,5.1,0.0,3.0,1.0,33.3,0.59,0.2,0.0,0.0,19.7,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/bdc74a8f/Gonzalo-Villar
+2022-2023,2023,Getafe,La Liga,Iglesias,ESP,"DF,MF",24,1998.0,23.8,1.0,21.0,7.0,33.3,0.88,0.29,0.05,0.14,20.1,0.0,0.0,0.0,0.9,0.9,0.04,0.1,0.1,https://fbref.com/en/players/974322dc/Iglesias
+2022-2023,2023,Getafe,La Liga,Jaime Mata,ESP,"FW,MF",33,1988.0,4.9,1.0,14.0,5.0,35.7,2.88,1.03,0.07,0.2,12.0,0.0,0.0,0.0,1.9,1.9,0.15,-0.9,-0.9,https://fbref.com/en/players/02319ad7/Jaime-Mata
+2022-2023,2023,Getafe,La Liga,Jaime Seoane,ESP,"MF,FW",25,1997.0,3.6,0.0,2.0,0.0,0.0,0.55,0.0,0.0,,21.7,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/a62b4888/Jaime-Seoane
+2022-2023,2023,Getafe,La Liga,Jordan Amavi,FRA,DF,28,1994.0,2.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/22721b88/Jordan-Amavi
+2022-2023,2023,Getafe,La Liga,Latasa,ESP,FW,21,2001.0,5.0,1.0,15.0,4.0,26.7,3.01,0.8,0.07,0.25,16.1,0.0,0.0,0.0,1.1,1.1,0.07,-0.1,-0.1,https://fbref.com/en/players/2bea832e/Latasa
+2022-2023,2023,Getafe,La Liga,Luis Milla,ESP,MF,27,1994.0,20.6,0.0,8.0,1.0,12.5,0.39,0.05,0.0,0.0,27.7,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/19c36442/Luis-Milla
+2022-2023,2023,Getafe,La Liga,Mauro Arambarri,URU,MF,26,1995.0,11.0,0.0,8.0,0.0,0.0,0.73,0.0,0.0,,28.6,0.0,0.0,1.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/58afe001/Mauro-Arambarri
+2022-2023,2023,Getafe,La Liga,Moises Parra Gutierrez,ESP,FW,20,2002.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e2dcc60e/Moises-Parra-Gutierrez
+2022-2023,2023,Getafe,La Liga,Munir El Haddadi,MAR,"MF,FW",26,1995.0,12.8,3.0,32.0,9.0,28.1,2.5,0.7,0.09,0.33,18.1,0.0,0.0,2.0,2.7,2.7,0.09,0.3,0.3,https://fbref.com/en/players/8696bc90/Munir-El-Haddadi
+2022-2023,2023,Getafe,La Liga,Nemanja Maksimović,SRB,MF,27,1995.0,22.8,0.0,18.0,7.0,38.9,0.79,0.31,0.0,0.0,14.2,0.0,0.0,0.0,1.8,1.8,0.1,-1.8,-1.8,https://fbref.com/en/players/00b28772/Nemanja-Maksimovic
+2022-2023,2023,Getafe,La Liga,Omar Alderete,PAR,DF,25,1996.0,22.7,1.0,17.0,8.0,47.1,0.75,0.35,0.06,0.13,17.6,0.0,0.0,0.0,0.6,0.6,0.04,0.4,0.4,https://fbref.com/en/players/bb08bce9/Omar-Alderete
+2022-2023,2023,Getafe,La Liga,Portu,ESP,"MF,DF",30,1992.0,19.7,0.0,15.0,5.0,33.3,0.76,0.25,0.0,0.0,18.1,0.0,0.0,0.0,1.7,1.7,0.12,-1.7,-1.7,https://fbref.com/en/players/1bda5842/Portu
+2022-2023,2023,Getafe,La Liga,Stefan Mitrović,SRB,DF,32,1990.0,18.7,0.0,1.0,0.0,0.0,0.05,0.0,0.0,,11.7,0.0,0.0,0.0,0.1,0.1,0.1,-0.1,-0.1,https://fbref.com/en/players/e6777e6b/Stefan-Mitrovic
+2022-2023,2023,Getafe,La Liga,Ángel Algobia,ESP,MF,23,1999.0,12.6,0.0,7.0,1.0,14.3,0.55,0.08,0.0,0.0,24.9,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/acc1aefa/Angel-Algobia
+2022-2023,2023,Girona,La Liga,Aleix García,ESP,MF,25,1997.0,26.0,1.0,32.0,14.0,43.8,1.23,0.54,0.03,0.07,23.2,0.0,0.0,4.0,1.8,1.8,0.06,-0.8,-0.8,https://fbref.com/en/players/a10361d2/Aleix-Garcia
+2022-2023,2023,Girona,La Liga,Alexander Callens,PER,DF,30,1992.0,1.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/af34f10d/Alexander-Callens
+2022-2023,2023,Girona,La Liga,Arnau Martinez,ESP,DF,19,2003.0,30.4,3.0,20.0,3.0,15.0,0.66,0.1,0.15,1.0,12.7,0.0,0.0,0.0,1.9,1.9,0.1,1.1,1.1,https://fbref.com/en/players/c3e66ffe/Arnau-Martinez
+2022-2023,2023,Girona,La Liga,Bernardo Espinosa,COL,DF,33,1989.0,13.6,1.0,11.0,5.0,45.5,0.81,0.37,0.09,0.2,10.7,0.0,0.0,0.0,1.2,1.2,0.11,-0.2,-0.2,https://fbref.com/en/players/4242011c/Bernardo-Espinosa
+2022-2023,2023,Girona,La Liga,Borja García,ESP,"MF,FW",31,1990.0,7.5,1.0,8.0,3.0,37.5,1.06,0.4,0.13,0.33,20.9,0.0,0.0,0.0,0.7,0.7,0.09,0.3,0.3,https://fbref.com/en/players/e7f4603c/Borja-Garcia
+2022-2023,2023,Girona,La Liga,Casals,ESP,MF,17,2005.0,0.9,0.0,3.0,2.0,66.7,3.21,2.14,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ebeb2c4a/Casals
+2022-2023,2023,Girona,La Liga,Cristhian Stuani,URU,FW,35,1986.0,12.1,9.0,29.0,15.0,51.7,2.39,1.24,0.14,0.27,13.0,5.0,6.0,0.0,9.7,5.0,0.17,-0.7,-1.0,https://fbref.com/en/players/220c11f1/Cristhian-Stuani
+2022-2023,2023,Girona,La Liga,David López,ESP,DF,32,1989.0,18.4,3.0,11.0,8.0,72.7,0.6,0.44,0.27,0.38,16.9,0.0,0.0,0.0,1.5,1.5,0.14,1.5,1.5,https://fbref.com/en/players/f03f284b/David-Lopez
+2022-2023,2023,Girona,La Liga,Iván Martín,ESP,MF,23,1999.0,17.6,3.0,18.0,8.0,44.4,1.02,0.45,0.17,0.38,15.7,0.0,0.0,0.0,2.4,2.4,0.13,0.6,0.6,https://fbref.com/en/players/ae48c5cb/Ivan-Martin
+2022-2023,2023,Girona,La Liga,Javi Hernández,ESP,DF,24,1998.0,12.4,1.0,16.0,6.0,37.5,1.29,0.48,0.06,0.17,21.1,0.0,0.0,0.0,1.3,1.3,0.08,-0.3,-0.3,https://fbref.com/en/players/9a76c2e9/Javi-Hernandez
+2022-2023,2023,Girona,La Liga,Juan Carlos,ESP,GK,34,1988.0,10.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/688b96e3/Juan-Carlos
+2022-2023,2023,Girona,La Liga,Juanpe,ESP,DF,31,1991.0,15.8,1.0,5.0,1.0,20.0,0.32,0.06,0.2,1.0,9.8,0.0,0.0,0.0,0.5,0.5,0.09,0.5,0.5,https://fbref.com/en/players/1633fc8a/Juanpe
+2022-2023,2023,Girona,La Liga,Manu Vallejo,ESP,"FW,MF",25,1997.0,2.3,0.0,1.0,1.0,100.0,0.44,0.44,0.0,0.0,12.6,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/0bc4e720/Manu-Vallejo
+2022-2023,2023,Girona,La Liga,Miguel Gutiérrez,ESP,DF,21,2001.0,26.6,2.0,17.0,4.0,23.5,0.64,0.15,0.12,0.5,19.4,0.0,0.0,0.0,0.8,0.8,0.05,1.2,1.2,https://fbref.com/en/players/7e98cff1/Miguel-Gutierrez
+2022-2023,2023,Girona,La Liga,Oriol Romeu,ESP,MF,30,1991.0,32.8,2.0,24.0,5.0,20.8,0.73,0.15,0.08,0.4,17.8,0.0,0.0,0.0,1.8,1.8,0.07,0.2,0.2,https://fbref.com/en/players/4b511457/Oriol-Romeu
+2022-2023,2023,Girona,La Liga,Oscar Ureña,ESP,MF,19,2003.0,1.1,0.0,1.0,1.0,100.0,0.9,0.9,0.0,0.0,16.9,0.0,0.0,0.0,0.2,0.2,0.18,-0.2,-0.2,https://fbref.com/en/players/2dd7e29d/Oscar-Urena
+2022-2023,2023,Girona,La Liga,Paulo Gazzaniga,ARG,GK,30,1992.0,28.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/63d17038/Paulo-Gazzaniga
+2022-2023,2023,Girona,La Liga,Ramón Terrats,ESP,MF,21,2000.0,2.4,0.0,4.0,0.0,0.0,1.7,0.0,0.0,,25.2,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/f36016a5/Ramon-Terrats
+2022-2023,2023,Girona,La Liga,Reinier,BRA,"MF,FW",20,2002.0,7.2,2.0,10.0,4.0,40.0,1.39,0.56,0.2,0.5,11.6,0.0,0.0,0.0,1.3,1.3,0.13,0.7,0.7,https://fbref.com/en/players/6b21b7b5/Reinier
+2022-2023,2023,Girona,La Liga,Ricard Artero,ESP,"MF,FW",19,2003.0,1.5,0.0,4.0,1.0,25.0,2.71,0.68,0.0,0.0,11.8,0.0,0.0,0.0,0.5,0.5,0.13,-0.5,-0.5,https://fbref.com/en/players/5d133e96/Ricard-Artero
+2022-2023,2023,Girona,La Liga,Rodrigo Riquelme,ESP,"MF,FW",22,2000.0,24.2,4.0,56.0,22.0,39.3,2.31,0.91,0.07,0.18,20.0,0.0,0.0,2.0,4.0,4.0,0.07,0.0,0.0,https://fbref.com/en/players/65154df0/Rodrigo-Riquelme
+2022-2023,2023,Girona,La Liga,Samuel Sáiz,ESP,MF,31,1991.0,2.7,2.0,2.0,1.0,50.0,0.75,0.37,0.0,0.0,26.2,2.0,2.0,0.0,1.7,0.1,0.07,0.3,-0.1,https://fbref.com/en/players/13e0eb29/Samuel-Saiz
+2022-2023,2023,Girona,La Liga,Santiago Bueno,URU,DF,23,1998.0,33.4,0.0,13.0,3.0,23.1,0.39,0.09,0.0,0.0,12.2,0.0,0.0,0.0,1.3,1.3,0.1,-1.3,-1.3,https://fbref.com/en/players/edc98fac/Santiago-Bueno
+2022-2023,2023,Girona,La Liga,Toni Villa,ESP,"MF,FW",27,1995.0,9.9,1.0,17.0,3.0,17.6,1.71,0.3,0.06,0.33,22.4,0.0,0.0,0.0,1.0,1.0,0.06,0.0,0.0,https://fbref.com/en/players/636eae97/Toni-Villa
+2022-2023,2023,Girona,La Liga,Valentín Castellanos,ARG,FW,23,1998.0,28.9,13.0,85.0,32.0,37.6,2.95,1.11,0.14,0.38,15.0,1.0,1.0,0.0,11.0,10.2,0.12,2.0,1.8,https://fbref.com/en/players/da76bab4/Valentin-Castellanos
+2022-2023,2023,Girona,La Liga,Valery,ESP,"MF,DF",22,1999.0,10.7,0.0,7.0,0.0,0.0,0.65,0.0,0.0,,16.6,0.0,0.0,0.0,0.7,0.7,0.11,-0.7,-0.7,https://fbref.com/en/players/4acd733a/Valery
+2022-2023,2023,Girona,La Liga,Viktor Tsyhankov,UKR,MF,24,1997.0,16.5,3.0,19.0,9.0,47.4,1.15,0.54,0.16,0.33,18.0,0.0,0.0,0.0,2.8,2.8,0.15,0.2,0.2,https://fbref.com/en/players/f7e87032/Viktor-Tsyhankov
+2022-2023,2023,Girona,La Liga,Yan Couto,BRA,"DF,MF",20,2002.0,12.9,1.0,8.0,1.0,12.5,0.62,0.08,0.13,1.0,20.2,0.0,0.0,0.0,0.5,0.5,0.07,0.5,0.5,https://fbref.com/en/players/1944818c/Yan-Couto
+2022-2023,2023,Girona,La Liga,Yangel Herrera,VEN,"MF,FW",24,1998.0,10.7,2.0,24.0,8.0,33.3,2.24,0.75,0.08,0.25,17.9,0.0,0.0,0.0,2.3,2.3,0.09,-0.3,-0.3,https://fbref.com/en/players/5083a734/Yangel-Herrera
+2022-2023,2023,Mallorca,La Liga,Abdón Prats,ESP,"FW,MF",29,1992.0,4.6,1.0,6.0,4.0,66.7,1.3,0.87,0.17,0.25,13.9,0.0,0.0,0.0,0.7,0.7,0.12,0.3,0.3,https://fbref.com/en/players/d1b060e2/Abdon-Prats
+2022-2023,2023,Mallorca,La Liga,Amath,SEN,"MF,FW",26,1996.0,13.6,2.0,23.0,7.0,30.4,1.69,0.51,0.09,0.29,14.0,0.0,0.0,0.0,2.7,2.7,0.12,-0.7,-0.7,https://fbref.com/en/players/f3b1d9a2/Amath
+2022-2023,2023,Mallorca,La Liga,Antonio Raillo,ESP,DF,30,1991.0,30.7,2.0,13.0,5.0,38.5,0.42,0.16,0.15,0.4,13.9,0.0,0.0,0.0,0.6,0.6,0.05,1.4,1.4,https://fbref.com/en/players/b857bd29/Antonio-Raillo
+2022-2023,2023,Mallorca,La Liga,Antonio Sánchez,ESP,"MF,DF",25,1997.0,12.0,0.0,12.0,5.0,41.7,1.0,0.42,0.0,0.0,22.5,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/a254bbe0/Antonio-Sanchez
+2022-2023,2023,Mallorca,La Liga,Braian Cufré,ARG,DF,25,1996.0,2.4,0.0,3.0,0.0,0.0,1.23,0.0,0.0,,21.5,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/192c89a6/Braian-Cufre
+2022-2023,2023,Mallorca,La Liga,Clément Grenier,FRA,MF,31,1991.0,8.0,0.0,3.0,2.0,66.7,0.38,0.25,0.0,0.0,23.1,0.0,0.0,1.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/8b298f56/Clement-Grenier
+2022-2023,2023,Mallorca,La Liga,Copete,ESP,DF,22,1999.0,24.5,1.0,6.0,1.0,16.7,0.24,0.04,0.17,1.0,7.8,0.0,0.0,0.0,1.0,0.5,0.09,0.0,0.5,https://fbref.com/en/players/0f26ffd7/Copete
+2022-2023,2023,Mallorca,La Liga,Dani Rodríguez,ESP,MF,34,1988.0,23.3,3.0,25.0,10.0,40.0,1.07,0.43,0.12,0.3,17.9,0.0,0.0,0.0,2.4,2.4,0.1,0.6,0.6,https://fbref.com/en/players/70f8e0bd/Dani-Rodriguez
+2022-2023,2023,Mallorca,La Liga,Dennis Hadzikadunic,BIH,DF,24,1998.0,6.8,0.0,5.0,1.0,20.0,0.73,0.15,0.0,0.0,15.2,0.0,0.0,0.0,0.3,0.3,0.07,-0.3,-0.3,https://fbref.com/en/players/82cfae2a/Dennis-Hadzikadunic
+2022-2023,2023,Mallorca,La Liga,Dominik Greif,SVK,GK,25,1997.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/30061f53/Dominik-Greif
+2022-2023,2023,Mallorca,La Liga,Franco Russo,ARG,DF,27,1994.0,1.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b75ac54b/Franco-Russo
+2022-2023,2023,Mallorca,La Liga,Giovanni González,URU,DF,27,1994.0,10.3,0.0,4.0,0.0,0.0,0.39,0.0,0.0,,19.0,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/1fc474ae/Giovanni-Gonzalez
+2022-2023,2023,Mallorca,La Liga,Iddrisu Baba,GHA,"MF,DF",26,1996.0,18.9,0.0,12.0,2.0,16.7,0.63,0.11,0.0,0.0,24.0,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/bfd381b3/Iddrisu-Baba
+2022-2023,2023,Mallorca,La Liga,Iñigo Ruiz de Galarreta,ESP,MF,28,1993.0,27.2,0.0,10.0,2.0,20.0,0.37,0.07,0.0,0.0,25.3,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/91f7631f/Inigo-Ruiz-de-Galarreta
+2022-2023,2023,Mallorca,La Liga,Jaume Costa,ESP,DF,34,1988.0,28.9,0.0,11.0,6.0,54.5,0.38,0.21,0.0,0.0,15.7,0.0,0.0,0.0,1.0,1.0,0.09,-1.0,-1.0,https://fbref.com/en/players/808d48f3/Jaume-Costa
+2022-2023,2023,Mallorca,La Liga,Javier Llabrés,ESP,FW,19,2002.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/38b0cf42/Javier-Llabres
+2022-2023,2023,Mallorca,La Liga,Josep Antoni Gayá,ESP,"DF,MF",22,2000.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4a5f2032/Josep-Antoni-Gaya
+2022-2023,2023,Mallorca,La Liga,Lago Junior,CIV,"FW,MF",31,1990.0,0.6,0.0,2.0,1.0,50.0,3.46,1.73,0.0,0.0,17.4,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/360d70f8/Lago-Junior
+2022-2023,2023,Mallorca,La Liga,Leonardo Román,ESP,GK,22,2000.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/924ff27e/Leonardo-Roman
+2022-2023,2023,Mallorca,La Liga,Ludwig Augustinsson,SWE,DF,28,1994.0,1.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9fec8860/Ludwig-Augustinsson
+2022-2023,2023,Mallorca,La Liga,Manu Morlanes,ESP,MF,23,1999.0,7.8,1.0,7.0,2.0,28.6,0.89,0.25,0.14,0.5,22.1,0.0,0.0,0.0,0.3,0.3,0.04,0.7,0.7,https://fbref.com/en/players/a0255c67/Manu-Morlanes
+2022-2023,2023,Mallorca,La Liga,Martin Valjent,SVK,DF,26,1995.0,29.5,0.0,6.0,2.0,33.3,0.2,0.07,0.0,0.0,21.1,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/f2c6ac01/Martin-Valjent
+2022-2023,2023,Mallorca,La Liga,Matija Nastasić,SRB,DF,29,1993.0,10.1,1.0,4.0,2.0,50.0,0.4,0.2,0.25,0.5,12.2,0.0,0.0,0.0,0.5,0.5,0.13,0.5,0.5,https://fbref.com/en/players/f35430a4/Matija-Nastasic
+2022-2023,2023,Mallorca,La Liga,Pablo Maffeo,ESP,DF,25,1997.0,33.1,2.0,21.0,4.0,19.0,0.64,0.12,0.1,0.5,17.4,0.0,0.0,0.0,1.8,1.8,0.08,0.2,0.2,https://fbref.com/en/players/5db04597/Pablo-Maffeo
+2022-2023,2023,Mallorca,La Liga,Predrag Rajković,SRB,GK,26,1995.0,36.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/58ad9383/Predrag-Rajkovic
+2022-2023,2023,Mallorca,La Liga,Rodrigo Battaglia,ARG,MF,31,1991.0,7.6,0.0,2.0,0.0,0.0,0.26,0.0,0.0,,18.0,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/d637fc22/Rodrigo-Battaglia
+2022-2023,2023,Mallorca,La Liga,Rubén Quintanilla,ESP,DF,20,2002.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2f456b86/Ruben-Quintanilla
+2022-2023,2023,Mallorca,La Liga,Tino Kadewere,ZIM,"FW,MF",26,1996.0,6.0,1.0,19.0,6.0,31.6,3.15,1.0,0.05,0.17,18.7,0.0,0.0,0.0,1.6,1.6,0.08,-0.6,-0.6,https://fbref.com/en/players/7d08063d/Tino-Kadewere
+2022-2023,2023,Mallorca,La Liga,Vedat Muriqi,KVX,FW,28,1994.0,32.6,15.0,71.0,25.0,35.2,2.18,0.77,0.15,0.44,15.3,4.0,5.0,0.0,12.5,8.6,0.12,2.5,2.4,https://fbref.com/en/players/0cadc46d/Vedat-Muriqi
+2022-2023,2023,Mallorca,La Liga,Ángel Rodríguez,ESP,"FW,MF",35,1987.0,4.4,1.0,13.0,6.0,46.2,2.97,1.37,0.08,0.17,13.1,0.0,0.0,0.0,2.8,2.8,0.21,-1.8,-1.8,https://fbref.com/en/players/8cfc2f69/Angel-Rodriguez
+2022-2023,2023,Mallorca,La Liga,이강인,KOR,"FW,MF",21,2001.0,31.4,6.0,46.0,14.0,30.4,1.47,0.45,0.13,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/461d1848/igangin
+2022-2023,2023,Osasuna,La Liga,Abdessamad Ezzalzouli,MAR,"FW,MF",20,2001.0,16.7,4.0,40.0,16.0,40.0,2.39,0.96,0.1,0.25,19.1,0.0,0.0,2.0,2.7,2.7,0.07,1.3,1.3,https://fbref.com/en/players/bed68338/Abdessamad-Ezzalzouli
+2022-2023,2023,Osasuna,La Liga,Aimar Oroz,ESP,"MF,FW",20,2001.0,22.4,3.0,22.0,7.0,31.8,0.98,0.31,0.09,0.29,17.2,1.0,1.0,2.0,3.6,2.8,0.13,-0.6,-0.8,https://fbref.com/en/players/7c363088/Aimar-Oroz
+2022-2023,2023,Osasuna,La Liga,Aitor Fernández,ESP,GK,31,1991.0,21.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a01c3d54/Aitor-Fernandez
+2022-2023,2023,Osasuna,La Liga,Ante Budimir,CRO,FW,31,1991.0,20.0,8.0,58.0,21.0,36.2,2.9,1.05,0.14,0.38,11.6,0.0,0.0,0.0,7.7,7.7,0.13,0.3,0.3,https://fbref.com/en/players/8f3565b3/Ante-Budimir
+2022-2023,2023,Osasuna,La Liga,Aridane Hernández,ESP,DF,33,1989.0,19.9,0.0,5.0,1.0,20.0,0.25,0.05,0.0,0.0,11.0,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/132ac341/Aridane-Hernandez
+2022-2023,2023,Osasuna,La Liga,Darko Brašanac,SRB,MF,30,1992.0,11.6,1.0,11.0,4.0,36.4,0.95,0.35,0.09,0.25,12.4,0.0,0.0,0.0,1.2,1.2,0.1,-0.2,-0.2,https://fbref.com/en/players/4accb7e0/Darko-Brasanac
+2022-2023,2023,Osasuna,La Liga,David García,ESP,DF,28,1994.0,29.8,2.0,15.0,3.0,20.0,0.5,0.1,0.13,0.67,10.2,0.0,0.0,0.0,0.7,0.7,0.05,1.3,1.3,https://fbref.com/en/players/3e42f707/David-Garcia
+2022-2023,2023,Osasuna,La Liga,Diego Moreno,ESP,DF,21,2001.0,7.1,0.0,5.0,1.0,20.0,0.71,0.14,0.0,0.0,20.6,0.0,0.0,0.0,0.4,0.4,0.08,-0.4,-0.4,https://fbref.com/en/players/a21417e2/Diego-Moreno
+2022-2023,2023,Osasuna,La Liga,Ezequiel Ávila,ARG,"FW,MF",28,1994.0,19.0,8.0,64.0,21.0,32.8,3.37,1.11,0.09,0.29,21.9,2.0,3.0,2.0,6.7,4.4,0.07,1.3,1.6,https://fbref.com/en/players/253a06b9/Ezequiel-Avila
+2022-2023,2023,Osasuna,La Liga,Iker Benito,ESP,"FW,MF",19,2002.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/50cbc806/Iker-Benito
+2022-2023,2023,Osasuna,La Liga,Iker Muñoz,ESP,MF,19,2002.0,2.8,0.0,2.0,1.0,50.0,0.71,0.35,0.0,0.0,28.8,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/175ece4c/Iker-Munoz
+2022-2023,2023,Osasuna,La Liga,Jon Moncayola,ESP,"MF,DF",24,1998.0,27.2,1.0,36.0,9.0,25.0,1.32,0.33,0.03,0.11,25.3,0.0,0.0,0.0,2.0,2.0,0.06,-1.0,-1.0,https://fbref.com/en/players/9939e168/Jon-Moncayola
+2022-2023,2023,Osasuna,La Liga,Jorge Herrando,ESP,DF,21,2001.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e19c989c/Jorge-Herrando
+2022-2023,2023,Osasuna,La Liga,Juan Cruz Armada,ESP,DF,30,1992.0,22.9,0.0,2.0,0.0,0.0,0.09,0.0,0.0,,16.0,0.0,0.0,0.0,0.2,0.2,0.12,-0.2,-0.2,https://fbref.com/en/players/a56da3ba/Juan-Cruz-Armada
+2022-2023,2023,Osasuna,La Liga,Kike,ESP,FW,32,1989.0,11.3,2.0,41.0,11.0,26.8,3.61,0.97,0.02,0.09,16.4,1.0,1.0,0.0,4.4,3.6,0.09,-2.4,-2.6,https://fbref.com/en/players/e897d8ba/Kike
+2022-2023,2023,Osasuna,La Liga,Kike Barja,ESP,"FW,MF",25,1997.0,14.6,1.0,17.0,6.0,35.3,1.17,0.41,0.06,0.17,15.3,0.0,0.0,0.0,1.2,1.2,0.07,-0.2,-0.2,https://fbref.com/en/players/aad53e64/Kike-Barja
+2022-2023,2023,Osasuna,La Liga,Lucas Torró,ESP,MF,28,1994.0,27.5,1.0,28.0,4.0,14.3,1.02,0.15,0.04,0.25,24.9,0.0,0.0,0.0,1.4,1.4,0.05,-0.4,-0.4,https://fbref.com/en/players/0e4fef6e/Lucas-Torro
+2022-2023,2023,Osasuna,La Liga,Manu Sánchez,ESP,DF,21,2000.0,23.6,0.0,10.0,3.0,30.0,0.42,0.13,0.0,0.0,20.8,0.0,0.0,0.0,0.8,0.8,0.08,-0.8,-0.8,https://fbref.com/en/players/ffacd3d5/Manu-Sanchez
+2022-2023,2023,Osasuna,La Liga,Moi Gómez,ESP,"MF,FW",28,1994.0,27.3,3.0,19.0,9.0,47.4,0.7,0.33,0.16,0.33,21.0,0.0,0.0,0.0,1.6,1.6,0.08,1.4,1.4,https://fbref.com/en/players/5a626448/Moi-Gomez
+2022-2023,2023,Osasuna,La Liga,Nacho Vidal,ESP,DF,27,1995.0,13.9,0.0,9.0,2.0,22.2,0.65,0.14,0.0,0.0,19.8,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/3a9c4b7b/Nacho-Vidal
+2022-2023,2023,Osasuna,La Liga,Pablo Ibáñez,ESP,MF,23,1998.0,11.8,0.0,20.0,6.0,30.0,1.69,0.51,0.0,0.0,22.4,0.0,0.0,0.0,1.3,1.3,0.06,-1.3,-1.3,https://fbref.com/en/players/3701906c/Pablo-Ibanez
+2022-2023,2023,Osasuna,La Liga,Roberto Torres,ESP,"FW,MF",33,1989.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d733aa38/Roberto-Torres
+2022-2023,2023,Osasuna,La Liga,Rubén García,ESP,"FW,MF",29,1993.0,12.9,2.0,20.0,4.0,20.0,1.55,0.31,0.1,0.5,19.1,0.0,0.0,1.0,1.8,1.8,0.09,0.2,0.2,https://fbref.com/en/players/5c96b017/Ruben-Garcia
+2022-2023,2023,Osasuna,La Liga,Rubén Peña,ESP,"DF,MF",31,1991.0,14.2,0.0,12.0,2.0,16.7,0.85,0.14,0.0,0.0,22.6,0.0,0.0,0.0,1.2,1.2,0.1,-1.2,-1.2,https://fbref.com/en/players/1f079188/Ruben-Pena
+2022-2023,2023,Osasuna,La Liga,Sergio Herrera,ESP,GK,29,1993.0,17.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a4995f48/Sergio-Herrera
+2022-2023,2023,Osasuna,La Liga,Unai García,ESP,DF,30,1992.0,19.0,0.0,5.0,2.0,40.0,0.26,0.11,0.0,0.0,12.8,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/4a633cfe/Unai-Garcia
+2022-2023,2023,Rayo Vallecano,La Liga,Abdul Mumin,GHA,DF,24,1998.0,10.2,0.0,6.0,1.0,16.7,0.59,0.1,0.0,0.0,11.3,0.0,0.0,0.0,0.4,0.4,0.07,-0.4,-0.4,https://fbref.com/en/players/5487adcd/Abdul-Mumin
+2022-2023,2023,Rayo Vallecano,La Liga,Andrés Martín,ESP,"FW,MF",23,1999.0,2.3,0.0,4.0,2.0,50.0,1.76,0.88,0.0,0.0,13.7,0.0,0.0,0.0,0.5,0.5,0.12,-0.5,-0.5,https://fbref.com/en/players/2ae30661/Andres-Martin
+2022-2023,2023,Rayo Vallecano,La Liga,Bebé,CPV,FW,32,1990.0,0.7,0.0,4.0,0.0,0.0,6.0,0.0,0.0,,32.7,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/d8712bf9/Bebe
+2022-2023,2023,Rayo Vallecano,La Liga,Catena,ESP,DF,27,1994.0,34.5,1.0,14.0,5.0,35.7,0.41,0.15,0.07,0.2,8.9,0.0,0.0,0.0,1.4,1.4,0.1,-0.4,-0.4,https://fbref.com/en/players/274ab13c/Catena
+2022-2023,2023,Rayo Vallecano,La Liga,Diego López,ESP,GK,40,1981.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/73683fa9/Diego-Lopez
+2022-2023,2023,Rayo Vallecano,La Liga,Diego Méndez,ESP,MF,18,2003.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b151a3f2/Diego-Mendez
+2022-2023,2023,Rayo Vallecano,La Liga,Esteban Saveljich,MNE,FW,31,1991.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/79f2a5f5/Esteban-Saveljich
+2022-2023,2023,Rayo Vallecano,La Liga,Florian Lejeune,FRA,DF,31,1991.0,28.5,4.0,41.0,14.0,34.1,1.44,0.49,0.1,0.29,28.0,0.0,0.0,18.0,2.8,2.8,0.07,1.2,1.2,https://fbref.com/en/players/6eaed4eb/Florian-Lejeune
+2022-2023,2023,Rayo Vallecano,La Liga,Fran Garcia,ESP,DF,22,1999.0,37.9,2.0,30.0,11.0,36.7,0.79,0.29,0.07,0.18,27.9,0.0,0.0,0.0,1.2,1.2,0.04,0.8,0.8,https://fbref.com/en/players/7226539b/Fran-Garcia
+2022-2023,2023,Rayo Vallecano,La Liga,Isaac Palazón Camacho,ESP,"FW,MF",27,1994.0,32.9,9.0,91.0,22.0,24.2,2.76,0.67,0.09,0.36,24.6,1.0,3.0,3.0,7.7,5.3,0.06,1.3,2.7,https://fbref.com/en/players/49dbab27/Isaac-Palazon-Camacho
+2022-2023,2023,Rayo Vallecano,La Liga,Iván Balliu,ALB,DF,30,1992.0,35.9,0.0,6.0,1.0,16.7,0.17,0.03,0.0,0.0,17.4,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/cee88597/Ivan-Balliu
+2022-2023,2023,Rayo Vallecano,La Liga,José Pozo,ESP,"MF,FW",26,1996.0,1.0,0.0,1.0,0.0,0.0,1.02,0.0,0.0,,20.9,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/fc8b614b/Jose-Pozo
+2022-2023,2023,Rayo Vallecano,La Liga,Mario Hernández,ESP,DF,23,1999.0,1.1,0.0,2.0,0.0,0.0,1.75,0.0,0.0,,27.9,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/90162357/Mario-Hernandez
+2022-2023,2023,Rayo Vallecano,La Liga,Mario Suárez,ESP,"MF,DF",35,1987.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7106f0a0/Mario-Suarez
+2022-2023,2023,Rayo Vallecano,La Liga,Pablo Muñoz,ESP,MF,18,2003.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/44e8521b/Pablo-Munoz
+2022-2023,2023,Rayo Vallecano,La Liga,Pathé Ciss,SEN,"MF,DF",28,1994.0,14.2,1.0,20.0,5.0,25.0,1.4,0.35,0.05,0.2,18.8,0.0,0.0,0.0,2.6,2.6,0.13,-1.6,-1.6,https://fbref.com/en/players/9a0408b6/Pathe-Ciss
+2022-2023,2023,Rayo Vallecano,La Liga,Pep Chavarría,ESP,"FW,MF",24,1998.0,4.1,0.0,2.0,0.0,0.0,0.49,0.0,0.0,,18.2,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/63c5e56b/Pep-Chavarria
+2022-2023,2023,Rayo Vallecano,La Liga,Radamel Falcao,COL,"FW,MF",36,1986.0,6.8,2.0,20.0,4.0,20.0,2.92,0.58,0.05,0.25,16.2,1.0,1.0,0.0,2.9,2.1,0.1,-0.9,-1.1,https://fbref.com/en/players/66116290/Radamel-Falcao
+2022-2023,2023,Rayo Vallecano,La Liga,Randy Ntekja,FRA,"FW,MF",24,1997.0,1.3,0.0,4.0,0.0,0.0,3.1,0.0,0.0,,11.2,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/a6103274/Randy-Ntekja
+2022-2023,2023,Rayo Vallecano,La Liga,Raúl de Tomás,ESP,FW,27,1994.0,8.9,4.0,41.0,14.0,34.1,4.58,1.57,0.07,0.21,20.6,1.0,2.0,1.0,5.1,3.5,0.09,-1.1,-0.5,https://fbref.com/en/players/02ef8778/Raul-de-Tomas
+2022-2023,2023,Rayo Vallecano,La Liga,Salvi,ESP,"FW,MF",31,1991.0,5.4,0.0,9.0,3.0,33.3,1.65,0.55,0.0,0.0,17.2,0.0,0.0,0.0,0.8,0.8,0.08,-0.8,-0.8,https://fbref.com/en/players/405f267a/Salvi
+2022-2023,2023,Rayo Vallecano,La Liga,Santi Comesaña,ESP,MF,25,1996.0,27.2,3.0,25.0,7.0,28.0,0.92,0.26,0.12,0.43,16.2,0.0,0.0,0.0,2.5,2.5,0.11,0.5,0.5,https://fbref.com/en/players/5ae499d0/Santi-Comesana
+2022-2023,2023,Rayo Vallecano,La Liga,Sergio Camello,ESP,FW,21,2001.0,26.7,6.0,76.0,19.0,25.0,2.85,0.71,0.08,0.32,16.0,0.0,0.0,0.0,7.3,7.3,0.1,-1.3,-1.3,https://fbref.com/en/players/873619c6/Sergio-Camello
+2022-2023,2023,Rayo Vallecano,La Liga,Stole Dimitrievski,MKD,GK,28,1993.0,36.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fc70e345/Stole-Dimitrievski
+2022-2023,2023,Rayo Vallecano,La Liga,Unai López,ESP,MF,26,1995.0,13.9,1.0,26.0,10.0,38.5,1.87,0.72,0.04,0.1,26.5,0.0,0.0,2.0,1.3,1.3,0.05,-0.3,-0.3,https://fbref.com/en/players/88050721/Unai-Lopez
+2022-2023,2023,Rayo Vallecano,La Liga,Álvaro García,ESP,"FW,MF",29,1992.0,31.9,5.0,52.0,21.0,40.4,1.63,0.66,0.1,0.24,17.7,0.0,0.0,0.0,3.6,3.6,0.07,1.4,1.4,https://fbref.com/en/players/90bbd822/Alvaro-Garcia
+2022-2023,2023,Rayo Vallecano,La Liga,Óscar Trejo,ARG,"MF,FW",34,1988.0,23.8,3.0,23.0,6.0,26.1,0.97,0.25,0.09,0.33,18.6,1.0,2.0,0.0,3.4,1.8,0.08,-0.4,0.2,https://fbref.com/en/players/fc647b34/Oscar-Trejo
+2022-2023,2023,Rayo Vallecano,La Liga,Óscar Valentín,ESP,MF,27,1994.0,28.4,0.0,13.0,1.0,7.7,0.46,0.04,0.0,0.0,23.6,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/592f3158/Oscar-Valentin
+2022-2023,2023,Real Madrid,La Liga,Andriy Lunin,UKR,GK,23,1999.0,7.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3061e1ec/Andriy-Lunin
+2022-2023,2023,Real Madrid,La Liga,Antonio Rüdiger,GER,DF,29,1993.0,26.8,1.0,22.0,4.0,18.2,0.82,0.15,0.05,0.25,14.8,0.0,0.0,0.0,1.8,1.8,0.08,-0.8,-0.8,https://fbref.com/en/players/18b896d6/Antonio-Rudiger
+2022-2023,2023,Real Madrid,La Liga,Aurélien Tchouaméni,FRA,MF,22,2000.0,23.5,0.0,38.0,6.0,15.8,1.61,0.25,0.0,0.0,22.1,0.0,0.0,0.0,1.8,1.8,0.05,-1.8,-1.8,https://fbref.com/en/players/4f255115/Aurelien-Tchouameni
+2022-2023,2023,Real Madrid,La Liga,Casemiro,BRA,MF,30,1992.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4d224fe8/Casemiro
+2022-2023,2023,Real Madrid,La Liga,Dani Carvajal,ESP,DF,30,1992.0,19.8,0.0,12.0,0.0,0.0,0.61,0.0,0.0,,17.5,0.0,0.0,0.0,0.8,0.8,0.06,-0.8,-0.8,https://fbref.com/en/players/4958bfb2/Dani-Carvajal
+2022-2023,2023,Real Madrid,La Liga,Dani Ceballos,ESP,MF,25,1996.0,17.4,0.0,18.0,5.0,27.8,1.04,0.29,0.0,0.0,21.0,0.0,0.0,0.0,0.9,0.9,0.05,-0.9,-0.9,https://fbref.com/en/players/c0617e2b/Dani-Ceballos
+2022-2023,2023,Real Madrid,La Liga,David Alaba,AUT,DF,30,1992.0,20.4,1.0,14.0,3.0,21.4,0.69,0.15,0.07,0.33,19.8,0.0,0.0,5.0,0.8,0.8,0.06,0.2,0.2,https://fbref.com/en/players/05439de2/David-Alaba
+2022-2023,2023,Real Madrid,La Liga,Eden Hazard,BEL,FW,31,1991.0,2.2,0.0,2.0,0.0,0.0,0.92,0.0,0.0,,21.6,0.0,1.0,0.0,1.0,0.2,0.09,-1.0,-0.2,https://fbref.com/en/players/a39bb753/Eden-Hazard
+2022-2023,2023,Real Madrid,La Liga,Eduardo Camavinga,FRA,"MF,DF",19,2002.0,22.3,0.0,18.0,3.0,16.7,0.81,0.13,0.0,0.0,23.2,0.0,0.0,0.0,0.8,0.8,0.04,-0.8,-0.8,https://fbref.com/en/players/7b9c2d84/Eduardo-Camavinga
+2022-2023,2023,Real Madrid,La Liga,Federico Valverde,URU,"MF,FW",24,1998.0,27.8,7.0,63.0,21.0,33.3,2.27,0.76,0.11,0.33,22.7,0.0,0.0,2.0,4.3,4.3,0.07,2.7,2.7,https://fbref.com/en/players/0959c2a2/Federico-Valverde
+2022-2023,2023,Real Madrid,La Liga,Ferland Mendy,FRA,DF,27,1995.0,15.0,0.0,1.0,0.0,0.0,0.07,0.0,0.0,,7.3,0.0,0.0,0.0,0.3,0.3,0.26,-0.3,-0.3,https://fbref.com/en/players/3cefcaef/Ferland-Mendy
+2022-2023,2023,Real Madrid,La Liga,Jesús Vallejo,ESP,DF,25,1997.0,0.2,0.0,1.0,1.0,100.0,4.09,4.09,0.0,0.0,5.7,0.0,0.0,0.0,0.3,0.3,0.32,-0.3,-0.3,https://fbref.com/en/players/c2111b45/Jesus-Vallejo
+2022-2023,2023,Real Madrid,La Liga,Karim Benzema,FRA,FW,34,1987.0,22.6,19.0,99.0,36.0,36.4,4.37,1.59,0.12,0.33,15.9,7.0,8.0,6.0,21.5,14.9,0.15,-2.5,-2.9,https://fbref.com/en/players/70d74ece/Karim-Benzema
+2022-2023,2023,Real Madrid,La Liga,Lucas Vázquez,ESP,DF,31,1991.0,12.7,4.0,14.0,7.0,50.0,1.1,0.55,0.29,0.57,18.5,0.0,0.0,0.0,1.9,1.9,0.14,2.1,2.1,https://fbref.com/en/players/fd51b456/Lucas-Vazquez
+2022-2023,2023,Real Madrid,La Liga,Luka Modrić,CRO,MF,36,1985.0,19.4,4.0,29.0,5.0,17.2,1.5,0.26,0.1,0.6,20.2,1.0,1.0,1.0,4.2,3.4,0.12,-0.2,-0.4,https://fbref.com/en/players/6025fab1/Luka-Modric
+2022-2023,2023,Real Madrid,La Liga,Marco Asensio,ESP,"FW,MF",26,1996.0,16.0,9.0,58.0,24.0,41.4,3.62,1.5,0.16,0.38,21.5,0.0,1.0,5.0,6.3,5.5,0.1,2.7,3.5,https://fbref.com/en/players/45af8a54/Marco-Asensio
+2022-2023,2023,Real Madrid,La Liga,Mariano,DOM,FW,28,1993.0,1.7,0.0,5.0,0.0,0.0,2.87,0.0,0.0,,10.3,0.0,0.0,0.0,0.6,0.6,0.11,-0.6,-0.6,https://fbref.com/en/players/5c4dc0ff/Mariano
+2022-2023,2023,Real Madrid,La Liga,Nacho,ESP,DF,32,1990.0,18.2,1.0,9.0,4.0,44.4,0.49,0.22,0.11,0.25,14.5,0.0,0.0,0.0,0.8,0.8,0.09,0.2,0.2,https://fbref.com/en/players/2946f9a1/Nacho
+2022-2023,2023,Real Madrid,La Liga,Rodrygo,BRA,"FW,MF",21,2001.0,26.4,9.0,97.0,31.0,32.0,3.67,1.17,0.08,0.26,16.6,1.0,1.0,8.0,13.7,12.9,0.13,-4.7,-4.9,https://fbref.com/en/players/8f5e92a6/Rodrygo
+2022-2023,2023,Real Madrid,La Liga,Sergio Arribas,ESP,"MF,FW",20,2001.0,0.2,0.0,1.0,0.0,0.0,4.74,0.0,0.0,,16.3,0.0,0.0,0.0,0.2,0.2,0.16,-0.2,-0.2,https://fbref.com/en/players/1e465e70/Sergio-Arribas
+2022-2023,2023,Real Madrid,La Liga,Thibaut Courtois,BEL,GK,30,1992.0,31.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1840e36d/Thibaut-Courtois
+2022-2023,2023,Real Madrid,La Liga,Toni Kroos,GER,MF,32,1990.0,23.9,2.0,31.0,11.0,35.5,1.29,0.46,0.06,0.18,25.4,0.0,0.0,5.0,1.4,1.4,0.05,0.6,0.6,https://fbref.com/en/players/6ce1f46f/Toni-Kroos
+2022-2023,2023,Real Madrid,La Liga,Vinicius Júnior,BRA,FW,22,2000.0,31.4,10.0,77.0,36.0,46.8,2.45,1.15,0.13,0.28,16.2,0.0,0.0,0.0,10.5,10.5,0.14,-0.5,-0.5,https://fbref.com/en/players/7111d552/Vinicius-Junior
+2022-2023,2023,Real Madrid,La Liga,Álvaro Muñoz,URU,FW,18,2004.0,0.9,1.0,2.0,1.0,50.0,2.28,1.14,0.5,1.0,8.0,0.0,0.0,0.0,0.2,0.2,0.12,0.8,0.8,https://fbref.com/en/players/49a6ecbb/Alvaro-Munoz
+2022-2023,2023,Real Madrid,La Liga,Álvaro Odriozola,ESP,DF,26,1995.0,0.4,0.0,1.0,0.0,0.0,2.31,0.0,0.0,,13.7,0.0,0.0,0.0,0.2,0.2,0.24,-0.2,-0.2,https://fbref.com/en/players/1d1691ad/Alvaro-Odriozola
+2022-2023,2023,Real Madrid,La Liga,Éder Militão,BRA,DF,24,1998.0,30.0,5.0,22.0,8.0,36.4,0.73,0.27,0.23,0.63,13.8,0.0,0.0,0.0,2.4,2.4,0.11,2.6,2.6,https://fbref.com/en/players/2784f898/Eder-Militao
+2022-2023,2023,Real Sociedad,La Liga,Aihen Muñoz,ESP,DF,24,1997.0,19.5,0.0,6.0,2.0,33.3,0.31,0.1,0.0,0.0,24.8,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/228b0d9d/Aihen-Munoz
+2022-2023,2023,Real Sociedad,La Liga,Alex Sola,ESP,DF,23,1999.0,3.9,0.0,4.0,1.0,25.0,1.03,0.26,0.0,0.0,26.4,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/5fa714d5/Alex-Sola
+2022-2023,2023,Real Sociedad,La Liga,Alexander Isak,SWE,FW,22,1999.0,1.7,1.0,3.0,1.0,33.3,1.78,0.59,0.33,1.0,12.0,0.0,0.0,0.0,0.2,0.2,0.07,0.8,0.8,https://fbref.com/en/players/8e92be30/Alexander-Isak
+2022-2023,2023,Real Sociedad,La Liga,Alexander Sørloth,NOR,FW,26,1995.0,26.5,12.0,63.0,27.0,42.9,2.38,1.02,0.19,0.44,11.3,0.0,0.0,0.0,12.7,12.7,0.2,-0.7,-0.7,https://fbref.com/en/players/e92cd3f7/Alexander-Sorloth
+2022-2023,2023,Real Sociedad,La Liga,Ander Barrenetxea,ESP,"FW,DF",20,2001.0,9.8,3.0,18.0,12.0,66.7,1.85,1.23,0.17,0.25,14.9,0.0,0.0,2.0,3.0,3.0,0.17,0.0,0.0,https://fbref.com/en/players/200e89e1/Ander-Barrenetxea
+2022-2023,2023,Real Sociedad,La Liga,Ander Guevara,ESP,MF,25,1997.0,2.5,0.0,1.0,0.0,0.0,0.41,0.0,0.0,,23.7,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/8e48dc61/Ander-Guevara
+2022-2023,2023,Real Sociedad,La Liga,Ander Martin,ESP,"MF,FW",21,2000.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e1e75690/Ander-Martin
+2022-2023,2023,Real Sociedad,La Liga,Andoni Gorosabel,ESP,DF,25,1996.0,19.0,0.0,14.0,1.0,7.1,0.74,0.05,0.0,0.0,21.7,0.0,0.0,0.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/6f5f82c0/Andoni-Gorosabel
+2022-2023,2023,Real Sociedad,La Liga,Aritz Elustondo,ESP,DF,28,1994.0,16.1,0.0,8.0,0.0,0.0,0.5,0.0,0.0,,21.5,0.0,0.0,0.0,0.7,0.7,0.09,-0.7,-0.7,https://fbref.com/en/players/f7dc2ae5/Aritz-Elustondo
+2022-2023,2023,Real Sociedad,La Liga,Asier Illarramendi,ESP,MF,32,1990.0,12.0,1.0,11.0,3.0,27.3,0.92,0.25,0.09,0.33,20.5,0.0,0.0,0.0,0.8,0.8,0.07,0.2,0.2,https://fbref.com/en/players/5ce0b5ba/Asier-Illarramendi
+2022-2023,2023,Real Sociedad,La Liga,Beñat Turrientes,ESP,"MF,FW",20,2002.0,1.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/068f4dec/Benat-Turrientes
+2022-2023,2023,Real Sociedad,La Liga,Brais Méndez,ESP,MF,25,1997.0,26.7,8.0,60.0,21.0,35.0,2.24,0.79,0.13,0.38,21.4,0.0,0.0,9.0,5.6,5.6,0.09,2.4,2.4,https://fbref.com/en/players/c9e39d91/Brais-Mendez
+2022-2023,2023,Real Sociedad,La Liga,Carlos Fernández,ESP,FW,26,1996.0,7.0,1.0,21.0,5.0,23.8,3.0,0.71,0.05,0.2,13.1,0.0,0.0,0.0,2.4,2.4,0.11,-1.4,-1.4,https://fbref.com/en/players/e08647d6/Carlos-Fernandez
+2022-2023,2023,Real Sociedad,La Liga,David Silva,ESP,MF,36,1986.0,21.5,2.0,30.0,13.0,43.3,1.39,0.6,0.07,0.15,15.4,0.0,0.0,1.0,3.9,3.9,0.13,-1.9,-1.9,https://fbref.com/en/players/e2716bd0/David-Silva
+2022-2023,2023,Real Sociedad,La Liga,Diego Rico,ESP,DF,29,1993.0,18.3,0.0,9.0,3.0,33.3,0.49,0.16,0.0,0.0,27.5,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/d9ba39fc/Diego-Rico
+2022-2023,2023,Real Sociedad,La Liga,Igor Zubeldia,ESP,DF,25,1997.0,28.2,1.0,6.0,1.0,16.7,0.21,0.04,0.17,1.0,14.5,0.0,0.0,0.0,0.9,0.9,0.14,0.1,0.1,https://fbref.com/en/players/5c7845f6/Igor-Zubeldia
+2022-2023,2023,Real Sociedad,La Liga,Jon Karrikaburu,ESP,FW,19,2002.0,1.0,0.0,5.0,1.0,20.0,4.84,0.97,0.0,0.0,20.1,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/211589b8/Jon-Karrikaburu
+2022-2023,2023,Real Sociedad,La Liga,Jon Magunacelaya,ESP,"MF,FW",22,2000.0,0.7,0.0,1.0,1.0,100.0,1.38,1.38,0.0,0.0,10.8,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/d4808594/Jon-Magunacelaya
+2022-2023,2023,Real Sociedad,La Liga,Jon Pacheco,ESP,DF,21,2001.0,13.3,0.0,3.0,0.0,0.0,0.23,0.0,0.0,,17.3,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/44150beb/Jon-Pacheco
+2022-2023,2023,Real Sociedad,La Liga,Martín Zubimendi,ESP,MF,23,1999.0,34.5,1.0,13.0,2.0,15.4,0.38,0.06,0.08,0.5,19.7,0.0,0.0,0.0,1.9,1.9,0.15,-0.9,-0.9,https://fbref.com/en/players/3ee0dd59/Martin-Zubimendi
+2022-2023,2023,Real Sociedad,La Liga,Mikel Merino,ESP,MF,26,1996.0,27.7,2.0,41.0,16.0,39.0,1.48,0.58,0.05,0.13,18.1,0.0,1.0,0.0,4.3,3.5,0.08,-2.3,-1.5,https://fbref.com/en/players/d080ed5e/Mikel-Merino
+2022-2023,2023,Real Sociedad,La Liga,Mikel Oyarzabal,ESP,"FW,MF",25,1997.0,13.5,4.0,16.0,8.0,50.0,1.19,0.59,0.13,0.25,18.8,2.0,3.0,0.0,4.6,2.3,0.14,-0.6,-0.3,https://fbref.com/en/players/8c3c640c/Mikel-Oyarzabal
+2022-2023,2023,Real Sociedad,La Liga,Mohamed Ali Cho,FRA,"FW,MF",18,2004.0,6.5,1.0,23.0,12.0,52.2,3.53,1.84,0.04,0.08,18.3,0.0,0.0,0.0,1.8,1.8,0.08,-0.8,-0.8,https://fbref.com/en/players/f8405304/Mohamed-Ali-Cho
+2022-2023,2023,Real Sociedad,La Liga,Olasagasti,ESP,"MF,DF",21,2000.0,0.7,0.0,3.0,1.0,33.3,4.15,1.38,0.0,0.0,29.1,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/3d99999d/Olasagasti
+2022-2023,2023,Real Sociedad,La Liga,Pablo Marín,ESP,"MF,FW",19,2003.0,4.0,0.0,9.0,4.0,44.4,2.25,1.0,0.0,0.0,16.6,0.0,0.0,0.0,1.2,1.2,0.14,-1.2,-1.2,https://fbref.com/en/players/a83c19cf/Pablo-Marin
+2022-2023,2023,Real Sociedad,La Liga,Roberto Navarro,ESP,"MF,FW",20,2002.0,3.9,0.0,12.0,5.0,41.7,3.08,1.28,0.0,0.0,17.0,0.0,0.0,0.0,1.0,1.0,0.09,-1.0,-1.0,https://fbref.com/en/players/c997b942/Roberto-Navarro
+2022-2023,2023,Real Sociedad,La Liga,Robin Le Normand,ESP,DF,25,1996.0,31.1,0.0,12.0,2.0,16.7,0.39,0.06,0.0,0.0,12.8,0.0,0.0,0.0,1.0,1.0,0.08,-1.0,-1.0,https://fbref.com/en/players/9a64e67e/Robin-Le-Normand
+2022-2023,2023,Real Sociedad,La Liga,Takefusa Kubo,JPN,"FW,MF",21,2001.0,27.1,9.0,72.0,30.0,41.7,2.66,1.11,0.13,0.3,17.8,0.0,0.0,3.0,5.7,5.7,0.08,3.3,3.3,https://fbref.com/en/players/16aa3654/Takefusa-Kubo
+2022-2023,2023,Real Sociedad,La Liga,Umar Sadiq,NGA,FW,25,1997.0,0.9,1.0,1.0,1.0,100.0,1.1,1.1,1.0,1.0,2.9,0.0,0.0,0.0,0.5,0.5,0.46,0.5,0.5,https://fbref.com/en/players/686cbe7d/Umar-Sadiq
+2022-2023,2023,Real Sociedad,La Liga,Álex Remiro,ESP,GK,27,1995.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/374ee424/Alex-Remiro
+2022-2023,2023,Sevilla,La Liga,Adnan Januzaj,BEL,FW,27,1995.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4737cebe/Adnan-Januzaj
+2022-2023,2023,Sevilla,La Liga,Alex Telles,BRA,DF,29,1992.0,15.9,0.0,12.0,1.0,8.3,0.76,0.06,0.0,0.0,22.5,0.0,0.0,1.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/e73c9bb2/Alex-Telles
+2022-2023,2023,Sevilla,La Liga,Bryan Gil,ESP,"FW,DF",21,2001.0,10.2,2.0,17.0,4.0,23.5,1.67,0.39,0.12,0.5,13.7,0.0,0.0,0.0,2.9,2.9,0.17,-0.9,-0.9,https://fbref.com/en/players/7b5ab7f2/Bryan-Gil
+2022-2023,2023,Sevilla,La Liga,Carlos Álvarez,ESP,FW,18,2003.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/629081bd/Carlos-Alvarez
+2022-2023,2023,Sevilla,La Liga,Carmona,ESP,DF,20,2002.0,5.9,2.0,5.0,2.0,40.0,0.85,0.34,0.4,1.0,14.3,0.0,0.0,0.0,0.8,0.8,0.17,1.2,1.2,https://fbref.com/en/players/2dce876a/Carmona
+2022-2023,2023,Sevilla,La Liga,Diego Iturralde,ESP,DF,19,2003.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9d33c71a/Diego-Iturralde
+2022-2023,2023,Sevilla,La Liga,Fernando,BRA,"MF,DF",35,1987.0,17.5,0.0,6.0,0.0,0.0,0.34,0.0,0.0,,24.7,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/41f32541/Fernando
+2022-2023,2023,Sevilla,La Liga,Gonzalo Montiel,ARG,DF,25,1997.0,16.9,0.0,8.0,1.0,12.5,0.47,0.06,0.0,0.0,13.7,0.0,0.0,0.0,0.8,0.8,0.09,-0.8,-0.8,https://fbref.com/en/players/374d5158/Gonzalo-Montiel
+2022-2023,2023,Sevilla,La Liga,Isco,ESP,"MF,FW",30,1992.0,8.9,0.0,4.0,1.0,25.0,0.45,0.11,0.0,0.0,15.6,0.0,0.0,0.0,0.4,0.4,0.11,-0.4,-0.4,https://fbref.com/en/players/a0b4bb3e/Isco
+2022-2023,2023,Sevilla,La Liga,Ivan Rakitić,CRO,MF,34,1988.0,19.9,1.0,29.0,8.0,27.6,1.46,0.4,0.0,0.0,27.3,1.0,2.0,5.0,3.3,1.7,0.06,-2.3,-1.7,https://fbref.com/en/players/89f951b5/Ivan-Rakitic
+2022-2023,2023,Sevilla,La Liga,Iván Romero,ESP,MF,21,2001.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2fbe6af0/Ivan-Romero
+2022-2023,2023,Sevilla,La Liga,Jesús Corona,MEX,FW,29,1993.0,1.2,1.0,1.0,1.0,100.0,0.81,0.81,1.0,1.0,11.8,0.0,0.0,0.0,0.5,0.5,0.46,0.5,0.5,https://fbref.com/en/players/fb938d24/Jesus-Corona
+2022-2023,2023,Sevilla,La Liga,Jesús Navas,ESP,"DF,FW",36,1985.0,22.0,0.0,10.0,3.0,30.0,0.45,0.14,0.0,0.0,24.8,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/3f10bd22/Jesus-Navas
+2022-2023,2023,Sevilla,La Liga,Joan Jordán,ESP,MF,28,1994.0,17.7,0.0,13.0,3.0,23.1,0.73,0.17,0.0,0.0,21.4,0.0,0.0,3.0,0.9,0.9,0.07,-0.9,-0.9,https://fbref.com/en/players/2a0c8ba4/Joan-Jordan
+2022-2023,2023,Sevilla,La Liga,Karim Rekik,NED,DF,27,1994.0,13.1,1.0,8.0,1.0,12.5,0.61,0.08,0.13,1.0,15.6,0.0,0.0,0.0,0.8,0.8,0.1,0.2,0.2,https://fbref.com/en/players/3376a776/Karim-Rekik
+2022-2023,2023,Sevilla,La Liga,Kasper Dolberg,DEN,FW,24,1997.0,2.2,0.0,2.0,1.0,50.0,0.91,0.46,0.0,0.0,17.3,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/cc83b74d/Kasper-Dolberg
+2022-2023,2023,Sevilla,La Liga,Kike Salas,ESP,DF,20,2002.0,4.1,1.0,3.0,1.0,33.3,0.73,0.24,0.33,1.0,8.7,0.0,0.0,0.0,0.2,0.2,0.05,0.8,0.8,https://fbref.com/en/players/0a69de7b/Kike-Salas
+2022-2023,2023,Sevilla,La Liga,Loïc Bade,FRA,DF,22,2000.0,16.1,1.0,4.0,2.0,50.0,0.25,0.12,0.25,0.5,7.8,0.0,0.0,0.0,0.3,0.3,0.07,0.7,0.7,https://fbref.com/en/players/114bbdee/Loic-Bade
+2022-2023,2023,Sevilla,La Liga,Lucas Ocampos,ARG,"FW,MF",28,1994.0,12.9,4.0,27.0,6.0,22.2,2.09,0.46,0.04,0.17,16.4,3.0,3.0,0.0,4.5,2.1,0.08,-0.5,-1.1,https://fbref.com/en/players/a08b974a/Lucas-Ocampos
+2022-2023,2023,Sevilla,La Liga,Manuel Sebastián,ESP,MF,18,2004.0,1.7,0.0,1.0,1.0,100.0,0.6,0.6,0.0,0.0,29.2,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/c5642098/Manuel-Sebastian
+2022-2023,2023,Sevilla,La Liga,Marcos Acuña,ARG,DF,30,1991.0,21.2,3.0,21.0,5.0,23.8,0.99,0.24,0.14,0.6,25.6,0.0,0.0,1.0,1.2,1.2,0.06,1.8,1.8,https://fbref.com/en/players/81442ecb/Marcos-Acuna
+2022-2023,2023,Sevilla,La Liga,Marcão,BRA,DF,26,1996.0,4.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/133faa84/Marcao
+2022-2023,2023,Sevilla,La Liga,Marko Dmitrović,SRB,GK,30,1992.0,14.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ac295d9e/Marko-Dmitrovic
+2022-2023,2023,Sevilla,La Liga,Nemanja Gudelj,SRB,"DF,MF",30,1991.0,30.9,3.0,38.0,9.0,23.7,1.23,0.29,0.08,0.33,25.8,0.0,0.0,3.0,1.7,1.7,0.05,1.3,1.3,https://fbref.com/en/players/0076ab7f/Nemanja-Gudelj
+2022-2023,2023,Sevilla,La Liga,Pape Gueye,SEN,MF,23,1999.0,13.0,1.0,20.0,5.0,25.0,1.54,0.38,0.05,0.2,19.2,0.0,0.0,0.0,1.3,1.3,0.06,-0.3,-0.3,https://fbref.com/en/players/7155e3e1/Pape-Gueye
+2022-2023,2023,Sevilla,La Liga,Papu Gómez,ARG,"FW,MF",34,1988.0,11.8,1.0,22.0,7.0,31.8,1.86,0.59,0.05,0.14,21.4,0.0,0.0,0.0,1.4,1.4,0.06,-0.4,-0.4,https://fbref.com/en/players/6e4df551/Papu-Gomez
+2022-2023,2023,Sevilla,La Liga,Pedro Ortiz,ESP,MF,21,2000.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f9358b61/Pedro-Ortiz
+2022-2023,2023,Sevilla,La Liga,Rafa Mir,ESP,FW,25,1997.0,14.4,6.0,50.0,15.0,30.0,3.47,1.04,0.12,0.4,12.5,0.0,0.0,0.0,7.4,7.4,0.15,-1.4,-1.4,https://fbref.com/en/players/bbf5c11b/Rafa-Mir
+2022-2023,2023,Sevilla,La Liga,Suso,ESP,"MF,FW",28,1993.0,11.8,2.0,24.0,9.0,37.5,2.03,0.76,0.08,0.22,24.1,0.0,0.0,2.0,1.1,1.1,0.05,0.9,0.9,https://fbref.com/en/players/4e219ad2/Suso
+2022-2023,2023,Sevilla,La Liga,Tanguy Nianzou,FRA,DF,20,2002.0,15.2,1.0,6.0,1.0,16.7,0.4,0.07,0.17,1.0,12.0,0.0,0.0,0.0,0.5,0.5,0.08,0.5,0.5,https://fbref.com/en/players/5853ac44/Tanguy-Nianzou
+2022-2023,2023,Sevilla,La Liga,Thomas Delaney,DEN,MF,30,1991.0,3.4,0.0,3.0,1.0,33.3,0.87,0.29,0.0,0.0,18.8,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/fe641c1a/Thomas-Delaney
+2022-2023,2023,Sevilla,La Liga,Yassine Bounou,MAR,GK,31,1991.0,23.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f6798fc3/Yassine-Bounou
+2022-2023,2023,Sevilla,La Liga,Youssef En-Nesyri,MAR,FW,25,1997.0,18.5,8.0,60.0,23.0,38.3,3.25,1.25,0.13,0.35,11.6,0.0,0.0,0.0,8.1,8.1,0.14,-0.1,-0.1,https://fbref.com/en/players/04e17fd5/Youssef-En-Nesyri
+2022-2023,2023,Sevilla,La Liga,Érik Lamela,ARG,"FW,MF",30,1992.0,20.5,6.0,47.0,23.0,48.9,2.29,1.12,0.13,0.26,15.0,0.0,0.0,2.0,5.3,5.3,0.11,0.7,0.7,https://fbref.com/en/players/abe66106/Erik-Lamela
+2022-2023,2023,Sevilla,La Liga,Óliver Torres,ESP,"MF,FW",27,1994.0,23.7,3.0,22.0,7.0,31.8,0.93,0.29,0.14,0.43,17.1,0.0,0.0,0.0,2.6,2.6,0.12,0.4,0.4,https://fbref.com/en/players/58a9a4d9/Oliver-Torres
+2022-2023,2023,Valencia,La Liga,Alberto Marí,ESP,"FW,MF",21,2001.0,1.0,1.0,2.0,1.0,50.0,2.09,1.05,0.5,1.0,10.7,0.0,0.0,0.0,0.2,0.2,0.12,0.8,0.8,https://fbref.com/en/players/44330c36/Alberto-Mari
+2022-2023,2023,Valencia,La Liga,Carlos Soler,ESP,MF,25,1997.0,2.7,1.0,4.0,1.0,25.0,1.49,0.37,0.0,0.0,30.0,1.0,1.0,3.0,0.9,0.2,0.04,0.1,-0.2,https://fbref.com/en/players/fed17f5a/Carlos-Soler
+2022-2023,2023,Valencia,La Liga,Cenk Özkacar,TUR,DF,21,2000.0,15.2,0.0,11.0,2.0,18.2,0.73,0.13,0.0,0.0,12.8,0.0,0.0,0.0,0.8,0.8,0.07,-0.8,-0.8,https://fbref.com/en/players/9a93efc9/Cenk-Ozkacar
+2022-2023,2023,Valencia,La Liga,Cristhian Mosquera,COL,DF,18,2004.0,1.6,0.0,2.0,0.0,0.0,1.24,0.0,0.0,,9.3,0.0,0.0,0.0,0.2,0.2,0.1,-0.2,-0.2,https://fbref.com/en/players/dc1ce4f5/Cristhian-Mosquera
+2022-2023,2023,Valencia,La Liga,Diego Noguerol,ESP,"FW,MF",20,2002.0,5.0,3.0,12.0,8.0,66.7,2.42,1.61,0.25,0.38,10.5,0.0,0.0,0.0,3.5,3.5,0.3,-0.5,-0.5,https://fbref.com/en/players/c487901c/Diego-Noguerol
+2022-2023,2023,Valencia,La Liga,Dimitri Foulquier,FRA,DF,29,1993.0,19.3,0.0,3.0,0.0,0.0,0.16,0.0,0.0,,13.3,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/45e17712/Dimitri-Foulquier
+2022-2023,2023,Valencia,La Liga,Domingos André Ribeiro Almeida,POR,MF,22,2000.0,28.2,2.0,23.0,8.0,34.8,0.82,0.28,0.09,0.25,22.7,0.0,0.0,3.0,1.4,1.4,0.06,0.6,0.6,https://fbref.com/en/players/e6697917/Domingos-Andre-Ribeiro-Almeida
+2022-2023,2023,Valencia,La Liga,Edinson Cavani,URU,FW,35,1987.0,16.1,5.0,31.0,8.0,25.8,1.93,0.5,0.1,0.38,14.7,2.0,3.0,3.0,6.0,3.6,0.12,-1.0,-0.6,https://fbref.com/en/players/527f063d/Edinson-Cavani
+2022-2023,2023,Valencia,La Liga,Eray Cömert,SUI,DF,24,1998.0,18.6,1.0,10.0,6.0,60.0,0.54,0.32,0.1,0.17,18.2,0.0,0.0,0.0,0.5,0.5,0.05,0.5,0.5,https://fbref.com/en/players/15937e17/Eray-Comert
+2022-2023,2023,Valencia,La Liga,Francisco Perez,ESP,"FW,MF",19,2002.0,1.6,0.0,1.0,0.0,0.0,0.64,0.0,0.0,,25.0,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/3d79a68c/Francisco-Perez
+2022-2023,2023,Valencia,La Liga,Gabriel Paulista,BRA,DF,31,1990.0,16.7,1.0,14.0,2.0,14.3,0.84,0.12,0.07,0.5,17.4,0.0,0.0,0.0,0.7,0.7,0.05,0.3,0.3,https://fbref.com/en/players/b7ca5c51/Gabriel-Paulista
+2022-2023,2023,Valencia,La Liga,Giorgi Mamardashvili,GEO,GK,21,2000.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d4b73232/Giorgi-Mamardashvili
+2022-2023,2023,Valencia,La Liga,Hugo Duro,ESP,FW,22,1999.0,15.4,1.0,32.0,9.0,28.1,2.08,0.58,0.03,0.11,11.9,0.0,1.0,0.0,4.4,3.6,0.11,-3.4,-2.6,https://fbref.com/en/players/37e103f8/Hugo-Duro
+2022-2023,2023,Valencia,La Liga,Hugo Guillamón,,"DF,MF",22,2000.0,18.1,1.0,4.0,2.0,50.0,0.22,0.11,0.0,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/45d96179/Hugo-Guillamon
+2022-2023,2023,Valencia,La Liga,Ilaix Moriba,GUI,MF,19,2003.0,11.2,0.0,21.0,5.0,23.8,1.87,0.45,0.0,0.0,22.5,0.0,0.0,1.0,1.2,1.2,0.06,-1.2,-1.2,https://fbref.com/en/players/f4c69aa6/Ilaix-Moriba
+2022-2023,2023,Valencia,La Liga,Javier Guerra,ESP,MF,19,2003.0,6.7,1.0,15.0,6.0,40.0,2.23,0.89,0.07,0.17,20.8,0.0,0.0,0.0,0.9,0.9,0.06,0.1,0.1,https://fbref.com/en/players/3828f130/Javier-Guerra
+2022-2023,2023,Valencia,La Liga,Jesus Vazquez,ESP,"DF,MF",19,2003.0,3.4,0.0,6.0,1.0,16.7,1.74,0.29,0.0,0.0,21.0,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/106c142c/Jesus-Vazquez
+2022-2023,2023,Valencia,La Liga,José Luis Gayà,ESP,DF,27,1995.0,30.1,1.0,22.0,8.0,36.4,0.73,0.27,0.05,0.13,23.8,0.0,1.0,2.0,1.9,1.1,0.05,-0.9,-0.1,https://fbref.com/en/players/b05e2dbd/Jose-Luis-Gaya
+2022-2023,2023,Valencia,La Liga,Justin Kluivert,NED,"FW,MF",23,1999.0,16.1,6.0,43.0,15.0,34.9,2.67,0.93,0.12,0.33,18.1,1.0,1.0,2.0,6.6,5.9,0.14,-0.6,-0.9,https://fbref.com/en/players/4c3a6744/Justin-Kluivert
+2022-2023,2023,Valencia,La Liga,Maranhão,BRA,"FW,MF",25,1996.0,5.0,1.0,17.0,2.0,11.8,3.42,0.4,0.06,0.5,14.6,0.0,0.0,0.0,1.5,1.3,0.08,-0.5,-0.3,https://fbref.com/en/players/ae86d473/Maranhao
+2022-2023,2023,Valencia,La Liga,Maxi Gómez,URU,FW,25,1996.0,1.2,0.0,3.0,0.0,0.0,2.5,0.0,0.0,,18.9,0.0,0.0,1.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/4c2e9442/Maxi-Gomez
+2022-2023,2023,Valencia,La Liga,Mouctar Diakhaby,GUI,DF,25,1996.0,27.2,3.0,21.0,7.0,33.3,0.77,0.26,0.14,0.43,10.9,0.0,0.0,0.0,2.7,2.7,0.13,0.3,0.3,https://fbref.com/en/players/d2110326/Mouctar-Diakhaby
+2022-2023,2023,Valencia,La Liga,Nicolás González,ESP,MF,20,2002.0,15.6,1.0,14.0,3.0,21.4,0.9,0.19,0.07,0.33,15.2,0.0,0.0,0.0,1.5,1.5,0.11,-0.5,-0.5,https://fbref.com/en/players/2c56a792/Nicolas-Gonzalez
+2022-2023,2023,Valencia,La Liga,Samu Castillejo,ESP,"FW,MF",27,1995.0,15.1,4.0,37.0,10.0,27.0,2.44,0.66,0.11,0.4,18.5,0.0,0.0,2.0,2.9,2.9,0.08,1.1,1.1,https://fbref.com/en/players/130a7a3f/Samu-Castillejo
+2022-2023,2023,Valencia,La Liga,Samuel,BRA,"FW,MF",22,1999.0,32.1,6.0,96.0,33.0,34.4,2.99,1.03,0.06,0.18,17.9,0.0,0.0,0.0,7.8,7.7,0.08,-1.8,-1.7,https://fbref.com/en/players/2a295d33/Samuel
+2022-2023,2023,Valencia,La Liga,Thierry Correia,POR,DF,23,1999.0,22.3,0.0,6.0,0.0,0.0,0.27,0.0,0.0,,19.1,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/c78b352d/Thierry-Correia
+2022-2023,2023,Valencia,La Liga,Toni Lato,ESP,"DF,MF",24,1997.0,10.2,1.0,9.0,1.0,11.1,0.89,0.1,0.11,1.0,17.3,0.0,0.0,1.0,0.8,0.8,0.09,0.2,0.2,https://fbref.com/en/players/8e088e04/Toni-Lato
+2022-2023,2023,Valencia,La Liga,Yunus Musah,USA,MF,19,2002.0,23.4,0.0,22.0,3.0,13.6,0.94,0.13,0.0,0.0,18.4,0.0,0.0,0.0,1.8,1.8,0.08,-1.8,-1.8,https://fbref.com/en/players/b51b1b9c/Yunus-Musah
+2022-2023,2023,Valladolid,La Liga,Anuar,MAR,"MF,FW",27,1995.0,2.3,1.0,3.0,1.0,33.3,1.29,0.43,0.33,1.0,13.0,0.0,0.0,0.0,0.3,0.3,0.12,0.7,0.7,https://fbref.com/en/players/c93231dc/Anuar
+2022-2023,2023,Valladolid,La Liga,Babatunde Akinsola,NGA,FW,19,2003.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/733aab44/Babatunde-Akinsola
+2022-2023,2023,Valladolid,La Liga,Cyle Larin,CAN,FW,27,1995.0,16.3,8.0,49.0,17.0,34.7,3.0,1.04,0.12,0.35,14.1,2.0,2.0,0.0,7.5,5.9,0.12,0.5,0.1,https://fbref.com/en/players/e7af9060/Cyle-Larin
+2022-2023,2023,Valladolid,La Liga,Darwin Machís,VEN,FW,29,1993.0,6.7,0.0,19.0,6.0,31.6,2.85,0.9,0.0,0.0,18.7,0.0,0.0,0.0,1.1,1.1,0.06,-1.1,-1.1,https://fbref.com/en/players/ed6ea4d9/Darwin-Machis
+2022-2023,2023,Valladolid,La Liga,David Torres,ESP,DF,19,2003.0,4.3,0.0,1.0,0.0,0.0,0.23,0.0,0.0,,4.8,0.0,0.0,0.0,0.5,0.5,0.54,-0.5,-0.5,https://fbref.com/en/players/381dbcfc/David-Torres
+2022-2023,2023,Valladolid,La Liga,Gonzalo Plata,ECU,FW,21,2000.0,25.6,1.0,37.0,13.0,35.1,1.45,0.51,0.03,0.08,17.5,0.0,0.0,1.0,3.7,3.7,0.1,-2.7,-2.7,https://fbref.com/en/players/54bcdeb0/Gonzalo-Plata
+2022-2023,2023,Valladolid,La Liga,Iván Fresneda,ESP,DF,17,2004.0,19.4,0.0,4.0,0.0,0.0,0.21,0.0,0.0,,17.8,0.0,0.0,0.0,0.6,0.6,0.15,-0.6,-0.6,https://fbref.com/en/players/29d0f2ac/Ivan-Fresneda
+2022-2023,2023,Valladolid,La Liga,Iván Sánchez,ESP,"MF,FW",29,1992.0,12.8,1.0,17.0,7.0,41.2,1.33,0.55,0.06,0.14,22.6,0.0,0.0,0.0,0.8,0.8,0.05,0.2,0.2,https://fbref.com/en/players/70107d4d/Ivan-Sanchez
+2022-2023,2023,Valladolid,La Liga,Javi Sánchez,ESP,DF,25,1997.0,26.6,1.0,9.0,2.0,22.2,0.34,0.08,0.11,0.5,17.9,0.0,0.0,1.0,0.7,0.7,0.08,0.3,0.3,https://fbref.com/en/players/60359288/Javi-Sanchez
+2022-2023,2023,Valladolid,La Liga,Jawad El Yamiq,MAR,DF,30,1992.0,17.9,1.0,17.0,4.0,23.5,0.95,0.22,0.06,0.25,20.2,0.0,0.0,0.0,1.1,1.1,0.07,-0.1,-0.1,https://fbref.com/en/players/f6f6b6e8/Jawad-El-Yamiq
+2022-2023,2023,Valladolid,La Liga,Joaquín Fernández,ESP,DF,26,1996.0,24.0,1.0,10.0,1.0,10.0,0.42,0.04,0.1,1.0,13.5,0.0,0.0,0.0,0.6,0.6,0.06,0.4,0.4,https://fbref.com/en/players/b86a64b2/Joaquin-Fernandez
+2022-2023,2023,Valladolid,La Liga,Jordi Masip,ESP,GK,33,1989.0,27.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8fae77ea/Jordi-Masip
+2022-2023,2023,Valladolid,La Liga,Juanjo Narváez,COL,"MF,FW",27,1995.0,1.6,0.0,3.0,0.0,0.0,1.82,0.0,0.0,,10.6,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/485e4939/Juanjo-Narvaez
+2022-2023,2023,Valladolid,La Liga,Kenedy,BRA,"FW,DF",26,1996.0,3.1,0.0,6.0,3.0,50.0,1.96,0.98,0.0,0.0,21.2,0.0,0.0,0.0,0.5,0.5,0.09,-0.5,-0.5,https://fbref.com/en/players/5eebbfdf/Kenedy
+2022-2023,2023,Valladolid,La Liga,Kike Pérez,ESP,MF,25,1997.0,25.6,1.0,46.0,10.0,21.7,1.79,0.39,0.02,0.1,22.6,0.0,0.0,1.0,2.3,2.3,0.05,-1.3,-1.3,https://fbref.com/en/players/237a3851/Kike-Perez
+2022-2023,2023,Valladolid,La Liga,Lucas Olaza,URU,DF,28,1994.0,16.6,0.0,5.0,2.0,40.0,0.3,0.12,0.0,0.0,26.4,0.0,0.0,2.0,0.4,0.4,0.08,-0.4,-0.4,https://fbref.com/en/players/4cee5954/Lucas-Olaza
+2022-2023,2023,Valladolid,La Liga,Lucas Oliveira Rosa,BRA,DF,22,2000.0,10.3,0.0,6.0,1.0,16.7,0.58,0.1,0.0,0.0,18.1,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/5132b92c/Lucas-Oliveira-Rosa
+2022-2023,2023,Valladolid,La Liga,Luis Pérez,ESP,DF,27,1995.0,13.5,0.0,4.0,0.0,0.0,0.3,0.0,0.0,,27.6,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/b7c04927/Luis-Perez
+2022-2023,2023,Valladolid,La Liga,Manuel Pozo,ESP,FW,20,2001.0,0.2,0.0,1.0,0.0,0.0,4.74,0.0,0.0,,20.1,0.0,0.0,0.0,0.1,0.1,0.1,-0.1,-0.1,https://fbref.com/en/players/35440884/Manuel-Pozo
+2022-2023,2023,Valladolid,La Liga,Martin Hongla,CMR,"DF,MF",24,1998.0,14.5,0.0,1.0,0.0,0.0,0.07,0.0,0.0,,33.5,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/b85bf253/Martin-Hongla
+2022-2023,2023,Valladolid,La Liga,Mickael Malsa,MTQ,MF,26,1995.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bbc19252/Mickael-Malsa
+2022-2023,2023,Valladolid,La Liga,Monchu,ESP,MF,22,1999.0,22.6,3.0,39.0,10.0,25.6,1.73,0.44,0.08,0.3,24.4,0.0,0.0,9.0,2.5,2.5,0.06,0.5,0.5,https://fbref.com/en/players/8ac501f5/Monchu
+2022-2023,2023,Valladolid,La Liga,Roberto Arroyo,ESP,MF,18,2003.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6091cf45/Roberto-Arroyo
+2022-2023,2023,Valladolid,La Liga,Roque Mesa,ESP,MF,33,1989.0,18.0,2.0,26.0,10.0,38.5,1.45,0.56,0.08,0.2,26.5,0.0,0.0,0.0,1.4,1.4,0.05,0.6,0.6,https://fbref.com/en/players/7c4243d4/Roque-Mesa
+2022-2023,2023,Valladolid,La Liga,Selim Amallah,MAR,"MF,FW",25,1996.0,3.0,2.0,5.0,2.0,40.0,1.69,0.67,0.4,1.0,19.2,0.0,0.0,1.0,0.9,0.9,0.17,1.1,1.1,https://fbref.com/en/players/00eba9c9/Selim-Amallah
+2022-2023,2023,Valladolid,La Liga,Sergi Guardiola,ESP,FW,31,1991.0,5.6,0.0,11.0,3.0,27.3,1.97,0.54,0.0,0.0,17.7,0.0,0.0,0.0,1.0,1.0,0.09,-1.0,-1.0,https://fbref.com/en/players/32974271/Sergi-Guardiola
+2022-2023,2023,Valladolid,La Liga,Sergio Asenjo,ESP,GK,33,1989.0,10.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9f0ea33f/Sergio-Asenjo
+2022-2023,2023,Valladolid,La Liga,Sergio Escudero,ESP,DF,32,1989.0,16.0,1.0,27.0,7.0,25.9,1.69,0.44,0.04,0.14,23.4,0.0,0.0,3.0,1.5,1.5,0.06,-0.5,-0.5,https://fbref.com/en/players/b0616e3d/Sergio-Escudero
+2022-2023,2023,Valladolid,La Liga,Sergio León,ESP,FW,33,1989.0,14.8,6.0,26.0,15.0,57.7,1.75,1.01,0.19,0.33,16.3,1.0,2.0,0.0,3.9,2.3,0.09,2.1,2.7,https://fbref.com/en/players/0a0cc13c/Sergio-Leon
+2022-2023,2023,Valladolid,La Liga,Shon Weissman,ISR,FW,26,1996.0,8.3,1.0,18.0,7.0,38.9,2.17,0.84,0.06,0.14,12.8,0.0,0.0,0.0,2.3,2.3,0.13,-1.3,-1.3,https://fbref.com/en/players/379dc075/Shon-Weissman
+2022-2023,2023,Valladolid,La Liga,Sékou Gassama,SEN,FW,27,1995.0,0.4,0.0,2.0,0.0,0.0,5.0,0.0,0.0,,10.7,0.0,0.0,0.0,0.4,0.4,0.21,-0.4,-0.4,https://fbref.com/en/players/475a738b/Sekou-Gassama
+2022-2023,2023,Valladolid,La Liga,Toni Villa,ESP,MF,27,1995.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/636eae97/Toni-Villa
+2022-2023,2023,Valladolid,La Liga,Zouhair Feddal,MAR,DF,33,1989.0,4.2,0.0,1.0,0.0,0.0,0.24,0.0,0.0,,3.5,0.0,0.0,0.0,0.2,0.2,0.2,-0.2,-0.2,https://fbref.com/en/players/89151b16/Zouhair-Feddal
+2022-2023,2023,Valladolid,La Liga,Álvaro Aceves,ESP,GK,19,2003.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/be6faae0/Alvaro-Aceves
+2022-2023,2023,Valladolid,La Liga,Álvaro Aguado,ESP,MF,26,1996.0,21.0,1.0,20.0,6.0,30.0,0.95,0.29,0.05,0.17,24.6,0.0,0.0,1.0,1.0,1.0,0.05,0.0,0.0,https://fbref.com/en/players/014aa7bd/Alvaro-Aguado
+2022-2023,2023,Valladolid,La Liga,Óscar Plano,ESP,"FW,MF",31,1991.0,22.6,1.0,30.0,10.0,33.3,1.32,0.44,0.03,0.1,17.3,0.0,0.0,0.0,2.8,2.8,0.09,-1.8,-1.8,https://fbref.com/en/players/7c388b20/Oscar-Plano
+2022-2023,2023,Villarreal,La Liga,Alberto Del Moral,ESP,MF,22,2000.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/84a85b48/Alberto-Del-Moral
+2022-2023,2023,Villarreal,La Liga,Alberto Moreno,ESP,DF,30,1992.0,14.4,0.0,15.0,3.0,20.0,1.04,0.21,0.0,0.0,20.7,0.0,0.0,2.0,0.9,0.9,0.06,-0.9,-0.9,https://fbref.com/en/players/11b9265b/Alberto-Moreno
+2022-2023,2023,Villarreal,La Liga,Alex Baena,ESP,"MF,FW",21,2001.0,21.6,6.0,62.0,22.0,35.5,2.87,1.02,0.1,0.27,22.6,0.0,0.0,3.0,3.9,3.9,0.06,2.1,2.1,https://fbref.com/en/players/518f2234/Alex-Baena
+2022-2023,2023,Villarreal,La Liga,Alfonso Pedraza,ESP,DF,26,1996.0,18.1,0.0,26.0,10.0,38.5,1.43,0.55,0.0,0.0,18.4,0.0,0.0,0.0,1.2,1.2,0.05,-1.2,-1.2,https://fbref.com/en/players/63f04c6c/Alfonso-Pedraza
+2022-2023,2023,Villarreal,La Liga,Arnaut Danjuma,NED,FW,25,1997.0,5.3,2.0,11.0,4.0,36.4,2.07,0.75,0.09,0.25,16.7,1.0,1.0,0.0,2.7,1.9,0.17,-0.7,-0.9,https://fbref.com/en/players/f08490a6/Arnaut-Danjuma
+2022-2023,2023,Villarreal,La Liga,Aïssa Mandi,ALG,DF,30,1991.0,16.2,0.0,2.0,2.0,100.0,0.12,0.12,0.0,0.0,19.9,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/fbd6378b/Aissa-Mandi
+2022-2023,2023,Villarreal,La Liga,Daniel Parejo,ESP,MF,33,1989.0,36.5,3.0,26.0,8.0,30.8,0.71,0.22,0.04,0.13,27.9,2.0,4.0,12.0,4.7,1.3,0.05,-1.7,-0.3,https://fbref.com/en/players/7460ca0d/Daniel-Parejo
+2022-2023,2023,Villarreal,La Liga,Diego Collado,ESP,FW,21,2001.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b3f62bfc/Diego-Collado
+2022-2023,2023,Villarreal,La Liga,Fernando Niño,ESP,"MF,FW",21,2000.0,0.2,0.0,1.0,0.0,0.0,4.09,0.0,0.0,,11.9,0.0,0.0,0.0,0.1,0.1,0.08,-0.1,-0.1,https://fbref.com/en/players/81d5c497/Fernando-Nino
+2022-2023,2023,Villarreal,La Liga,Filip Jørgensen,DEN,GK,20,2002.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0107757e/Filip-Jorgensen
+2022-2023,2023,Villarreal,La Liga,Francis Coquelin,FRA,MF,31,1991.0,8.3,1.0,7.0,1.0,14.3,0.84,0.12,0.14,1.0,15.5,0.0,0.0,0.0,1.0,1.0,0.14,0.0,0.0,https://fbref.com/en/players/a6951bf8/Francis-Coquelin
+2022-2023,2023,Villarreal,La Liga,Gerard Moreno,ESP,FW,30,1992.0,13.7,7.0,41.0,19.0,46.3,3.0,1.39,0.15,0.32,15.8,1.0,2.0,0.0,8.7,7.2,0.18,-1.7,-1.2,https://fbref.com/en/players/81f0781e/Gerard-Moreno
+2022-2023,2023,Villarreal,La Liga,Gerónimo Rulli,ARG,GK,30,1992.0,14.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/625c144a/Geronimo-Rulli
+2022-2023,2023,Villarreal,La Liga,Giovani Lo Celso,ARG,"MF,FW",26,1996.0,12.5,2.0,30.0,7.0,23.3,2.4,0.56,0.07,0.29,19.8,0.0,0.0,3.0,2.5,2.5,0.08,-0.5,-0.5,https://fbref.com/en/players/d7553721/Giovani-Lo-Celso
+2022-2023,2023,Villarreal,La Liga,Haissem Hassan,FRA,"FW,MF",20,2002.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e0979e74/Haissem-Hassan
+2022-2023,2023,Villarreal,La Liga,Johan Mojica,COL,DF,29,1992.0,7.1,0.0,2.0,1.0,50.0,0.28,0.14,0.0,0.0,27.1,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/608f2092/Johan-Mojica
+2022-2023,2023,Villarreal,La Liga,Jorge Cuenca,ESP,DF,22,1999.0,5.6,0.0,4.0,0.0,0.0,0.71,0.0,0.0,,10.9,0.0,0.0,0.0,0.4,0.4,0.11,-0.4,-0.4,https://fbref.com/en/players/0abc51f2/Jorge-Cuenca
+2022-2023,2023,Villarreal,La Liga,José Luis Morales,ESP,"FW,MF",35,1987.0,13.5,7.0,41.0,21.0,51.2,3.05,1.56,0.17,0.33,14.7,0.0,0.0,0.0,6.5,6.5,0.17,0.5,0.5,https://fbref.com/en/players/4a478107/Jose-Luis-Morales
+2022-2023,2023,Villarreal,La Liga,Juan Foyth,ARG,DF,24,1998.0,21.8,1.0,14.0,4.0,28.6,0.64,0.18,0.07,0.25,13.7,0.0,0.0,0.0,1.1,1.1,0.08,-0.1,-0.1,https://fbref.com/en/players/6c7762c3/Juan-Foyth
+2022-2023,2023,Villarreal,La Liga,Kiko Femenía,ESP,DF,31,1991.0,12.6,0.0,2.0,0.0,0.0,0.16,0.0,0.0,,23.7,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/e5d01ecf/Kiko-Femenia
+2022-2023,2023,Villarreal,La Liga,Mamadou Fall,SEN,DF,19,2002.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/805a2a11/Mamadou-Fall
+2022-2023,2023,Villarreal,La Liga,Manu Morlanes,ESP,MF,23,1999.0,1.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a0255c67/Manu-Morlanes
+2022-2023,2023,Villarreal,La Liga,Manu Trigueros,ESP,MF,30,1991.0,9.2,0.0,8.0,2.0,25.0,0.87,0.22,0.0,0.0,24.4,0.0,0.0,1.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/963829d0/Manu-Trigueros
+2022-2023,2023,Villarreal,La Liga,Nicolas Jackson,SEN,FW,21,2001.0,17.8,12.0,41.0,23.0,56.1,2.31,1.3,0.29,0.52,13.4,0.0,0.0,0.0,8.0,8.0,0.2,4.0,4.0,https://fbref.com/en/players/9c36ed83/Nicolas-Jackson
+2022-2023,2023,Villarreal,La Liga,Pascu,ESP,"DF,FW",19,2003.0,0.1,1.0,1.0,1.0,100.0,9.0,9.0,1.0,1.0,18.0,0.0,0.0,0.0,0.1,0.1,0.14,0.9,0.9,https://fbref.com/en/players/a2d9cf74/Pascu
+2022-2023,2023,Villarreal,La Liga,Pau Torres,ESP,DF,25,1997.0,33.9,1.0,12.0,5.0,41.7,0.35,0.15,0.08,0.2,9.5,0.0,0.0,0.0,2.4,2.4,0.2,-1.4,-1.4,https://fbref.com/en/players/532e1e4f/Pau-Torres
+2022-2023,2023,Villarreal,La Liga,Pepe Reina,ESP,GK,39,1982.0,22.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e358587b/Pepe-Reina
+2022-2023,2023,Villarreal,La Liga,Ramón Terrats,ESP,MF,21,2000.0,9.1,1.0,15.0,6.0,40.0,1.65,0.66,0.07,0.17,24.3,0.0,0.0,0.0,0.9,0.9,0.06,0.1,0.1,https://fbref.com/en/players/f36016a5/Ramon-Terrats
+2022-2023,2023,Villarreal,La Liga,Raúl Albiol,ESP,DF,36,1985.0,23.5,0.0,2.0,1.0,50.0,0.08,0.04,0.0,0.0,25.2,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/4bd414c1/Raul-Albiol
+2022-2023,2023,Villarreal,La Liga,Samuel Chukwueze,NGA,"FW,MF",23,1999.0,26.0,6.0,60.0,17.0,28.3,2.31,0.65,0.1,0.35,17.4,0.0,0.0,0.0,6.5,6.5,0.11,-0.5,-0.5,https://fbref.com/en/players/b8a642fc/Samuel-Chukwueze
+2022-2023,2023,Villarreal,La Liga,Yeremi Pino,ESP,"FW,MF",19,2002.0,27.2,4.0,50.0,19.0,38.0,1.84,0.7,0.08,0.21,13.2,0.0,0.0,0.0,8.0,8.0,0.16,-4.0,-4.0,https://fbref.com/en/players/540ec57b/Yeremi-Pino
+2022-2023,2023,Villarreal,La Liga,Étienne Capoue,FRA,MF,34,1988.0,21.7,3.0,26.0,12.0,46.2,1.2,0.55,0.12,0.25,20.9,0.0,0.0,1.0,2.6,2.6,0.11,0.4,0.4,https://fbref.com/en/players/5acc4a10/Etienne-Capoue

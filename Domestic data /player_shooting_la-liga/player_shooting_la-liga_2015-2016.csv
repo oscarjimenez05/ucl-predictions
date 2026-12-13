@@ -1,0 +1,547 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2015-2016,2016,Athletic Club,La Liga,Ager Aketxe,ESP,MF,21,1993.0,2.1,0.0,4.0,1.0,25.0,1.95,0.49,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5eaff5c/Ager-Aketxe
+2015-2016,2016,Athletic Club,La Liga,Ander Iturraspe,ESP,MF,26,1989.0,7.8,0.0,4.0,1.0,25.0,0.51,0.13,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6dce77a5/Ander-Iturraspe
+2015-2016,2016,Athletic Club,La Liga,Aritz Aduriz,ESP,FW,34,1981.0,30.8,20.0,93.0,49.0,52.7,3.02,1.59,0.18,0.35,,3.0,5.0,,,,,,,https://fbref.com/en/players/293211e1/Aritz-Aduriz
+2015-2016,2016,Athletic Club,La Liga,Aymeric Laporte,ESP,DF,21,1994.0,24.6,3.0,19.0,6.0,31.6,0.77,0.24,0.16,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/119b9a8e/Aymeric-Laporte
+2015-2016,2016,Athletic Club,La Liga,Beñat Etxebarria,ESP,MF,28,1987.0,32.2,1.0,29.0,9.0,31.0,0.9,0.28,0.03,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/b037bd4f/Benat-Etxebarria
+2015-2016,2016,Athletic Club,La Liga,Borja Viguera,ESP,FW,28,1987.0,3.3,0.0,7.0,2.0,28.6,2.14,0.61,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d906a703/Borja-Viguera
+2015-2016,2016,Athletic Club,La Liga,Carlos Gurpegui,ESP,DF,34,1980.0,12.7,0.0,5.0,0.0,0.0,0.39,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6920be59/Carlos-Gurpegui
+2015-2016,2016,Athletic Club,La Liga,Eneko Bóveda,ESP,DF,26,1988.0,16.3,0.0,5.0,0.0,0.0,0.31,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1771f2c1/Eneko-Boveda
+2015-2016,2016,Athletic Club,La Liga,Enrique Sola,ESP,FW,29,1986.0,0.9,0.0,1.0,0.0,0.0,1.17,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bef2e50e/Enrique-Sola
+2015-2016,2016,Athletic Club,La Liga,Gorka Elustondo,ESP,"MF,DF",28,1987.0,5.2,1.0,3.0,2.0,66.7,0.57,0.38,0.33,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b309e55/Gorka-Elustondo
+2015-2016,2016,Athletic Club,La Liga,Gorka Iraizoz,ESP,GK,34,1981.0,36.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/26f2473f/Gorka-Iraizoz
+2015-2016,2016,Athletic Club,La Liga,Iago Herrerín,ESP,GK,27,1988.0,1.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9109185e/Iago-Herrerin
+2015-2016,2016,Athletic Club,La Liga,Ibai Gómez,ESP,MF,25,1989.0,1.3,0.0,2.0,0.0,0.0,1.57,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d2a3d5f/Ibai-Gomez
+2015-2016,2016,Athletic Club,La Liga,Iker Muniain,ESP,MF,22,1992.0,11.3,2.0,22.0,8.0,36.4,1.95,0.71,0.09,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c05dfb74/Iker-Muniain
+2015-2016,2016,Athletic Club,La Liga,Iñaki Williams,GHA,MF,21,1994.0,18.0,8.0,42.0,15.0,35.7,2.33,0.83,0.19,0.53,,0.0,0.0,,,,,,,https://fbref.com/en/players/6a99e0b1/Inaki-Williams
+2015-2016,2016,Athletic Club,La Liga,Iñigo Lekue,ESP,"DF,MF",22,1993.0,12.9,1.0,11.0,4.0,36.4,0.85,0.31,0.09,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/59b7d823/Inigo-Lekue
+2015-2016,2016,Athletic Club,La Liga,Javier Eraso,ESP,MF,25,1990.0,8.7,2.0,12.0,5.0,41.7,1.38,0.57,0.17,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/aec0fb6f/Javier-Eraso
+2015-2016,2016,Athletic Club,La Liga,Markel Susaeta,ESP,MF,27,1987.0,21.3,3.0,25.0,10.0,40.0,1.17,0.47,0.12,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/6fd1ba62/Markel-Susaeta
+2015-2016,2016,Athletic Club,La Liga,Mikel Balenziaga,ESP,DF,27,1988.0,32.3,0.0,8.0,0.0,0.0,0.25,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1fe67e86/Mikel-Balenziaga
+2015-2016,2016,Athletic Club,La Liga,Mikel Rico,ESP,MF,30,1984.0,7.8,1.0,13.0,5.0,38.5,1.68,0.64,0.08,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/def69cd0/Mikel-Rico
+2015-2016,2016,Athletic Club,La Liga,Mikel San José,ESP,"MF,DF",26,1989.0,29.9,2.0,25.0,6.0,24.0,0.84,0.2,0.08,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/003a5c72/Mikel-San-Jose
+2015-2016,2016,Athletic Club,La Liga,Raúl García,ESP,MF,29,1986.0,26.3,7.0,77.0,20.0,26.0,2.92,0.76,0.09,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/b418dbd4/Raul-Garcia
+2015-2016,2016,Athletic Club,La Liga,Sabin Merino,ESP,"MF,FW",23,1992.0,12.6,5.0,26.0,15.0,57.7,2.07,1.19,0.19,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d5f96d9/Sabin-Merino
+2015-2016,2016,Athletic Club,La Liga,Xabier Etxeita,ESP,DF,27,1987.0,27.6,0.0,10.0,1.0,10.0,0.36,0.04,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a895384/Xabier-Etxeita
+2015-2016,2016,Athletic Club,La Liga,Óscar de Marcos,ESP,"DF,MF",26,1989.0,32.0,1.0,13.0,4.0,30.8,0.41,0.12,0.08,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f323c71/Oscar-de-Marcos
+2015-2016,2016,Atlético Madrid,La Liga,Antoine Griezmann,FRA,FW,24,1991.0,33.8,22.0,92.0,43.0,46.7,2.72,1.27,0.23,0.49,,1.0,2.0,,,,,,,https://fbref.com/en/players/df69b544/Antoine-Griezmann
+2015-2016,2016,Atlético Madrid,La Liga,Augusto Fernández,ARG,MF,29,1986.0,9.5,0.0,4.0,1.0,25.0,0.42,0.11,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/78c40e94/Augusto-Fernandez
+2015-2016,2016,Atlético Madrid,La Liga,Diego Godín,URU,DF,29,1986.0,29.4,1.0,26.0,6.0,23.1,0.88,0.2,0.04,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc4f85b1/Diego-Godin
+2015-2016,2016,Atlético Madrid,La Liga,Fernando Torres,ESP,FW,31,1984.0,18.8,11.0,57.0,23.0,40.4,3.03,1.22,0.19,0.48,,0.0,0.0,,,,,,,https://fbref.com/en/players/bdf7b97d/Fernando-Torres
+2015-2016,2016,Atlético Madrid,La Liga,Filipe Luís,BRA,DF,29,1985.0,31.5,1.0,9.0,2.0,22.2,0.29,0.06,0.11,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4ed2628/Filipe-Luis
+2015-2016,2016,Atlético Madrid,La Liga,Gabi,ESP,MF,32,1983.0,32.0,1.0,17.0,3.0,17.6,0.53,0.09,0.06,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/65d750b5/Gabi
+2015-2016,2016,Atlético Madrid,La Liga,Guilherme Siqueira,BRA,DF,29,1986.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3770a135/Guilherme-Siqueira
+2015-2016,2016,Atlético Madrid,La Liga,Jackson Martínez,COL,FW,28,1986.0,7.3,2.0,26.0,9.0,34.6,3.56,1.23,0.08,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/89fbacc3/Jackson-Martinez
+2015-2016,2016,Atlético Madrid,La Liga,Jan Oblak,SVN,GK,22,1993.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee8508c0/Jan-Oblak
+2015-2016,2016,Atlético Madrid,La Liga,Jesús Gámez,ESP,DF,30,1985.0,8.1,0.0,2.0,0.0,0.0,0.25,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd1d1cbb/Jesus-Gamez
+2015-2016,2016,Atlético Madrid,La Liga,José María Giménez,URU,DF,20,1995.0,27.0,1.0,12.0,4.0,33.3,0.44,0.15,0.08,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0da930c/Jose-Maria-Gimenez
+2015-2016,2016,Atlético Madrid,La Liga,Juanfran,ESP,DF,30,1985.0,33.7,1.0,7.0,3.0,42.9,0.21,0.09,0.14,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfd8d664/Juanfran
+2015-2016,2016,Atlético Madrid,La Liga,Koke,ESP,MF,23,1992.0,33.0,5.0,42.0,12.0,28.6,1.27,0.36,0.12,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/55126f3b/Koke
+2015-2016,2016,Atlético Madrid,La Liga,Lucas Hernández,FRA,DF,19,1996.0,9.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3ee18ef/Lucas-Hernandez
+2015-2016,2016,Atlético Madrid,La Liga,Luciano Vietto,ARG,FW,21,1993.0,10.7,1.0,25.0,6.0,24.0,2.34,0.56,0.04,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/2513a588/Luciano-Vietto
+2015-2016,2016,Atlético Madrid,La Liga,Matías Kranevitter,ARG,MF,22,1993.0,3.7,0.0,1.0,0.0,0.0,0.27,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/314bdac5/Matias-Kranevitter
+2015-2016,2016,Atlético Madrid,La Liga,Nacho Monsalve,ESP,DF,21,1994.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8246c61e/Nacho-Monsalve
+2015-2016,2016,Atlético Madrid,La Liga,Raúl García,ESP,"FW,MF",29,1986.0,0.1,0.0,1.0,0.0,0.0,9.0,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b418dbd4/Raul-Garcia
+2015-2016,2016,Atlético Madrid,La Liga,Saúl Ñíguez,ESP,MF,20,1994.0,25.9,4.0,45.0,16.0,35.6,1.74,0.62,0.09,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c14bc029/Saul-Niguez
+2015-2016,2016,Atlético Madrid,La Liga,Stefan Savić,MNE,DF,24,1991.0,10.3,0.0,2.0,0.0,0.0,0.19,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6ac68c1/Stefan-Savic
+2015-2016,2016,Atlético Madrid,La Liga,Thomas Partey,GHA,MF,22,1993.0,4.9,2.0,9.0,3.0,33.3,1.84,0.61,0.22,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/529f49ab/Thomas-Partey
+2015-2016,2016,Atlético Madrid,La Liga,Tiago Mendes,POR,MF,34,1981.0,11.7,1.0,7.0,2.0,28.6,0.6,0.17,0.14,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e0f7b89/Tiago-Mendes
+2015-2016,2016,Atlético Madrid,La Liga,Yannick Carrasco,BEL,"MF,FW",21,1993.0,16.6,4.0,54.0,17.0,31.5,3.25,1.02,0.07,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/de39485a/Yannick-Carrasco
+2015-2016,2016,Atlético Madrid,La Liga,Ángel Correa,ARG,"MF,FW",20,1995.0,10.6,5.0,31.0,14.0,45.2,2.91,1.32,0.16,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/01eb744d/Angel-Correa
+2015-2016,2016,Atlético Madrid,La Liga,Óliver Torres,ESP,MF,20,1994.0,9.1,0.0,9.0,2.0,22.2,0.99,0.22,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/58a9a4d9/Oliver-Torres
+2015-2016,2016,Barcelona,La Liga,Adriano,BRA,DF,30,1984.0,4.8,0.0,1.0,0.0,0.0,0.21,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d8586c4/Adriano
+2015-2016,2016,Barcelona,La Liga,Aleix Vidal,ESP,DF,25,1989.0,6.0,0.0,1.0,0.0,0.0,0.17,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/04965583/Aleix-Vidal
+2015-2016,2016,Barcelona,La Liga,Andrés Iniesta,ESP,MF,31,1984.0,24.9,1.0,23.0,6.0,26.1,0.92,0.24,0.04,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfd65a29/Andres-Iniesta
+2015-2016,2016,Barcelona,La Liga,Arda Turan,TUR,MF,28,1987.0,9.1,2.0,11.0,4.0,36.4,1.21,0.44,0.18,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/017ab4d4/Arda-Turan
+2015-2016,2016,Barcelona,La Liga,Claudio Bravo,CHI,GK,32,1983.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/10072610/Claudio-Bravo
+2015-2016,2016,Barcelona,La Liga,Dani Alves,BRA,DF,32,1983.0,23.8,0.0,16.0,4.0,25.0,0.67,0.17,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c9e99e49/Dani-Alves
+2015-2016,2016,Barcelona,La Liga,Douglas,BRA,DF,24,1990.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee0da7af/Douglas
+2015-2016,2016,Barcelona,La Liga,Gerard Gumbau,ESP,MF,20,1994.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac454a4f/Gerard-Gumbau
+2015-2016,2016,Barcelona,La Liga,Gerard Piqué,ESP,DF,28,1987.0,28.7,2.0,13.0,6.0,46.2,0.45,0.21,0.15,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/adfc9123/Gerard-Pique
+2015-2016,2016,Barcelona,La Liga,Ivan Rakitić,CRO,MF,27,1988.0,28.5,7.0,45.0,14.0,31.1,1.58,0.49,0.16,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/89f951b5/Ivan-Rakitic
+2015-2016,2016,Barcelona,La Liga,Javier Mascherano,ARG,DF,31,1984.0,29.9,0.0,3.0,1.0,33.3,0.1,0.03,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5070881b/Javier-Mascherano
+2015-2016,2016,Barcelona,La Liga,Jordi Alba,ESP,DF,26,1989.0,28.8,0.0,7.0,2.0,28.6,0.24,0.07,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4601e194/Jordi-Alba
+2015-2016,2016,Barcelona,La Liga,Jérémy Mathieu,FRA,DF,31,1983.0,14.0,0.0,7.0,3.0,42.9,0.5,0.21,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b887c7a/Jeremy-Mathieu
+2015-2016,2016,Barcelona,La Liga,Lionel Messi,ARG,FW,28,1987.0,30.3,26.0,158.0,75.0,47.5,5.21,2.47,0.15,0.31,,3.0,7.0,,,,,,,https://fbref.com/en/players/d70ce98e/Lionel-Messi
+2015-2016,2016,Barcelona,La Liga,Luis Suárez,URU,FW,28,1987.0,35.0,40.0,137.0,70.0,51.1,3.91,2.0,0.27,0.53,,3.0,5.0,,,,,,,https://fbref.com/en/players/a6154613/Luis-Suarez
+2015-2016,2016,Barcelona,La Liga,Marc Bartra,ESP,DF,24,1991.0,5.6,2.0,5.0,2.0,40.0,0.89,0.36,0.4,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b742cc0d/Marc-Bartra
+2015-2016,2016,Barcelona,La Liga,Marc-André ter Stegen,GER,GK,23,1992.0,6.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f51e382/Marc-Andre-ter-Stegen
+2015-2016,2016,Barcelona,La Liga,Munir El Haddadi,MAR,"FW,MF",19,1995.0,9.2,3.0,17.0,6.0,35.3,1.85,0.65,0.18,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/8696bc90/Munir-El-Haddadi
+2015-2016,2016,Barcelona,La Liga,Neymar,BRA,FW,23,1992.0,34.0,24.0,124.0,61.0,49.2,3.65,1.8,0.15,0.31,,5.0,7.0,,,,,,,https://fbref.com/en/players/69384e5d/Neymar
+2015-2016,2016,Barcelona,La Liga,Rafinha,BRA,"FW,MF",22,1993.0,3.1,1.0,2.0,2.0,100.0,0.64,0.64,0.5,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/0c2ac3cb/Rafinha
+2015-2016,2016,Barcelona,La Liga,Sandro Ramírez,ESP,FW,20,1995.0,3.9,0.0,10.0,2.0,20.0,2.58,0.52,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/833fb62e/Sandro-Ramirez
+2015-2016,2016,Barcelona,La Liga,Sergi Roberto,ESP,"MF,DF",23,1992.0,21.3,0.0,16.0,3.0,18.8,0.75,0.14,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/335fa267/Sergi-Roberto
+2015-2016,2016,Barcelona,La Liga,Sergi Samper,ESP,MF,20,1995.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6a7586f4/Sergi-Samper
+2015-2016,2016,Barcelona,La Liga,Sergio Busquets,ESP,MF,27,1988.0,32.2,0.0,6.0,2.0,33.3,0.19,0.06,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ab0ea87/Sergio-Busquets
+2015-2016,2016,Barcelona,La Liga,Thomas Vermaelen,BEL,DF,29,1985.0,5.6,1.0,3.0,3.0,100.0,0.53,0.53,0.33,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0d79694/Thomas-Vermaelen
+2015-2016,2016,Betis,La Liga,Alfred N'Diaye,SEN,MF,25,1990.0,33.4,2.0,25.0,5.0,20.0,0.75,0.15,0.08,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/7789bf63/Alfred-NDiaye
+2015-2016,2016,Betis,La Liga,Antonio Adán,ESP,GK,28,1987.0,35.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/65d62814/Antonio-Adan
+2015-2016,2016,Betis,La Liga,Bruno González,ESP,DF,25,1990.0,31.1,0.0,17.0,4.0,23.5,0.55,0.13,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f11fe861/Bruno-Gonzalez
+2015-2016,2016,Betis,La Liga,Charly Musonda Jr.,BEL,MF,18,1996.0,13.6,1.0,14.0,6.0,42.9,1.03,0.44,0.07,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/62a0089e/Charly-Musonda-Jr
+2015-2016,2016,Betis,La Liga,Cristiano Piccini,ITA,DF,22,1992.0,15.8,0.0,14.0,3.0,21.4,0.89,0.19,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/32c0491f/Cristiano-Piccini
+2015-2016,2016,Betis,La Liga,Dani Ceballos,ESP,MF,18,1996.0,23.7,0.0,17.0,3.0,17.6,0.72,0.13,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0617e2b/Dani-Ceballos
+2015-2016,2016,Betis,La Liga,Dani Giménez,ESP,GK,32,1983.0,2.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c218bf9/Dani-Gimenez
+2015-2016,2016,Betis,La Liga,Didier Digard,FRA,MF,29,1986.0,3.3,0.0,2.0,1.0,50.0,0.6,0.3,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/557f1466/Didier-Digard
+2015-2016,2016,Betis,La Liga,Fabián Ruiz Peña,ESP,MF,19,1996.0,4.8,0.0,4.0,2.0,50.0,0.84,0.42,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0c7ff58/Fabian-Ruiz-Pena
+2015-2016,2016,Betis,La Liga,Foued Kadir,ALG,MF,31,1983.0,5.3,0.0,10.0,1.0,10.0,1.87,0.19,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0136606c/Foued-Kadir
+2015-2016,2016,Betis,La Liga,Francisco Molinero,ESP,DF,30,1985.0,13.2,0.0,5.0,1.0,20.0,0.38,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2cea96ce/Francisco-Molinero
+2015-2016,2016,Betis,La Liga,Francisco Portillo,ESP,MF,25,1990.0,10.8,0.0,5.0,0.0,0.0,0.46,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e010ff4/Francisco-Portillo
+2015-2016,2016,Betis,La Liga,Francisco Varela,ESP,DF,20,1994.0,10.1,0.0,6.0,2.0,33.3,0.59,0.2,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/15b2386c/Francisco-Varela
+2015-2016,2016,Betis,La Liga,Germán Pezzella,ARG,DF,24,1991.0,24.1,3.0,17.0,8.0,47.1,0.71,0.33,0.18,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c725b43/German-Pezzella
+2015-2016,2016,Betis,La Liga,Heiko Westermann,GER,DF,31,1983.0,18.1,1.0,15.0,4.0,26.7,0.83,0.22,0.07,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/7beecde1/Heiko-Westermann
+2015-2016,2016,Betis,La Liga,Joaquín,ESP,MF,34,1981.0,21.7,1.0,27.0,6.0,22.2,1.24,0.28,0.04,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c5b14d2/Joaquin
+2015-2016,2016,Betis,La Liga,Jordi,ESP,DF,28,1987.0,1.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/744a8a7c/Jordi
+2015-2016,2016,Betis,La Liga,Jorge Molina,ESP,FW,33,1982.0,10.2,1.0,14.0,6.0,42.9,1.37,0.59,0.07,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/43f71e77/Jorge-Molina
+2015-2016,2016,Betis,La Liga,Juan Manuel Vargas,PER,DF,31,1983.0,19.1,2.0,17.0,4.0,23.5,0.89,0.21,0.12,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6804f6a/Juan-Manuel-Vargas
+2015-2016,2016,Betis,La Liga,Leandro Damião,BRA,FW,26,1989.0,1.4,0.0,6.0,1.0,16.7,4.15,0.69,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e0eac01/Leandro-Damiao
+2015-2016,2016,Betis,La Liga,Martín Montoya,ESP,DF,24,1991.0,13.0,0.0,1.0,0.0,0.0,0.08,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5cec2487/Martin-Montoya
+2015-2016,2016,Betis,La Liga,Petros,BRA,MF,26,1989.0,25.8,1.0,9.0,1.0,11.1,0.35,0.04,0.11,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7773f73b/Petros
+2015-2016,2016,Betis,La Liga,Rafael van der Vaart,NED,MF,32,1983.0,2.0,0.0,6.0,1.0,16.7,3.0,0.5,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/41473b67/Rafael-van-der-Vaart
+2015-2016,2016,Betis,La Liga,Ricky van Wolfswinkel,NED,FW,26,1989.0,6.9,1.0,14.0,4.0,28.6,2.03,0.58,0.07,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/dbe16ade/Ricky-van-Wolfswinkel
+2015-2016,2016,Betis,La Liga,Rubén Castro,ESP,FW,34,1981.0,37.5,19.0,103.0,48.0,46.6,2.75,1.28,0.16,0.33,,3.0,4.0,,,,,,,https://fbref.com/en/players/d109f62b/Ruben-Castro
+2015-2016,2016,Betis,La Liga,Vincenzo Rennella,ITA,FW,26,1988.0,2.1,1.0,5.0,2.0,40.0,2.33,0.93,0.2,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/b3c467b4/Vincenzo-Rennella
+2015-2016,2016,Betis,La Liga,Xavi Torres,ESP,MF,28,1986.0,7.1,0.0,7.0,2.0,28.6,0.99,0.28,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b51ad2f/Xavi-Torres
+2015-2016,2016,Betis,La Liga,Álvaro Cejudo,ESP,MF,31,1984.0,20.8,1.0,36.0,11.0,30.6,1.73,0.53,0.03,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/a39b23eb/Alvaro-Cejudo
+2015-2016,2016,Betis,La Liga,Álvaro Vadillo,ESP,MF,20,1994.0,1.0,0.0,1.0,0.0,0.0,1.05,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/61b62b33/Alvaro-Vadillo
+2015-2016,2016,Celta Vigo,La Liga,Andreu Fontàs,ESP,DF,25,1989.0,6.0,1.0,2.0,1.0,50.0,0.33,0.17,0.5,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f138d5a/Andreu-Fontas
+2015-2016,2016,Celta Vigo,La Liga,Augusto Fernández,ARG,MF,29,1986.0,14.9,1.0,9.0,3.0,33.3,0.61,0.2,0.11,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/78c40e94/Augusto-Fernandez
+2015-2016,2016,Celta Vigo,La Liga,Borja Fernández,ESP,MF,19,1995.0,1.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ebe8651/Borja-Fernandez
+2015-2016,2016,Celta Vigo,La Liga,Carles Planas,ESP,DF,24,1991.0,18.7,0.0,3.0,1.0,33.3,0.16,0.05,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/72b92c4e/Carles-Planas
+2015-2016,2016,Celta Vigo,La Liga,Claudio Beauvue,GLP,"MF,FW",27,1988.0,5.6,1.0,11.0,4.0,36.4,1.96,0.71,0.09,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ca253a3/Claudio-Beauvue
+2015-2016,2016,Celta Vigo,La Liga,Daniel Wass,DEN,MF,26,1989.0,29.9,2.0,50.0,12.0,24.0,1.67,0.4,0.04,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/d83bbc54/Daniel-Wass
+2015-2016,2016,Celta Vigo,La Liga,David Goldar,ESP,DF,20,1994.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/56a787a6/David-Goldar
+2015-2016,2016,Celta Vigo,La Liga,Dejan Dražić,SRB,MF,19,1995.0,1.2,0.0,1.0,0.0,0.0,0.86,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9457fb9/Dejan-Drazic
+2015-2016,2016,Celta Vigo,La Liga,Diego Alende,ESP,DF,17,1997.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9af88279/Diego-Alende
+2015-2016,2016,Celta Vigo,La Liga,Fabián Orellana,CHI,"MF,FW",29,1986.0,32.3,7.0,77.0,24.0,31.2,2.38,0.74,0.08,0.25,,1.0,1.0,,,,,,,https://fbref.com/en/players/c90977db/Fabian-Orellana
+2015-2016,2016,Celta Vigo,La Liga,Gustavo Cabral,ARG,DF,29,1985.0,29.7,0.0,6.0,2.0,33.3,0.2,0.07,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/92b4a127/Gustavo-Cabral
+2015-2016,2016,Celta Vigo,La Liga,Hugo Mallo,ESP,DF,24,1991.0,32.7,1.0,7.0,4.0,57.1,0.21,0.12,0.14,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/cb574619/Hugo-Mallo
+2015-2016,2016,Celta Vigo,La Liga,Iago Aspas,ESP,"FW,MF",27,1987.0,29.5,13.0,80.0,34.0,42.5,2.71,1.15,0.15,0.35,,1.0,1.0,,,,,,,https://fbref.com/en/players/7dcf86f6/Iago-Aspas
+2015-2016,2016,Celta Vigo,La Liga,John Guidetti,SWE,FW,23,1992.0,13.8,7.0,33.0,18.0,54.5,2.38,1.3,0.18,0.33,,1.0,1.0,,,,,,,https://fbref.com/en/players/99bebd12/John-Guidetti
+2015-2016,2016,Celta Vigo,La Liga,Jonny Castro,ESP,DF,21,1994.0,32.8,1.0,14.0,4.0,28.6,0.43,0.12,0.07,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/e28868f3/Jonny-Castro
+2015-2016,2016,Celta Vigo,La Liga,Josep Señé,ESP,"MF,FW",23,1991.0,4.3,0.0,2.0,1.0,50.0,0.47,0.23,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8fc259d7/Josep-Sene
+2015-2016,2016,Celta Vigo,La Liga,Lévy Madinda,GAB,MF,23,1992.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea26e99f/Levy-Madinda
+2015-2016,2016,Celta Vigo,La Liga,Marcelo Díaz,CHI,MF,28,1986.0,10.9,0.0,12.0,1.0,8.3,1.1,0.09,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/955b2e8a/Marcelo-Diaz
+2015-2016,2016,Celta Vigo,La Liga,Nemanja Radoja,SRB,MF,22,1993.0,16.2,0.0,6.0,1.0,16.7,0.37,0.06,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b5dd3469/Nemanja-Radoja
+2015-2016,2016,Celta Vigo,La Liga,Nolito,ESP,"MF,FW",28,1986.0,27.4,12.0,81.0,33.0,40.7,2.95,1.2,0.14,0.33,,1.0,2.0,,,,,,,https://fbref.com/en/players/b2d0ec1b/Nolito
+2015-2016,2016,Celta Vigo,La Liga,Néstor Díaz,ESP,GK,23,1992.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6a3a6617/Nestor-Diaz
+2015-2016,2016,Celta Vigo,La Liga,Pablo Hernández,CHI,MF,28,1986.0,25.6,2.0,28.0,6.0,21.4,1.09,0.23,0.07,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6c2f5996/Pablo-Hernandez
+2015-2016,2016,Celta Vigo,La Liga,Pape Cheikh Diop,SEN,MF,17,1997.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/873ce3a2/Pape-Cheikh-Diop
+2015-2016,2016,Celta Vigo,La Liga,Rubén Blanco,ESP,GK,20,1995.0,7.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/967f34d3/Ruben-Blanco
+2015-2016,2016,Celta Vigo,La Liga,Sergi Gómez,ESP,DF,23,1992.0,29.1,0.0,2.0,0.0,0.0,0.07,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bc6f5f06/Sergi-Gomez
+2015-2016,2016,Celta Vigo,La Liga,Sergio Álvarez,ESP,GK,28,1986.0,30.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8875b8c9/Sergio-Alvarez
+2015-2016,2016,Celta Vigo,La Liga,Theo Bongonda,COD,"MF,FW",19,1995.0,13.3,2.0,18.0,6.0,33.3,1.36,0.45,0.11,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/0da6a13e/Theo-Bongonda
+2015-2016,2016,Eibar,La Liga,Adrián González,ESP,MF,27,1988.0,24.7,4.0,45.0,20.0,44.4,1.82,0.81,0.09,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/57ebd662/Adrian-Gonzalez
+2015-2016,2016,Eibar,La Liga,Aleksandar Pantić,SRB,DF,23,1992.0,18.6,0.0,9.0,1.0,11.1,0.48,0.05,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/70e5566a/Aleksandar-Pantic
+2015-2016,2016,Eibar,La Liga,Ander Capa,ESP,DF,23,1992.0,34.7,2.0,16.0,5.0,31.3,0.46,0.14,0.13,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/37f1cf47/Ander-Capa
+2015-2016,2016,Eibar,La Liga,Ander Gayoso,ESP,DF,22,1993.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/72c85656/Ander-Gayoso
+2015-2016,2016,Eibar,La Liga,Antonio Luna,ESP,DF,24,1991.0,11.1,0.0,2.0,1.0,50.0,0.18,0.09,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed239245/Antonio-Luna
+2015-2016,2016,Eibar,La Liga,Asier Riesgo,ESP,GK,31,1983.0,34.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/581c5276/Asier-Riesgo
+2015-2016,2016,Eibar,La Liga,Borja Bastón,ESP,FW,22,1992.0,28.6,18.0,93.0,42.0,45.2,3.26,1.47,0.16,0.36,,3.0,3.0,,,,,,,https://fbref.com/en/players/8c44e37b/Borja-Baston
+2015-2016,2016,Eibar,La Liga,Borja Ekiza,ESP,DF,27,1988.0,2.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6465e1c9/Borja-Ekiza
+2015-2016,2016,Eibar,La Liga,Dani García,ESP,MF,25,1990.0,33.9,0.0,21.0,5.0,23.8,0.62,0.15,0.0,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/240d3a0b/Dani-Garcia
+2015-2016,2016,Eibar,La Liga,David Juncà,ESP,DF,21,1993.0,26.0,0.0,9.0,1.0,11.1,0.35,0.04,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/de7d40d6/David-Junca
+2015-2016,2016,Eibar,La Liga,Eddy Silvestre,AZE,MF,22,1992.0,2.4,0.0,2.0,1.0,50.0,0.85,0.42,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/15ac2dc2/Eddy-Silvestre
+2015-2016,2016,Eibar,La Liga,Gonzalo Escalante,ARG,MF,22,1993.0,31.3,3.0,24.0,5.0,20.8,0.77,0.16,0.13,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f79a1c8/Gonzalo-Escalante
+2015-2016,2016,Eibar,La Liga,Imanol Corral,ESP,DF,21,1994.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ee11fb6/Imanol-Corral
+2015-2016,2016,Eibar,La Liga,Ion Ansotegi,ESP,DF,33,1982.0,6.0,0.0,4.0,1.0,25.0,0.66,0.17,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/72b26e8e/Ion-Ansotegi
+2015-2016,2016,Eibar,La Liga,Iván Ramis,ESP,DF,30,1984.0,19.9,0.0,8.0,1.0,12.5,0.4,0.05,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2be40f2/Ivan-Ramis
+2015-2016,2016,Eibar,La Liga,Izet Hajrović,BIH,MF,23,1991.0,2.0,0.0,2.0,0.0,0.0,1.02,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/55537f53/Izet-Hajrovic
+2015-2016,2016,Eibar,La Liga,Iñigo Barrenetxea,ESP,MF,21,1994.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f08e1c7a/Inigo-Barrenetxea
+2015-2016,2016,Eibar,La Liga,Josip Radošević,CRO,MF,21,1994.0,4.5,0.0,1.0,0.0,0.0,0.22,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6afcaaa3/Josip-Radosevic
+2015-2016,2016,Eibar,La Liga,Jota,ESP,MF,24,1991.0,7.7,0.0,13.0,5.0,38.5,1.69,0.65,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f351459/Jota
+2015-2016,2016,Eibar,La Liga,Keko,ESP,MF,23,1991.0,25.6,3.0,35.0,13.0,37.1,1.37,0.51,0.09,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/1512328c/Keko
+2015-2016,2016,Eibar,La Liga,Lillo,ESP,DF,26,1989.0,6.1,0.0,4.0,0.0,0.0,0.65,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/476ca810/Lillo
+2015-2016,2016,Eibar,La Liga,Mauro dos Santos,ARG,DF,26,1989.0,29.8,0.0,12.0,5.0,41.7,0.4,0.17,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ec699fdd/Mauro-dos-Santos
+2015-2016,2016,Eibar,La Liga,Mikel Arruabarrena,ESP,FW,32,1983.0,0.7,1.0,1.0,1.0,100.0,1.45,1.45,1.0,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad0c4ebb/Mikel-Arruabarrena
+2015-2016,2016,Eibar,La Liga,Saúl Berjón,ESP,MF,29,1986.0,15.6,4.0,34.0,14.0,41.2,2.19,0.9,0.03,0.07,,3.0,4.0,,,,,,,https://fbref.com/en/players/59e3e14b/Saul-Berjon
+2015-2016,2016,Eibar,La Liga,Sergi Enrich,ESP,FW,25,1990.0,26.9,9.0,44.0,23.0,52.3,1.64,0.85,0.2,0.39,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb4b1242/Sergi-Enrich
+2015-2016,2016,Eibar,La Liga,Simone Verdi,ITA,MF,23,1992.0,3.3,0.0,6.0,1.0,16.7,1.84,0.31,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0375723e/Simone-Verdi
+2015-2016,2016,Eibar,La Liga,Takashi Inui,JPN,MF,27,1988.0,18.0,3.0,35.0,10.0,28.6,1.94,0.55,0.09,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/61bd33d0/Takashi-Inui
+2015-2016,2016,Eibar,La Liga,Xabi Irureta,ESP,GK,29,1986.0,5.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad11657f/Xabi-Irureta
+2015-2016,2016,Espanyol,La Liga,Abraham González,ESP,MF,30,1985.0,12.2,1.0,15.0,7.0,46.7,1.23,0.57,0.07,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/682bd745/Abraham-Gonzalez
+2015-2016,2016,Espanyol,La Liga,Anaitz Arbilla,ESP,DF,28,1987.0,7.0,0.0,7.0,2.0,28.6,1.0,0.29,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/850c0a0d/Anaitz-Arbilla
+2015-2016,2016,Espanyol,La Liga,Antonio Raillo,ESP,DF,23,1991.0,4.0,0.0,4.0,1.0,25.0,1.0,0.25,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b857bd29/Antonio-Raillo
+2015-2016,2016,Espanyol,La Liga,Burgui,ESP,"MF,FW",21,1993.0,10.9,1.0,31.0,12.0,38.7,2.84,1.1,0.03,0.08,,0.0,1.0,,,,,,,https://fbref.com/en/players/45e304c8/Burgui
+2015-2016,2016,Espanyol,La Liga,Enzo Roco,CHI,DF,22,1992.0,27.4,2.0,11.0,3.0,27.3,0.4,0.11,0.18,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/37f827ec/Enzo-Roco
+2015-2016,2016,Espanyol,La Liga,Felipe Caicedo,ECU,FW,26,1988.0,23.7,8.0,40.0,18.0,45.0,1.69,0.76,0.2,0.44,,0.0,1.0,,,,,,,https://fbref.com/en/players/93b891d1/Felipe-Caicedo
+2015-2016,2016,Espanyol,La Liga,Gerard Moreno,ESP,"FW,MF",23,1992.0,21.3,7.0,51.0,21.0,41.2,2.4,0.99,0.12,0.29,,1.0,1.0,,,,,,,https://fbref.com/en/players/81f0781e/Gerard-Moreno
+2015-2016,2016,Espanyol,La Liga,Giedrius Arlauskis,LTU,GK,27,1987.0,2.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1858bbf7/Giedrius-Arlauskis
+2015-2016,2016,Espanyol,La Liga,Hernán Pérez,PAR,"MF,FW",26,1989.0,27.2,7.0,47.0,18.0,38.3,1.73,0.66,0.15,0.39,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1cea3f7/Hernan-Perez
+2015-2016,2016,Espanyol,La Liga,Javi López,ESP,"DF,MF",29,1986.0,26.9,0.0,3.0,1.0,33.3,0.11,0.04,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ffad706e/Javi-Lopez
+2015-2016,2016,Espanyol,La Liga,Joan Jordán,ESP,MF,21,1994.0,7.0,1.0,9.0,4.0,44.4,1.29,0.58,0.11,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/2a0c8ba4/Joan-Jordan
+2015-2016,2016,Espanyol,La Liga,José Cañas,ESP,MF,28,1987.0,7.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab77f2d9/Jose-Canas
+2015-2016,2016,Espanyol,La Liga,Juan Rafael Fuentes,ESP,DF,25,1990.0,8.4,0.0,1.0,1.0,100.0,0.12,0.12,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b54a75f/Juan-Rafael-Fuentes
+2015-2016,2016,Espanyol,La Liga,Mamadou Sylla,SEN,FW,21,1994.0,3.8,0.0,8.0,1.0,12.5,2.12,0.27,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e5ec95f8/Mamadou-Sylla
+2015-2016,2016,Espanyol,La Liga,Marco Asensio,ESP,"MF,FW",19,1996.0,31.4,4.0,60.0,22.0,36.7,1.91,0.7,0.07,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/45af8a54/Marco-Asensio
+2015-2016,2016,Espanyol,La Liga,Michaël Ciani,FRA,DF,31,1984.0,1.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ce3dc98/Michael-Ciani
+2015-2016,2016,Espanyol,La Liga,Paco Montañés,ESP,MF,28,1986.0,3.1,0.0,4.0,2.0,50.0,1.31,0.65,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9cc493b1/Paco-Montanes
+2015-2016,2016,Espanyol,La Liga,Papakouli Diop,SEN,MF,29,1986.0,27.6,3.0,22.0,8.0,36.4,0.8,0.29,0.14,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/7329018e/Papakouli-Diop
+2015-2016,2016,Espanyol,La Liga,Pau López,ESP,GK,20,1994.0,35.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/20b9f052/Pau-Lopez
+2015-2016,2016,Espanyol,La Liga,Rober Correa,ESP,DF,22,1992.0,5.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/46bd3a5b/Rober-Correa
+2015-2016,2016,Espanyol,La Liga,Rubén Duarte,ESP,DF,19,1995.0,20.7,0.0,11.0,2.0,18.2,0.53,0.1,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1fe0492d/Ruben-Duarte
+2015-2016,2016,Espanyol,La Liga,Salva Sevilla,ESP,MF,31,1984.0,5.9,1.0,7.0,4.0,57.1,1.18,0.68,0.14,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/75bd85ea/Salva-Sevilla
+2015-2016,2016,Espanyol,La Liga,Víctor Sánchez,ESP,MF,27,1987.0,25.4,1.0,24.0,8.0,33.3,0.94,0.31,0.04,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad4d0985/Victor-Sanchez
+2015-2016,2016,Espanyol,La Liga,Víctor Álvarez,ESP,"MF,DF",22,1993.0,21.8,1.0,13.0,4.0,30.8,0.6,0.18,0.08,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/563f3469/Victor-Alvarez
+2015-2016,2016,Espanyol,La Liga,Álvaro González,ESP,DF,25,1990.0,35.8,0.0,16.0,6.0,37.5,0.45,0.17,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/42dcf26d/Alvaro-Gonzalez
+2015-2016,2016,Espanyol,La Liga,Óscar Duarte,CRC,"DF,MF",26,1989.0,13.3,1.0,8.0,3.0,37.5,0.6,0.23,0.13,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa0ac32d/Oscar-Duarte
+2015-2016,2016,Getafe,La Liga,Alexis,ESP,DF,29,1985.0,15.0,1.0,2.0,1.0,50.0,0.13,0.07,0.5,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/db0cd1ae/Alexis
+2015-2016,2016,Getafe,La Liga,Bernard Mensah,GHA,MF,20,1994.0,0.7,0.0,2.0,0.0,0.0,3.0,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/91947112/Bernard-Mensah
+2015-2016,2016,Getafe,La Liga,Cala,ESP,DF,25,1989.0,21.2,1.0,7.0,2.0,28.6,0.33,0.09,0.14,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe05804b/Cala
+2015-2016,2016,Getafe,La Liga,Carlos Vigaray,ESP,DF,20,1994.0,13.2,1.0,4.0,3.0,75.0,0.3,0.23,0.25,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f69d934e/Carlos-Vigaray
+2015-2016,2016,Getafe,La Liga,Damián Suárez,URU,DF,27,1988.0,29.3,0.0,10.0,1.0,10.0,0.34,0.03,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba5004e1/Damian-Suarez
+2015-2016,2016,Getafe,La Liga,Emi Buendía,ARG,"MF,DF",18,1996.0,8.3,1.0,13.0,4.0,30.8,1.57,0.48,0.08,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/66b76d44/Emi-Buendia
+2015-2016,2016,Getafe,La Liga,Emiliano Velázquez,URU,DF,21,1994.0,10.8,3.0,9.0,4.0,44.4,0.83,0.37,0.33,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/5efb80d5/Emiliano-Velazquez
+2015-2016,2016,Getafe,La Liga,Henok Goitom,ERI,FW,30,1984.0,1.4,0.0,4.0,0.0,0.0,2.88,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3680236/Henok-Goitom
+2015-2016,2016,Getafe,La Liga,Ian Gonzalez Nieto,ESP,FW,22,1993.0,0.1,0.0,1.0,0.0,0.0,6.92,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/040e5ca4/Ian-Gonzalez-Nieto
+2015-2016,2016,Getafe,La Liga,Javi Noblejas,ESP,DF,22,1993.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/34d08919/Javi-Noblejas
+2015-2016,2016,Getafe,La Liga,Juan Rodríguez,ESP,MF,33,1982.0,27.9,0.0,22.0,5.0,22.7,0.79,0.18,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/25c3c939/Juan-Rodriguez
+2015-2016,2016,Getafe,La Liga,Karim Yoda,FRA,"DF,FW",26,1988.0,10.9,0.0,8.0,1.0,12.5,0.73,0.09,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a7893629/Karim-Yoda
+2015-2016,2016,Getafe,La Liga,Mehdi Lacen,ALG,MF,31,1984.0,29.6,0.0,14.0,0.0,0.0,0.47,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a3a306f6/Mehdi-Lacen
+2015-2016,2016,Getafe,La Liga,Miguel Ángel,ESP,DF,19,1996.0,2.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cb6766fa/Miguel-Angel
+2015-2016,2016,Getafe,La Liga,Moi Gómez,ESP,MF,21,1994.0,10.2,2.0,15.0,9.0,60.0,1.47,0.88,0.13,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a626448/Moi-Gomez
+2015-2016,2016,Getafe,La Liga,Pablo Sarabia,ESP,MF,23,1992.0,28.1,7.0,62.0,33.0,53.2,2.21,1.18,0.11,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/9744ff80/Pablo-Sarabia
+2015-2016,2016,Getafe,La Liga,Pedro León,ESP,MF,28,1986.0,20.5,2.0,47.0,11.0,23.4,2.29,0.54,0.04,0.18,,0.0,1.0,,,,,,,https://fbref.com/en/players/d66b9872/Pedro-Leon
+2015-2016,2016,Getafe,La Liga,Roberto Lago,ESP,DF,29,1985.0,15.2,0.0,4.0,0.0,0.0,0.26,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/98e0ad35/Roberto-Lago
+2015-2016,2016,Getafe,La Liga,Santiago Vergini,ARG,DF,26,1988.0,24.5,0.0,8.0,3.0,37.5,0.33,0.12,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d041dd0/Santiago-Vergini
+2015-2016,2016,Getafe,La Liga,Stefan Šćepović,SRB,FW,25,1990.0,20.2,6.0,30.0,16.0,53.3,1.49,0.79,0.2,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/983f798c/Stefan-Scepovic
+2015-2016,2016,Getafe,La Liga,Vicente Guaita,ESP,GK,28,1987.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab13a5aa/Vicente-Guaita
+2015-2016,2016,Getafe,La Liga,Víctor Rodríguez,ESP,MF,26,1989.0,25.6,2.0,45.0,12.0,26.7,1.76,0.47,0.04,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/15781606/Victor-Rodriguez
+2015-2016,2016,Getafe,La Liga,Wanderson,BRA,MF,20,1994.0,8.5,0.0,24.0,3.0,12.5,2.81,0.35,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5da33b33/Wanderson
+2015-2016,2016,Getafe,La Liga,Álvaro Medrán,ESP,MF,21,1994.0,16.5,2.0,31.0,13.0,41.9,1.88,0.79,0.06,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/31223bcf/Alvaro-Medran
+2015-2016,2016,Getafe,La Liga,Álvaro Pereira,URU,DF,29,1985.0,4.5,0.0,2.0,0.0,0.0,0.44,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b0aaf11/Alvaro-Pereira
+2015-2016,2016,Getafe,La Liga,Álvaro Vázquez,ESP,FW,24,1991.0,22.1,5.0,49.0,17.0,34.7,2.22,0.77,0.08,0.24,,1.0,1.0,,,,,,,https://fbref.com/en/players/d2d8675a/Alvaro-Vazquez
+2015-2016,2016,Getafe,La Liga,Ángel Lafita,ESP,MF,30,1984.0,11.3,3.0,28.0,11.0,39.3,2.49,0.98,0.11,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b68c35a/Angel-Lafita
+2015-2016,2016,Granada,La Liga,Abdoulaye Doucouré,MLI,MF,22,1993.0,12.9,0.0,10.0,0.0,0.0,0.78,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/02b29014/Abdoulaye-Doucoure
+2015-2016,2016,Granada,La Liga,Adalberto Peñaranda,VEN,"FW,MF",18,1997.0,18.6,5.0,22.0,8.0,36.4,1.19,0.43,0.23,0.63,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b3f2936/Adalberto-Penaranda
+2015-2016,2016,Granada,La Liga,Andrés Fernández,ESP,GK,28,1986.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/307fcd26/Andres-Fernandez
+2015-2016,2016,Granada,La Liga,Cristiano Biraghi,ITA,DF,22,1992.0,31.3,0.0,11.0,1.0,9.1,0.35,0.03,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9e1577aa/Cristiano-Biraghi
+2015-2016,2016,Granada,La Liga,David Barral,ESP,FW,32,1983.0,4.1,0.0,18.0,5.0,27.8,4.37,1.21,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d99f9282/David-Barral
+2015-2016,2016,Granada,La Liga,David Lombán,ESP,DF,28,1987.0,29.2,0.0,13.0,2.0,15.4,0.45,0.07,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b43b81f1/David-Lomban
+2015-2016,2016,Granada,La Liga,Diego Mainz,ESP,DF,32,1982.0,4.5,0.0,1.0,1.0,100.0,0.22,0.22,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/95db62b7/Diego-Mainz
+2015-2016,2016,Granada,La Liga,Dimitri Foulquier,FRA,DF,22,1993.0,17.0,1.0,6.0,1.0,16.7,0.35,0.06,0.17,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/45e17712/Dimitri-Foulquier
+2015-2016,2016,Granada,La Liga,Dória,BRA,DF,20,1994.0,6.9,0.0,2.0,0.0,0.0,0.29,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d28b4a9d/Doria
+2015-2016,2016,Granada,La Liga,Fran Rico,ESP,MF,27,1987.0,16.1,2.0,16.0,5.0,31.3,0.99,0.31,0.13,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/eda29127/Fran-Rico
+2015-2016,2016,Granada,La Liga,Isaac Cuenca,ESP,"MF,FW",24,1991.0,8.8,2.0,10.0,3.0,30.0,1.14,0.34,0.2,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/24e9421b/Isaac-Cuenca
+2015-2016,2016,Granada,La Liga,Isaac Success,NGA,"MF,FW",19,1996.0,26.9,6.0,56.0,18.0,32.1,2.08,0.67,0.11,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f573a8bf/Isaac-Success
+2015-2016,2016,Granada,La Liga,Javi Márquez,ESP,MF,29,1986.0,14.6,0.0,21.0,5.0,23.8,1.44,0.34,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/40c7cdd2/Javi-Marquez
+2015-2016,2016,Granada,La Liga,Jean-Sylvain Babin,MTQ,DF,28,1986.0,24.8,3.0,13.0,5.0,38.5,0.52,0.2,0.23,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba998e22/Jean-Sylvain-Babin
+2015-2016,2016,Granada,La Liga,Jesús,ESP,GK,27,1988.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fba3c8c1/Jesus
+2015-2016,2016,Granada,La Liga,Miguel Lopes,POR,DF,28,1986.0,21.9,0.0,11.0,4.0,36.4,0.5,0.18,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/258b0d9b/Miguel-Lopes
+2015-2016,2016,Granada,La Liga,Nicolás López,URU,MF,21,1993.0,1.8,0.0,7.0,0.0,0.0,3.96,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d2ee5e2/Nicolas-Lopez
+2015-2016,2016,Granada,La Liga,Piti,ESP,"MF,FW",34,1981.0,4.6,2.0,10.0,5.0,50.0,2.17,1.08,0.2,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab530738/Piti
+2015-2016,2016,Granada,La Liga,Rene Krhin,SVN,MF,25,1990.0,15.9,0.0,8.0,1.0,12.5,0.5,0.06,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a506145/Rene-Krhin
+2015-2016,2016,Granada,La Liga,Ricardo Costa,POR,DF,34,1981.0,13.9,1.0,9.0,3.0,33.3,0.65,0.22,0.11,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd7325e1/Ricardo-Costa
+2015-2016,2016,Granada,La Liga,Robert Ibáñez,ESP,"MF,FW",22,1993.0,7.8,0.0,10.0,2.0,20.0,1.29,0.26,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7429db3/Robert-Ibanez
+2015-2016,2016,Granada,La Liga,Rubén Pérez,ESP,MF,26,1989.0,27.5,0.0,17.0,2.0,11.8,0.62,0.07,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c7bc9bd/Ruben-Perez
+2015-2016,2016,Granada,La Liga,Rubén Rochina,ESP,"MF,FW",24,1991.0,27.6,6.0,77.0,23.0,29.9,2.79,0.83,0.08,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/ecd8c01e/Ruben-Rochina
+2015-2016,2016,Granada,La Liga,Salva Ruiz,ESP,DF,20,1995.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e36f9794/Salva-Ruiz
+2015-2016,2016,Granada,La Liga,Thievy Bifouma,CGO,"FW,MF",23,1992.0,2.1,0.0,2.0,1.0,50.0,0.96,0.48,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5978dc3c/Thievy-Bifouma
+2015-2016,2016,Granada,La Liga,Uche Henry Agbo,NGA,MF,19,1995.0,2.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/98554bfd/Uche-Henry-Agbo
+2015-2016,2016,Granada,La Liga,Youssef El-Arabi,MAR,FW,28,1987.0,27.9,16.0,70.0,34.0,48.6,2.51,1.22,0.13,0.26,,7.0,7.0,,,,,,,https://fbref.com/en/players/c63f6e46/Youssef-El-Arabi
+2015-2016,2016,Granada,La Liga,Édgar Méndez,ESP,"MF,FW",25,1990.0,8.3,1.0,11.0,2.0,18.2,1.33,0.24,0.09,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/aed746df/Edgar-Mendez
+2015-2016,2016,La Coruña,La Liga,Alberto Lopo,ESP,DF,35,1980.0,8.3,0.0,4.0,0.0,0.0,0.48,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/17cd5bb7/Alberto-Lopo
+2015-2016,2016,La Coruña,La Liga,Alejandro Arribas,ESP,DF,26,1989.0,30.4,2.0,12.0,4.0,33.3,0.4,0.13,0.17,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc29324e/Alejandro-Arribas
+2015-2016,2016,La Coruña,La Liga,Cani,ESP,MF,33,1981.0,9.8,0.0,10.0,5.0,50.0,1.02,0.51,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b493db11/Cani
+2015-2016,2016,La Coruña,La Liga,Celso Borges,CRC,MF,27,1988.0,21.2,3.0,20.0,9.0,45.0,0.94,0.42,0.15,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8836910/Celso-Borges
+2015-2016,2016,La Coruña,La Liga,Fayçal Fajr,MAR,MF,26,1988.0,31.6,5.0,46.0,19.0,41.3,1.46,0.6,0.11,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/79135368/Faycal-Fajr
+2015-2016,2016,La Coruña,La Liga,Federico Cartabia,ARG,"MF,FW",22,1993.0,15.0,3.0,51.0,18.0,35.3,3.39,1.2,0.06,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/a8e6bebf/Federico-Cartabia
+2015-2016,2016,La Coruña,La Liga,Fernando Navarro,ESP,DF,33,1982.0,32.8,0.0,1.0,0.0,0.0,0.03,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a3f6fae/Fernando-Navarro
+2015-2016,2016,La Coruña,La Liga,Germán Lux,ARG,GK,33,1982.0,28.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/14ed837f/German-Lux
+2015-2016,2016,La Coruña,La Liga,Jonathan Rodríguez,URU,FW,22,1993.0,6.3,0.0,17.0,7.0,41.2,2.7,1.11,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/86ca9bca/Jonathan-Rodriguez
+2015-2016,2016,La Coruña,La Liga,Jonás Gutiérrez,ARG,MF,32,1983.0,4.4,0.0,3.0,0.0,0.0,0.68,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/816fd91c/Jonas-Gutierrez
+2015-2016,2016,La Coruña,La Liga,Juan Domínguez,ESP,MF,25,1990.0,2.1,0.0,3.0,1.0,33.3,1.46,0.49,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b85adf53/Juan-Dominguez
+2015-2016,2016,La Coruña,La Liga,Juanfran,ESP,"DF,MF",26,1988.0,29.7,1.0,19.0,2.0,10.5,0.64,0.07,0.05,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9ba48d64/Juanfran
+2015-2016,2016,La Coruña,La Liga,Laure,ESP,DF,30,1985.0,17.2,0.0,1.0,0.0,0.0,0.06,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/256f3aa9/Laure
+2015-2016,2016,La Coruña,La Liga,Lucas Pérez,ESP,FW,26,1988.0,34.9,17.0,100.0,50.0,50.0,2.87,1.43,0.16,0.32,,1.0,1.0,,,,,,,https://fbref.com/en/players/a300ac7e/Lucas-Perez
+2015-2016,2016,La Coruña,La Liga,Luis Alberto,ESP,"MF,FW",22,1992.0,23.3,6.0,80.0,27.0,33.8,3.43,1.16,0.08,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/5294a83f/Luis-Alberto
+2015-2016,2016,La Coruña,La Liga,Luisinho,POR,"MF,DF",30,1985.0,12.2,0.0,8.0,1.0,12.5,0.66,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a7f00c8c/Luisinho
+2015-2016,2016,La Coruña,La Liga,Manu,ESP,GK,29,1986.0,7.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6c6988d/Manu
+2015-2016,2016,La Coruña,La Liga,Manuel Pablo,ESP,DF,39,1976.0,1.9,0.0,1.0,0.0,0.0,0.51,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1776cef/Manuel-Pablo
+2015-2016,2016,La Coruña,La Liga,Miguel Filipe Nunes Cardoso,POR,"FW,MF",21,1994.0,0.5,0.0,4.0,0.0,0.0,8.18,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9c7bf18/Miguel-Filipe-Nunes-Cardoso
+2015-2016,2016,La Coruña,La Liga,Oriol Riera,ESP,FW,29,1986.0,8.9,2.0,24.0,6.0,25.0,2.7,0.68,0.08,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed742ed9/Oriol-Riera
+2015-2016,2016,La Coruña,La Liga,Pedro Mosquera,ESP,MF,27,1988.0,36.5,0.0,29.0,4.0,13.8,0.79,0.11,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5fa58ea/Pedro-Mosquera
+2015-2016,2016,La Coruña,La Liga,Rober,ESP,DF,20,1995.0,0.6,0.0,1.0,1.0,100.0,1.73,1.73,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c00097d2/Rober
+2015-2016,2016,La Coruña,La Liga,Sidnei,BRA,DF,25,1989.0,32.2,0.0,6.0,0.0,0.0,0.19,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b14d0c5d/Sidnei
+2015-2016,2016,La Coruña,La Liga,Stipe Pletikosa,CRO,GK,36,1979.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/38a1b57c/Stipe-Pletikosa
+2015-2016,2016,La Coruña,La Liga,Álex Bergantiños,ESP,MF,30,1985.0,19.4,2.0,15.0,3.0,20.0,0.77,0.15,0.13,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/65ea8868/Alex-Bergantinos
+2015-2016,2016,Las Palmas,La Liga,Antolín Alcaraz,PAR,DF,33,1982.0,6.0,1.0,2.0,1.0,50.0,0.33,0.17,0.5,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cee38e27/Antolin-Alcaraz
+2015-2016,2016,Las Palmas,La Liga,Aythami Artiles,ESP,DF,29,1986.0,29.3,0.0,9.0,2.0,22.2,0.31,0.07,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/01ae64cd/Aythami-Artiles
+2015-2016,2016,Las Palmas,La Liga,Dani Castellano,ESP,DF,27,1987.0,24.9,0.0,8.0,2.0,25.0,0.32,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/21d4e122/Dani-Castellano
+2015-2016,2016,Las Palmas,La Liga,David García,ESP,DF,33,1982.0,17.9,2.0,9.0,4.0,44.4,0.5,0.22,0.22,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/1250086e/David-Garcia
+2015-2016,2016,Las Palmas,La Liga,David Simón,ESP,DF,26,1988.0,25.1,1.0,12.0,6.0,50.0,0.48,0.24,0.08,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/251336da/David-Simon
+2015-2016,2016,Las Palmas,La Liga,Emmanuel Culio,ARG,MF,31,1983.0,6.2,0.0,5.0,0.0,0.0,0.8,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/170eb35b/Emmanuel-Culio
+2015-2016,2016,Las Palmas,La Liga,Hernán,ESP,"MF,DF",24,1990.0,10.3,1.0,9.0,4.0,44.4,0.87,0.39,0.11,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c83efb6/Hernan
+2015-2016,2016,Las Palmas,La Liga,Javi Castellano,ESP,MF,27,1987.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dac68523/Javi-Castellano
+2015-2016,2016,Las Palmas,La Liga,Javi Varas,ESP,GK,32,1982.0,30.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6db3da37/Javi-Varas
+2015-2016,2016,Las Palmas,La Liga,Javier Garrido,ESP,DF,30,1985.0,17.5,0.0,2.0,1.0,50.0,0.11,0.06,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b142ce5/Javier-Garrido
+2015-2016,2016,Las Palmas,La Liga,Jonathan Viera,ESP,"MF,FW",25,1989.0,34.6,10.0,86.0,36.0,41.9,2.49,1.04,0.07,0.17,,4.0,5.0,,,,,,,https://fbref.com/en/players/efa708aa/Jonathan-Viera
+2015-2016,2016,Las Palmas,La Liga,Juan Carlos Valerón,ESP,MF,40,1975.0,4.3,0.0,1.0,0.0,0.0,0.23,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/71e8d6b0/Juan-Carlos-Valeron
+2015-2016,2016,Las Palmas,La Liga,Mauricio Lemos,URU,DF,19,1995.0,8.2,0.0,4.0,2.0,50.0,0.49,0.24,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/dbe5a587/Mauricio-Lemos
+2015-2016,2016,Las Palmas,La Liga,Momo,ESP,MF,33,1982.0,15.4,0.0,15.0,5.0,33.3,0.98,0.33,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9857e65d/Momo
+2015-2016,2016,Las Palmas,La Liga,Nabil El Zhar,MAR,MF,28,1986.0,19.0,2.0,28.0,13.0,46.4,1.48,0.69,0.07,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/37f96552/Nabil-El-Zhar
+2015-2016,2016,Las Palmas,La Liga,Nauzet Alemán,ESP,MF,30,1985.0,2.8,0.0,3.0,0.0,0.0,1.09,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4cf8242b/Nauzet-Aleman
+2015-2016,2016,Las Palmas,La Liga,Nili,ESP,"MF,FW",21,1994.0,3.5,0.0,4.0,2.0,50.0,1.14,0.57,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f1cce9a/Nili
+2015-2016,2016,Las Palmas,La Liga,Pedro Bigas,ESP,DF,24,1990.0,26.1,3.0,15.0,5.0,33.3,0.57,0.19,0.2,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/697295b1/Pedro-Bigas
+2015-2016,2016,Las Palmas,La Liga,Raúl Lizoain,ESP,GK,24,1991.0,7.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f69e9eee/Raul-Lizoain
+2015-2016,2016,Las Palmas,La Liga,Roque Mesa,ESP,MF,26,1989.0,31.4,1.0,34.0,7.0,20.6,1.08,0.22,0.03,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c4243d4/Roque-Mesa
+2015-2016,2016,Las Palmas,La Liga,Sergio Araujo,ARG,FW,23,1992.0,20.2,5.0,61.0,25.0,41.0,3.02,1.24,0.08,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/080ac8d8/Sergio-Araujo
+2015-2016,2016,Las Palmas,La Liga,Tana,ESP,MF,24,1990.0,23.5,5.0,31.0,16.0,51.6,1.32,0.68,0.16,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef345601/Tana
+2015-2016,2016,Las Palmas,La Liga,Vicente Gómez,ESP,MF,26,1988.0,16.3,1.0,7.0,3.0,42.9,0.43,0.18,0.14,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/cefb32b1/Vicente-Gomez
+2015-2016,2016,Las Palmas,La Liga,Wakaso,GHA,MF,25,1990.0,10.3,1.0,19.0,6.0,31.6,1.84,0.58,0.05,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/999908af/Wakaso
+2015-2016,2016,Las Palmas,La Liga,Willian José,BRA,FW,23,1991.0,19.3,9.0,54.0,23.0,42.6,2.8,1.19,0.17,0.39,,0.0,0.0,,,,,,,https://fbref.com/en/players/d87e2cae/Willian-Jose
+2015-2016,2016,Las Palmas,La Liga,Ángel López,ESP,"DF,MF",34,1981.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/93cdc601/Angel-Lopez
+2015-2016,2016,Las Palmas,La Liga,Ángel Montoro,ESP,MF,27,1988.0,4.8,0.0,1.0,0.0,0.0,0.21,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/719384c1/Angel-Montoro
+2015-2016,2016,Levante,La Liga,Carl Medjani,ALG,DF,30,1985.0,14.0,1.0,5.0,2.0,40.0,0.36,0.14,0.2,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/70c2f41a/Carl-Medjani
+2015-2016,2016,Levante,La Liga,David Navarro,ESP,DF,35,1980.0,18.8,0.0,7.0,2.0,28.6,0.37,0.11,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5dbdb37b/David-Navarro
+2015-2016,2016,Levante,La Liga,Deyverson,BRA,FW,24,1991.0,24.0,9.0,69.0,30.0,43.5,2.87,1.25,0.13,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e5e846d/Deyverson
+2015-2016,2016,Levante,La Liga,Diego Mariño,ESP,GK,25,1990.0,23.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9235a45/Diego-Marino
+2015-2016,2016,Levante,La Liga,Giuseppe Rossi,ITA,FW,28,1987.0,12.8,6.0,33.0,18.0,54.5,2.58,1.41,0.15,0.28,,1.0,1.0,,,,,,,https://fbref.com/en/players/fe48a073/Giuseppe-Rossi
+2015-2016,2016,Levante,La Liga,Iván López,ESP,DF,21,1993.0,10.6,0.0,6.0,0.0,0.0,0.56,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/576575e5/Ivan-Lopez
+2015-2016,2016,Levante,La Liga,Jefferson Lerma,COL,"MF,DF",20,1994.0,29.8,1.0,35.0,3.0,8.6,1.17,0.1,0.03,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b5ce51a/Jefferson-Lerma
+2015-2016,2016,Levante,La Liga,Joan Verdú,ESP,"MF,FW",32,1983.0,10.1,1.0,9.0,2.0,22.2,0.89,0.2,0.11,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/61508522/Joan-Verdu
+2015-2016,2016,Levante,La Liga,Jordi Xumetra,ESP,"MF,FW",29,1985.0,5.9,0.0,8.0,3.0,37.5,1.37,0.51,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b79dbdb/Jordi-Xumetra
+2015-2016,2016,Levante,La Liga,José Luis Morales,ESP,"MF,FW",28,1987.0,29.6,7.0,71.0,24.0,33.8,2.4,0.81,0.1,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a478107/Jose-Luis-Morales
+2015-2016,2016,Levante,La Liga,José Mari,ESP,MF,27,1987.0,8.9,0.0,12.0,4.0,33.3,1.36,0.45,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f4c734d/Jose-Mari
+2015-2016,2016,Levante,La Liga,Juanfran,ESP,DF,39,1976.0,16.8,0.0,3.0,0.0,0.0,0.18,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d8a22e59/Juanfran
+2015-2016,2016,Levante,La Liga,Lucas Orbán,ARG,DF,26,1989.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ff1d70e/Lucas-Orban
+2015-2016,2016,Levante,La Liga,Mauricio Cuero,COL,"MF,FW",22,1993.0,5.4,0.0,11.0,4.0,36.4,2.05,0.75,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7e03c92a/Mauricio-Cuero
+2015-2016,2016,Levante,La Liga,Nabil Ghilas,ALG,FW,25,1990.0,11.3,0.0,20.0,5.0,25.0,1.78,0.44,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cee627f6/Nabil-Ghilas
+2015-2016,2016,Levante,La Liga,Nikolaos Karabelas,GRE,DF,30,1984.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a41c6410/Nikolaos-Karabelas
+2015-2016,2016,Levante,La Liga,Pedro López Muñoz,ESP,DF,31,1983.0,14.4,1.0,6.0,2.0,33.3,0.42,0.14,0.17,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/a60823a4/Pedro-Lopez-Munoz
+2015-2016,2016,Levante,La Liga,Roger Martí,ESP,FW,24,1991.0,7.2,0.0,21.0,8.0,38.1,2.91,1.11,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ae4e09a/Roger-Marti
+2015-2016,2016,Levante,La Liga,Rubén,ESP,GK,31,1984.0,15.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/24279b8b/Ruben
+2015-2016,2016,Levante,La Liga,Rubén García,ESP,"FW,MF",22,1993.0,11.3,1.0,15.0,7.0,46.7,1.33,0.62,0.07,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c96b017/Ruben-Garcia
+2015-2016,2016,Levante,La Liga,Simão Mate Junior,MOZ,"MF,DF",27,1988.0,24.2,1.0,10.0,4.0,40.0,0.41,0.17,0.1,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/68723d1f/Simao-Mate-Junior
+2015-2016,2016,Levante,La Liga,Toño,ESP,DF,25,1989.0,26.5,0.0,11.0,3.0,27.3,0.41,0.11,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4ef9ac5/Tono
+2015-2016,2016,Levante,La Liga,Verza,ESP,MF,28,1986.0,23.6,2.0,25.0,7.0,28.0,1.06,0.3,0.04,0.14,,1.0,1.0,,,,,,,https://fbref.com/en/players/f972b073/Verza
+2015-2016,2016,Levante,La Liga,Víctor Camarasa,ESP,MF,21,1994.0,23.5,2.0,28.0,8.0,28.6,1.19,0.34,0.07,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2d03887/Victor-Camarasa
+2015-2016,2016,Levante,La Liga,Víctor Casadesús,ESP,"FW,MF",30,1985.0,10.6,3.0,12.0,3.0,25.0,1.14,0.28,0.25,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/73cd0a2a/Victor-Casadesus
+2015-2016,2016,Levante,La Liga,Zouhair Feddal,MAR,DF,26,1989.0,28.0,1.0,13.0,3.0,23.1,0.46,0.11,0.08,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/89151b16/Zouhair-Feddal
+2015-2016,2016,Levante,La Liga,Ángel Trujillo,ESP,DF,27,1987.0,7.4,0.0,2.0,0.0,0.0,0.27,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/08011c9c/Angel-Trujillo
+2015-2016,2016,Málaga,La Liga,Adnane Tighadouini,MAR,"MF,FW",22,1992.0,4.3,1.0,15.0,5.0,33.3,3.48,1.16,0.07,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/e52e477c/Adnane-Tighadouini
+2015-2016,2016,Málaga,La Liga,Arthur Boka,CIV,DF,32,1983.0,11.6,0.0,7.0,2.0,28.6,0.6,0.17,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3abb0642/Arthur-Boka
+2015-2016,2016,Málaga,La Liga,Carlos Kameni,CMR,GK,31,1984.0,27.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/867c7fb3/Carlos-Kameni
+2015-2016,2016,Málaga,La Liga,Charles,BRA,FW,31,1984.0,33.4,12.0,84.0,43.0,51.2,2.52,1.29,0.13,0.26,,1.0,1.0,,,,,,,https://fbref.com/en/players/c4b8bcf4/Charles
+2015-2016,2016,Málaga,La Liga,Chory Castro,URU,MF,30,1984.0,13.8,1.0,20.0,8.0,40.0,1.45,0.58,0.05,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cc3d96e/Chory-Castro
+2015-2016,2016,Málaga,La Liga,Christian Atsu,GHA,MF,23,1992.0,4.4,2.0,9.0,6.0,66.7,2.07,1.38,0.22,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/8816329f/Christian-Atsu
+2015-2016,2016,Málaga,La Liga,Duda,POR,MF,35,1980.0,11.9,1.0,23.0,8.0,34.8,1.93,0.67,0.04,0.13,,0.0,1.0,,,,,,,https://fbref.com/en/players/13d41642/Duda
+2015-2016,2016,Málaga,La Liga,Duje Čop,CRO,"FW,MF",25,1990.0,22.7,7.0,49.0,26.0,53.1,2.15,1.14,0.12,0.23,,1.0,1.0,,,,,,,https://fbref.com/en/players/8b0b02c9/Duje-Cop
+2015-2016,2016,Málaga,La Liga,Egor Filipenko,BLR,"DF,MF",27,1988.0,6.2,0.0,8.0,0.0,0.0,1.28,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1321d6f0/Egor-Filipenko
+2015-2016,2016,Málaga,La Liga,Federico Ricca,URU,"DF,MF",20,1994.0,7.1,1.0,2.0,1.0,50.0,0.28,0.14,0.5,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/54f5ce34/Federico-Ricca
+2015-2016,2016,Málaga,La Liga,Fernando Tissone,ARG,MF,29,1986.0,11.0,0.0,8.0,1.0,12.5,0.72,0.09,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e224238d/Fernando-Tissone
+2015-2016,2016,Málaga,La Liga,Fábio Espinho,POR,MF,29,1985.0,1.0,0.0,2.0,1.0,50.0,2.02,1.01,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ad3c36f/Fabio-Espinho
+2015-2016,2016,Málaga,La Liga,Guillermo Ochoa,MEX,GK,30,1985.0,10.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e9bde92/Guillermo-Ochoa
+2015-2016,2016,Málaga,La Liga,Hachim Mastour,MAR,FW,17,1998.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e585f1c2/Hachim-Mastour
+2015-2016,2016,Málaga,La Liga,Ignacio Camacho,ESP,MF,25,1990.0,22.3,2.0,23.0,7.0,30.4,1.03,0.31,0.09,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ed9b33a/Ignacio-Camacho
+2015-2016,2016,Málaga,La Liga,Ikechukwu Uche,NGA,FW,31,1984.0,0.9,0.0,1.0,1.0,100.0,1.1,1.1,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba7c6d25/Ikechukwu-Uche
+2015-2016,2016,Málaga,La Liga,Javier Ontiveros,ESP,MF,17,1997.0,0.7,0.0,1.0,1.0,100.0,1.5,1.5,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a83d8b0c/Javier-Ontiveros
+2015-2016,2016,Málaga,La Liga,Juankar,ESP,"MF,DF",25,1990.0,13.9,1.0,15.0,5.0,33.3,1.08,0.36,0.07,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9a12436/Juankar
+2015-2016,2016,Málaga,La Liga,Juanpi,VEN,MF,21,1994.0,18.0,4.0,32.0,11.0,34.4,1.78,0.61,0.13,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/d79afcfc/Juanpi
+2015-2016,2016,Málaga,La Liga,Marcos Angeleri,ARG,DF,32,1983.0,12.3,0.0,3.0,0.0,0.0,0.24,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1c9c320/Marcos-Angeleri
+2015-2016,2016,Málaga,La Liga,Miguel Torres,ESP,DF,29,1986.0,21.8,0.0,1.0,0.0,0.0,0.05,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/44b61913/Miguel-Torres
+2015-2016,2016,Málaga,La Liga,Nordin Amrabat,MAR,"MF,FW",28,1987.0,11.1,0.0,26.0,8.0,30.8,2.33,0.72,0.0,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/7c2a398c/Nordin-Amrabat
+2015-2016,2016,Málaga,La Liga,Pablo Fornals,ESP,MF,19,1996.0,14.4,1.0,22.0,5.0,22.7,1.53,0.35,0.05,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/82927de4/Pablo-Fornals
+2015-2016,2016,Málaga,La Liga,Raúl Albentosa,ESP,DF,26,1988.0,28.4,2.0,17.0,7.0,41.2,0.6,0.25,0.12,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/348e4809/Raul-Albentosa
+2015-2016,2016,Málaga,La Liga,Recio,ESP,MF,24,1991.0,30.5,0.0,36.0,13.0,36.1,1.18,0.43,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/54073b28/Recio
+2015-2016,2016,Málaga,La Liga,Ricardo Horta,POR,MF,20,1994.0,8.6,0.0,18.0,2.0,11.1,2.08,0.23,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6603fed7/Ricardo-Horta
+2015-2016,2016,Málaga,La Liga,Roberto Rosales,VEN,DF,26,1988.0,34.1,0.0,18.0,3.0,16.7,0.53,0.09,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/81069528/Roberto-Rosales
+2015-2016,2016,Málaga,La Liga,Roque Santa Cruz,PAR,FW,33,1981.0,4.8,2.0,5.0,2.0,40.0,1.05,0.42,0.4,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f2107eb/Roque-Santa-Cruz
+2015-2016,2016,Málaga,La Liga,Sergi Darder,ESP,MF,21,1993.0,0.9,0.0,3.0,1.0,33.3,3.21,1.07,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/070a3904/Sergi-Darder
+2015-2016,2016,Málaga,La Liga,Weligton Oliveira,BRA,DF,35,1979.0,28.9,0.0,4.0,0.0,0.0,0.14,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce8c6861/Weligton-Oliveira
+2015-2016,2016,Rayo Vallecano,La Liga,Adri Embarba,ESP,MF,23,1992.0,20.4,2.0,41.0,15.0,36.6,2.01,0.74,0.05,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/db8f0eba/Adri-Embarba
+2015-2016,2016,Rayo Vallecano,La Liga,Antonio Amaya,ESP,DF,32,1983.0,11.5,1.0,3.0,2.0,66.7,0.26,0.17,0.33,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfe5ba41/Antonio-Amaya
+2015-2016,2016,Rayo Vallecano,La Liga,Aras Özbiliz,ARM,MF,25,1990.0,1.1,0.0,1.0,0.0,0.0,0.9,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c081e18/Aras-Ozbiliz
+2015-2016,2016,Rayo Vallecano,La Liga,Bebé,CPV,MF,25,1990.0,24.9,3.0,80.0,21.0,26.3,3.22,0.84,0.04,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/d8712bf9/Bebe
+2015-2016,2016,Rayo Vallecano,La Liga,Chechu,ESP,DF,33,1982.0,5.2,0.0,1.0,1.0,100.0,0.19,0.19,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e98f3a6a/Chechu
+2015-2016,2016,Rayo Vallecano,La Liga,Diego Llorente,ESP,"DF,MF",21,1993.0,31.9,2.0,14.0,6.0,42.9,0.44,0.19,0.14,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/bba30585/Diego-Llorente
+2015-2016,2016,Rayo Vallecano,La Liga,Javi Guerra,ESP,FW,33,1982.0,23.2,12.0,72.0,30.0,41.7,3.1,1.29,0.17,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa386464/Javi-Guerra
+2015-2016,2016,Rayo Vallecano,La Liga,Joni Montiel,ESP,MF,16,1998.0,2.4,0.0,2.0,0.0,0.0,0.84,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/535771bb/Joni-Montiel
+2015-2016,2016,Rayo Vallecano,La Liga,José Ángel Crespo,ESP,DF,28,1987.0,7.9,0.0,1.0,1.0,100.0,0.13,0.13,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ec4c2f7/Jose-Angel-Crespo
+2015-2016,2016,Rayo Vallecano,La Liga,Jozabed,ESP,MF,24,1991.0,22.9,10.0,46.0,24.0,52.2,2.01,1.05,0.22,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b337c7c/Jozabed
+2015-2016,2016,Rayo Vallecano,La Liga,Juan Carlos,ESP,GK,27,1988.0,20.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/688b96e3/Juan-Carlos
+2015-2016,2016,Rayo Vallecano,La Liga,Lass Bangoura,GUI,MF,23,1992.0,8.9,0.0,18.0,5.0,27.8,2.01,0.56,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/740f39d4/Lass-Bangoura
+2015-2016,2016,Rayo Vallecano,La Liga,Luis Fariña,ARG,"FW,MF",24,1991.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2a8b21d4/Luis-Farina
+2015-2016,2016,Rayo Vallecano,La Liga,Manucho,ANG,FW,32,1983.0,10.5,4.0,25.0,11.0,44.0,2.37,1.04,0.16,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/89b18034/Manucho
+2015-2016,2016,Rayo Vallecano,La Liga,Manuel Iturra,CHI,MF,31,1984.0,4.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/000b3da6/Manuel-Iturra
+2015-2016,2016,Rayo Vallecano,La Liga,Miku,VEN,"FW,MF",29,1985.0,17.2,9.0,42.0,20.0,47.6,2.45,1.17,0.21,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/4eba9598/Miku
+2015-2016,2016,Rayo Vallecano,La Liga,Nacho,ESP,DF,26,1989.0,19.0,0.0,15.0,1.0,6.7,0.79,0.05,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e29d1111/Nacho
+2015-2016,2016,Rayo Vallecano,La Liga,Pablo Hernández,ESP,MF,30,1985.0,21.2,3.0,36.0,12.0,33.3,1.7,0.57,0.08,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0398aca/Pablo-Hernandez
+2015-2016,2016,Rayo Vallecano,La Liga,Patrick Ebert,GER,MF,28,1987.0,6.2,0.0,10.0,4.0,40.0,1.62,0.65,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/92d24319/Patrick-Ebert
+2015-2016,2016,Rayo Vallecano,La Liga,Piti,ESP,MF,34,1981.0,3.7,0.0,7.0,2.0,28.6,1.87,0.53,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab530738/Piti
+2015-2016,2016,Rayo Vallecano,La Liga,Quini,ESP,DF,25,1989.0,22.8,0.0,19.0,3.0,15.8,0.83,0.13,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7a538238/Quini
+2015-2016,2016,Rayo Vallecano,La Liga,Raúl Baena,ESP,MF,26,1989.0,20.4,1.0,10.0,3.0,30.0,0.49,0.15,0.1,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/df9c9276/Raul-Baena
+2015-2016,2016,Rayo Vallecano,La Liga,Roberto Trashorras,ESP,MF,34,1981.0,34.6,2.0,31.0,11.0,35.5,0.9,0.32,0.0,0.0,,2.0,3.0,,,,,,,https://fbref.com/en/players/5252fdf5/Roberto-Trashorras
+2015-2016,2016,Rayo Vallecano,La Liga,Răzvan Raț,ROU,DF,34,1981.0,8.2,0.0,8.0,3.0,37.5,0.98,0.37,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0a0ee36e/Razvan-Rat
+2015-2016,2016,Rayo Vallecano,La Liga,Tito,ESP,DF,30,1985.0,27.6,1.0,12.0,1.0,8.3,0.43,0.04,0.08,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cefa219/Tito
+2015-2016,2016,Rayo Vallecano,La Liga,Toño,ESP,GK,35,1979.0,9.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ed4ea81/Tono
+2015-2016,2016,Rayo Vallecano,La Liga,Yoel,ESP,GK,26,1988.0,9.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/61bb7498/Yoel
+2015-2016,2016,Rayo Vallecano,La Liga,Zhang Chengdong,CHN,"DF,FW",26,1989.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/891016f1/Zhang-Chengdong
+2015-2016,2016,Rayo Vallecano,La Liga,Zé Castro,POR,DF,32,1983.0,19.0,2.0,10.0,3.0,30.0,0.53,0.16,0.2,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea2434db/Ze-Castro
+2015-2016,2016,Real Madrid,La Liga,Borja Mayoral,ESP,FW,18,1997.0,3.1,0.0,3.0,0.0,0.0,0.96,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/64e8ed6d/Borja-Mayoral
+2015-2016,2016,Real Madrid,La Liga,Casemiro,BRA,MF,23,1992.0,17.0,1.0,20.0,3.0,15.0,1.18,0.18,0.05,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d224fe8/Casemiro
+2015-2016,2016,Real Madrid,La Liga,Cristiano Ronaldo,POR,"FW,MF",30,1985.0,35.4,35.0,227.0,98.0,43.2,6.42,2.77,0.13,0.3,,6.0,9.0,,,,,,,https://fbref.com/en/players/dea698d9/Cristiano-Ronaldo
+2015-2016,2016,Real Madrid,La Liga,Dani Carvajal,ESP,DF,23,1992.0,18.1,0.0,8.0,0.0,0.0,0.44,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4958bfb2/Dani-Carvajal
+2015-2016,2016,Real Madrid,La Liga,Danilo,BRA,DF,24,1991.0,22.7,2.0,18.0,6.0,33.3,0.79,0.26,0.11,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/94b2001f/Danilo
+2015-2016,2016,Real Madrid,La Liga,Denis Cheryshev,RUS,"FW,MF",24,1990.0,0.4,0.0,1.0,0.0,0.0,2.57,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ac94a23/Denis-Cheryshev
+2015-2016,2016,Real Madrid,La Liga,Gareth Bale,WAL,"FW,MF",26,1989.0,19.3,19.0,81.0,36.0,44.4,4.21,1.87,0.23,0.53,,0.0,0.0,,,,,,,https://fbref.com/en/players/a58bb1e1/Gareth-Bale
+2015-2016,2016,Real Madrid,La Liga,Isco,ESP,"MF,FW",23,1992.0,20.3,3.0,40.0,12.0,30.0,1.97,0.59,0.08,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0b4bb3e/Isco
+2015-2016,2016,Real Madrid,La Liga,James Rodríguez,COL,"MF,FW",24,1991.0,16.8,7.0,39.0,18.0,46.2,2.32,1.07,0.18,0.39,,0.0,0.0,,,,,,,https://fbref.com/en/players/715bf047/James-Rodriguez
+2015-2016,2016,Real Madrid,La Liga,Jesé,ESP,FW,22,1993.0,9.3,5.0,21.0,17.0,81.0,2.25,1.82,0.24,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a537185/Jese
+2015-2016,2016,Real Madrid,La Liga,Karim Benzema,FRA,FW,27,1987.0,22.0,24.0,98.0,51.0,52.0,4.46,2.32,0.24,0.47,,0.0,0.0,,,,,,,https://fbref.com/en/players/70d74ece/Karim-Benzema
+2015-2016,2016,Real Madrid,La Liga,Keylor Navas,CRC,GK,28,1986.0,34.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ecada4fc/Keylor-Navas
+2015-2016,2016,Real Madrid,La Liga,Kiko Casilla,ESP,GK,28,1986.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/58bc7d18/Kiko-Casilla
+2015-2016,2016,Real Madrid,La Liga,Lucas Vázquez,ESP,"FW,MF",24,1991.0,13.8,4.0,23.0,13.0,56.5,1.67,0.95,0.17,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd51b456/Lucas-Vazquez
+2015-2016,2016,Real Madrid,La Liga,Luka Modrić,CRO,MF,29,1985.0,29.1,2.0,35.0,10.0,28.6,1.2,0.34,0.06,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/6025fab1/Luka-Modric
+2015-2016,2016,Real Madrid,La Liga,Marcelo,BRA,DF,27,1988.0,27.5,2.0,19.0,4.0,21.1,0.69,0.15,0.11,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/603116a7/Marcelo
+2015-2016,2016,Real Madrid,La Liga,Marcos Llorente,ESP,"DF,MF",20,1995.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/02c15616/Marcos-Llorente
+2015-2016,2016,Real Madrid,La Liga,Mateo Kovačić,CRO,MF,21,1994.0,11.5,0.0,10.0,3.0,30.0,0.87,0.26,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/79c0821a/Mateo-Kovacic
+2015-2016,2016,Real Madrid,La Liga,Nacho,ESP,DF,25,1990.0,12.9,0.0,5.0,2.0,40.0,0.39,0.16,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2946f9a1/Nacho
+2015-2016,2016,Real Madrid,La Liga,Pepe,POR,DF,32,1983.0,21.0,1.0,12.0,6.0,50.0,0.57,0.29,0.08,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/c906ce0f/Pepe
+2015-2016,2016,Real Madrid,La Liga,Raphaël Varane,FRA,DF,22,1993.0,24.2,0.0,12.0,2.0,16.7,0.49,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f8e9423/Raphael-Varane
+2015-2016,2016,Real Madrid,La Liga,Sergio Ramos,ESP,DF,29,1986.0,21.6,2.0,20.0,4.0,20.0,0.93,0.19,0.1,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/08511d65/Sergio-Ramos
+2015-2016,2016,Real Madrid,La Liga,Toni Kroos,GER,MF,25,1990.0,30.4,1.0,20.0,4.0,20.0,0.66,0.13,0.05,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ce1f46f/Toni-Kroos
+2015-2016,2016,Real Madrid,La Liga,Álvaro Arbeloa,ESP,DF,32,1983.0,2.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6dc73abd/Alvaro-Arbeloa
+2015-2016,2016,Real Sociedad,La Liga,Alberto de la Bella,ESP,DF,29,1985.0,13.9,0.0,4.0,0.0,0.0,0.29,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8497faf7/Alberto-de-la-Bella
+2015-2016,2016,Real Sociedad,La Liga,Aritz Elustondo,ESP,DF,21,1994.0,28.8,1.0,16.0,5.0,31.3,0.56,0.17,0.06,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7dc2ae5/Aritz-Elustondo
+2015-2016,2016,Real Sociedad,La Liga,Asier Illarramendi,ESP,MF,25,1990.0,31.6,1.0,22.0,7.0,31.8,0.7,0.22,0.05,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ce0b5ba/Asier-Illarramendi
+2015-2016,2016,Real Sociedad,La Liga,Bruma,POR,"MF,FW",20,1994.0,16.2,2.0,46.0,21.0,45.7,2.85,1.3,0.04,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/5caa62a7/Bruma
+2015-2016,2016,Real Sociedad,La Liga,Carlos Martínez,ESP,DF,29,1986.0,6.0,0.0,3.0,0.0,0.0,0.5,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9b0cc38/Carlos-Martinez
+2015-2016,2016,Real Sociedad,La Liga,Carlos Vela,MEX,"MF,FW",26,1989.0,30.6,5.0,59.0,20.0,33.9,1.93,0.65,0.08,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0cd04e0/Carlos-Vela
+2015-2016,2016,Real Sociedad,La Liga,Chory Castro,URU,MF,30,1984.0,1.8,0.0,1.0,0.0,0.0,0.57,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cc3d96e/Chory-Castro
+2015-2016,2016,Real Sociedad,La Liga,David Zurutuza,ESP,"MF,FW",29,1986.0,12.5,1.0,18.0,7.0,38.9,1.44,0.56,0.06,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9bda115/David-Zurutuza
+2015-2016,2016,Real Sociedad,La Liga,Diego Reyes,MEX,"DF,MF",22,1992.0,25.7,2.0,11.0,2.0,18.2,0.43,0.08,0.18,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4f46475/Diego-Reyes
+2015-2016,2016,Real Sociedad,La Liga,Eneko Capilla,ESP,MF,20,1995.0,0.1,0.0,1.0,1.0,100.0,10.0,10.0,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/54bed007/Eneko-Capilla
+2015-2016,2016,Real Sociedad,La Liga,Esteban Granero,ESP,MF,28,1987.0,9.3,0.0,6.0,3.0,50.0,0.65,0.32,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b17ed86/Esteban-Granero
+2015-2016,2016,Real Sociedad,La Liga,Gerónimo Rulli,ARG,GK,23,1992.0,35.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/625c144a/Geronimo-Rulli
+2015-2016,2016,Real Sociedad,La Liga,Héctor Hernández,ESP,"DF,FW",24,1991.0,4.5,0.0,4.0,0.0,0.0,0.9,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/76ee80ee/Hector-Hernandez
+2015-2016,2016,Real Sociedad,La Liga,Igor Zubeldia,ESP,"DF,MF",18,1997.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c7845f6/Igor-Zubeldia
+2015-2016,2016,Real Sociedad,La Liga,Imanol Agirretxe,ESP,FW,28,1987.0,13.0,13.0,46.0,22.0,47.8,3.54,1.69,0.28,0.59,,0.0,0.0,,,,,,,https://fbref.com/en/players/c84c1afc/Imanol-Agirretxe
+2015-2016,2016,Real Sociedad,La Liga,Iñigo Martínez,ESP,DF,24,1991.0,30.0,1.0,16.0,4.0,25.0,0.53,0.13,0.06,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/3fc45c73/Inigo-Martinez
+2015-2016,2016,Real Sociedad,La Liga,Jon Bautista,ESP,FW,20,1995.0,1.3,1.0,4.0,2.0,50.0,3.05,1.53,0.25,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/debc6b55/Jon-Bautista
+2015-2016,2016,Real Sociedad,La Liga,Jonathas,BRA,FW,26,1989.0,17.9,7.0,57.0,26.0,45.6,3.19,1.46,0.12,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/531807b3/Jonathas
+2015-2016,2016,Real Sociedad,La Liga,Joseba Zaldúa,ESP,DF,23,1992.0,10.2,0.0,2.0,0.0,0.0,0.2,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ca20b7a/Joseba-Zaldua
+2015-2016,2016,Real Sociedad,La Liga,Markel Bergara,ESP,MF,29,1986.0,15.0,1.0,12.0,4.0,33.3,0.8,0.27,0.08,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/04a65a8f/Markel-Bergara
+2015-2016,2016,Real Sociedad,La Liga,Mikel González,ESP,DF,29,1985.0,17.2,0.0,5.0,0.0,0.0,0.29,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cc5bd9c/Mikel-Gonzalez
+2015-2016,2016,Real Sociedad,La Liga,Mikel Oyarzabal,ESP,"FW,MF",18,1997.0,16.7,6.0,30.0,10.0,33.3,1.8,0.6,0.2,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c3c640c/Mikel-Oyarzabal
+2015-2016,2016,Real Sociedad,La Liga,Oier Olazábal,ESP,GK,25,1989.0,2.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b5bdf144/Oier-Olazabal
+2015-2016,2016,Real Sociedad,La Liga,Rubén Pardo,ESP,MF,22,1992.0,19.8,0.0,36.0,7.0,19.4,1.81,0.35,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2306bfde/Ruben-Pardo
+2015-2016,2016,Real Sociedad,La Liga,Sergio Canales,ESP,"MF,FW",24,1991.0,10.0,0.0,24.0,5.0,20.8,2.4,0.5,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6de370d/Sergio-Canales
+2015-2016,2016,Real Sociedad,La Liga,Xabi Prieto,ESP,MF,31,1983.0,26.5,3.0,18.0,9.0,50.0,0.68,0.34,0.11,0.22,,1.0,1.0,,,,,,,https://fbref.com/en/players/d054d8b0/Xabi-Prieto
+2015-2016,2016,Real Sociedad,La Liga,Yuri Berchiche,ESP,DF,25,1990.0,20.5,0.0,14.0,2.0,14.3,0.68,0.1,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6e50615/Yuri-Berchiche
+2015-2016,2016,Sevilla,La Liga,Adil Rami,FRA,DF,29,1985.0,26.9,0.0,12.0,3.0,25.0,0.45,0.11,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8dbff17c/Adil-Rami
+2015-2016,2016,Sevilla,La Liga,Antonio Cotán,ESP,MF,19,1995.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d92dd30e/Antonio-Cotan
+2015-2016,2016,Sevilla,La Liga,Benoît Trémoulinas,FRA,DF,29,1985.0,24.0,0.0,12.0,5.0,41.7,0.5,0.21,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/37a24709/Benoit-Tremoulinas
+2015-2016,2016,Sevilla,La Liga,Beto,POR,GK,33,1982.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b4941e4/Beto
+2015-2016,2016,Sevilla,La Liga,Carlos Fernández,ESP,FW,19,1996.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e08647d6/Carlos-Fernandez
+2015-2016,2016,Sevilla,La Liga,Ciro Immobile,ITA,FW,25,1990.0,3.7,2.0,14.0,6.0,42.9,3.8,1.63,0.14,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/4431aed2/Ciro-Immobile
+2015-2016,2016,Sevilla,La Liga,Coke,ESP,DF,28,1987.0,19.3,1.0,31.0,10.0,32.3,1.6,0.52,0.03,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d8f8441/Coke
+2015-2016,2016,Sevilla,La Liga,Curro,ESP,MF,19,1996.0,3.3,0.0,3.0,1.0,33.3,0.9,0.3,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9a225f5/Curro
+2015-2016,2016,Sevilla,La Liga,Daniel Carriço,POR,"DF,MF",26,1988.0,11.7,1.0,7.0,3.0,42.9,0.6,0.26,0.14,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1deea75/Daniel-Carrico
+2015-2016,2016,Sevilla,La Liga,David Carmona,ESP,DF,18,1997.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed922d43/David-Carmona
+2015-2016,2016,Sevilla,La Liga,Diego González,ESP,DF,20,1995.0,1.2,1.0,2.0,2.0,100.0,1.67,1.67,0.5,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ac7608e/Diego-Gonzalez
+2015-2016,2016,Sevilla,La Liga,Diogo Figueiras,POR,"MF,DF",24,1991.0,3.1,0.0,2.0,0.0,0.0,0.65,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e587547/Diogo-Figueiras
+2015-2016,2016,Sevilla,La Liga,Federico Fazio,ARG,DF,28,1987.0,3.3,0.0,1.0,1.0,100.0,0.31,0.31,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e358a2d/Federico-Fazio
+2015-2016,2016,Sevilla,La Liga,Fernando Llorente,ESP,FW,30,1985.0,12.9,4.0,29.0,12.0,41.4,2.25,0.93,0.14,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/82dbf623/Fernando-Llorente
+2015-2016,2016,Sevilla,La Liga,Gaël Kakuta,COD,MF,24,1991.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b1bf5e3/Gael-Kakuta
+2015-2016,2016,Sevilla,La Liga,Grzegorz Krychowiak,POL,MF,25,1990.0,25.2,0.0,20.0,3.0,15.0,0.79,0.12,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/580d52dd/Grzegorz-Krychowiak
+2015-2016,2016,Sevilla,La Liga,Jose Matos,ESP,MF,20,1995.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/19fdd28f/Jose-Matos
+2015-2016,2016,Sevilla,La Liga,José Antonio Reyes,ESP,MF,31,1983.0,13.1,1.0,21.0,9.0,42.9,1.6,0.69,0.05,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/19058f02/Jose-Antonio-Reyes
+2015-2016,2016,Sevilla,La Liga,Juan Muñoz,ESP,"MF,FW",19,1995.0,3.4,1.0,6.0,3.0,50.0,1.78,0.89,0.17,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/25018d62/Juan-Munoz
+2015-2016,2016,Sevilla,La Liga,Kévin Gameiro,FRA,FW,28,1987.0,23.1,16.0,72.0,39.0,54.2,3.11,1.69,0.17,0.31,,4.0,5.0,,,,,,,https://fbref.com/en/players/42276181/Kevin-Gameiro
+2015-2016,2016,Sevilla,La Liga,Marco Andreolli,ITA,DF,29,1986.0,6.1,0.0,3.0,0.0,0.0,0.49,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/13d820de/Marco-Andreolli
+2015-2016,2016,Sevilla,La Liga,Mariano,BRA,DF,29,1986.0,18.8,0.0,10.0,1.0,10.0,0.53,0.05,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e26f559f/Mariano
+2015-2016,2016,Sevilla,La Liga,Michael Krohn-Dehli,DEN,MF,32,1983.0,18.5,1.0,25.0,3.0,12.0,1.35,0.16,0.04,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c8dc17d/Michael-Krohn-Dehli
+2015-2016,2016,Sevilla,La Liga,Nicolás Pareja,ARG,DF,31,1984.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a92669f6/Nicolas-Pareja
+2015-2016,2016,Sevilla,La Liga,Sebastián Cristóforo,URU,MF,21,1993.0,16.1,0.0,3.0,1.0,33.3,0.19,0.06,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c05c659/Sebastian-Cristoforo
+2015-2016,2016,Sevilla,La Liga,Sergio Escudero,ESP,"DF,MF",25,1989.0,13.0,1.0,13.0,6.0,46.2,1.0,0.46,0.08,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/b0616e3d/Sergio-Escudero
+2015-2016,2016,Sevilla,La Liga,Sergio Rico,ESP,GK,21,1993.0,34.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f0241b2/Sergio-Rico
+2015-2016,2016,Sevilla,La Liga,Steven Nzonzi,FRA,MF,26,1988.0,20.5,3.0,19.0,9.0,47.4,0.93,0.44,0.16,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7526c18/Steven-Nzonzi
+2015-2016,2016,Sevilla,La Liga,Timothée Kolodziejczak,FRA,DF,23,1991.0,26.5,0.0,8.0,2.0,25.0,0.3,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab096c6f/Timothee-Kolodziejczak
+2015-2016,2016,Sevilla,La Liga,Vicente Iborra,ESP,MF,27,1988.0,19.3,7.0,31.0,12.0,38.7,1.61,0.62,0.23,0.58,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad1ffcfd/Vicente-Iborra
+2015-2016,2016,Sevilla,La Liga,Vitolo,ESP,MF,25,1989.0,22.8,2.0,25.0,12.0,48.0,1.1,0.53,0.08,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/db750822/Vitolo
+2015-2016,2016,Sevilla,La Liga,Yevhen Konoplyanka,UKR,MF,25,1989.0,18.0,4.0,51.0,20.0,39.2,2.83,1.11,0.06,0.15,,1.0,1.0,,,,,,,https://fbref.com/en/players/d9a5d930/Yevhen-Konoplyanka
+2015-2016,2016,Sevilla,La Liga,Éver Banega,ARG,MF,27,1988.0,19.1,5.0,39.0,19.0,48.7,2.04,1.0,0.1,0.21,,1.0,1.0,,,,,,,https://fbref.com/en/players/fa937f7a/Ever-Banega
+2015-2016,2016,Sporting Gijón,La Liga,Alberto García,ESP,GK,30,1985.0,6.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/17d9e354/Alberto-Garcia
+2015-2016,2016,Sporting Gijón,La Liga,Alberto Guitián,ESP,DF,25,1990.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0eaaa3b0/Alberto-Guitian
+2015-2016,2016,Sporting Gijón,La Liga,Alberto Lora,ESP,DF,28,1987.0,26.8,0.0,7.0,0.0,0.0,0.26,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/723cd8b7/Alberto-Lora
+2015-2016,2016,Sporting Gijón,La Liga,Alen Halilović,CRO,MF,19,1996.0,26.1,3.0,59.0,15.0,25.4,2.26,0.58,0.05,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6b9bd00/Alen-Halilovic
+2015-2016,2016,Sporting Gijón,La Liga,Antonio Sanabria,PAR,FW,19,1996.0,25.1,11.0,50.0,19.0,38.0,2.0,0.76,0.2,0.53,,1.0,1.0,,,,,,,https://fbref.com/en/players/0a447501/Antonio-Sanabria
+2015-2016,2016,Sporting Gijón,La Liga,Bernardo Espinosa,COL,DF,26,1989.0,14.8,1.0,13.0,6.0,46.2,0.88,0.4,0.08,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/4242011c/Bernardo-Espinosa
+2015-2016,2016,Sporting Gijón,La Liga,Carlos Carmona,ESP,MF,28,1987.0,13.5,2.0,14.0,5.0,35.7,1.04,0.37,0.14,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/d161184f/Carlos-Carmona
+2015-2016,2016,Sporting Gijón,La Liga,Carlos Castro,ESP,FW,20,1995.0,11.3,7.0,25.0,12.0,48.0,2.2,1.06,0.28,0.58,,0.0,0.0,,,,,,,https://fbref.com/en/players/9bf4f036/Carlos-Castro
+2015-2016,2016,Sporting Gijón,La Liga,Dani Ndi,CMR,MF,19,1995.0,8.3,1.0,13.0,4.0,30.8,1.56,0.48,0.08,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/b99f5920/Dani-Ndi
+2015-2016,2016,Sporting Gijón,La Liga,Hugo Fraile,ESP,MF,28,1987.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/168ec9a3/Hugo-Fraile
+2015-2016,2016,Sporting Gijón,La Liga,Igor Lichnovsky,CHI,DF,21,1994.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3947fa95/Igor-Lichnovsky
+2015-2016,2016,Sporting Gijón,La Liga,Isma López,ESP,DF,25,1990.0,27.8,2.0,17.0,5.0,29.4,0.61,0.18,0.12,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/e644a7f5/Isma-Lopez
+2015-2016,2016,Sporting Gijón,La Liga,Iván Cuéllar,ESP,GK,31,1984.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/75751c99/Ivan-Cuellar
+2015-2016,2016,Sporting Gijón,La Liga,Jony,ESP,MF,24,1991.0,31.8,5.0,55.0,20.0,36.4,1.73,0.63,0.09,0.25,,0.0,1.0,,,,,,,https://fbref.com/en/players/244f57b9/Jony
+2015-2016,2016,Sporting Gijón,La Liga,Jorge Meré,ESP,DF,18,1997.0,24.1,0.0,8.0,1.0,12.5,0.33,0.04,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f979eb2/Jorge-Mere
+2015-2016,2016,Sporting Gijón,La Liga,Juan Muñiz,ESP,MF,23,1992.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1533d658/Juan-Muniz
+2015-2016,2016,Sporting Gijón,La Liga,Luis Hernández,ESP,DF,26,1989.0,35.8,0.0,9.0,3.0,33.3,0.25,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/02d2c436/Luis-Hernandez
+2015-2016,2016,Sporting Gijón,La Liga,Miguel Ángel Guerrero,ESP,FW,25,1990.0,12.1,2.0,22.0,9.0,40.9,1.82,0.75,0.09,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/b35db3f6/Miguel-Angel-Guerrero
+2015-2016,2016,Sporting Gijón,La Liga,Nacho Cases,ESP,MF,27,1987.0,21.8,1.0,21.0,4.0,19.0,0.96,0.18,0.05,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ef6f38d/Nacho-Cases
+2015-2016,2016,Sporting Gijón,La Liga,Ognjen Vranješ,BIH,DF,25,1989.0,10.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8ae831b/Ognjen-Vranjes
+2015-2016,2016,Sporting Gijón,La Liga,Omar Mascarell,ESP,MF,22,1993.0,19.7,0.0,11.0,1.0,9.1,0.56,0.05,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/11fd2b75/Omar-Mascarell
+2015-2016,2016,Sporting Gijón,La Liga,Pablo Pérez,ESP,"MF,FW",21,1993.0,8.3,0.0,19.0,8.0,42.1,2.28,0.96,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f4549a5/Pablo-Perez
+2015-2016,2016,Sporting Gijón,La Liga,Rachid Aït-Atmane,ALG,MF,22,1993.0,11.8,0.0,6.0,1.0,16.7,0.51,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/539b773e/Rachid-Ait-Atmane
+2015-2016,2016,Sporting Gijón,La Liga,Roberto Canella,ESP,DF,27,1988.0,7.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/18c74b8d/Roberto-Canella
+2015-2016,2016,Sporting Gijón,La Liga,Sergio Mendigutxia,ESP,FW,22,1993.0,0.3,0.0,1.0,0.0,0.0,3.0,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/67d64f59/Sergio-Mendigutxia
+2015-2016,2016,Sporting Gijón,La Liga,Sergio Álvarez,ESP,MF,23,1992.0,24.3,2.0,5.0,3.0,60.0,0.21,0.12,0.4,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/88d91621/Sergio-Alvarez
+2015-2016,2016,Sporting Gijón,La Liga,Álex Barrera,ESP,MF,24,1991.0,0.7,0.0,2.0,1.0,50.0,2.9,1.45,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/59533f80/Alex-Barrera
+2015-2016,2016,Sporting Gijón,La Liga,Álex Menéndez,ESP,"MF,DF",24,1991.0,11.5,2.0,17.0,5.0,29.4,1.47,0.43,0.12,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/ddab8ee4/Alex-Menendez
+2015-2016,2016,Valencia,La Liga,Aderlan Santos,BRA,DF,26,1989.0,16.9,0.0,7.0,2.0,28.6,0.41,0.12,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/847e4cd8/Aderlan-Santos
+2015-2016,2016,Valencia,La Liga,André Gomes,POR,MF,22,1993.0,26.4,2.0,42.0,15.0,35.7,1.59,0.57,0.05,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/1961b2aa/Andre-Gomes
+2015-2016,2016,Valencia,La Liga,Antonio Barragán,ESP,DF,28,1987.0,18.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/487d9b09/Antonio-Barragan
+2015-2016,2016,Valencia,La Liga,Aymen Abdennour,TUN,DF,25,1989.0,20.6,0.0,6.0,2.0,33.3,0.29,0.1,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f798b41/Aymen-Abdennour
+2015-2016,2016,Valencia,La Liga,Daniel Parejo,ESP,MF,26,1989.0,30.4,8.0,46.0,20.0,43.5,1.51,0.66,0.13,0.3,,2.0,2.0,,,,,,,https://fbref.com/en/players/7460ca0d/Daniel-Parejo
+2015-2016,2016,Valencia,La Liga,Danilo Barbosa,BRA,MF,19,1996.0,15.1,0.0,15.0,3.0,20.0,0.99,0.2,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0557ff4f/Danilo-Barbosa
+2015-2016,2016,Valencia,La Liga,Denis Cheryshev,RUS,"MF,FW",24,1990.0,5.3,3.0,13.0,5.0,38.5,2.45,0.94,0.23,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ac94a23/Denis-Cheryshev
+2015-2016,2016,Valencia,La Liga,Diego Alves,BRA,GK,30,1985.0,13.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/12421a7c/Diego-Alves
+2015-2016,2016,Valencia,La Liga,Enzo Pérez,ARG,MF,29,1986.0,14.0,0.0,6.0,0.0,0.0,0.43,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d27cfc2/Enzo-Perez
+2015-2016,2016,Valencia,La Liga,Fran Villalba,ESP,MF,17,1998.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d2603b5/Fran-Villalba
+2015-2016,2016,Valencia,La Liga,Guilherme Siqueira,BRA,DF,29,1986.0,12.1,0.0,6.0,1.0,16.7,0.49,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3770a135/Guilherme-Siqueira
+2015-2016,2016,Valencia,La Liga,Jaume Doménech,ESP,GK,24,1990.0,17.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c9cb972b/Jaume-Domenech
+2015-2016,2016,Valencia,La Liga,Javi Fuego,ESP,MF,31,1984.0,22.7,0.0,5.0,1.0,20.0,0.22,0.04,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e8fc160/Javi-Fuego
+2015-2016,2016,Valencia,La Liga,José Luis Gayà,ESP,DF,20,1995.0,16.0,0.0,2.0,1.0,50.0,0.12,0.06,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b05e2dbd/Jose-Luis-Gaya
+2015-2016,2016,Valencia,La Liga,João Cancelo,POR,"DF,FW",21,1994.0,23.5,1.0,9.0,2.0,22.2,0.38,0.08,0.11,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd6351cd/Joao-Cancelo
+2015-2016,2016,Valencia,La Liga,Lucas Orbán,ARG,DF,26,1989.0,5.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ff1d70e/Lucas-Orban
+2015-2016,2016,Valencia,La Liga,Mathew Ryan,AUS,GK,23,1992.0,8.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4535e4bb/Mathew-Ryan
+2015-2016,2016,Valencia,La Liga,Pablo Piatti,ARG,"FW,MF",26,1989.0,8.8,0.0,10.0,4.0,40.0,1.13,0.45,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/48e89655/Pablo-Piatti
+2015-2016,2016,Valencia,La Liga,Paco Alcácer,ESP,FW,21,1993.0,26.9,13.0,61.0,26.0,42.6,2.27,0.97,0.18,0.42,,2.0,3.0,,,,,,,https://fbref.com/en/players/a7a9d95a/Paco-Alcacer
+2015-2016,2016,Valencia,La Liga,Rodrigo,ESP,"FW,MF",24,1991.0,15.2,2.0,38.0,17.0,44.7,2.51,1.12,0.05,0.12,,0.0,0.0,,,,,,,https://fbref.com/en/players/1fb1c435/Rodrigo
+2015-2016,2016,Valencia,La Liga,Rodrigo De Paul,ARG,"MF,FW",21,1994.0,5.8,0.0,10.0,2.0,20.0,1.73,0.35,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/162efffd/Rodrigo-De-Paul
+2015-2016,2016,Valencia,La Liga,Rúben Vezo,POR,DF,21,1994.0,12.1,0.0,3.0,1.0,33.3,0.25,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c67cd65c/Ruben-Vezo
+2015-2016,2016,Valencia,La Liga,Santi Mina,ESP,"FW,MF",19,1995.0,18.4,4.0,30.0,12.0,40.0,1.63,0.65,0.13,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b90bb97/Santi-Mina
+2015-2016,2016,Valencia,La Liga,Shkodran Mustafi,GER,DF,23,1992.0,29.8,2.0,22.0,4.0,18.2,0.74,0.13,0.09,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f2d59fe/Shkodran-Mustafi
+2015-2016,2016,Valencia,La Liga,Sito,ESP,MF,18,1996.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/59504479/Sito
+2015-2016,2016,Valencia,La Liga,Sofiane Feghouli,ALG,"FW,MF",25,1989.0,14.0,1.0,22.0,8.0,36.4,1.57,0.57,0.05,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/691f64f5/Sofiane-Feghouli
+2015-2016,2016,Valencia,La Liga,Tropi,ESP,MF,20,1995.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/50f1ed37/Tropi
+2015-2016,2016,Valencia,La Liga,Wilfried Zahibo,CTA,MF,21,1993.0,1.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/784ec3de/Wilfried-Zahibo
+2015-2016,2016,Valencia,La Liga,Zakaria Bakkali,BEL,"MF,FW",19,1996.0,6.3,1.0,13.0,2.0,15.4,2.07,0.32,0.08,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/ec3efd7f/Zakaria-Bakkali
+2015-2016,2016,Valencia,La Liga,Álvaro Negredo,ESP,FW,29,1985.0,12.9,5.0,39.0,12.0,30.8,3.03,0.93,0.13,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/63b0ca6b/Alvaro-Negredo
+2015-2016,2016,Villarreal,La Liga,Adrián López,ESP,FW,27,1988.0,8.8,4.0,8.0,6.0,75.0,0.91,0.69,0.5,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/88a359d4/Adrian-Lopez
+2015-2016,2016,Villarreal,La Liga,Adrián Marín,ESP,DF,18,1997.0,10.3,0.0,1.0,1.0,100.0,0.1,0.1,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7f2edff/Adrian-Marin
+2015-2016,2016,Villarreal,La Liga,Alfonso Pedraza,ESP,MF,19,1996.0,1.2,0.0,1.0,1.0,100.0,0.86,0.86,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/63f04c6c/Alfonso-Pedraza
+2015-2016,2016,Villarreal,La Liga,Alphonse Areola,FRA,GK,22,1993.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f965a72/Alphonse-Areola
+2015-2016,2016,Villarreal,La Liga,Antonio Rukavina,SRB,"DF,MF",31,1984.0,15.0,0.0,2.0,0.0,0.0,0.13,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e12d7851/Antonio-Rukavina
+2015-2016,2016,Villarreal,La Liga,Bojan Jokić,SVN,DF,29,1986.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ac44cc2/Bojan-Jokic
+2015-2016,2016,Villarreal,La Liga,Bruno Soriano,ESP,MF,31,1984.0,28.8,5.0,25.0,9.0,36.0,0.87,0.31,0.08,0.22,,3.0,3.0,,,,,,,https://fbref.com/en/players/09332647/Bruno-Soriano
+2015-2016,2016,Villarreal,La Liga,Cédric Bakambu,COD,FW,24,1991.0,20.7,12.0,48.0,28.0,58.3,2.32,1.36,0.25,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/0af4dcf0/Cedric-Bakambu
+2015-2016,2016,Villarreal,La Liga,Daniele Bonera,ITA,DF,34,1981.0,10.8,0.0,3.0,1.0,33.3,0.28,0.09,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/13b0c150/Daniele-Bonera
+2015-2016,2016,Villarreal,La Liga,Denis Suárez,ESP,MF,21,1994.0,26.4,4.0,36.0,17.0,47.2,1.37,0.64,0.11,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/12c50af5/Denis-Suarez
+2015-2016,2016,Villarreal,La Liga,Eric Bailly,CIV,DF,21,1994.0,22.4,0.0,4.0,1.0,25.0,0.18,0.04,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1232f4e/Eric-Bailly
+2015-2016,2016,Villarreal,La Liga,Jaume Costa,ESP,DF,27,1988.0,17.1,1.0,4.0,2.0,50.0,0.23,0.12,0.25,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/808d48f3/Jaume-Costa
+2015-2016,2016,Villarreal,La Liga,Jonathan dos Santos,MEX,MF,25,1990.0,19.5,0.0,17.0,6.0,35.3,0.87,0.31,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/91872dec/Jonathan-dos-Santos
+2015-2016,2016,Villarreal,La Liga,Léo Baptistão,BRA,FW,22,1992.0,14.1,3.0,32.0,9.0,28.1,2.27,0.64,0.09,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/35f6db55/Leo-Baptistao
+2015-2016,2016,Villarreal,La Liga,Manu Trigueros,ESP,MF,23,1991.0,23.5,2.0,28.0,7.0,25.0,1.19,0.3,0.07,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/963829d0/Manu-Trigueros
+2015-2016,2016,Villarreal,La Liga,Mariano Barbosa,ARG,GK,31,1984.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/aad4f74f/Mariano-Barbosa
+2015-2016,2016,Villarreal,La Liga,Mario Gaspar,ESP,DF,24,1990.0,31.9,2.0,33.0,7.0,21.2,1.03,0.22,0.06,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/fb5d47b3/Mario-Gaspar
+2015-2016,2016,Villarreal,La Liga,Mateo Musacchio,ARG,DF,24,1990.0,11.2,1.0,2.0,1.0,50.0,0.18,0.09,0.5,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/91899ca8/Mateo-Musacchio
+2015-2016,2016,Villarreal,La Liga,Matías Nahuel,ESP,"MF,FW",18,1996.0,11.1,0.0,10.0,3.0,30.0,0.9,0.27,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/48e4c485/Matias-Nahuel
+2015-2016,2016,Villarreal,La Liga,Roberto Soldado,ESP,FW,30,1985.0,25.0,5.0,40.0,21.0,52.5,1.6,0.84,0.13,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d66fbe3/Roberto-Soldado
+2015-2016,2016,Villarreal,La Liga,Rodri,ESP,MF,19,1996.0,1.1,0.0,2.0,1.0,50.0,1.89,0.95,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6434f10d/Rodri
+2015-2016,2016,Villarreal,La Liga,Samu Castillejo,ESP,MF,20,1995.0,18.8,1.0,24.0,6.0,25.0,1.27,0.32,0.04,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/130a7a3f/Samu-Castillejo
+2015-2016,2016,Villarreal,La Liga,Samu García,ESP,"MF,FW",25,1990.0,8.5,2.0,9.0,3.0,33.3,1.06,0.35,0.22,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f7db81a/Samu-Garcia
+2015-2016,2016,Villarreal,La Liga,Sergio Asenjo,ESP,GK,26,1989.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f0ea33f/Sergio-Asenjo
+2015-2016,2016,Villarreal,La Liga,Tomás Pina Isla,ESP,MF,27,1987.0,18.1,0.0,7.0,2.0,28.6,0.39,0.11,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e54bd0a2/Tomas-Pina-Isla
+2015-2016,2016,Villarreal,La Liga,Víctor Ruiz,ESP,DF,26,1989.0,33.2,0.0,4.0,1.0,25.0,0.12,0.03,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b3dc6eca/Victor-Ruiz

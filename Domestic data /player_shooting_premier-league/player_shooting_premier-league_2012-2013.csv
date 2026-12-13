@@ -1,0 +1,538 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2012-2013,2013,Arsenal,Premier League,Aaron Ramsey,WAL,MF,21,1990.0,23.3,1.0,,19.0,,,0.82,,0.05,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef619b0b/Aaron-Ramsey
+2012-2013,2013,Arsenal,Premier League,Abou Diaby,FRA,MF,26,1986.0,7.8,0.0,,3.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c8b5071/Abou-Diaby
+2012-2013,2013,Arsenal,Premier League,Alex Oxlade-Chamberlain,ENG,"FW,MF",18,1993.0,11.8,1.0,,9.0,,,0.76,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/38c7feef/Alex-Oxlade-Chamberlain
+2012-2013,2013,Arsenal,Premier League,Andrey Arshavin,RUS,"FW,MF",31,1981.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8fd1ea1f/Andrey-Arshavin
+2012-2013,2013,Arsenal,Premier League,André Santos,BRA,"DF,MF",29,1983.0,4.4,0.0,,1.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ee47557/Andre-Santos
+2012-2013,2013,Arsenal,Premier League,Bacary Sagna,FRA,DF,29,1983.0,24.9,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ef56efd/Bacary-Sagna
+2012-2013,2013,Arsenal,Premier League,Carl Jenkinson,ENG,DF,20,1992.0,13.2,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/874125a3/Carl-Jenkinson
+2012-2013,2013,Arsenal,Premier League,Francis Coquelin,FRA,"DF,MF",21,1991.0,2.5,0.0,,1.0,,,0.39,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6951bf8/Francis-Coquelin
+2012-2013,2013,Arsenal,Premier League,Gervinho,CIV,"FW,MF",25,1987.0,11.2,5.0,,12.0,,,1.07,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/e468c053/Gervinho
+2012-2013,2013,Arsenal,Premier League,Ignasi Miquel,ESP,DF,19,1992.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/174f09a6/Ignasi-Miquel
+2012-2013,2013,Arsenal,Premier League,Jack Wilshere,ENG,MF,20,1992.0,18.8,0.0,,7.0,,,0.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c318325/Jack-Wilshere
+2012-2013,2013,Arsenal,Premier League,Kieran Gibbs,ENG,"DF,MF",22,1989.0,23.4,0.0,,3.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/46ee5234/Kieran-Gibbs
+2012-2013,2013,Arsenal,Premier League,Laurent Koscielny,FRA,DF,26,1985.0,18.6,2.0,,4.0,,,0.21,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5efb153/Laurent-Koscielny
+2012-2013,2013,Arsenal,Premier League,Lukas Podolski,GER,"FW,MF",27,1985.0,22.1,11.0,,26.0,,,1.18,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/88f0a9a0/Lukas-Podolski
+2012-2013,2013,Arsenal,Premier League,Mikel Arteta,ESP,MF,30,1982.0,33.1,6.0,,11.0,,,0.33,,0.09,,5.0,6.0,,,,,,,https://fbref.com/en/players/d934d1e6/Mikel-Arteta
+2012-2013,2013,Arsenal,Premier League,Nacho Monreal,ESP,DF,26,1986.0,8.8,1.0,,1.0,,,0.11,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4cb83cc/Nacho-Monreal
+2012-2013,2013,Arsenal,Premier League,Olivier Giroud,FRA,FW,25,1986.0,25.9,11.0,,44.0,,,1.7,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/16ceb862/Olivier-Giroud
+2012-2013,2013,Arsenal,Premier League,Per Mertesacker,GER,DF,27,1984.0,33.7,3.0,,8.0,,,0.24,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/5be28712/Per-Mertesacker
+2012-2013,2013,Arsenal,Premier League,Santi Cazorla,ESP,MF,27,1984.0,36.6,12.0,,58.0,,,1.58,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/e2e9c250/Santi-Cazorla
+2012-2013,2013,Arsenal,Premier League,Serge Gnabry,GER,"FW,MF",17,1995.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/88e357ef/Serge-Gnabry
+2012-2013,2013,Arsenal,Premier League,Theo Walcott,ENG,"FW,MF",23,1989.0,25.4,14.0,,53.0,,,2.09,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ecb65be/Theo-Walcott
+2012-2013,2013,Arsenal,Premier League,Thomas Vermaelen,BEL,DF,26,1985.0,24.8,0.0,,4.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0d79694/Thomas-Vermaelen
+2012-2013,2013,Arsenal,Premier League,Tomáš Rosický,CZE,MF,31,1980.0,6.8,2.0,,5.0,,,0.74,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/dbb688e3/Tomas-Rosicky
+2012-2013,2013,Arsenal,Premier League,Vito Mannone,ITA,GK,24,1988.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4173f1a/Vito-Mannone
+2012-2013,2013,Arsenal,Premier League,Wojciech Szczęsny,POL,GK,22,1990.0,25.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/01b8a2b2/Wojciech-Szczesny
+2012-2013,2013,Arsenal,Premier League,Łukasz Fabiański,POL,GK,27,1985.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9328b835/Lukasz-Fabianski
+2012-2013,2013,Aston Villa,Premier League,Andreas Weimann,AUT,"FW,MF",20,1991.0,24.9,7.0,,33.0,,,1.32,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/5996ffd9/Andreas-Weimann
+2012-2013,2013,Aston Villa,Premier League,Ashley Westwood,ENG,MF,22,1990.0,27.3,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/495945ef/Ashley-Westwood
+2012-2013,2013,Aston Villa,Premier League,Barry Bannan,SCO,MF,22,1989.0,18.1,0.0,,4.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9469fb13/Barry-Bannan
+2012-2013,2013,Aston Villa,Premier League,Brad Guzan,USA,GK,27,1984.0,36.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d899e3bf/Brad-Guzan
+2012-2013,2013,Aston Villa,Premier League,Brett Holman,AUS,"FW,MF",28,1984.0,15.8,1.0,,6.0,,,0.38,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f0d1bbe/Brett-Holman
+2012-2013,2013,Aston Villa,Premier League,Charles N'Zogbia,FRA,"DF,FW",26,1986.0,11.1,2.0,,9.0,,,0.81,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e31f3e2/Charles-NZogbia
+2012-2013,2013,Aston Villa,Premier League,Chris Herd,AUS,"DF,MF",23,1989.0,8.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d5db1eb/Chris-Herd
+2012-2013,2013,Aston Villa,Premier League,Christian Benteke,BEL,FW,21,1990.0,31.3,19.0,,52.0,,,1.66,,0.31,,3.0,3.0,,,,,,,https://fbref.com/en/players/ab070c55/Christian-Benteke
+2012-2013,2013,Aston Villa,Premier League,Ciaran Clark,IRL,"DF,MF",22,1989.0,27.8,1.0,,5.0,,,0.18,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b91cf8e/Ciaran-Clark
+2012-2013,2013,Aston Villa,Premier League,Darren Bent,ENG,FW,28,1984.0,9.1,3.0,,7.0,,,0.77,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe97f10b/Darren-Bent
+2012-2013,2013,Aston Villa,Premier League,Derrick Williams,IRL,DF,19,1993.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0a28fbd/Derrick-Williams
+2012-2013,2013,Aston Villa,Premier League,Enda Stevens,IRL,"DF,MF",22,1990.0,5.2,0.0,,1.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/17d4507a/Enda-Stevens
+2012-2013,2013,Aston Villa,Premier League,Eric Lichaj,USA,DF,23,1988.0,12.7,0.0,,2.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7636a420/Eric-Lichaj
+2012-2013,2013,Aston Villa,Premier League,Fabian Delph,ENG,"DF,MF",22,1989.0,18.9,0.0,,5.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/111c3236/Fabian-Delph
+2012-2013,2013,Aston Villa,Premier League,Gabby Agbonlahor,ENG,"FW,MF",25,1986.0,24.3,9.0,,22.0,,,0.91,,0.41,,0.0,0.0,,,,,,,https://fbref.com/en/players/db80f5f1/Gabby-Agbonlahor
+2012-2013,2013,Aston Villa,Premier League,Gary Gardner,ENG,MF,20,1992.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9d58641/Gary-Gardner
+2012-2013,2013,Aston Villa,Premier League,Joe Bennett,ENG,"DF,MF",22,1990.0,20.6,0.0,,4.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc936144/Joe-Bennett
+2012-2013,2013,Aston Villa,Premier League,Jordan Bowery,ENG,FW,21,1991.0,3.4,0.0,,3.0,,,0.89,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f5a4e15/Jordan-Bowery
+2012-2013,2013,Aston Villa,Premier League,Karim El Ahmadi,MAR,MF,27,1985.0,13.1,1.0,,4.0,,,0.31,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ff9eabc/Karim-El-Ahmadi
+2012-2013,2013,Aston Villa,Premier League,Marc Albrighton,ENG,"DF,FW",22,1989.0,4.8,0.0,,1.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b827d5b3/Marc-Albrighton
+2012-2013,2013,Aston Villa,Premier League,Matthew Lowton,ENG,DF,23,1989.0,36.3,2.0,,4.0,,,0.11,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a9c05db/Matthew-Lowton
+2012-2013,2013,Aston Villa,Premier League,Nathan Baker,ENG,DF,21,1991.0,22.3,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b18af9e3/Nathan-Baker
+2012-2013,2013,Aston Villa,Premier League,Nathan Delfouneso,ENG,"FW,MF",21,1991.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/49ae4072/Nathan-Delfouneso
+2012-2013,2013,Aston Villa,Premier League,Ron Vlaar,NED,DF,27,1985.0,26.6,2.0,,4.0,,,0.15,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/366f6f12/Ron-Vlaar
+2012-2013,2013,Aston Villa,Premier League,Shay Given,IRL,GK,36,1976.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0db918ff/Shay-Given
+2012-2013,2013,Aston Villa,Premier League,Simon Dawkins,JAM,"FW,MF",24,1987.0,0.8,0.0,,1.0,,,1.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9db762f1/Simon-Dawkins
+2012-2013,2013,Aston Villa,Premier League,Stephen Ireland,IRL,MF,25,1986.0,8.7,0.0,,3.0,,,0.35,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bcf30f17/Stephen-Ireland
+2012-2013,2013,Aston Villa,Premier League,Yacouba Sylla,MLI,MF,21,1990.0,6.6,0.0,,2.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f121f4b7/Yacouba-Sylla
+2012-2013,2013,Chelsea,Premier League,Ashley Cole,ENG,DF,31,1980.0,31.0,1.0,,2.0,,,0.06,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/be091289/Ashley-Cole
+2012-2013,2013,Chelsea,Premier League,Branislav Ivanović,SRB,DF,28,1984.0,32.7,5.0,,7.0,,,0.21,,0.71,,0.0,0.0,,,,,,,https://fbref.com/en/players/85f8571a/Branislav-Ivanovic
+2012-2013,2013,Chelsea,Premier League,César Azpilicueta,ESP,"DF,MF",22,1989.0,24.4,0.0,,4.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/53cad200/Cesar-Azpilicueta
+2012-2013,2013,Chelsea,Premier League,Daniel Sturridge,ENG,"FW,MF",22,1989.0,1.9,1.0,,5.0,,,2.68,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b7ec703/Daniel-Sturridge
+2012-2013,2013,Chelsea,Premier League,David Luiz,BRA,"DF,MF",25,1987.0,29.2,2.0,,18.0,,,0.62,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0e27d1a/David-Luiz
+2012-2013,2013,Chelsea,Premier League,Demba Ba,SEN,FW,27,1985.0,9.6,2.0,,24.0,,,2.49,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b683d09/Demba-Ba
+2012-2013,2013,Chelsea,Premier League,Eden Hazard,BEL,"FW,MF",21,1991.0,29.2,9.0,,33.0,,,1.13,,0.21,,2.0,2.0,,,,,,,https://fbref.com/en/players/a39bb753/Eden-Hazard
+2012-2013,2013,Chelsea,Premier League,Fernando Torres,ESP,FW,28,1984.0,28.6,8.0,,31.0,,,1.08,,0.23,,1.0,1.0,,,,,,,https://fbref.com/en/players/bdf7b97d/Fernando-Torres
+2012-2013,2013,Chelsea,Premier League,Frank Lampard,ENG,MF,34,1978.0,21.2,15.0,,40.0,,,1.89,,0.25,,5.0,6.0,,,,,,,https://fbref.com/en/players/268df6b1/Frank-Lampard
+2012-2013,2013,Chelsea,Premier League,Gary Cahill,ENG,DF,26,1985.0,24.7,2.0,,7.0,,,0.28,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/7914b9fe/Gary-Cahill
+2012-2013,2013,Chelsea,Premier League,John Obi Mikel,NGA,MF,25,1987.0,18.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/424d5f72/John-Obi-Mikel
+2012-2013,2013,Chelsea,Premier League,John Terry,ENG,DF,31,1980.0,10.6,4.0,,4.0,,,0.38,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/68517cfd/John-Terry
+2012-2013,2013,Chelsea,Premier League,Juan Mata,ESP,"FW,MF",24,1988.0,30.3,11.0,,30.0,,,0.99,,0.37,,0.0,0.0,,,,,,,https://fbref.com/en/players/29733c72/Juan-Mata
+2012-2013,2013,Chelsea,Premier League,Lucas Piazon,BRA,"FW,MF",18,1994.0,0.2,0.0,,1.0,,,5.29,,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/f201798c/Lucas-Piazon
+2012-2013,2013,Chelsea,Premier League,Marko Marin,GER,"FW,MF",23,1989.0,1.6,1.0,,3.0,,,1.87,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/a022e78c/Marko-Marin
+2012-2013,2013,Chelsea,Premier League,Nathan Aké,NED,"DF,MF",17,1995.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/eaeca114/Nathan-Ake
+2012-2013,2013,Chelsea,Premier League,Oriol Romeu,ESP,MF,20,1991.0,2.6,0.0,,1.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b511457/Oriol-Romeu
+2012-2013,2013,Chelsea,Premier League,Oscar,BRA,MF,20,1991.0,25.5,4.0,,24.0,,,0.94,,0.13,,1.0,1.0,,,,,,,https://fbref.com/en/players/57fe98dd/Oscar
+2012-2013,2013,Chelsea,Premier League,Paulo Ferreira,POR,DF,33,1979.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ca16d65/Paulo-Ferreira
+2012-2013,2013,Chelsea,Premier League,Petr Čech,CZE,GK,30,1982.0,35.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/71672fa0/Petr-Cech
+2012-2013,2013,Chelsea,Premier League,Ramires,BRA,MF,25,1987.0,28.0,5.0,,13.0,,,0.46,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/4cce2c67/Ramires
+2012-2013,2013,Chelsea,Premier League,Raul Meireles,POR,MF,29,1983.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e767cd27/Raul-Meireles
+2012-2013,2013,Chelsea,Premier League,Ross Turnbull,ENG,GK,27,1985.0,2.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6db380ef/Ross-Turnbull
+2012-2013,2013,Chelsea,Premier League,Ryan Bertrand,ENG,"DF,MF",22,1989.0,14.3,0.0,,3.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/01226327/Ryan-Bertrand
+2012-2013,2013,Chelsea,Premier League,Victor Moses,NGA,"DF,FW",21,1990.0,12.5,1.0,,7.0,,,0.56,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/e726e11e/Victor-Moses
+2012-2013,2013,Chelsea,Premier League,Yossi Benayoun,ISR,MF,32,1980.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8414bb13/Yossi-Benayoun
+2012-2013,2013,Everton,Premier League,Apostolos Vellios,GRE,FW,20,1992.0,0.7,0.0,,1.0,,,1.48,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/44918bf5/Apostolos-Vellios
+2012-2013,2013,Everton,Premier League,Bryan Oviedo,CRC,"DF,MF",22,1990.0,2.7,0.0,,2.0,,,0.74,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/31faf295/Bryan-Oviedo
+2012-2013,2013,Everton,Premier League,Darron Gibson,IRL,MF,24,1987.0,20.0,1.0,,8.0,,,0.4,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0e72e1c/Darron-Gibson
+2012-2013,2013,Everton,Premier League,John Heitinga,NED,"DF,MF",28,1983.0,17.9,0.0,,3.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2661360d/John-Heitinga
+2012-2013,2013,Everton,Premier League,Ján Mucha,SVK,GK,29,1982.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1fa82e32/Jan-Mucha
+2012-2013,2013,Everton,Premier League,Kevin Mirallas,BEL,"FW,MF",24,1987.0,20.3,6.0,,35.0,,,1.73,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa51343f/Kevin-Mirallas
+2012-2013,2013,Everton,Premier League,Leighton Baines,ENG,DF,27,1984.0,38.0,5.0,,16.0,,,0.42,,0.19,,2.0,2.0,,,,,,,https://fbref.com/en/players/b18095b6/Leighton-Baines
+2012-2013,2013,Everton,Premier League,Leon Osman,ENG,MF,31,1981.0,35.3,5.0,,32.0,,,0.91,,0.16,,0.0,0.0,,,,,,,https://fbref.com/en/players/a014c247/Leon-Osman
+2012-2013,2013,Everton,Premier League,Magaye Gueye,FRA,"FW,MF",22,1990.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/82b85f5a/Magaye-Gueye
+2012-2013,2013,Everton,Premier League,Marouane Fellaini,BEL,MF,24,1987.0,30.9,11.0,,43.0,,,1.39,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/87575fd9/Marouane-Fellaini
+2012-2013,2013,Everton,Premier League,Nikica Jelavić,CRO,FW,26,1985.0,27.0,7.0,,34.0,,,1.26,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a29f38c/Nikica-Jelavic
+2012-2013,2013,Everton,Premier League,Phil Jagielka,ENG,"DF,MF",29,1982.0,35.0,2.0,,9.0,,,0.26,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/3233eefd/Phil-Jagielka
+2012-2013,2013,Everton,Premier League,Phil Neville,ENG,"DF,MF",35,1977.0,17.2,0.0,,2.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3db5e0ec/Phil-Neville
+2012-2013,2013,Everton,Premier League,Ross Barkley,ENG,MF,18,1993.0,2.3,0.0,,2.0,,,0.86,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3a24769f/Ross-Barkley
+2012-2013,2013,Everton,Premier League,Shane Duffy,IRL,"DF,MF",20,1992.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7314bba4/Shane-Duffy
+2012-2013,2013,Everton,Premier League,Steven Naismith,SCO,"FW,MF",25,1986.0,14.3,4.0,,11.0,,,0.77,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e98c186/Steven-Naismith
+2012-2013,2013,Everton,Premier League,Steven Pienaar,RSA,MF,30,1982.0,34.0,6.0,,26.0,,,0.77,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/8056f6e6/Steven-Pienaar
+2012-2013,2013,Everton,Premier League,Sylvain Distin,FRA,DF,34,1977.0,31.5,0.0,,6.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/002d06bb/Sylvain-Distin
+2012-2013,2013,Everton,Premier League,Séamus Coleman,IRL,"DF,MF",23,1988.0,24.1,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0420d84f/Seamus-Coleman
+2012-2013,2013,Everton,Premier League,Thomas Hitzlsperger,GER,MF,30,1982.0,3.9,0.0,,2.0,,,0.51,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2757060a/Thomas-Hitzlsperger
+2012-2013,2013,Everton,Premier League,Tim Howard,USA,GK,33,1979.0,36.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c444465e/Tim-Howard
+2012-2013,2013,Everton,Premier League,Tony Hibbert,ENG,DF,31,1981.0,4.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c878c4bf/Tony-Hibbert
+2012-2013,2013,Everton,Premier League,Victor Anichebe,NGA,FW,24,1988.0,19.0,6.0,,33.0,,,1.73,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/4aed5c19/Victor-Anichebe
+2012-2013,2013,Fulham,Premier League,Aaron Hughes,NIR,DF,32,1979.0,23.5,0.0,,3.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/dccccccc/Aaron-Hughes
+2012-2013,2013,Fulham,Premier League,Alex Smith,ENG,DF,20,1991.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c8af6eb/Alex-Smith
+2012-2013,2013,Fulham,Premier League,Alexander Kačaniklić,SWE,"FW,MF",20,1991.0,13.9,4.0,,12.0,,,0.86,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ba3a754/Alexander-Kacaniklic
+2012-2013,2013,Fulham,Premier League,Ashkan Dejagah,IRN,"FW,MF",26,1986.0,13.3,0.0,,2.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5171db60/Ashkan-Dejagah
+2012-2013,2013,Fulham,Premier League,Brede Hangeland,NOR,DF,31,1981.0,33.8,0.0,,3.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cbeb80c/Brede-Hangeland
+2012-2013,2013,Fulham,Premier League,Bryan Ruiz,CRC,"FW,MF",26,1985.0,26.5,5.0,,29.0,,,1.1,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/fa6292e2/Bryan-Ruiz
+2012-2013,2013,Fulham,Premier League,Chris Baird,NIR,"DF,MF",30,1982.0,14.7,2.0,,4.0,,,0.27,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/55fd8c81/Chris-Baird
+2012-2013,2013,Fulham,Premier League,Damien Duff,IRL,"FW,MF",33,1979.0,25.9,3.0,,14.0,,,0.54,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/057a6936/Damien-Duff
+2012-2013,2013,Fulham,Premier League,David Stockdale,ENG,GK,26,1985.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc168826/David-Stockdale
+2012-2013,2013,Fulham,Premier League,Dimitar Berbatov,BUL,FW,31,1981.0,31.6,15.0,,45.0,,,1.43,,0.24,,4.0,4.0,,,,,,,https://fbref.com/en/players/f5781978/Dimitar-Berbatov
+2012-2013,2013,Fulham,Premier League,Emmanuel Frimpong,GHA,MF,20,1992.0,2.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/524617b5/Emmanuel-Frimpong
+2012-2013,2013,Fulham,Premier League,Eyong Enoh,CMR,MF,26,1986.0,7.7,0.0,,1.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3dcab48/Eyong-Enoh
+2012-2013,2013,Fulham,Premier League,Giorgos Karagounis,GRE,MF,35,1977.0,17.1,1.0,,10.0,,,0.59,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed2192d0/Giorgos-Karagounis
+2012-2013,2013,Fulham,Premier League,Hugo Rodallega,COL,FW,27,1985.0,16.8,3.0,,25.0,,,1.49,,0.12,,0.0,0.0,,,,,,,https://fbref.com/en/players/9683d0b2/Hugo-Rodallega
+2012-2013,2013,Fulham,Premier League,John Arne Riise,NOR,"DF,MF",31,1980.0,28.1,0.0,,10.0,,,0.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9bf988c2/John-Arne-Riise
+2012-2013,2013,Fulham,Premier League,Kerim Frei,TUR,"FW,MF",18,1993.0,2.6,0.0,,1.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/729e3e14/Kerim-Frei
+2012-2013,2013,Fulham,Premier League,Kieran Richardson,ENG,"DF,MF",27,1984.0,9.1,1.0,,4.0,,,0.44,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2bf40b4/Kieran-Richardson
+2012-2013,2013,Fulham,Premier League,Mahamadou Diarra,MLI,MF,31,1981.0,6.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a6c3ade/Mahamadou-Diarra
+2012-2013,2013,Fulham,Premier League,Mark Schwarzer,AUS,GK,39,1972.0,36.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/da409c6f/Mark-Schwarzer
+2012-2013,2013,Fulham,Premier League,Matthew Briggs,GUY,DF,21,1991.0,3.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/182c89db/Matthew-Briggs
+2012-2013,2013,Fulham,Premier League,Mladen Petrić,CRO,FW,31,1981.0,9.8,5.0,,15.0,,,1.52,,0.27,,1.0,1.0,,,,,,,https://fbref.com/en/players/2cc63c53/Mladen-Petric
+2012-2013,2013,Fulham,Premier League,Mousa Dembélé,BEL,MF,25,1987.0,2.0,0.0,,2.0,,,1.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7ee69fb/Mousa-Dembele
+2012-2013,2013,Fulham,Premier League,Pajtim Kasami,SUI,"FW,MF",20,1992.0,0.3,0.0,,2.0,,,7.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc8c588f/Pajtim-Kasami
+2012-2013,2013,Fulham,Premier League,Philippe Senderos,SUI,DF,27,1985.0,18.7,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b1d82fc2/Philippe-Senderos
+2012-2013,2013,Fulham,Premier League,Sascha Riether,GER,"DF,MF",29,1983.0,33.8,1.0,,2.0,,,0.06,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/3cb009c5/Sascha-Riether
+2012-2013,2013,Fulham,Premier League,Stanislav Manolev,BUL,"DF,MF",26,1985.0,4.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/42138efa/Stanislav-Manolev
+2012-2013,2013,Fulham,Premier League,Stephen Kelly,IRL,DF,28,1983.0,1.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d7dd756/Stephen-Kelly
+2012-2013,2013,Fulham,Premier League,Steve Sidwell,ENG,MF,29,1982.0,23.4,4.0,,15.0,,,0.64,,0.2,,1.0,1.0,,,,,,,https://fbref.com/en/players/ed083afd/Steve-Sidwell
+2012-2013,2013,Fulham,Premier League,Urby Emanuelson,NED,"DF,FW",26,1986.0,7.2,1.0,,4.0,,,0.55,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/66e83563/Urby-Emanuelson
+2012-2013,2013,Liverpool,Premier League,Andre Wisdom,ENG,DF,19,1993.0,11.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab6a3628/Andre-Wisdom
+2012-2013,2013,Liverpool,Premier League,Andy Carroll,ENG,FW,23,1989.0,0.2,0.0,,1.0,,,4.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b581987a/Andy-Carroll
+2012-2013,2013,Liverpool,Premier League,Brad Jones,AUS,GK,30,1982.0,7.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ffc1c226/Brad-Jones
+2012-2013,2013,Liverpool,Premier League,Conor Coady,ENG,"DF,MF",19,1993.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2928dca2/Conor-Coady
+2012-2013,2013,Liverpool,Premier League,Daniel Agger,DEN,DF,27,1984.0,34.4,3.0,,11.0,,,0.32,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1ea4af0/Daniel-Agger
+2012-2013,2013,Liverpool,Premier League,Daniel Sturridge,ENG,"FW,MF",22,1989.0,12.1,10.0,,34.0,,,2.82,,0.26,,1.0,1.0,,,,,,,https://fbref.com/en/players/1b7ec703/Daniel-Sturridge
+2012-2013,2013,Liverpool,Premier League,Fabio Borini,ITA,"FW,MF",21,1991.0,5.7,1.0,,9.0,,,1.58,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef5b337e/Fabio-Borini
+2012-2013,2013,Liverpool,Premier League,Glen Johnson,ENG,DF,27,1984.0,35.8,1.0,,14.0,,,0.39,,0.07,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cceca90/Glen-Johnson
+2012-2013,2013,Liverpool,Premier League,Jamie Carragher,ENG,"DF,MF",34,1978.0,17.1,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0ebce19/Jamie-Carragher
+2012-2013,2013,Liverpool,Premier League,Joe Allen,WAL,MF,22,1990.0,21.3,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9feb8f24/Joe-Allen
+2012-2013,2013,Liverpool,Premier League,Joe Cole,ENG,MF,30,1981.0,1.9,1.0,,3.0,,,1.57,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c2f117b/Joe-Cole
+2012-2013,2013,Liverpool,Premier League,Jonjo Shelvey,ENG,MF,20,1992.0,10.3,1.0,,19.0,,,1.85,,0.05,,0.0,0.0,,,,,,,https://fbref.com/en/players/3727dd3c/Jonjo-Shelvey
+2012-2013,2013,Liverpool,Premier League,Jordan Henderson,ENG,MF,22,1990.0,17.1,5.0,,18.0,,,1.06,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/935e6b8f/Jordan-Henderson
+2012-2013,2013,Liverpool,Premier League,Jordon Ibe,ENG,"FW,MF",16,1995.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f736ed2/Jordon-Ibe
+2012-2013,2013,Liverpool,Premier League,José Enrique,ESP,DF,26,1986.0,25.1,2.0,,10.0,,,0.4,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/d56364d5/Jose-Enrique
+2012-2013,2013,Liverpool,Premier League,Lucas Leiva,BRA,MF,25,1987.0,21.6,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c78b5ed/Lucas-Leiva
+2012-2013,2013,Liverpool,Premier League,Luis Suárez,URU,FW,25,1987.0,32.8,23.0,,74.0,,,2.26,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6154613/Luis-Suarez
+2012-2013,2013,Liverpool,Premier League,Martin Kelly,ENG,"DF,MF",22,1990.0,3.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7492450/Martin-Kelly
+2012-2013,2013,Liverpool,Premier League,Martin Škrtel,SVK,DF,27,1984.0,23.1,2.0,,4.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/defb905a/Martin-Skrtel
+2012-2013,2013,Liverpool,Premier League,Nuri Şahin,TUR,MF,23,1988.0,5.0,1.0,,1.0,,,0.2,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4081572/Nuri-Sahin
+2012-2013,2013,Liverpool,Premier League,Oussama Assaidi,MAR,"FW,MF",23,1988.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/483322fe/Oussama-Assaidi
+2012-2013,2013,Liverpool,Premier League,Pepe Reina,ESP,GK,29,1982.0,31.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e358587b/Pepe-Reina
+2012-2013,2013,Liverpool,Premier League,Philippe Coutinho,BRA,"FW,MF",20,1992.0,10.3,3.0,,24.0,,,2.34,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ef89a37/Philippe-Coutinho
+2012-2013,2013,Liverpool,Premier League,Raheem Sterling,ENG,"FW,MF",17,1994.0,19.4,2.0,,9.0,,,0.46,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/b400bde0/Raheem-Sterling
+2012-2013,2013,Liverpool,Premier League,Sebastián Coates,URU,DF,21,1990.0,2.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1fbbfbde/Sebastian-Coates
+2012-2013,2013,Liverpool,Premier League,Steven Gerrard,ENG,MF,32,1980.0,35.8,9.0,,40.0,,,1.12,,0.13,,4.0,5.0,,,,,,,https://fbref.com/en/players/caeb5442/Steven-Gerrard
+2012-2013,2013,Liverpool,Premier League,Stewart Downing,ENG,"FW,MF",28,1984.0,24.3,3.0,,16.0,,,0.66,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/b13c4620/Stewart-Downing
+2012-2013,2013,Liverpool,Premier League,Suso,ESP,"FW,MF",18,1993.0,6.7,0.0,,6.0,,,0.9,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e219ad2/Suso
+2012-2013,2013,Manchester City,Premier League,Abdul Razak,CIV,MF,19,1992.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e61927c/Abdul-Razak
+2012-2013,2013,Manchester City,Premier League,Aleksandar Kolarov,SRB,DF,26,1985.0,11.7,1.0,,8.0,,,0.68,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/eda40760/Aleksandar-Kolarov
+2012-2013,2013,Manchester City,Premier League,Carlos Tevez,ARG,"FW,MF",28,1984.0,26.6,11.0,,51.0,,,1.92,,0.18,,2.0,2.0,,,,,,,https://fbref.com/en/players/c1a26d43/Carlos-Tevez
+2012-2013,2013,Manchester City,Premier League,David Silva,ESP,"FW,MF",26,1986.0,27.9,4.0,,22.0,,,0.79,,0.18,,0.0,1.0,,,,,,,https://fbref.com/en/players/e2716bd0/David-Silva
+2012-2013,2013,Manchester City,Premier League,Edin Džeko,BIH,FW,26,1986.0,20.2,14.0,,43.0,,,2.12,,0.33,,0.0,1.0,,,,,,,https://fbref.com/en/players/3bb7f478/Edin-Dzeko
+2012-2013,2013,Manchester City,Premier League,Gareth Barry,ENG,MF,31,1981.0,26.6,1.0,,9.0,,,0.34,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/7dbbe367/Gareth-Barry
+2012-2013,2013,Manchester City,Premier League,Gaël Clichy,FRA,DF,27,1985.0,25.9,0.0,,4.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/450ad405/Gael-Clichy
+2012-2013,2013,Manchester City,Premier League,Jack Rodwell,ENG,"DF,MF",21,1991.0,5.5,2.0,,10.0,,,1.81,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/a07579ee/Jack-Rodwell
+2012-2013,2013,Manchester City,Premier League,James Milner,ENG,"DF,MF",26,1986.0,19.2,4.0,,15.0,,,0.78,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f90f6b8/James-Milner
+2012-2013,2013,Manchester City,Premier League,Javi García,ESP,"DF,MF",25,1987.0,16.6,2.0,,5.0,,,0.3,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/167c1bb0/Javi-Garcia
+2012-2013,2013,Manchester City,Premier League,Joe Hart,ENG,GK,25,1987.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cb4f24c6/Joe-Hart
+2012-2013,2013,Manchester City,Premier League,Joleon Lescott,ENG,DF,29,1982.0,17.2,1.0,,1.0,,,0.06,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/62393d3b/Joleon-Lescott
+2012-2013,2013,Manchester City,Premier League,Karim Rekik,NED,DF,17,1994.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3376a776/Karim-Rekik
+2012-2013,2013,Manchester City,Premier League,Kolo Touré,CIV,DF,31,1981.0,10.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3301c9f4/Kolo-Toure
+2012-2013,2013,Manchester City,Premier League,Maicon Sisenando,BRA,DF,31,1981.0,5.8,0.0,,3.0,,,0.52,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbc5d136/Maicon-Sisenando
+2012-2013,2013,Manchester City,Premier League,Mario Balotelli,ITA,FW,21,1990.0,6.6,1.0,,6.0,,,0.92,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ff07990/Mario-Balotelli
+2012-2013,2013,Manchester City,Premier League,Matija Nastasić,SRB,DF,19,1993.0,20.2,0.0,,4.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f35430a4/Matija-Nastasic
+2012-2013,2013,Manchester City,Premier League,Micah Richards,ENG,DF,24,1988.0,6.8,0.0,,4.0,,,0.59,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff87875a/Micah-Richards
+2012-2013,2013,Manchester City,Premier League,Nigel de Jong,NED,MF,27,1984.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0e209bc/Nigel-de-Jong
+2012-2013,2013,Manchester City,Premier League,Pablo Zabaleta,ARG,"DF,MF",27,1985.0,29.4,2.0,,12.0,,,0.41,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/6813ac34/Pablo-Zabaleta
+2012-2013,2013,Manchester City,Premier League,Samir Nasri,FRA,"FW,MF",25,1987.0,20.0,2.0,,11.0,,,0.55,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/165bed61/Samir-Nasri
+2012-2013,2013,Manchester City,Premier League,Scott Sinclair,ENG,"FW,MF",23,1989.0,2.2,0.0,,1.0,,,0.45,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/273c483b/Scott-Sinclair
+2012-2013,2013,Manchester City,Premier League,Sergio Agüero,ARG,FW,24,1988.0,21.6,12.0,,41.0,,,1.9,,0.24,,2.0,2.0,,,,,,,https://fbref.com/en/players/4d034881/Sergio-Aguero
+2012-2013,2013,Manchester City,Premier League,Vincent Kompany,BEL,DF,26,1986.0,24.9,1.0,,4.0,,,0.16,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2bff301/Vincent-Kompany
+2012-2013,2013,Manchester City,Premier League,Yaya Touré,CIV,MF,29,1983.0,31.4,6.0,,31.0,,,0.99,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/c204f844/Yaya-Toure
+2012-2013,2013,Manchester Utd,Premier League,Alexander Büttner,NED,"DF,MF",23,1989.0,4.3,2.0,,3.0,,,0.7,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/a44f7c60/Alexander-Buttner
+2012-2013,2013,Manchester Utd,Premier League,Anders Lindegaard,DEN,GK,28,1984.0,10.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/636f1a28/Anders-Lindegaard
+2012-2013,2013,Manchester Utd,Premier League,Anderson,BRA,MF,24,1988.0,9.2,1.0,,3.0,,,0.33,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ffcbeb74/Anderson
+2012-2013,2013,Manchester Utd,Premier League,Antonio Valencia,ECU,"DF,MF",26,1985.0,24.5,1.0,,3.0,,,0.12,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/08aa17d0/Antonio-Valencia
+2012-2013,2013,Manchester Utd,Premier League,Ashley Young,ENG,"DF,FW",27,1985.0,15.2,0.0,,12.0,,,0.79,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/be927d03/Ashley-Young
+2012-2013,2013,Manchester Utd,Premier League,Chris Smalling,ENG,DF,22,1989.0,11.3,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6964eb6/Chris-Smalling
+2012-2013,2013,Manchester Utd,Premier League,Danny Welbeck,ENG,"FW,MF",21,1990.0,14.5,1.0,,12.0,,,0.83,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce5143da/Danny-Welbeck
+2012-2013,2013,Manchester Utd,Premier League,Darren Fletcher,SCO,MF,28,1984.0,2.0,1.0,,1.0,,,0.5,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/184e4970/Darren-Fletcher
+2012-2013,2013,Manchester Utd,Premier League,David de Gea,ESP,GK,21,1990.0,28.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ba6d84e/David-de-Gea
+2012-2013,2013,Manchester Utd,Premier League,Javier Hernández,MEX,FW,24,1988.0,10.6,10.0,,25.0,,,2.36,,0.4,,0.0,1.0,,,,,,,https://fbref.com/en/players/189cee7b/Javier-Hernandez
+2012-2013,2013,Manchester Utd,Premier League,Jonny Evans,NIR,DF,24,1988.0,21.1,3.0,,7.0,,,0.33,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/f8fcd2a5/Jonny-Evans
+2012-2013,2013,Manchester Utd,Premier League,Michael Carrick,ENG,MF,31,1981.0,33.8,1.0,,7.0,,,0.21,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab7263c1/Michael-Carrick
+2012-2013,2013,Manchester Utd,Premier League,Nani,POR,"FW,MF",25,1986.0,7.0,1.0,,5.0,,,0.71,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/15e9c7e6/Nani
+2012-2013,2013,Manchester Utd,Premier League,Nemanja Vidić,SRB,DF,30,1981.0,18.0,1.0,,2.0,,,0.11,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b30b37e/Nemanja-Vidic
+2012-2013,2013,Manchester Utd,Premier League,Nick Powell,ENG,"FW,MF",18,1994.0,0.4,1.0,,1.0,,,2.81,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/05ca4fcb/Nick-Powell
+2012-2013,2013,Manchester Utd,Premier League,Patrice Evra,FRA,DF,31,1981.0,34.0,4.0,,12.0,,,0.35,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/51a3caf1/Patrice-Evra
+2012-2013,2013,Manchester Utd,Premier League,Paul Scholes,ENG,MF,37,1974.0,8.6,1.0,,5.0,,,0.58,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/24a3a72c/Paul-Scholes
+2012-2013,2013,Manchester Utd,Premier League,Phil Jones,ENG,"DF,MF",20,1992.0,13.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/def899bd/Phil-Jones
+2012-2013,2013,Manchester Utd,Premier League,Rafael,BRA,"DF,MF",22,1990.0,25.7,3.0,,5.0,,,0.19,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a1f2e1c/Rafael
+2012-2013,2013,Manchester Utd,Premier League,Rio Ferdinand,ENG,DF,33,1978.0,25.8,1.0,,1.0,,,0.04,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/52465662/Rio-Ferdinand
+2012-2013,2013,Manchester Utd,Premier League,Robin van Persie,NED,FW,28,1983.0,34.7,26.0,,70.0,,,2.02,,0.33,,3.0,4.0,,,,,,,https://fbref.com/en/players/3fcab3a8/Robin-van-Persie
+2012-2013,2013,Manchester Utd,Premier League,Ryan Giggs,WAL,"FW,MF",38,1973.0,13.0,2.0,,7.0,,,0.54,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/561de8d0/Ryan-Giggs
+2012-2013,2013,Manchester Utd,Premier League,Shinji Kagawa,JPN,"FW,MF",23,1989.0,14.6,6.0,,11.0,,,0.75,,0.55,,0.0,0.0,,,,,,,https://fbref.com/en/players/5afafbfe/Shinji-Kagawa
+2012-2013,2013,Manchester Utd,Premier League,Tom Cleverley,ENG,MF,22,1989.0,16.1,2.0,,6.0,,,0.37,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cdd8245/Tom-Cleverley
+2012-2013,2013,Manchester Utd,Premier League,Wayne Rooney,ENG,"FW,MF",26,1985.0,22.4,12.0,,44.0,,,1.97,,0.25,,1.0,2.0,,,,,,,https://fbref.com/en/players/f07be45a/Wayne-Rooney
+2012-2013,2013,Newcastle Utd,Premier League,Adam Campbell,ENG,"FW,MF",17,1995.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e3aa211f/Adam-Campbell
+2012-2013,2013,Newcastle Utd,Premier League,Cheick Tioté,CIV,MF,26,1986.0,19.5,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1270968/Cheick-Tiote
+2012-2013,2013,Newcastle Utd,Premier League,Dan Gosling,ENG,"DF,MF",22,1990.0,0.5,0.0,,1.0,,,2.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7fec31a0/Dan-Gosling
+2012-2013,2013,Newcastle Utd,Premier League,Danny Simpson,ENG,DF,25,1987.0,16.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3201b03d/Danny-Simpson
+2012-2013,2013,Newcastle Utd,Premier League,Davide Santon,ITA,DF,21,1991.0,29.3,1.0,,11.0,,,0.38,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/88c89891/Davide-Santon
+2012-2013,2013,Newcastle Utd,Premier League,Demba Ba,SEN,FW,27,1985.0,18.5,13.0,,39.0,,,2.11,,0.31,,1.0,1.0,,,,,,,https://fbref.com/en/players/8b683d09/Demba-Ba
+2012-2013,2013,Newcastle Utd,Premier League,Fabricio Coloccini,ARG,"DF,MF",30,1982.0,21.3,0.0,,3.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/78b3399f/Fabricio-Coloccini
+2012-2013,2013,Newcastle Utd,Premier League,Gabriel Obertan,FRA,"FW,MF",23,1989.0,4.6,0.0,,5.0,,,1.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/adc264a8/Gabriel-Obertan
+2012-2013,2013,Newcastle Utd,Premier League,Gaël Bigirimana,BDI,MF,18,1993.0,4.6,1.0,,3.0,,,0.65,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/b48778f2/Gael-Bigirimana
+2012-2013,2013,Newcastle Utd,Premier League,Hatem Ben Arfa,FRA,"FW,MF",25,1987.0,16.2,4.0,,17.0,,,1.05,,0.12,,2.0,2.0,,,,,,,https://fbref.com/en/players/74dc806c/Hatem-Ben-Arfa
+2012-2013,2013,Newcastle Utd,Premier League,James Perch,ENG,"DF,MF",26,1985.0,20.2,1.0,,4.0,,,0.2,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c461de51/James-Perch
+2012-2013,2013,Newcastle Utd,Premier League,James Tavernier,ENG,DF,20,1991.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/be765073/James-Tavernier
+2012-2013,2013,Newcastle Utd,Premier League,Jonás Gutiérrez,ARG,MF,29,1983.0,32.1,1.0,,7.0,,,0.22,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/816fd91c/Jonas-Gutierrez
+2012-2013,2013,Newcastle Utd,Premier League,Mapou Yanga-Mbiwa,FRA,DF,23,1989.0,11.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/20573d10/Mapou-Yanga-Mbiwa
+2012-2013,2013,Newcastle Utd,Premier League,Massadio Haïdara,MLI,"DF,MF",19,1992.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5167c97e/Massadio-Haidara
+2012-2013,2013,Newcastle Utd,Premier League,Mathieu Debuchy,FRA,DF,27,1985.0,13.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/92232aad/Mathieu-Debuchy
+2012-2013,2013,Newcastle Utd,Premier League,Mike Williamson,ENG,DF,28,1983.0,19.0,0.0,,4.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/98fbb38d/Mike-Williamson
+2012-2013,2013,Newcastle Utd,Premier League,Moussa Sissoko,FRA,MF,22,1989.0,11.9,3.0,,8.0,,,0.67,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/2acd49b9/Moussa-Sissoko
+2012-2013,2013,Newcastle Utd,Premier League,Nile Ranger,ENG,FW,21,1991.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/161e95ac/Nile-Ranger
+2012-2013,2013,Newcastle Utd,Premier League,Papiss Cissé,SEN,FW,27,1985.0,33.3,8.0,,35.0,,,1.05,,0.23,,0.0,1.0,,,,,,,https://fbref.com/en/players/40f3ff51/Papiss-Cisse
+2012-2013,2013,Newcastle Utd,Premier League,Rob Elliot,IRL,GK,26,1986.0,9.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b1b25949/Rob-Elliot
+2012-2013,2013,Newcastle Utd,Premier League,Ryan Taylor,ENG,"DF,MF",27,1984.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c6dd7bc/Ryan-Taylor
+2012-2013,2013,Newcastle Utd,Premier League,Sammy Ameobi,ENG,"FW,MF",20,1992.0,2.6,0.0,,1.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/acd61628/Sammy-Ameobi
+2012-2013,2013,Newcastle Utd,Premier League,Shane Ferguson,NIR,"DF,MF",21,1991.0,3.8,0.0,,1.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0f6ddc3/Shane-Ferguson
+2012-2013,2013,Newcastle Utd,Premier League,Shola Ameobi,NGA,FW,30,1981.0,7.6,1.0,,12.0,,,1.57,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/e79a368b/Shola-Ameobi
+2012-2013,2013,Newcastle Utd,Premier League,Steve Harper,ENG,GK,37,1975.0,5.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a98f1d52/Steve-Harper
+2012-2013,2013,Newcastle Utd,Premier League,Steven Taylor,ENG,DF,26,1986.0,23.7,0.0,,7.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f9ba8ca/Steven-Taylor
+2012-2013,2013,Newcastle Utd,Premier League,Sylvain Marveaux,FRA,"FW,MF",26,1986.0,11.2,1.0,,6.0,,,0.54,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ef705ab/Sylvain-Marveaux
+2012-2013,2013,Newcastle Utd,Premier League,Tim Krul,NED,GK,24,1988.0,23.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f23f9d20/Tim-Krul
+2012-2013,2013,Newcastle Utd,Premier League,Vurnon Anita,CUW,"DF,MF",23,1989.0,19.3,0.0,,4.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2d368fd5/Vurnon-Anita
+2012-2013,2013,Newcastle Utd,Premier League,Yoan Gouffran,FRA,"FW,MF",26,1986.0,11.6,3.0,,17.0,,,1.47,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/a28d181a/Yoan-Gouffran
+2012-2013,2013,Newcastle Utd,Premier League,Yohan Cabaye,FRA,MF,26,1986.0,23.5,6.0,,21.0,,,0.89,,0.24,,1.0,1.0,,,,,,,https://fbref.com/en/players/ad7b19ef/Yohan-Cabaye
+2012-2013,2013,Norwich City,Premier League,Alexander Tettey,NOR,MF,26,1986.0,21.2,0.0,,4.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/75566759/Alexander-Tettey
+2012-2013,2013,Norwich City,Premier League,Andrew Surman,ENG,MF,25,1986.0,3.0,0.0,,3.0,,,1.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7d41b619/Andrew-Surman
+2012-2013,2013,Norwich City,Premier League,Anthony Pilkington,IRL,"FW,MF",24,1988.0,24.0,5.0,,18.0,,,0.75,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/b31af577/Anthony-Pilkington
+2012-2013,2013,Norwich City,Premier League,Bradley Johnson,ENG,"DF,MF",25,1987.0,35.8,1.0,,11.0,,,0.31,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0d9bbbe/Bradley-Johnson
+2012-2013,2013,Norwich City,Premier League,Chris Martin,SCO,FW,23,1988.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c21e39f9/Chris-Martin
+2012-2013,2013,Norwich City,Premier League,David Fox,ENG,MF,28,1983.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/102a7473/David-Fox
+2012-2013,2013,Norwich City,Premier League,Elliott Bennett,ENG,"DF,MF",23,1988.0,10.4,1.0,,2.0,,,0.19,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/02c9ea40/Elliott-Bennett
+2012-2013,2013,Norwich City,Premier League,Grant Holt,ENG,FW,31,1981.0,28.5,8.0,,21.0,,,0.74,,0.33,,1.0,2.0,,,,,,,https://fbref.com/en/players/1b64c1b2/Grant-Holt
+2012-2013,2013,Norwich City,Premier League,Harry Kane,ENG,FW,19,1993.0,1.5,0.0,,2.0,,,1.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/21a66f6a/Harry-Kane
+2012-2013,2013,Norwich City,Premier League,Javier Garrido,ESP,DF,27,1985.0,33.7,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b142ce5/Javier-Garrido
+2012-2013,2013,Norwich City,Premier League,John Ruddy,ENG,GK,25,1986.0,14.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/da8b19e2/John-Ruddy
+2012-2013,2013,Norwich City,Premier League,Jonny Howson,ENG,"DF,MF",24,1988.0,22.7,2.0,,7.0,,,0.31,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/08b10f50/Jonny-Howson
+2012-2013,2013,Norwich City,Premier League,Kei Kamara,SLE,FW,27,1984.0,7.3,1.0,,9.0,,,1.23,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e3f3809/Kei-Kamara
+2012-2013,2013,Norwich City,Premier League,Lee Camp,NIR,GK,27,1984.0,2.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/df4b8b69/Lee-Camp
+2012-2013,2013,Norwich City,Premier League,Leon Barnett,ENG,DF,26,1985.0,6.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/76854cdf/Leon-Barnett
+2012-2013,2013,Norwich City,Premier League,Luciano Becchio,ARG,FW,28,1983.0,1.9,0.0,,1.0,,,0.53,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b3d4028/Luciano-Becchio
+2012-2013,2013,Norwich City,Premier League,Marc Tierney,ENG,DF,26,1985.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4c01c38/Marc-Tierney
+2012-2013,2013,Norwich City,Premier League,Mark Bunn,ENG,GK,27,1984.0,20.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6738b6c/Mark-Bunn
+2012-2013,2013,Norwich City,Premier League,Michael Turner,ENG,DF,28,1983.0,24.7,3.0,,4.0,,,0.16,,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/422a65eb/Michael-Turner
+2012-2013,2013,Norwich City,Premier League,Robert Snodgrass,SCO,"FW,MF",24,1987.0,33.9,6.0,,43.0,,,1.27,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f4647e9/Robert-Snodgrass
+2012-2013,2013,Norwich City,Premier League,Russell Martin,SCO,DF,26,1986.0,29.9,3.0,,9.0,,,0.3,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/24952f1e/Russell-Martin
+2012-2013,2013,Norwich City,Premier League,Ryan Bennett,ENG,DF,22,1990.0,11.9,1.0,,5.0,,,0.42,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/0bad4516/Ryan-Bennett
+2012-2013,2013,Norwich City,Premier League,Simeon Jackson,CAN,FW,25,1987.0,4.5,1.0,,6.0,,,1.33,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f8bbbac/Simeon-Jackson
+2012-2013,2013,Norwich City,Premier League,Steve Morison,WAL,FW,28,1983.0,5.3,1.0,,3.0,,,0.56,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/292064fa/Steve-Morison
+2012-2013,2013,Norwich City,Premier League,Steven Whittaker,SCO,"DF,MF",28,1984.0,11.6,1.0,,2.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/06f81a8c/Steven-Whittaker
+2012-2013,2013,Norwich City,Premier League,Sébastien Bassong,CMR,DF,26,1986.0,32.9,3.0,,8.0,,,0.24,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d521662/Sebastien-Bassong
+2012-2013,2013,Norwich City,Premier League,Wes Hoolahan,IRL,MF,30,1982.0,26.8,3.0,,17.0,,,0.63,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/5236a502/Wes-Hoolahan
+2012-2013,2013,QPR,Premier League,Adel Taarabt,MAR,"FW,MF",23,1989.0,24.9,5.0,,36.0,,,1.44,,0.14,,0.0,1.0,,,,,,,https://fbref.com/en/players/47dc80f5/Adel-Taarabt
+2012-2013,2013,QPR,Premier League,Alejandro Faurlín,ARG,MF,25,1986.0,8.6,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/594d286e/Alejandro-Faurlin
+2012-2013,2013,QPR,Premier League,Andrew Johnson,ENG,FW,31,1981.0,1.5,0.0,,1.0,,,0.67,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/facd1b3e/Andrew-Johnson
+2012-2013,2013,QPR,Premier League,Andros Townsend,ENG,"FW,MF",21,1991.0,11.3,2.0,,14.0,,,1.24,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/b28bbd58/Andros-Townsend
+2012-2013,2013,QPR,Premier League,Anton Ferdinand,ENG,DF,27,1985.0,10.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d1891093/Anton-Ferdinand
+2012-2013,2013,QPR,Premier League,Armand Traoré,SEN,"DF,MF",22,1989.0,23.2,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/021ea92d/Armand-Traore
+2012-2013,2013,QPR,Premier League,Bobby Zamora,ENG,FW,31,1981.0,14.5,4.0,,12.0,,,0.83,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ddb3563/Bobby-Zamora
+2012-2013,2013,QPR,Premier League,Christopher Samba,CGO,DF,28,1984.0,10.0,0.0,,7.0,,,0.7,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e43cada1/Christopher-Samba
+2012-2013,2013,QPR,Premier League,Clint Hill,ENG,DF,33,1978.0,29.2,0.0,,5.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0936ded/Clint-Hill
+2012-2013,2013,QPR,Premier League,Djibril Cissé,FRA,FW,30,1981.0,12.3,3.0,,13.0,,,1.05,,0.23,,0.0,1.0,,,,,,,https://fbref.com/en/players/7e6917be/Djibril-Cisse
+2012-2013,2013,QPR,Premier League,Esteban Granero,ESP,MF,25,1987.0,18.4,1.0,,9.0,,,0.49,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b17ed86/Esteban-Granero
+2012-2013,2013,QPR,Premier League,Fábio,BRA,DF,22,1990.0,12.6,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bc7b4580/Fabio
+2012-2013,2013,QPR,Premier League,Jamie Mackie,SCO,"FW,MF",26,1985.0,19.0,2.0,,11.0,,,0.58,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0de6b37/Jamie-Mackie
+2012-2013,2013,QPR,Premier League,Jay Bothroyd,ENG,FW,30,1982.0,2.6,1.0,,4.0,,,1.51,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cdc5afd/Jay-Bothroyd
+2012-2013,2013,QPR,Premier League,Jermaine Jenas,ENG,MF,29,1983.0,9.0,2.0,,5.0,,,0.55,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/3149f712/Jermaine-Jenas
+2012-2013,2013,QPR,Premier League,José Bosingwa,POR,DF,29,1982.0,20.3,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/13dd442f/Jose-Bosingwa
+2012-2013,2013,QPR,Premier League,Junior Hoilett,CAN,"FW,MF",22,1990.0,16.2,1.0,,7.0,,,0.43,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/33af5b9e/Junior-Hoilett
+2012-2013,2013,QPR,Premier League,Júlio César,BRA,GK,32,1979.0,23.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f619413f/Julio-Cesar
+2012-2013,2013,QPR,Premier League,Kieron Dyer,ENG,MF,33,1978.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/90b5a2f2/Kieron-Dyer
+2012-2013,2013,QPR,Premier League,Loïc Rémy,FRA,FW,25,1987.0,12.7,6.0,,25.0,,,1.97,,0.2,,1.0,2.0,,,,,,,https://fbref.com/en/players/5c2da10f/Loic-Remy
+2012-2013,2013,QPR,Premier League,Michael Harriman,IRL,"DF,MF",19,1992.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c3e2fd0/Michael-Harriman
+2012-2013,2013,QPR,Premier League,Nedum Onuoha,ENG,DF,25,1986.0,18.0,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b28a0b5a/Nedum-Onuoha
+2012-2013,2013,QPR,Premier League,Park Ji-sung,KOR,MF,31,1981.0,14.9,0.0,,4.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3de4cb30/Park-Ji-sung
+2012-2013,2013,QPR,Premier League,Robert Green,ENG,GK,32,1980.0,14.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a350680b/Robert-Green
+2012-2013,2013,QPR,Premier League,Ryan Nelsen,NZL,DF,34,1977.0,20.9,1.0,,4.0,,,0.19,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/510f2c7c/Ryan-Nelsen
+2012-2013,2013,QPR,Premier League,Samba Diakité,MLI,MF,23,1989.0,10.4,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6bc6f173/Samba-Diakite
+2012-2013,2013,QPR,Premier League,Shaun Derry,ENG,MF,34,1977.0,12.1,0.0,,2.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e3606bf2/Shaun-Derry
+2012-2013,2013,QPR,Premier League,Shaun Wright-Phillips,ENG,"FW,MF",30,1981.0,13.8,1.0,,5.0,,,0.36,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1e0b05f/Shaun-Wright-Phillips
+2012-2013,2013,QPR,Premier League,Stéphane Mbia,CMR,"DF,MF",26,1986.0,26.8,0.0,,10.0,,,0.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c39d9657/Stephane-Mbia
+2012-2013,2013,QPR,Premier League,Tal Ben Haim,ISR,DF,30,1982.0,2.2,0.0,,1.0,,,0.46,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2277a390/Tal-Ben-Haim
+2012-2013,2013,Reading,Premier League,Adam Federici,AUS,GK,27,1985.0,21.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e5ea8be7/Adam-Federici
+2012-2013,2013,Reading,Premier League,Adam le Fondre,ENG,FW,25,1986.0,16.8,12.0,,22.0,,,1.31,,0.41,,3.0,3.0,,,,,,,https://fbref.com/en/players/f3a77fec/Adam-le-Fondre
+2012-2013,2013,Reading,Premier League,Adrian Mariappa,JAM,DF,25,1986.0,29.0,1.0,,7.0,,,0.24,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/8aa5f52c/Adrian-Mariappa
+2012-2013,2013,Reading,Premier League,Alex McCarthy,ENG,GK,22,1989.0,13.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/36c2ca73/Alex-McCarthy
+2012-2013,2013,Reading,Premier League,Alex Pearce,IRL,"DF,MF",23,1988.0,18.3,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/66e0514a/Alex-Pearce
+2012-2013,2013,Reading,Premier League,Chris Gunter,WAL,"DF,MF",23,1989.0,19.9,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/303a53e1/Chris-Gunter
+2012-2013,2013,Reading,Premier League,Daniel Carriço,POR,"DF,MF",23,1988.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1deea75/Daniel-Carrico
+2012-2013,2013,Reading,Premier League,Danny Guthrie,ENG,MF,25,1987.0,17.9,1.0,,8.0,,,0.45,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/fff10a46/Danny-Guthrie
+2012-2013,2013,Reading,Premier League,Dominic Samuel,ENG,FW,18,1994.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/65829d85/Dominic-Samuel
+2012-2013,2013,Reading,Premier League,Garath McCleary,JAM,"FW,MF",25,1987.0,17.6,3.0,,13.0,,,0.74,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d383df8/Garath-McCleary
+2012-2013,2013,Reading,Premier League,Hal Robson-Kanu,WAL,"FW,MF",23,1989.0,14.2,7.0,,19.0,,,1.34,,0.32,,1.0,1.0,,,,,,,https://fbref.com/en/players/fb2dec57/Hal-Robson-Kanu
+2012-2013,2013,Reading,Premier League,Hope Akpan,NGA,MF,20,1991.0,5.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ccbca79/Hope-Akpan
+2012-2013,2013,Reading,Premier League,Ian Harte,IRL,DF,34,1977.0,15.1,0.0,,3.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd4fa092/Ian-Harte
+2012-2013,2013,Reading,Premier League,Jason Roberts,GRN,FW,34,1978.0,7.8,0.0,,4.0,,,0.51,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/62487637/Jason-Roberts
+2012-2013,2013,Reading,Premier League,Jay Tabb,IRL,MF,28,1984.0,11.3,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/69cc718f/Jay-Tabb
+2012-2013,2013,Reading,Premier League,Jem Karacan,TUR,MF,23,1989.0,17.7,1.0,,5.0,,,0.28,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/7027738f/Jem-Karacan
+2012-2013,2013,Reading,Premier League,Jimmy Kébé,MLI,MF,28,1984.0,14.8,5.0,,7.0,,,0.47,,0.71,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea7c7cdf/Jimmy-Kebe
+2012-2013,2013,Reading,Premier League,Jobi McAnuff,JAM,MF,30,1981.0,36.3,0.0,,13.0,,,0.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f602616/Jobi-McAnuff
+2012-2013,2013,Reading,Premier League,Kaspars Gorkšs,LVA,DF,30,1981.0,14.0,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a340b996/Kaspars-Gorkss
+2012-2013,2013,Reading,Premier League,Mikele Leigertwood,ATG,"DF,MF",29,1982.0,29.4,1.0,,4.0,,,0.14,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/3cd9228b/Mikele-Leigertwood
+2012-2013,2013,Reading,Premier League,Nick Blackman,BRB,"FW,MF",22,1989.0,4.4,0.0,,4.0,,,0.91,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4e7c451/Nick-Blackman
+2012-2013,2013,Reading,Premier League,Nicky Shorey,ENG,"DF,MF",31,1981.0,16.1,0.0,,4.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9665e2ea/Nicky-Shorey
+2012-2013,2013,Reading,Premier League,Noel Hunt,IRL,"FW,MF",29,1982.0,10.7,2.0,,9.0,,,0.84,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/6825c1f9/Noel-Hunt
+2012-2013,2013,Reading,Premier League,Pavel Pogrebnyak,RUS,FW,28,1983.0,22.4,5.0,,13.0,,,0.58,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1085969/Pavel-Pogrebnyak
+2012-2013,2013,Reading,Premier League,Sean Morrison,ENG,DF,21,1991.0,14.7,2.0,,5.0,,,0.34,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/09fec029/Sean-Morrison
+2012-2013,2013,Reading,Premier League,Shaun Cummings,JAM,DF,23,1989.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6bfe339f/Shaun-Cummings
+2012-2013,2013,Reading,Premier League,Stephen Kelly,IRL,DF,28,1983.0,15.8,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d7dd756/Stephen-Kelly
+2012-2013,2013,Reading,Premier League,Stuart Taylor,ENG,GK,31,1980.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/30871c08/Stuart-Taylor
+2012-2013,2013,Southampton,Premier League,Adam Lallana,ENG,"FW,MF",24,1988.0,24.8,3.0,,22.0,,,0.89,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/99813635/Adam-Lallana
+2012-2013,2013,Southampton,Premier League,Artur Boruc,POL,GK,32,1980.0,19.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/34ccf6fa/Artur-Boruc
+2012-2013,2013,Southampton,Premier League,Ben Reeves,NIR,MF,20,1991.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4db1f85d/Ben-Reeves
+2012-2013,2013,Southampton,Premier League,Billy Sharp,ENG,FW,26,1986.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e8c9f4e9/Billy-Sharp
+2012-2013,2013,Southampton,Premier League,Danny Fox,SCO,"DF,MF",26,1986.0,13.5,1.0,,2.0,,,0.15,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/857ec97f/Danny-Fox
+2012-2013,2013,Southampton,Premier League,Emmanuel Mayuka,ZAM,FW,21,1990.0,2.6,0.0,,5.0,,,1.93,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/126fd532/Emmanuel-Mayuka
+2012-2013,2013,Southampton,Premier League,Frazer Richardson,ENG,DF,29,1982.0,1.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b3d3a68/Frazer-Richardson
+2012-2013,2013,Southampton,Premier League,Gastón Ramírez,URU,"FW,MF",21,1990.0,18.7,5.0,,20.0,,,1.07,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c851997/Gaston-Ramirez
+2012-2013,2013,Southampton,Premier League,Guly do Prado,BRA,"FW,MF",30,1981.0,8.5,0.0,,4.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ed6e788/Guly-do-Prado
+2012-2013,2013,Southampton,Premier League,Jack Cork,ENG,"DF,MF",23,1989.0,27.0,0.0,,6.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/74e12f1e/Jack-Cork
+2012-2013,2013,Southampton,Premier League,James Ward-Prowse,ENG,MF,17,1994.0,5.5,0.0,,1.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3515d404/James-Ward-Prowse
+2012-2013,2013,Southampton,Premier League,Jason Puncheon,ENG,MF,26,1986.0,22.9,6.0,,22.0,,,0.96,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd3f57ce/Jason-Puncheon
+2012-2013,2013,Southampton,Premier League,Jay Rodriguez,ENG,"FW,MF",23,1989.0,24.2,6.0,,34.0,,,1.4,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ab53cdb/Jay-Rodriguez
+2012-2013,2013,Southampton,Premier League,Jos Hooiveld,NED,"DF,MF",29,1983.0,22.6,0.0,,4.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f544a6ab/Jos-Hooiveld
+2012-2013,2013,Southampton,Premier League,José Fonte,POR,DF,28,1983.0,25.7,2.0,,4.0,,,0.16,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/90f87966/Jose-Fonte
+2012-2013,2013,Southampton,Premier League,Kelvin Davis,ENG,GK,35,1976.0,9.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/33b6ee02/Kelvin-Davis
+2012-2013,2013,Southampton,Premier League,Luke Shaw,ENG,"DF,MF",17,1995.0,21.6,0.0,,3.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c94165b/Luke-Shaw
+2012-2013,2013,Southampton,Premier League,Maya Yoshida,JPN,DF,23,1988.0,31.7,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/caffaf5a/Maya-Yoshida
+2012-2013,2013,Southampton,Premier League,Morgan Schneiderlin,FRA,MF,22,1989.0,35.6,5.0,,11.0,,,0.31,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/51b41c5c/Morgan-Schneiderlin
+2012-2013,2013,Southampton,Premier League,Nathaniel Clyne,ENG,DF,21,1991.0,33.5,1.0,,3.0,,,0.09,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/0442183b/Nathaniel-Clyne
+2012-2013,2013,Southampton,Premier League,Paulo Gazzaniga,ARG,GK,20,1992.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/63d17038/Paulo-Gazzaniga
+2012-2013,2013,Southampton,Premier League,Richard Chaplow,ENG,MF,27,1985.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/66835431/Richard-Chaplow
+2012-2013,2013,Southampton,Premier League,Rickie Lambert,ENG,FW,30,1982.0,34.7,15.0,,53.0,,,1.53,,0.23,,3.0,3.0,,,,,,,https://fbref.com/en/players/495de82c/Rickie-Lambert
+2012-2013,2013,Southampton,Premier League,Steve De Ridder,BEL,"FW,MF",25,1987.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7561b81d/Steve-De-Ridder
+2012-2013,2013,Southampton,Premier League,Steven Davis,NIR,MF,27,1985.0,23.0,2.0,,11.0,,,0.48,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf15bbb1/Steven-Davis
+2012-2013,2013,Stoke City,Premier League,Andy Wilkinson,ENG,DF,27,1984.0,19.2,0.0,,3.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9aca56d3/Andy-Wilkinson
+2012-2013,2013,Stoke City,Premier League,Asmir Begović,BIH,GK,25,1987.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b4de647/Asmir-Begovic
+2012-2013,2013,Stoke City,Premier League,Brek Shea,USA,"DF,FW",22,1990.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/adb6ae24/Brek-Shea
+2012-2013,2013,Stoke City,Premier League,Cameron Jerome,ENG,FW,25,1986.0,12.5,3.0,,7.0,,,0.56,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/680fb5ee/Cameron-Jerome
+2012-2013,2013,Stoke City,Premier League,Charlie Adam,SCO,MF,26,1985.0,19.5,3.0,,19.0,,,0.97,,0.16,,0.0,0.0,,,,,,,https://fbref.com/en/players/aff418dc/Charlie-Adam
+2012-2013,2013,Stoke City,Premier League,Dean Whitehead,ENG,"DF,MF",30,1982.0,15.6,1.0,,3.0,,,0.19,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/a32204c9/Dean-Whitehead
+2012-2013,2013,Stoke City,Premier League,Geoff Cameron,USA,"DF,MF",27,1985.0,29.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a160ea3/Geoff-Cameron
+2012-2013,2013,Stoke City,Premier League,Glenn Whelan,IRL,MF,28,1984.0,28.7,0.0,,7.0,,,0.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d5bd56a5/Glenn-Whelan
+2012-2013,2013,Stoke City,Premier League,Jermaine Pennant,ENG,MF,29,1983.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6043950/Jermaine-Pennant
+2012-2013,2013,Stoke City,Premier League,Jonathan Walters,IRL,"FW,MF",28,1983.0,36.7,8.0,,25.0,,,0.68,,0.2,,3.0,5.0,,,,,,,https://fbref.com/en/players/0356cf4f/Jonathan-Walters
+2012-2013,2013,Stoke City,Premier League,Kenwyne Jones,TRI,FW,27,1984.0,11.7,3.0,,13.0,,,1.12,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f3b634e/Kenwyne-Jones
+2012-2013,2013,Stoke City,Premier League,Marc Wilson,IRL,"DF,MF",24,1987.0,16.5,0.0,,3.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c325c010/Marc-Wilson
+2012-2013,2013,Stoke City,Premier League,Matthew Etherington,ENG,MF,30,1981.0,19.1,0.0,,3.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef616df9/Matthew-Etherington
+2012-2013,2013,Stoke City,Premier League,Matthew Upson,ENG,DF,33,1979.0,1.0,1.0,,1.0,,,1.0,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a6e6d03/Matthew-Upson
+2012-2013,2013,Stoke City,Premier League,Maurice Edu,USA,"DF,MF",26,1986.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/748dbb80/Maurice-Edu
+2012-2013,2013,Stoke City,Premier League,Michael Kightly,ENG,"FW,MF",26,1986.0,13.2,3.0,,9.0,,,0.68,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/26e5c484/Michael-Kightly
+2012-2013,2013,Stoke City,Premier League,Michael Owen,ENG,FW,32,1979.0,1.1,1.0,,2.0,,,1.78,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/88b3f52c/Michael-Owen
+2012-2013,2013,Stoke City,Premier League,Peter Crouch,ENG,FW,31,1981.0,25.8,7.0,,23.0,,,0.89,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/73d9bdc7/Peter-Crouch
+2012-2013,2013,Stoke City,Premier League,Robert Huth,GER,DF,27,1984.0,35.0,1.0,,10.0,,,0.29,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/0bd1ea64/Robert-Huth
+2012-2013,2013,Stoke City,Premier League,Rory Delap,IRL,MF,36,1976.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b0dac73/Rory-Delap
+2012-2013,2013,Stoke City,Premier League,Ryan Shawcross,ENG,DF,24,1987.0,37.0,1.0,,4.0,,,0.11,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/285a3d44/Ryan-Shawcross
+2012-2013,2013,Stoke City,Premier League,Ryan Shotton,ENG,"DF,FW",23,1988.0,20.2,0.0,,4.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/09f82c6e/Ryan-Shotton
+2012-2013,2013,Stoke City,Premier League,Steven Nzonzi,FRA,MF,23,1988.0,34.5,1.0,,8.0,,,0.23,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7526c18/Steven-Nzonzi
+2012-2013,2013,Stoke City,Premier League,Wilson Palacios,HON,MF,28,1984.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/58df81fc/Wilson-Palacios
+2012-2013,2013,Sunderland,Premier League,Adam Johnson,ENG,MF,25,1987.0,32.5,5.0,,18.0,,,0.55,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ba61951/Adam-Johnson
+2012-2013,2013,Sunderland,Premier League,Adam Mitchell,IRL,"FW,MF",18,1993.0,0.0,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/c2a4ce02/Adam-Mitchell
+2012-2013,2013,Sunderland,Premier League,Ahmed Elmohamady,EGY,"DF,MF",24,1987.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/615ef733/Ahmed-Elmohamady
+2012-2013,2013,Sunderland,Premier League,Alfred N'Diaye,SEN,"DF,MF",22,1990.0,14.4,0.0,,4.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7789bf63/Alfred-NDiaye
+2012-2013,2013,Sunderland,Premier League,Billy Knott,ENG,MF,19,1992.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/49809c96/Billy-Knott
+2012-2013,2013,Sunderland,Premier League,Carlos Cuéllar,ESP,DF,30,1981.0,25.1,1.0,,4.0,,,0.16,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/1222ab35/Carlos-Cuellar
+2012-2013,2013,Sunderland,Premier League,Connor Wickham,ENG,"FW,MF",19,1993.0,4.9,0.0,,6.0,,,1.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/41cc19c2/Connor-Wickham
+2012-2013,2013,Sunderland,Premier League,Craig Gardner,ENG,MF,25,1986.0,31.4,6.0,,22.0,,,0.7,,0.09,,4.0,4.0,,,,,,,https://fbref.com/en/players/1117b9ff/Craig-Gardner
+2012-2013,2013,Sunderland,Premier League,Danny Graham,ENG,FW,26,1985.0,10.6,0.0,,6.0,,,0.57,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7d7bdee6/Danny-Graham
+2012-2013,2013,Sunderland,Premier League,Danny Rose,ENG,"DF,MF",22,1990.0,24.6,1.0,,4.0,,,0.16,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/89d10e53/Danny-Rose
+2012-2013,2013,Sunderland,Premier League,David Meyler,IRL,MF,23,1989.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ea6417a/David-Meyler
+2012-2013,2013,Sunderland,Premier League,David Vaughan,WAL,MF,29,1983.0,8.2,1.0,,3.0,,,0.37,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/b950cb68/David-Vaughan
+2012-2013,2013,Sunderland,Premier League,Fraizer Campbell,ENG,FW,24,1987.0,2.9,1.0,,2.0,,,0.69,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/81d63375/Fraizer-Campbell
+2012-2013,2013,Sunderland,Premier League,Jack Colback,ENG,"DF,MF",22,1989.0,31.3,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/963a9201/Jack-Colback
+2012-2013,2013,Sunderland,Premier League,James McClean,IRL,"DF,FW",23,1989.0,26.0,2.0,,14.0,,,0.54,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/53538b39/James-McClean
+2012-2013,2013,Sunderland,Premier League,James McFadden,SCO,"FW,MF",29,1983.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2cfdae75/James-McFadden
+2012-2013,2013,Sunderland,Premier League,John O'Shea,IRL,"DF,MF",31,1981.0,33.2,2.0,,4.0,,,0.12,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c1f4685/John-OShea
+2012-2013,2013,Sunderland,Premier League,Kader Mangane,SEN,"DF,MF",29,1983.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dbb10755/Kader-Mangane
+2012-2013,2013,Sunderland,Premier League,Kieran Richardson,ENG,"DF,MF",27,1984.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2bf40b4/Kieran-Richardson
+2012-2013,2013,Sunderland,Premier League,Lee Cattermole,ENG,MF,24,1988.0,7.3,0.0,,1.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/538e77d5/Lee-Cattermole
+2012-2013,2013,Sunderland,Premier League,Louis Saha,FRA,FW,33,1978.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7106e4fe/Louis-Saha
+2012-2013,2013,Sunderland,Premier League,Matthew Kilgallon,ENG,DF,28,1984.0,5.7,0.0,,1.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c6a3c44/Matthew-Kilgallon
+2012-2013,2013,Sunderland,Premier League,Mikael Mandron,FRA,FW,17,1994.0,0.3,0.0,,1.0,,,3.91,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/47a26e7c/Mikael-Mandron
+2012-2013,2013,Sunderland,Premier League,Phil Bardsley,SCO,DF,27,1985.0,10.9,1.0,,2.0,,,0.18,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ae30132/Phil-Bardsley
+2012-2013,2013,Sunderland,Premier League,Seb Larsson,SWE,MF,27,1985.0,33.1,1.0,,14.0,,,0.42,,0.07,,0.0,0.0,,,,,,,https://fbref.com/en/players/b26efc36/Seb-Larsson
+2012-2013,2013,Sunderland,Premier League,Simon Mignolet,BEL,GK,24,1988.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d436eb94/Simon-Mignolet
+2012-2013,2013,Sunderland,Premier League,Steven Fletcher,SCO,FW,25,1987.0,26.3,11.0,,29.0,,,1.1,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c9c3502/Steven-Fletcher
+2012-2013,2013,Sunderland,Premier League,Stéphane Sessègnon,BEN,"FW,MF",28,1984.0,32.1,7.0,,25.0,,,0.78,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/35c5f9b1/Stephane-Sessegnon
+2012-2013,2013,Sunderland,Premier League,Titus Bramble,ENG,DF,31,1981.0,13.2,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/83ac7c3c/Titus-Bramble
+2012-2013,2013,Swansea City,Premier League,Alan Tate,ENG,DF,29,1982.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d25626aa/Alan-Tate
+2012-2013,2013,Swansea City,Premier League,Ashley Williams,WAL,DF,27,1984.0,37.0,0.0,,4.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a498e276/Ashley-Williams
+2012-2013,2013,Swansea City,Premier League,Ben Davies,WAL,"DF,MF",19,1993.0,33.9,1.0,,2.0,,,0.06,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/44781702/Ben-Davies
+2012-2013,2013,Swansea City,Premier League,Chico,ESP,DF,25,1987.0,24.9,0.0,,5.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/95825cf2/Chico
+2012-2013,2013,Swansea City,Premier League,Danny Graham,ENG,FW,26,1985.0,10.0,3.0,,16.0,,,1.6,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/7d7bdee6/Danny-Graham
+2012-2013,2013,Swansea City,Premier League,Dwight Tiendalli,NED,DF,26,1985.0,11.3,1.0,,4.0,,,0.35,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/e7a1007d/Dwight-Tiendalli
+2012-2013,2013,Swansea City,Premier League,Garry Monk,ENG,DF,33,1979.0,10.3,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a70de3a4/Garry-Monk
+2012-2013,2013,Swansea City,Premier League,Gerhard Tremmel,GER,GK,33,1978.0,12.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4370cecc/Gerhard-Tremmel
+2012-2013,2013,Swansea City,Premier League,Itay Shechter,ISR,FW,25,1987.0,7.0,1.0,,6.0,,,0.86,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/adfc4cc1/Itay-Shechter
+2012-2013,2013,Swansea City,Premier League,Jonathan de Guzmán,NED,MF,24,1987.0,31.6,5.0,,23.0,,,0.73,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/1bcca8b8/Jonathan-de-Guzman
+2012-2013,2013,Swansea City,Premier League,Kemy Agustien,CUW,"DF,MF",25,1986.0,6.4,0.0,,3.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/027a5151/Kemy-Agustien
+2012-2013,2013,Swansea City,Premier League,Ki Sung-yueng,KOR,MF,23,1989.0,22.7,0.0,,18.0,,,0.79,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d8c99b0/Ki-Sung-yueng
+2012-2013,2013,Swansea City,Premier League,Kyle Bartley,ENG,DF,21,1991.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/18e96f64/Kyle-Bartley
+2012-2013,2013,Swansea City,Premier League,Leon Britton,ENG,MF,29,1982.0,28.1,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b92dd711/Leon-Britton
+2012-2013,2013,Swansea City,Premier League,Luke Moore,ENG,FW,26,1986.0,6.0,3.0,,12.0,,,2.01,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/bf06d13a/Luke-Moore
+2012-2013,2013,Swansea City,Premier League,Mark Gower,ENG,MF,33,1978.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/84e341f9/Mark-Gower
+2012-2013,2013,Swansea City,Premier League,Michel Vorm,NED,GK,28,1983.0,25.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1bebde9d/Michel-Vorm
+2012-2013,2013,Swansea City,Premier League,Michu,ESP,"FW,MF",26,1986.0,33.3,18.0,,38.0,,,1.14,,0.47,,0.0,0.0,,,,,,,https://fbref.com/en/players/98429b7b/Michu
+2012-2013,2013,Swansea City,Premier League,Nathan Dyer,ENG,"FW,MF",24,1987.0,25.7,3.0,,20.0,,,0.78,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/6dfd5af0/Nathan-Dyer
+2012-2013,2013,Swansea City,Premier League,Neil Taylor,WAL,"DF,MF",23,1989.0,3.1,0.0,,1.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2f9d19f/Neil-Taylor
+2012-2013,2013,Swansea City,Premier League,Pablo Hernández,ESP,"FW,MF",27,1985.0,24.3,3.0,,21.0,,,0.87,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0398aca/Pablo-Hernandez
+2012-2013,2013,Swansea City,Premier League,Roland Lamah,BEL,"FW,MF",24,1987.0,1.7,0.0,,2.0,,,1.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/336a36fb/Roland-Lamah
+2012-2013,2013,Swansea City,Premier League,Scott Sinclair,ENG,"FW,MF",23,1989.0,0.2,1.0,,1.0,,,6.43,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/273c483b/Scott-Sinclair
+2012-2013,2013,Swansea City,Premier League,Wayne Routledge,ENG,"FW,MF",27,1985.0,28.0,5.0,,13.0,,,0.47,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d387eee/Wayne-Routledge
+2012-2013,2013,Swansea City,Premier League,Àngel Rangel,ESP,DF,29,1982.0,30.6,3.0,,16.0,,,0.52,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/93ee387c/Angel-Rangel
+2012-2013,2013,Tottenham,Premier League,Aaron Lennon,ENG,"FW,MF",25,1987.0,31.3,4.0,,12.0,,,0.38,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ff964a0/Aaron-Lennon
+2012-2013,2013,Tottenham,Premier League,Andros Townsend,ENG,"FW,MF",21,1991.0,0.4,0.0,,1.0,,,2.57,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b28bbd58/Andros-Townsend
+2012-2013,2013,Tottenham,Premier League,Benoît Assou-Ekotto,CMR,DF,28,1984.0,12.7,1.0,,4.0,,,0.32,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/a557e6b0/Benoit-Assou-Ekotto
+2012-2013,2013,Tottenham,Premier League,Brad Friedel,USA,GK,41,1971.0,11.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8c0a975/Brad-Friedel
+2012-2013,2013,Tottenham,Premier League,Clint Dempsey,USA,"FW,MF",29,1983.0,22.1,7.0,,32.0,,,1.45,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/523d9de6/Clint-Dempsey
+2012-2013,2013,Tottenham,Premier League,Emmanuel Adebayor,TOG,FW,28,1984.0,17.8,5.0,,23.0,,,1.3,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/936d9e3e/Emmanuel-Adebayor
+2012-2013,2013,Tottenham,Premier League,Gareth Bale,WAL,"FW,MF",23,1989.0,32.5,21.0,,78.0,,,2.4,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/a58bb1e1/Gareth-Bale
+2012-2013,2013,Tottenham,Premier League,Gylfi Sigurðsson,ISL,"FW,MF",22,1989.0,13.7,3.0,,21.0,,,1.53,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/76dd1480/Gylfi-Sigurdsson
+2012-2013,2013,Tottenham,Premier League,Harry Kane,ENG,FW,19,1993.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/21a66f6a/Harry-Kane
+2012-2013,2013,Tottenham,Premier League,Hugo Lloris,FRA,GK,25,1986.0,27.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f62b6ee/Hugo-Lloris
+2012-2013,2013,Tottenham,Premier League,Iago Falque,ESP,"FW,MF",22,1990.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/440c84ed/Iago-Falque
+2012-2013,2013,Tottenham,Premier League,Jake Livermore,ENG,MF,22,1989.0,4.7,0.0,,1.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b98570d1/Jake-Livermore
+2012-2013,2013,Tottenham,Premier League,Jan Vertonghen,BEL,DF,25,1987.0,34.0,4.0,,16.0,,,0.47,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba23a904/Jan-Vertonghen
+2012-2013,2013,Tottenham,Premier League,Jermain Defoe,ENG,FW,29,1982.0,26.8,11.0,,46.0,,,1.72,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1e8372d/Jermain-Defoe
+2012-2013,2013,Tottenham,Premier League,Jermaine Jenas,ENG,MF,29,1983.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3149f712/Jermaine-Jenas
+2012-2013,2013,Tottenham,Premier League,Kyle Naughton,ENG,DF,23,1988.0,11.8,0.0,,3.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e860c42f/Kyle-Naughton
+2012-2013,2013,Tottenham,Premier League,Kyle Walker,ENG,DF,22,1990.0,35.1,0.0,,7.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/86dd77d1/Kyle-Walker
+2012-2013,2013,Tottenham,Premier League,Lewis Holtby,GER,MF,21,1990.0,5.7,0.0,,2.0,,,0.35,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/410ab123/Lewis-Holtby
+2012-2013,2013,Tottenham,Premier League,Michael Dawson,ENG,DF,28,1983.0,22.3,1.0,,4.0,,,0.18,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/4771114f/Michael-Dawson
+2012-2013,2013,Tottenham,Premier League,Mousa Dembélé,BEL,MF,25,1987.0,24.4,1.0,,9.0,,,0.37,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7ee69fb/Mousa-Dembele
+2012-2013,2013,Tottenham,Premier League,Rafael van der Vaart,NED,MF,29,1983.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/41473b67/Rafael-van-der-Vaart
+2012-2013,2013,Tottenham,Premier League,Sandro,BRA,MF,23,1989.0,19.7,1.0,,5.0,,,0.25,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1c2c925/Sandro
+2012-2013,2013,Tottenham,Premier League,Scott Parker,ENG,MF,31,1980.0,15.2,0.0,,3.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/65faf2a1/Scott-Parker
+2012-2013,2013,Tottenham,Premier League,Steven Caulker,SLE,DF,20,1991.0,17.5,2.0,,8.0,,,0.46,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/2592d9b5/Steven-Caulker
+2012-2013,2013,Tottenham,Premier League,Tom Carroll,ENG,MF,20,1992.0,0.9,0.0,,1.0,,,1.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a1900a4/Tom-Carroll
+2012-2013,2013,Tottenham,Premier League,Tom Huddlestone,ENG,MF,25,1986.0,11.5,0.0,,6.0,,,0.52,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/464cbbc9/Tom-Huddlestone
+2012-2013,2013,Tottenham,Premier League,William Gallas,FRA,DF,34,1977.0,17.0,1.0,,2.0,,,0.12,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/286fb7e0/William-Gallas
+2012-2013,2013,Tottenham,Premier League,Younès Kaboul,FRA,DF,26,1986.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3680d723/Younes-Kaboul
+2012-2013,2013,West Brom,Premier League,Ben Foster,ENG,GK,29,1983.0,30.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0b3ceb9/Ben-Foster
+2012-2013,2013,West Brom,Premier League,Billy Jones,ENG,DF,25,1987.0,24.6,1.0,,10.0,,,0.41,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa3cb1ad/Billy-Jones
+2012-2013,2013,West Brom,Premier League,Boaz Myhill,WAL,GK,29,1982.0,8.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ca2d989/Boaz-Myhill
+2012-2013,2013,West Brom,Premier League,Chris Brunt,NIR,"DF,MF",27,1984.0,24.2,2.0,,15.0,,,0.62,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/ec7e6ad1/Chris-Brunt
+2012-2013,2013,West Brom,Premier League,Claudio Yacob,ARG,MF,25,1987.0,27.5,0.0,,5.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bda6ffd4/Claudio-Yacob
+2012-2013,2013,West Brom,Premier League,Craig Dawson,ENG,DF,22,1990.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e9e06cb/Craig-Dawson
+2012-2013,2013,West Brom,Premier League,Gabriel Tamaș,ROU,DF,28,1983.0,7.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d2c2f2b/Gabriel-Tamas
+2012-2013,2013,West Brom,Premier League,Gareth McAuley,NIR,DF,32,1979.0,36.0,3.0,,11.0,,,0.31,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac7d7378/Gareth-McAuley
+2012-2013,2013,West Brom,Premier League,George Thorne,ENG,MF,19,1993.0,2.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1a933d2/George-Thorne
+2012-2013,2013,West Brom,Premier League,Gonzalo Jara,CHI,"DF,MF",26,1985.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b1b4782/Gonzalo-Jara
+2012-2013,2013,West Brom,Premier League,Goran Popov,MKD,"DF,MF",27,1984.0,9.9,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b7fd1e2/Goran-Popov
+2012-2013,2013,West Brom,Premier League,Graham Dorrans,SCO,"FW,MF",25,1987.0,19.4,1.0,,13.0,,,0.67,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/eeb032db/Graham-Dorrans
+2012-2013,2013,West Brom,Premier League,Izzy Brown,ENG,"FW,MF",15,1997.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bf54c8cc/Izzy-Brown
+2012-2013,2013,West Brom,Premier League,James Morrison,SCO,"FW,MF",26,1986.0,31.5,5.0,,20.0,,,0.63,,0.2,,1.0,1.0,,,,,,,https://fbref.com/en/players/21a66e33/James-Morrison
+2012-2013,2013,West Brom,Premier League,Jerome Thomas,ENG,"FW,MF",29,1983.0,4.5,0.0,,1.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/94cf0dab/Jerome-Thomas
+2012-2013,2013,West Brom,Premier League,Jonas Olsson,SWE,DF,29,1983.0,36.0,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/48844a9b/Jonas-Olsson
+2012-2013,2013,West Brom,Premier League,Liam Ridgewell,ENG,DF,28,1984.0,27.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c9e057e/Liam-Ridgewell
+2012-2013,2013,West Brom,Premier League,Marc-Antoine Fortuné,FRA,FW,31,1981.0,9.2,2.0,,7.0,,,0.76,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/402077cd/Marc-Antoine-Fortune
+2012-2013,2013,West Brom,Premier League,Markus Rosenberg,SWE,FW,29,1982.0,6.2,0.0,,9.0,,,1.44,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5faa73aa/Markus-Rosenberg
+2012-2013,2013,West Brom,Premier League,Peter Odemwingie,NGA,FW,31,1981.0,14.2,5.0,,17.0,,,1.19,,0.24,,1.0,1.0,,,,,,,https://fbref.com/en/players/b16150ac/Peter-Odemwingie
+2012-2013,2013,West Brom,Premier League,Romelu Lukaku,BEL,FW,19,1993.0,22.3,17.0,,47.0,,,2.11,,0.32,,2.0,3.0,,,,,,,https://fbref.com/en/players/5eae500a/Romelu-Lukaku
+2012-2013,2013,West Brom,Premier League,Shane Long,IRL,FW,25,1987.0,23.9,8.0,,23.0,,,0.96,,0.35,,0.0,1.0,,,,,,,https://fbref.com/en/players/9f472354/Shane-Long
+2012-2013,2013,West Brom,Premier League,Steven Reid,IRL,"DF,MF",31,1981.0,10.1,0.0,,3.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e26f852b/Steven-Reid
+2012-2013,2013,West Brom,Premier League,Youssouf Mulumbu,COD,MF,25,1987.0,27.9,2.0,,7.0,,,0.25,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/a275b145/Youssouf-Mulumbu
+2012-2013,2013,West Brom,Premier League,Zoltán Gera,HUN,MF,33,1979.0,12.4,4.0,,9.0,,,0.72,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/08bd23a0/Zoltan-Gera
+2012-2013,2013,West Ham,Premier League,Alou Diarra,FRA,MF,31,1981.0,1.6,0.0,,1.0,,,0.64,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b74ce00/Alou-Diarra
+2012-2013,2013,West Ham,Premier League,Andy Carroll,ENG,FW,23,1989.0,21.5,7.0,,31.0,,,1.44,,0.19,,1.0,1.0,,,,,,,https://fbref.com/en/players/b581987a/Andy-Carroll
+2012-2013,2013,West Ham,Premier League,Carlton Cole,ENG,FW,28,1983.0,15.2,2.0,,19.0,,,1.25,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/51b2effb/Carlton-Cole
+2012-2013,2013,West Ham,Premier League,Dan Potts,ENG,DF,18,1994.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3595affe/Dan-Potts
+2012-2013,2013,West Ham,Premier League,Emanuel Pogatetz,AUT,DF,29,1983.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b08d120/Emanuel-Pogatetz
+2012-2013,2013,West Ham,Premier League,Gary O'Neil,ENG,MF,29,1983.0,16.0,1.0,,6.0,,,0.37,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/754d4ac4/Gary-ONeil
+2012-2013,2013,West Ham,Premier League,George McCartney,NIR,DF,31,1981.0,9.8,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6c4946d/George-McCartney
+2012-2013,2013,West Ham,Premier League,Guy Demel,CIV,"DF,MF",31,1981.0,27.5,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/605bba68/Guy-Demel
+2012-2013,2013,West Ham,Premier League,Jack Collison,WAL,MF,23,1988.0,7.1,2.0,,8.0,,,1.13,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/0566f8a9/Jack-Collison
+2012-2013,2013,West Ham,Premier League,James Collins,WAL,DF,28,1983.0,27.7,0.0,,5.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c61f1719/James-Collins
+2012-2013,2013,West Ham,Premier League,James Tomkins,ENG,"DF,MF",23,1989.0,19.3,1.0,,5.0,,,0.26,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/e7ca0439/James-Tomkins
+2012-2013,2013,West Ham,Premier League,Joe Cole,ENG,MF,30,1981.0,6.9,2.0,,5.0,,,0.73,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c2f117b/Joe-Cole
+2012-2013,2013,West Ham,Premier League,Joey O'Brien,IRL,"DF,MF",26,1986.0,30.2,2.0,,4.0,,,0.13,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce46f501/Joey-OBrien
+2012-2013,2013,West Ham,Premier League,Jordan Spence,ENG,DF,22,1990.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7780381/Jordan-Spence
+2012-2013,2013,West Ham,Premier League,Jussi Jääskeläinen,FIN,GK,37,1975.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/340d2a24/Jussi-Jaaskelainen
+2012-2013,2013,West Ham,Premier League,Kevin Nolan,ENG,MF,30,1982.0,33.1,10.0,,35.0,,,1.06,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d307105/Kevin-Nolan
+2012-2013,2013,West Ham,Premier League,Mark Noble,ENG,MF,25,1987.0,25.4,4.0,,7.0,,,0.28,,0.14,,3.0,3.0,,,,,,,https://fbref.com/en/players/ff527768/Mark-Noble
+2012-2013,2013,West Ham,Premier League,Marouane Chamakh,MAR,FW,28,1984.0,1.7,0.0,,2.0,,,1.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/790ca5f3/Marouane-Chamakh
+2012-2013,2013,West Ham,Premier League,Matt Jarvis,ENG,MF,26,1986.0,28.4,2.0,,16.0,,,0.56,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/02d6d2b4/Matt-Jarvis
+2012-2013,2013,West Ham,Premier League,Matthew Taylor,ENG,"DF,MF",30,1981.0,15.3,1.0,,13.0,,,0.85,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b2c9cac/Matthew-Taylor
+2012-2013,2013,West Ham,Premier League,Modibo Maïga,MLI,"FW,MF",24,1987.0,4.7,2.0,,5.0,,,1.07,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/a546477d/Modibo-Maiga
+2012-2013,2013,West Ham,Premier League,Mohamed Diamé,SEN,MF,25,1987.0,28.8,3.0,,18.0,,,0.62,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7d082af/Mohamed-Diame
+2012-2013,2013,West Ham,Premier League,Ricardo Vaz Tê,POR,"FW,MF",25,1986.0,17.8,3.0,,15.0,,,0.84,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/238aa706/Ricardo-Vaz-Te
+2012-2013,2013,West Ham,Premier League,Robert Hall,ENG,"FW,MF",18,1993.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/89602ebf/Robert-Hall
+2012-2013,2013,West Ham,Premier League,Winston Reid,NZL,DF,24,1988.0,34.9,1.0,,8.0,,,0.23,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/562eed5c/Winston-Reid
+2012-2013,2013,West Ham,Premier League,Yossi Benayoun,ISR,MF,32,1980.0,3.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8414bb13/Yossi-Benayoun
+2012-2013,2013,Wigan Athletic,Premier League,Adrián López,ESP,DF,25,1987.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/70392341/Adrian-Lopez
+2012-2013,2013,Wigan Athletic,Premier League,Ali Al-Habsi,OMA,GK,30,1981.0,29.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/032f766b/Ali-Al-Habsi
+2012-2013,2013,Wigan Athletic,Premier League,Antolín Alcaraz,PAR,DF,30,1982.0,7.7,0.0,,2.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cee38e27/Antolin-Alcaraz
+2012-2013,2013,Wigan Athletic,Premier League,Arouna Koné,CIV,FW,28,1983.0,32.6,11.0,,46.0,,,1.41,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9a72ca4/Arouna-Kone
+2012-2013,2013,Wigan Athletic,Premier League,Ben Watson,ENG,MF,27,1985.0,6.9,1.0,,6.0,,,0.87,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/df540668/Ben-Watson
+2012-2013,2013,Wigan Athletic,Premier League,Callum McManaman,ENG,"FW,MF",21,1991.0,7.1,2.0,,9.0,,,1.26,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a5dbcc2/Callum-McManaman
+2012-2013,2013,Wigan Athletic,Premier League,David Jones,ENG,MF,27,1984.0,9.0,0.0,,2.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f0edbe7/David-Jones
+2012-2013,2013,Wigan Athletic,Premier League,Eduard Campabadal,ESP,DF,19,1993.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bbf23a57/Eduard-Campabadal
+2012-2013,2013,Wigan Athletic,Premier League,Emmerson Boyce,BRB,DF,32,1979.0,34.9,4.0,,9.0,,,0.26,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/84bfbd38/Emmerson-Boyce
+2012-2013,2013,Wigan Athletic,Premier League,Franco Di Santo,ARG,FW,23,1989.0,23.6,5.0,,27.0,,,1.14,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/549c6ba7/Franco-Di-Santo
+2012-2013,2013,Wigan Athletic,Premier League,Fraser Fyvie,SCO,MF,19,1993.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c9c0913c/Fraser-Fyvie
+2012-2013,2013,Wigan Athletic,Premier League,Gary Caldwell,SCO,"DF,MF",30,1982.0,23.1,1.0,,3.0,,,0.13,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/5dc37f4a/Gary-Caldwell
+2012-2013,2013,Wigan Athletic,Premier League,Iván Ramis,ESP,DF,27,1984.0,15.5,2.0,,3.0,,,0.19,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2be40f2/Ivan-Ramis
+2012-2013,2013,Wigan Athletic,Premier League,James McArthur,SCO,MF,24,1987.0,26.8,3.0,,14.0,,,0.52,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/cee31595/James-McArthur
+2012-2013,2013,Wigan Athletic,Premier League,James McCarthy,IRL,MF,21,1990.0,37.5,3.0,,15.0,,,0.4,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/64b08de7/James-McCarthy
+2012-2013,2013,Wigan Athletic,Premier League,Jean Beausejour,CHI,"DF,FW",28,1984.0,30.9,1.0,,4.0,,,0.13,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c8404849/Jean-Beausejour
+2012-2013,2013,Wigan Athletic,Premier League,Joel Robles,ESP,GK,22,1990.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cda0b317/Joel-Robles
+2012-2013,2013,Wigan Athletic,Premier League,Jordi Gómez,ESP,MF,27,1985.0,16.9,3.0,,21.0,,,1.24,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/d92b0327/Jordi-Gomez
+2012-2013,2013,Wigan Athletic,Premier League,Mauro Boselli,ARG,FW,27,1985.0,1.5,0.0,,2.0,,,1.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/284e865d/Mauro-Boselli
+2012-2013,2013,Wigan Athletic,Premier League,Maynor Figueroa,HON,DF,29,1983.0,31.3,1.0,,8.0,,,0.26,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/d8524b21/Maynor-Figueroa
+2012-2013,2013,Wigan Athletic,Premier League,Paul Scharner,AUT,"DF,MF",32,1980.0,14.0,0.0,,3.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d8bcce3d/Paul-Scharner
+2012-2013,2013,Wigan Athletic,Premier League,Roger Espinoza,HON,"DF,MF",25,1986.0,6.8,1.0,,1.0,,,0.15,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/60b7c195/Roger-Espinoza
+2012-2013,2013,Wigan Athletic,Premier League,Román Golobart,ESP,DF,20,1992.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/564f1536/Roman-Golobart
+2012-2013,2013,Wigan Athletic,Premier League,Ronnie Stam,NED,"DF,MF",28,1984.0,11.2,0.0,,3.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb383c11/Ronnie-Stam
+2012-2013,2013,Wigan Athletic,Premier League,Ryo Miyaichi,JPN,"FW,MF",19,1992.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4acb36f/Ryo-Miyaichi
+2012-2013,2013,Wigan Athletic,Premier League,Shaun Maloney,SCO,"FW,MF",29,1983.0,32.6,6.0,,29.0,,,0.89,,0.17,,1.0,1.0,,,,,,,https://fbref.com/en/players/0558e236/Shaun-Maloney
+2012-2013,2013,Wigan Athletic,Premier League,Victor Moses,NGA,"DF,FW",21,1990.0,1.0,0.0,,1.0,,,1.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e726e11e/Victor-Moses
+2012-2013,2013,Wigan Athletic,Premier League,Ángelo Henríquez,CHI,FW,18,1994.0,0.6,1.0,,1.0,,,1.8,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f3a433e/Angelo-Henriquez

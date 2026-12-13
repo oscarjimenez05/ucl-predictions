@@ -1,0 +1,530 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2009-2010,2010,Auxerre,Ligue 1,Adama Coulibaly,MLI,"DF,MF",28,1980.0,32.9,1.0,,6.0,,,0.18,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/0168069e/Adama-Coulibaly
+2009-2010,2010,Auxerre,Ligue 1,Alain Traoré,BFA,"FW,MF",20,1988.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c7ae73d/Alain-Traore
+2009-2010,2010,Auxerre,Ligue 1,Aurélien Capoue,,MF,27,1982.0,14.1,0.0,,2.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/53fc40f1/Aurelien-Capoue
+2009-2010,2010,Auxerre,Ligue 1,Benoît Pedretti,FRA,MF,28,1980.0,35.8,4.0,,21.0,,,0.59,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1c8eff9/Benoit-Pedretti
+2009-2010,2010,Auxerre,Ligue 1,Cédric Hengbart,FRA,DF,29,1980.0,36.2,5.0,,13.0,,,0.36,,0.31,,1.0,1.0,,,,,,,https://fbref.com/en/players/317110a9/Cedric-Hengbart
+2009-2010,2010,Auxerre,Ligue 1,Daniel Niculae,ROU,FW,26,1982.0,27.1,4.0,,26.0,,,0.96,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/54fd8051/Daniel-Niculae
+2009-2010,2010,Auxerre,Ligue 1,Dariusz Dudka,POL,"DF,MF",25,1983.0,16.9,0.0,,2.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/afe5aff7/Dariusz-Dudka
+2009-2010,2010,Auxerre,Ligue 1,Delvin N'Dinga,CGO,MF,21,1988.0,22.7,1.0,,3.0,,,0.13,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/aff4fe9a/Delvin-NDinga
+2009-2010,2010,Auxerre,Ligue 1,Dennis Oliech,KEN,FW,24,1985.0,23.0,4.0,,12.0,,,0.52,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/9cee06da/Dennis-Oliech
+2009-2010,2010,Auxerre,Ligue 1,Ireneusz Jeleń,POL,"FW,MF",28,1981.0,26.8,14.0,,45.0,,,1.68,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/a7cef949/Ireneusz-Jelen
+2009-2010,2010,Auxerre,Ligue 1,Jean-Pascal Mignot,FRA,DF,28,1981.0,27.8,1.0,,3.0,,,0.11,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/9226e027/Jean-Pascal-Mignot
+2009-2010,2010,Auxerre,Ligue 1,Julien Quercia,FRA,"FW,MF",22,1986.0,1.3,0.0,,1.0,,,0.77,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ab6b24e/Julien-Quercia
+2009-2010,2010,Auxerre,Ligue 1,Jérémy Berthod,FRA,DF,25,1984.0,14.3,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/25e4a7a1/Jeremy-Berthod
+2009-2010,2010,Auxerre,Ligue 1,Kamel Chafni,MAR,MF,27,1982.0,17.7,0.0,,5.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e78de2d/Kamel-Chafni
+2009-2010,2010,Auxerre,Ligue 1,Kevin Lejeune,FRA,"DF,MF",24,1985.0,2.5,1.0,,1.0,,,0.41,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b90b6b66/Kevin-Lejeune
+2009-2010,2010,Auxerre,Ligue 1,Kévin Malaga,FRA,DF,22,1987.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/533144b5/Kevin-Malaga
+2009-2010,2010,Auxerre,Ligue 1,Maxime Bourgeois,FRA,FW,18,1991.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c268517f/Maxime-Bourgeois
+2009-2010,2010,Auxerre,Ligue 1,Moussa Narry,GHA,MF,23,1986.0,1.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/91daae3f/Moussa-Narry
+2009-2010,2010,Auxerre,Ligue 1,Olivier Sorin,FRA,GK,28,1981.0,35.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/56d43c27/Olivier-Sorin
+2009-2010,2010,Auxerre,Ligue 1,Roy Contout,FRA,FW,24,1985.0,18.4,3.0,,12.0,,,0.65,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/a86da3b4/Roy-Contout
+2009-2010,2010,Auxerre,Ligue 1,Rémy Riou,FRA,GK,21,1987.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f41ee30/Remy-Riou
+2009-2010,2010,Auxerre,Ligue 1,Stéphane Grichting,SUI,DF,30,1979.0,35.7,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cdcd5c92/Stephane-Grichting
+2009-2010,2010,Auxerre,Ligue 1,Valter Birsa,SVN,"FW,MF",22,1986.0,23.4,3.0,,15.0,,,0.64,,0.13,,1.0,1.0,,,,,,,https://fbref.com/en/players/455a2b79/Valter-Birsa
+2009-2010,2010,Auxerre,Ligue 1,Yaya Sanogo,FRA,FW,16,1993.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/11ced928/Yaya-Sanogo
+2009-2010,2010,Bordeaux,Ligue 1,Abdou Traoré,MLI,MF,21,1988.0,4.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb1e9544/Abdou-Traore
+2009-2010,2010,Bordeaux,Ligue 1,Abdoulaye Keita,FRA,GK,18,1990.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c15d583/Abdoulaye-Keita
+2009-2010,2010,Bordeaux,Ligue 1,Alou Diarra,FRA,MF,28,1981.0,28.3,1.0,,7.0,,,0.25,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b74ce00/Alou-Diarra
+2009-2010,2010,Bordeaux,Ligue 1,Benoît Trémoulinas,FRA,DF,23,1985.0,35.0,2.0,,5.0,,,0.14,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/37a24709/Benoit-Tremoulinas
+2009-2010,2010,Bordeaux,Ligue 1,Cédric Carrasso,FRA,GK,27,1981.0,28.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/17f5a888/Cedric-Carrasso
+2009-2010,2010,Bordeaux,Ligue 1,David Bellion,FRA,FW,26,1982.0,8.0,3.0,,9.0,,,1.13,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/a901d685/David-Bellion
+2009-2010,2010,Bordeaux,Ligue 1,Diego Placente,ARG,DF,32,1977.0,2.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6bcca5d/Diego-Placente
+2009-2010,2010,Bordeaux,Ligue 1,Fernando Cavenaghi,ARG,FW,25,1983.0,12.4,3.0,,16.0,,,1.29,,0.19,,0.0,1.0,,,,,,,https://fbref.com/en/players/d34453a9/Fernando-Cavenaghi
+2009-2010,2010,Bordeaux,Ligue 1,Fernando Menegazzo,BRA,MF,28,1981.0,22.5,1.0,,10.0,,,0.45,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/75b8877e/Fernando-Menegazzo
+2009-2010,2010,Bordeaux,Ligue 1,Franck Jurietti,FRA,DF,34,1975.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b0b22879/Franck-Jurietti
+2009-2010,2010,Bordeaux,Ligue 1,Grégory Sertic,FRA,MF,19,1989.0,6.5,0.0,,5.0,,,0.77,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4527123/Gregory-Sertic
+2009-2010,2010,Bordeaux,Ligue 1,Henri Saivet,SEN,"FW,MF",18,1990.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3709655/Henri-Saivet
+2009-2010,2010,Bordeaux,Ligue 1,Henrique,BRA,DF,26,1983.0,11.9,1.0,,4.0,,,0.34,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/7abf9b51/Henrique
+2009-2010,2010,Bordeaux,Ligue 1,Jaroslav Plašil,CZE,MF,27,1982.0,26.3,2.0,,15.0,,,0.57,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/516dc25b/Jaroslav-Plasil
+2009-2010,2010,Bordeaux,Ligue 1,Jussiê,BRA,"FW,MF",25,1983.0,15.2,4.0,,11.0,,,0.72,,0.18,,2.0,2.0,,,,,,,https://fbref.com/en/players/c827ff8e/Jussie
+2009-2010,2010,Bordeaux,Ligue 1,Lamine Sané,SEN,"DF,MF",22,1987.0,14.6,1.0,,4.0,,,0.27,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/125cb9fe/Lamine-Sane
+2009-2010,2010,Bordeaux,Ligue 1,Marc Planus,FRA,DF,27,1982.0,24.3,1.0,,2.0,,,0.08,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d73c1b19/Marc-Planus
+2009-2010,2010,Bordeaux,Ligue 1,Marouane Chamakh,MAR,FW,25,1984.0,31.9,10.0,,28.0,,,0.88,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/790ca5f3/Marouane-Chamakh
+2009-2010,2010,Bordeaux,Ligue 1,Matthieu Chalmé,FRA,DF,28,1980.0,33.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6b7a972/Matthieu-Chalme
+2009-2010,2010,Bordeaux,Ligue 1,Michaël Ciani,FRA,DF,25,1984.0,27.9,2.0,,4.0,,,0.14,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ce3dc98/Michael-Ciani
+2009-2010,2010,Bordeaux,Ligue 1,Ulrich Ramé,FRA,GK,36,1972.0,8.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3a95880b/Ulrich-Rame
+2009-2010,2010,Bordeaux,Ligue 1,Wendel Geraldo,BRA,MF,27,1982.0,24.4,11.0,,35.0,,,1.43,,0.23,,3.0,3.0,,,,,,,https://fbref.com/en/players/bcaa2e93/Wendel-Geraldo
+2009-2010,2010,Bordeaux,Ligue 1,Yoan Gouffran,FRA,"FW,MF",23,1986.0,19.7,5.0,,21.0,,,1.06,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/a28d181a/Yoan-Gouffran
+2009-2010,2010,Bordeaux,Ligue 1,Yoann Gourcuff,FRA,MF,23,1986.0,25.1,6.0,,32.0,,,1.27,,0.19,,0.0,1.0,,,,,,,https://fbref.com/en/players/3acddfdd/Yoann-Gourcuff
+2009-2010,2010,Boulogne,Ligue 1,Alexandre Cuvillier,FRA,"FW,MF",23,1986.0,27.2,4.0,,20.0,,,0.74,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d70a1a0/Alexandre-Cuvillier
+2009-2010,2010,Boulogne,Ligue 1,Antony Lecointe,FRA,DF,28,1980.0,19.7,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/63ba1663/Antony-Lecointe
+2009-2010,2010,Boulogne,Ligue 1,Bakary Soumaré,MLI,DF,23,1985.0,17.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/20fec792/Bakary-Soumare
+2009-2010,2010,Boulogne,Ligue 1,Bira Dembélé,FRA,DF,21,1988.0,16.3,1.0,,4.0,,,0.25,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/35e73d23/Bira-Dembele
+2009-2010,2010,Boulogne,Ligue 1,Damien Marcq,FRA,"DF,MF",20,1988.0,31.8,1.0,,5.0,,,0.16,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/b9a2792f/Damien-Marcq
+2009-2010,2010,Boulogne,Ligue 1,Damien Perrinelle,FRA,DF,25,1983.0,8.8,1.0,,1.0,,,0.11,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7a4098dd/Damien-Perrinelle
+2009-2010,2010,Boulogne,Ligue 1,Daniel Moreira,FRA,FW,31,1977.0,4.4,1.0,,1.0,,,0.23,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac788626/Daniel-Moreira
+2009-2010,2010,Boulogne,Ligue 1,Dorian Lévêque,FRA,DF,19,1989.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1263fecd/Dorian-Leveque
+2009-2010,2010,Boulogne,Ligue 1,Fabien Robert,FRA,"FW,MF",20,1989.0,5.1,1.0,,2.0,,,0.4,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/34689a0c/Fabien-Robert
+2009-2010,2010,Boulogne,Ligue 1,Florian Bague,FRA,GK,25,1984.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/863dfa43/Florian-Bague
+2009-2010,2010,Boulogne,Ligue 1,Frédéric Da Rocha,FRA,MF,34,1974.0,19.2,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/be2110c6/Frederic-Da-Rocha
+2009-2010,2010,Boulogne,Ligue 1,Grégory Thil,FRA,FW,29,1980.0,12.1,4.0,,18.0,,,1.48,,0.17,,1.0,1.0,,,,,,,https://fbref.com/en/players/3cedf1c4/Gregory-Thil
+2009-2010,2010,Boulogne,Ligue 1,Guillaume Borne,FRA,DF,21,1988.0,14.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7beff63/Guillaume-Borne
+2009-2010,2010,Boulogne,Ligue 1,Guillaume Ducatel,FRA,MF,30,1979.0,17.5,1.0,,4.0,,,0.23,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7dfd075/Guillaume-Ducatel
+2009-2010,2010,Boulogne,Ligue 1,Habib Bellaïd,ALG,DF,23,1986.0,8.9,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/40df1044/Habib-Bellaid
+2009-2010,2010,Boulogne,Ligue 1,Ibrahim Koné,GUI,GK,19,1989.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/21c17dca/Ibrahim-Kone
+2009-2010,2010,Boulogne,Ligue 1,Jean-François Bédénik,FRA,GK,30,1978.0,25.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b290fb9c/Jean-Francois-Bedenik
+2009-2010,2010,Boulogne,Ligue 1,Johann Ramaré,FRA,MF,25,1984.0,7.5,1.0,,5.0,,,0.67,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/66b82457/Johann-Ramare
+2009-2010,2010,Boulogne,Ligue 1,Juan Gonzalo Lorca,CHI,FW,24,1985.0,1.8,0.0,,1.0,,,0.55,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9a056fa/Juan-Gonzalo-Lorca
+2009-2010,2010,Boulogne,Ligue 1,Jérémy Blayac,FRA,FW,26,1983.0,15.4,6.0,,15.0,,,0.97,,0.4,,0.0,1.0,,,,,,,https://fbref.com/en/players/d9afac11/Jeremy-Blayac
+2009-2010,2010,Boulogne,Ligue 1,Kévin das Neves,FRA,DF,23,1986.0,7.2,0.0,,2.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3138723/Kevin-das-Neves
+2009-2010,2010,Boulogne,Ligue 1,Lakdar Boussaha,FRA,FW,22,1987.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/aae902bc/Lakdar-Boussaha
+2009-2010,2010,Boulogne,Ligue 1,Laurent Agouazi,ALG,MF,25,1984.0,18.8,1.0,,6.0,,,0.32,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/114e5717/Laurent-Agouazi
+2009-2010,2010,Boulogne,Ligue 1,Mame N'Diaye,SEN,"DF,FW",23,1986.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3a54646/Mame-NDiaye
+2009-2010,2010,Boulogne,Ligue 1,Mathieu Valverde,FRA,GK,26,1983.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5732d732/Mathieu-Valverde
+2009-2010,2010,Boulogne,Ligue 1,Matt Moussilou,CGO,FW,27,1982.0,7.7,1.0,,5.0,,,0.65,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac44c266/Matt-Moussilou
+2009-2010,2010,Boulogne,Ligue 1,Mustapha Yatabaré,MLI,"FW,MF",23,1986.0,10.3,2.0,,8.0,,,0.77,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/398dc4f4/Mustapha-Yatabare
+2009-2010,2010,Boulogne,Ligue 1,Nicolas Rabuel,FRA,DF,31,1978.0,21.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d4a79ce/Nicolas-Rabuel
+2009-2010,2010,Boulogne,Ligue 1,Olivier Kapo,FRA,"FW,MF",28,1980.0,13.2,2.0,,8.0,,,0.61,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/992c2db8/Olivier-Kapo
+2009-2010,2010,Boulogne,Ligue 1,Olubayo Adefemi,NGA,"DF,MF",23,1985.0,11.5,1.0,,1.0,,,0.09,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e51ecd42/Olubayo-Adefemi
+2009-2010,2010,Boulogne,Ligue 1,Ovidy Karuru,ZIM,"FW,MF",20,1989.0,9.7,1.0,,6.0,,,0.62,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe7444ee/Ovidy-Karuru
+2009-2010,2010,Boulogne,Ligue 1,Yohan Lachor,FRA,DF,33,1976.0,28.6,0.0,,4.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4bcc1868/Yohan-Lachor
+2009-2010,2010,Boulogne,Ligue 1,Zargo Touré,SEN,"DF,MF",19,1989.0,12.1,0.0,,2.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a32d6732/Zargo-Toure
+2009-2010,2010,Grenoble,Ligue 1,Alaixys Romao,TOG,"DF,MF",25,1984.0,28.7,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0aa874f4/Alaixys-Romao
+2009-2010,2010,Grenoble,Ligue 1,Boštjan Cesar,SVN,DF,27,1982.0,24.8,0.0,,4.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1d18f10/Bostjan-Cesar
+2009-2010,2010,Grenoble,Ligue 1,Brice Maubleu,FRA,GK,19,1989.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5748ef07/Brice-Maubleu
+2009-2010,2010,Grenoble,Ligue 1,Daisuke Matsui,JPN,"FW,MF",28,1981.0,23.8,4.0,,20.0,,,0.84,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/c178b2e0/Daisuke-Matsui
+2009-2010,2010,Grenoble,Ligue 1,Danijel Ljuboja,SRB,FW,30,1978.0,29.1,10.0,,41.0,,,1.41,,0.24,,0.0,1.0,,,,,,,https://fbref.com/en/players/6352ab30/Danijel-Ljuboja
+2009-2010,2010,Grenoble,Ligue 1,David Jemmali,TUN,DF,34,1974.0,6.7,0.0,,1.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e02e47b8/David-Jemmali
+2009-2010,2010,Grenoble,Ligue 1,David Sauget,FRA,DF,29,1979.0,25.0,0.0,,3.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/139db2d0/David-Sauget
+2009-2010,2010,Grenoble,Ligue 1,François Marque,FRA,DF,26,1983.0,4.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/47def789/Francois-Marque
+2009-2010,2010,Grenoble,Ligue 1,Hugo Cianci,FRA,"DF,MF",20,1989.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd8e0999/Hugo-Cianci
+2009-2010,2010,Grenoble,Ligue 1,Jean Calvé,FRA,DF,25,1984.0,20.6,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8111297a/Jean-Calve
+2009-2010,2010,Grenoble,Ligue 1,Jimmy Juan,FRA,MF,26,1983.0,10.9,1.0,,1.0,,,0.09,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0447a50/Jimmy-Juan
+2009-2010,2010,Grenoble,Ligue 1,Jimmy Mainfroi,FRA,DF,26,1983.0,10.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7532e202/Jimmy-Mainfroi
+2009-2010,2010,Grenoble,Ligue 1,Jody Viviani,FRA,GK,27,1982.0,20.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7d74fc84/Jody-Viviani
+2009-2010,2010,Grenoble,Ligue 1,Jonathan Tinhan,BEN,"FW,MF",20,1989.0,1.2,0.0,,1.0,,,0.84,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/871fc5f8/Jonathan-Tinhan
+2009-2010,2010,Grenoble,Ligue 1,Josip Tadić,CRO,FW,21,1987.0,5.5,0.0,,3.0,,,0.54,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0e9b3f2/Josip-Tadic
+2009-2010,2010,Grenoble,Ligue 1,Laurent Batlles,FRA,MF,33,1975.0,30.5,2.0,,14.0,,,0.46,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/3cd2fd3b/Laurent-Batlles
+2009-2010,2010,Grenoble,Ligue 1,Laurent Courtois,FRA,MF,30,1978.0,20.7,1.0,,17.0,,,0.82,,0.06,,0.0,1.0,,,,,,,https://fbref.com/en/players/fdd8f774/Laurent-Courtois
+2009-2010,2010,Grenoble,Ligue 1,Laurent Macquet,FRA,MF,29,1979.0,5.7,0.0,,2.0,,,0.35,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/91e8a0cd/Laurent-Macquet
+2009-2010,2010,Grenoble,Ligue 1,Martial Robin,FRA,"DF,MF",31,1977.0,15.1,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e5cf6c4/Martial-Robin
+2009-2010,2010,Grenoble,Ligue 1,Mehdi Bourabia,MAR,MF,17,1991.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d077b88/Mehdi-Bourabia
+2009-2010,2010,Grenoble,Ligue 1,Milivoje Vitakić,SRB,"DF,MF",32,1977.0,13.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d04392c7/Milivoje-Vitakic
+2009-2010,2010,Grenoble,Ligue 1,Mustafa Kučuković,GER,FW,22,1986.0,0.6,0.0,,1.0,,,1.73,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a9497e1/Mustafa-Kucukovic
+2009-2010,2010,Grenoble,Ligue 1,Nassim Akrour,ALG,FW,35,1974.0,28.8,6.0,,26.0,,,0.9,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/60c2472e/Nassim-Akrour
+2009-2010,2010,Grenoble,Ligue 1,Nicolas Dieuze,FRA,MF,30,1979.0,26.8,4.0,,11.0,,,0.41,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/57992d1e/Nicolas-Dieuze
+2009-2010,2010,Grenoble,Ligue 1,Pierre Boya,CMR,FW,25,1984.0,10.2,0.0,,6.0,,,0.59,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/da7cdb67/Pierre-Boya
+2009-2010,2010,Grenoble,Ligue 1,Ronan Le Crom,FRA,GK,35,1974.0,15.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d1b9f5b/Ronan-Le-Crom
+2009-2010,2010,Grenoble,Ligue 1,Sandy Paillot,FRA,DF,22,1987.0,15.0,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/68d34b58/Sandy-Paillot
+2009-2010,2010,Grenoble,Ligue 1,Saphir Taïder,ALG,MF,17,1992.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a12d0c05/Saphir-Taider
+2009-2010,2010,Grenoble,Ligue 1,Sho Ito,JPN,FW,21,1988.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/574a1298/Sho-Ito
+2009-2010,2010,Grenoble,Ligue 1,Sofiane Feghouli,ALG,"FW,MF",19,1989.0,3.6,0.0,,2.0,,,0.56,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/691f64f5/Sofiane-Feghouli
+2009-2010,2010,Grenoble,Ligue 1,Yoric Ravet,FRA,"FW,MF",19,1989.0,6.4,2.0,,6.0,,,0.93,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d74201d/Yoric-Ravet
+2009-2010,2010,Grenoble,Ligue 1,Zoran Rendulić,SRB,DF,25,1984.0,5.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb24b349/Zoran-Rendulic
+2009-2010,2010,Le Mans,Ligue 1,Almen Abdi,SUI,MF,22,1986.0,8.7,0.0,,3.0,,,0.34,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d425d84/Almen-Abdi
+2009-2010,2010,Le Mans,Ligue 1,Alphousseyni Keita,MLI,MF,23,1985.0,5.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6da61698/Alphousseyni-Keita
+2009-2010,2010,Le Mans,Ligue 1,Anthony Le Tallec,FRA,"FW,MF",24,1984.0,32.8,8.0,,40.0,,,1.22,,0.2,,0.0,1.0,,,,,,,https://fbref.com/en/players/5d81fb2c/Anthony-Le-Tallec
+2009-2010,2010,Le Mans,Ligue 1,Badara Sène,SEN,MF,24,1984.0,1.4,0.0,,1.0,,,0.71,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1fbc1217/Badara-Sene
+2009-2010,2010,Le Mans,Ligue 1,Cyriaque Louvion,FRA,DF,22,1987.0,16.9,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bc8bc1a3/Cyriaque-Louvion
+2009-2010,2010,Le Mans,Ligue 1,Didier Ovono,GAB,GK,26,1983.0,32.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e30deb3/Didier-Ovono
+2009-2010,2010,Le Mans,Ligue 1,Fousseyni Cissé,FRA,FW,20,1989.0,3.9,0.0,,5.0,,,1.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f9ee220/Fousseyni-Cisse
+2009-2010,2010,Le Mans,Ligue 1,Fredrik Strømstad,NOR,MF,27,1982.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d55d6596/Fredrik-Stromstad
+2009-2010,2010,Le Mans,Ligue 1,Frédéric Thomas,FRA,MF,28,1980.0,29.4,2.0,,7.0,,,0.24,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b735a92/Frederic-Thomas
+2009-2010,2010,Le Mans,Ligue 1,Giorgi Makaridze,GEO,GK,19,1990.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b3bb0a76/Giorgi-Makaridze
+2009-2010,2010,Le Mans,Ligue 1,Grégory Cerdan,FRA,DF,27,1982.0,29.8,1.0,,8.0,,,0.27,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/7a545e43/Gregory-Cerdan
+2009-2010,2010,Le Mans,Ligue 1,Guillaume Loriot,FRA,MF,23,1986.0,16.3,0.0,,2.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4fec8fa/Guillaume-Loriot
+2009-2010,2010,Le Mans,Ligue 1,Guy-Michel Landel,GUI,MF,19,1990.0,0.4,0.0,,1.0,,,2.57,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d5431c3a/Guy-Michel-Landel
+2009-2010,2010,Le Mans,Ligue 1,Géder,BRA,DF,31,1978.0,12.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/20f1c375/Geder
+2009-2010,2010,Le Mans,Ligue 1,Hérold Goulon,FRA,"DF,MF",21,1988.0,19.3,0.0,,5.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e818c267/Herold-Goulon
+2009-2010,2010,Le Mans,Ligue 1,Ibrahima Camara,GUI,"DF,MF",24,1985.0,2.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c72cb792/Ibrahima-Camara
+2009-2010,2010,Le Mans,Ligue 1,Idir Ouali,FRA,"FW,MF",21,1988.0,3.1,1.0,,1.0,,,0.32,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/de7a0858/Idir-Ouali
+2009-2010,2010,Le Mans,Ligue 1,João Paulo,POR,"DF,MF",28,1981.0,20.9,0.0,,4.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7f6b2c1/Joao-Paulo
+2009-2010,2010,Le Mans,Ligue 1,Ludovic Baal,GUF,"DF,MF",23,1986.0,35.3,0.0,,3.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3ce9f1f/Ludovic-Baal
+2009-2010,2010,Le Mans,Ligue 1,Mamadou Wague,FRA,DF,18,1990.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/144a6ef5/Mamadou-Wague
+2009-2010,2010,Le Mans,Ligue 1,Marcelo Estigarribia,PAR,"DF,MF",21,1987.0,1.2,0.0,,1.0,,,0.83,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/188a2362/Marcelo-Estigarribia
+2009-2010,2010,Le Mans,Ligue 1,Mathieu Coutadeur,FRA,MF,23,1986.0,4.0,1.0,,1.0,,,0.25,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/ef8ae23b/Mathieu-Coutadeur
+2009-2010,2010,Le Mans,Ligue 1,Mathieu Dossevi,TOG,"FW,MF",21,1988.0,19.1,5.0,,18.0,,,0.94,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/6421dd73/Mathieu-Dossevi
+2009-2010,2010,Le Mans,Ligue 1,Modibo Maïga,MLI,"FW,MF",21,1987.0,22.8,7.0,,20.0,,,0.88,,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/a546477d/Modibo-Maiga
+2009-2010,2010,Le Mans,Ligue 1,Moussa Narry,GHA,MF,23,1986.0,12.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/91daae3f/Moussa-Narry
+2009-2010,2010,Le Mans,Ligue 1,Olivier Thomert,MTQ,"FW,MF",29,1980.0,3.5,0.0,,2.0,,,0.57,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/acda6c9d/Olivier-Thomert
+2009-2010,2010,Le Mans,Ligue 1,Pierre Gibaud,FRA,DF,21,1988.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3006a5a6/Pierre-Gibaud
+2009-2010,2010,Le Mans,Ligue 1,Rodolphe Roche,FRA,GK,30,1979.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9526c1c5/Rodolphe-Roche
+2009-2010,2010,Le Mans,Ligue 1,Roland Lamah,BEL,"FW,MF",21,1987.0,23.0,4.0,,15.0,,,0.65,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/336a36fb/Roland-Lamah
+2009-2010,2010,Le Mans,Ligue 1,Saber Ben Frej,TUN,DF,30,1979.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/94573d4a/Saber-Ben-Frej
+2009-2010,2010,Le Mans,Ligue 1,Samuel Bouhours,FRA,DF,22,1987.0,3.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1451bcc6/Samuel-Bouhours
+2009-2010,2010,Le Mans,Ligue 1,Sébastien Corchia,FRA,DF,18,1990.0,31.7,2.0,,10.0,,,0.32,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e7ccfc4/Sebastien-Corchia
+2009-2010,2010,Le Mans,Ligue 1,Thorstein Helstad,NOR,FW,32,1977.0,15.8,4.0,,22.0,,,1.39,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef7bd456/Thorstein-Helstad
+2009-2010,2010,Lens,Ligue 1,Adil Hermach,MAR,"DF,MF",23,1986.0,29.6,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3655878/Adil-Hermach
+2009-2010,2010,Lens,Ligue 1,Alaeddine Yahia,TUN,DF,27,1981.0,33.0,0.0,,4.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7e84cc61/Alaeddine-Yahia
+2009-2010,2010,Lens,Ligue 1,Alassane Touré,FRA,DF,20,1989.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a8530df7/Alassane-Toure
+2009-2010,2010,Lens,Ligue 1,Dejan Milovanović,SRB,MF,25,1984.0,8.5,0.0,,6.0,,,0.71,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/17dee893/Dejan-Milovanovic
+2009-2010,2010,Lens,Ligue 1,Eduardo dos Santos,BRA,FW,28,1980.0,19.6,5.0,,16.0,,,0.82,,0.25,,1.0,1.0,,,,,,,https://fbref.com/en/players/4411f23b/Eduardo-dos-Santos
+2009-2010,2010,Lens,Ligue 1,Fabien Laurenti,FRA,DF,26,1983.0,3.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/787dfe87/Fabien-Laurenti
+2009-2010,2010,Lens,Ligue 1,Hamdi Kasraoui,TUN,GK,26,1983.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/adfdd9c9/Hamdi-Kasraoui
+2009-2010,2010,Lens,Ligue 1,Henri Bedimo,CMR,DF,25,1984.0,11.8,1.0,,1.0,,,0.09,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/0d57f1c1/Henri-Bedimo
+2009-2010,2010,Lens,Ligue 1,Issam Jemâa,TUN,"FW,MF",25,1984.0,16.7,7.0,,24.0,,,1.44,,0.21,,2.0,2.0,,,,,,,https://fbref.com/en/players/e311b3f7/Issam-Jemaa
+2009-2010,2010,Lens,Ligue 1,Kanga Akalé,CIV,"FW,MF",28,1981.0,15.9,2.0,,12.0,,,0.75,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/54ef5887/Kanga-Akale
+2009-2010,2010,Lens,Ligue 1,Kévin Monnet-Paquet,FRA,"FW,MF",20,1988.0,23.7,4.0,,20.0,,,0.85,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a57580c/Kevin-Monnet-Paquet
+2009-2010,2010,Lens,Ligue 1,Marco Ramos,POR,DF,26,1983.0,27.4,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6b39d2e/Marco-Ramos
+2009-2010,2010,Lens,Ligue 1,Nenad Kovačević,SRB,MF,28,1980.0,22.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ba915cc/Nenad-Kovacevic
+2009-2010,2010,Lens,Ligue 1,Razak Boukari,TOG,"FW,MF",22,1987.0,19.7,4.0,,18.0,,,0.91,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/fb47718f/Razak-Boukari
+2009-2010,2010,Lens,Ligue 1,Romain Sartre,FRA,"DF,MF",26,1982.0,13.4,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3931c550/Romain-Sartre
+2009-2010,2010,Lens,Ligue 1,Samba Sow,MLI,MF,20,1989.0,21.9,1.0,,4.0,,,0.18,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/0170fb91/Samba-Sow
+2009-2010,2010,Lens,Ligue 1,Serge Aurier,CIV,"DF,MF",16,1992.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c2b4f07/Serge-Aurier
+2009-2010,2010,Lens,Ligue 1,Steeven Joseph-Monrose,FRA,"FW,MF",19,1990.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/eef8b78b/Steeven-Joseph-Monrose
+2009-2010,2010,Lens,Ligue 1,Sébastien Roudet,FRA,MF,28,1981.0,27.4,3.0,,22.0,,,0.8,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/23fd1821/Sebastien-Roudet
+2009-2010,2010,Lens,Ligue 1,Toifilou Maoulida,FRA,FW,30,1979.0,11.8,10.0,,25.0,,,2.11,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d0e2252/Toifilou-Maoulida
+2009-2010,2010,Lens,Ligue 1,Vedran Runje,CRO,GK,33,1976.0,32.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9ded1c13/Vedran-Runje
+2009-2010,2010,Lens,Ligue 1,Yohan Demont,FRA,"DF,MF",31,1978.0,36.8,1.0,,10.0,,,0.27,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/035aa51c/Yohan-Demont
+2009-2010,2010,Lens,Ligue 1,Éric Chelle,MLI,DF,31,1977.0,30.6,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5180be7d/Eric-Chelle
+2009-2010,2010,Lille,Ligue 1,Adil Rami,FRA,DF,23,1985.0,33.5,3.0,,12.0,,,0.36,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/8dbff17c/Adil-Rami
+2009-2010,2010,Lille,Ligue 1,Arnaud Souquet,FRA,"DF,MF",17,1992.0,0.5,0.0,,1.0,,,2.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e0afc5d/Arnaud-Souquet
+2009-2010,2010,Lille,Ligue 1,Aurélien Chedjou,CMR,DF,24,1985.0,27.2,2.0,,4.0,,,0.15,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/80e4c841/Aurelien-Chedjou
+2009-2010,2010,Lille,Ligue 1,Eden Hazard,BEL,"FW,MF",18,1991.0,29.8,5.0,,18.0,,,0.6,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/a39bb753/Eden-Hazard
+2009-2010,2010,Lille,Ligue 1,Emerson,BRA,DF,23,1986.0,16.7,0.0,,2.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cb52817d/Emerson
+2009-2010,2010,Lille,Ligue 1,Florent Balmont,FRA,MF,29,1980.0,33.6,2.0,,12.0,,,0.36,,0.08,,1.0,2.0,,,,,,,https://fbref.com/en/players/4e7bfc23/Florent-Balmont
+2009-2010,2010,Lille,Ligue 1,Franck Béria,FRA,DF,26,1983.0,30.6,1.0,,2.0,,,0.07,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4d64855/Franck-Beria
+2009-2010,2010,Lille,Ligue 1,Gervinho,CIV,"FW,MF",22,1987.0,27.0,13.0,,40.0,,,1.48,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/e468c053/Gervinho
+2009-2010,2010,Lille,Ligue 1,Jerry Vandam,FRA,DF,20,1988.0,1.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ebc1f64/Jerry-Vandam
+2009-2010,2010,Lille,Ligue 1,Larsen Touré,GUI,"FW,MF",25,1984.0,2.6,1.0,,4.0,,,1.53,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/db30e7db/Larsen-Toure
+2009-2010,2010,Lille,Ligue 1,Ludovic Butelle,FRA,GK,26,1983.0,10.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/26975a92/Ludovic-Butelle
+2009-2010,2010,Lille,Ligue 1,Ludovic Obraniak,POL,MF,24,1984.0,18.1,4.0,,14.0,,,0.77,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c6dd260/Ludovic-Obraniak
+2009-2010,2010,Lille,Ligue 1,Mathieu Debuchy,FRA,DF,24,1985.0,29.7,1.0,,6.0,,,0.2,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/92232aad/Mathieu-Debuchy
+2009-2010,2010,Lille,Ligue 1,Mickaël Landreau,FRA,GK,30,1979.0,28.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/12bf5523/Mickael-Landreau
+2009-2010,2010,Lille,Ligue 1,Nicolas Plestan,FRA,DF,28,1981.0,4.4,0.0,,1.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a370441f/Nicolas-Plestan
+2009-2010,2010,Lille,Ligue 1,Pierre-Alain Frau,FRA,"FW,MF",29,1980.0,23.5,13.0,,44.0,,,1.88,,0.27,,1.0,1.0,,,,,,,https://fbref.com/en/players/76618c1e/Pierre-Alain-Frau
+2009-2010,2010,Lille,Ligue 1,Pierre-Emerick Aubameyang,GAB,"FW,MF",20,1989.0,5.6,2.0,,8.0,,,1.43,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/d5dd5f1f/Pierre-Emerick-Aubameyang
+2009-2010,2010,Lille,Ligue 1,Ricardo Costa,POR,DF,28,1981.0,7.8,1.0,,1.0,,,0.13,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd7325e1/Ricardo-Costa
+2009-2010,2010,Lille,Ligue 1,Rio Mavuba,FRA,MF,25,1984.0,32.7,0.0,,4.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/48c16bf5/Rio-Mavuba
+2009-2010,2010,Lille,Ligue 1,Róbert Vittek,SVK,FW,27,1982.0,4.3,2.0,,5.0,,,1.15,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/840573e7/Robert-Vittek
+2009-2010,2010,Lille,Ligue 1,Stéphane Dumont,FRA,MF,26,1982.0,10.3,1.0,,3.0,,,0.29,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/50994746/Stephane-Dumont
+2009-2010,2010,Lille,Ligue 1,Túlio de Melo,BRA,FW,24,1985.0,11.0,6.0,,22.0,,,1.99,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/a2a9ab91/Tulio-de-Melo
+2009-2010,2010,Lille,Ligue 1,Yohan Cabaye,FRA,MF,23,1986.0,28.2,13.0,,46.0,,,1.63,,0.11,,8.0,10.0,,,,,,,https://fbref.com/en/players/ad7b19ef/Yohan-Cabaye
+2009-2010,2010,Lorient,Ligue 1,Arnaud Le Lan,FRA,DF,31,1978.0,16.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d93d51c4/Arnaud-Le-Lan
+2009-2010,2010,Lorient,Ligue 1,Arnold Mvuemba,COD,"FW,MF",24,1985.0,33.4,2.0,,8.0,,,0.24,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/50fd977e/Arnold-Mvuemba
+2009-2010,2010,Lorient,Ligue 1,Benjamin Genton,FRA,DF,29,1980.0,4.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7805c43/Benjamin-Genton
+2009-2010,2010,Lorient,Ligue 1,Fabien Audard,FRA,GK,31,1978.0,35.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9bb204e5/Fabien-Audard
+2009-2010,2010,Lorient,Ligue 1,Franco Sosa,ARG,DF,28,1981.0,28.3,3.0,,8.0,,,0.28,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/c9e2ab00/Franco-Sosa
+2009-2010,2010,Lorient,Ligue 1,Gabriel Peñalba,ARG,MF,24,1984.0,2.1,0.0,,3.0,,,1.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e7375367/Gabriel-Penalba
+2009-2010,2010,Lorient,Ligue 1,Grégory Bourillon,FRA,"DF,MF",25,1984.0,7.9,1.0,,2.0,,,0.25,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e59a941/Gregory-Bourillon
+2009-2010,2010,Lorient,Ligue 1,James Fanchone,FRA,"FW,MF",29,1980.0,10.1,1.0,,4.0,,,0.4,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1eeef54/James-Fanchone
+2009-2010,2010,Lorient,Ligue 1,Jonas Sakuwaha,ZAM,"FW,MF",26,1983.0,3.8,0.0,,1.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d60d849/Jonas-Sakuwaha
+2009-2010,2010,Lorient,Ligue 1,Jérémy Morel,MAD,DF,25,1984.0,17.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e97150c0/Jeremy-Morel
+2009-2010,2010,Lorient,Ligue 1,Kévin Gameiro,FRA,FW,22,1987.0,33.2,17.0,,61.0,,,1.84,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/42276181/Kevin-Gameiro
+2009-2010,2010,Lorient,Ligue 1,Laurent Koscielny,FRA,DF,23,1985.0,34.6,3.0,,5.0,,,0.14,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5efb153/Laurent-Koscielny
+2009-2010,2010,Lorient,Ligue 1,Lionel Cappone,FRA,GK,30,1979.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6c0c0d4/Lionel-Cappone
+2009-2010,2010,Lorient,Ligue 1,Marama Vahirua,TAH,"FW,MF",29,1980.0,25.3,8.0,,30.0,,,1.19,,0.2,,2.0,2.0,,,,,,,https://fbref.com/en/players/a7c98968/Marama-Vahirua
+2009-2010,2010,Lorient,Ligue 1,Maxime Baca,FRA,DF,26,1983.0,13.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d82351b/Maxime-Baca
+2009-2010,2010,Lorient,Ligue 1,Maxime Barthelmé,FRA,"FW,MF",20,1988.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b8b52d3/Maxime-Barthelme
+2009-2010,2010,Lorient,Ligue 1,Morgan Amalfitano,FRA,MF,24,1985.0,36.5,6.0,,26.0,,,0.71,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab914649/Morgan-Amalfitano
+2009-2010,2010,Lorient,Ligue 1,Olivier Monterrubio,FRA,MF,32,1976.0,8.6,4.0,,11.0,,,1.29,,0.18,,2.0,2.0,,,,,,,https://fbref.com/en/players/65918f95/Olivier-Monterrubio
+2009-2010,2010,Lorient,Ligue 1,Pierre Ducasse,FRA,MF,22,1987.0,24.4,1.0,,3.0,,,0.12,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0e46890/Pierre-Ducasse
+2009-2010,2010,Lorient,Ligue 1,Sebastián Dubarbier,ARG,"DF,FW",23,1986.0,5.6,1.0,,2.0,,,0.36,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/83877c7c/Sebastian-Dubarbier
+2009-2010,2010,Lorient,Ligue 1,Sigamary Diarra,MLI,"FW,MF",25,1984.0,31.1,4.0,,17.0,,,0.55,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c337a2f/Sigamary-Diarra
+2009-2010,2010,Lorient,Ligue 1,Sylvain Marchal,FRA,DF,29,1980.0,30.0,1.0,,4.0,,,0.13,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/149a5e41/Sylvain-Marchal
+2009-2010,2010,Lorient,Ligue 1,Yann Jouffre,FRA,MF,25,1984.0,3.5,1.0,,2.0,,,0.57,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d66c10d/Yann-Jouffre
+2009-2010,2010,Lorient,Ligue 1,Yazid Mansouri,ALG,MF,31,1978.0,8.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f8a41fc/Yazid-Mansouri
+2009-2010,2010,Lyon,Ligue 1,Alexandre Lacazette,FRA,FW,18,1991.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9dbb75ca/Alexandre-Lacazette
+2009-2010,2010,Lyon,Ligue 1,Aly Cissokho,FRA,DF,21,1987.0,30.4,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/83a2bb30/Aly-Cissokho
+2009-2010,2010,Lyon,Ligue 1,Anthony Mounier,FRA,"FW,MF",21,1987.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9255c9a/Anthony-Mounier
+2009-2010,2010,Lyon,Ligue 1,Anthony Réveillère,FRA,DF,29,1979.0,29.2,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ad24039/Anthony-Reveillere
+2009-2010,2010,Lyon,Ligue 1,Bafétimbi Gomis,FRA,FW,23,1985.0,23.0,10.0,,34.0,,,1.48,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d6686f9/Bafetimbi-Gomis
+2009-2010,2010,Lyon,Ligue 1,Clément Grenier,FRA,MF,18,1991.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b298f56/Clement-Grenier
+2009-2010,2010,Lyon,Ligue 1,Cris,BRA,DF,32,1977.0,34.0,4.0,,9.0,,,0.26,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/823a6cc9/Cris
+2009-2010,2010,Lyon,Ligue 1,César Delgado,ARG,"FW,MF",27,1981.0,13.9,4.0,,13.0,,,0.94,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/26517f81/Cesar-Delgado
+2009-2010,2010,Lyon,Ligue 1,Dejan Lovren,CRO,DF,20,1989.0,7.5,0.0,,2.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a2935f6/Dejan-Lovren
+2009-2010,2010,Lyon,Ligue 1,Ederson,BRA,MF,23,1986.0,13.3,2.0,,12.0,,,0.9,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/14bf51f0/Ederson
+2009-2010,2010,Lyon,Ligue 1,Fabio Grosso,ITA,"DF,MF",31,1977.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/db77a624/Fabio-Grosso
+2009-2010,2010,Lyon,Ligue 1,François Clerc,FRA,DF,26,1983.0,5.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cc7e81b/Francois-Clerc
+2009-2010,2010,Lyon,Ligue 1,Hugo Lloris,FRA,GK,22,1986.0,36.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f62b6ee/Hugo-Lloris
+2009-2010,2010,Lyon,Ligue 1,Ishak Belfodil,ALG,"FW,MF",17,1992.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff182fdc/Ishak-Belfodil
+2009-2010,2010,Lyon,Ligue 1,Jean Makoun,CMR,MF,26,1983.0,24.1,1.0,,8.0,,,0.33,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/728c9139/Jean-Makoun
+2009-2010,2010,Lyon,Ligue 1,Jean-Alain Boumsong,FRA,DF,29,1979.0,18.9,1.0,,2.0,,,0.11,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2c31ca9/Jean-Alain-Boumsong
+2009-2010,2010,Lyon,Ligue 1,Jérémy Toulalan,FRA,"DF,MF",25,1983.0,27.6,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7adea561/Jeremy-Toulalan
+2009-2010,2010,Lyon,Ligue 1,Kim Källström,SWE,MF,26,1982.0,25.3,4.0,,20.0,,,0.79,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/c9880157/Kim-Kallstrom
+2009-2010,2010,Lyon,Ligue 1,Lamine Gassama,SEN,DF,19,1989.0,4.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2361ce33/Lamine-Gassama
+2009-2010,2010,Lyon,Ligue 1,Lisandro López,ARG,"FW,MF",26,1983.0,28.0,15.0,,41.0,,,1.47,,0.29,,3.0,3.0,,,,,,,https://fbref.com/en/players/bc55bb5a/Lisandro-Lopez
+2009-2010,2010,Lyon,Ligue 1,Mathieu Bodmer,FRA,"DF,MF",26,1982.0,8.9,1.0,,4.0,,,0.45,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3642ba8/Mathieu-Bodmer
+2009-2010,2010,Lyon,Ligue 1,Maxime Gonalons,FRA,MF,20,1989.0,11.9,1.0,,3.0,,,0.25,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8c1de25/Maxime-Gonalons
+2009-2010,2010,Lyon,Ligue 1,Michel Bastos,BRA,"DF,MF",25,1983.0,21.8,10.0,,32.0,,,1.46,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/014a3e8c/Michel-Bastos
+2009-2010,2010,Lyon,Ligue 1,Miralem Pjanić,BIH,MF,19,1990.0,27.1,6.0,,23.0,,,0.85,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad6df2d5/Miralem-Pjanic
+2009-2010,2010,Lyon,Ligue 1,Rémy Vercoutre,FRA,GK,29,1980.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d0900d4/Remy-Vercoutre
+2009-2010,2010,Lyon,Ligue 1,Sidney Govou,FRA,"FW,MF",30,1979.0,20.3,2.0,,8.0,,,0.39,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/05428bc9/Sidney-Govou
+2009-2010,2010,Lyon,Ligue 1,Timothée Kolodziejczak,FRA,DF,17,1991.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab096c6f/Timothee-Kolodziejczak
+2009-2010,2010,Lyon,Ligue 1,Yannis Tafer,ALG,"FW,MF",18,1991.0,1.3,1.0,,2.0,,,1.57,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/043abf41/Yannis-Tafer
+2009-2010,2010,Marseille,Ligue 1,Bakari Koné,CIV,FW,27,1981.0,11.5,4.0,,13.0,,,1.13,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/242e2e18/Bakari-Kone
+2009-2010,2010,Marseille,Ligue 1,Benoît Cheyrou,FRA,MF,28,1981.0,26.7,5.0,,22.0,,,0.82,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/683e9dbc/Benoit-Cheyrou
+2009-2010,2010,Marseille,Ligue 1,Brandão,BRA,FW,29,1980.0,27.2,8.0,,31.0,,,1.14,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/15b4e984/Brandao
+2009-2010,2010,Marseille,Ligue 1,Charles Kaboré,BFA,"DF,MF",21,1988.0,18.4,1.0,,6.0,,,0.33,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2c29554/Charles-Kabore
+2009-2010,2010,Marseille,Ligue 1,Cyril Rool,FRA,"DF,MF",34,1975.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2cb527ad/Cyril-Rool
+2009-2010,2010,Marseille,Ligue 1,Elinton Andrade,BRA,GK,30,1979.0,2.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/932850a9/Elinton-Andrade
+2009-2010,2010,Marseille,Ligue 1,Fabrice Abriel,FRA,MF,30,1979.0,19.6,1.0,,4.0,,,0.2,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/94ae30a8/Fabrice-Abriel
+2009-2010,2010,Marseille,Ligue 1,Fernando Morientes,ESP,FW,33,1976.0,4.4,1.0,,3.0,,,0.69,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/bceebb25/Fernando-Morientes
+2009-2010,2010,Marseille,Ligue 1,Gabriel Heinze,ARG,DF,31,1978.0,25.0,4.0,,8.0,,,0.32,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/54629cf9/Gabriel-Heinze
+2009-2010,2010,Marseille,Ligue 1,Garry Bocaly,FRA,DF,21,1988.0,2.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d627659/Garry-Bocaly
+2009-2010,2010,Marseille,Ligue 1,Hatem Ben Arfa,FRA,"FW,MF",22,1987.0,17.1,3.0,,15.0,,,0.88,,0.13,,1.0,1.0,,,,,,,https://fbref.com/en/players/74dc806c/Hatem-Ben-Arfa
+2009-2010,2010,Marseille,Ligue 1,Jordan Ayew,GHA,"FW,MF",17,1991.0,0.8,1.0,,1.0,,,1.29,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/da052c14/Jordan-Ayew
+2009-2010,2010,Marseille,Ligue 1,Laurent Bonnart,FRA,DF,29,1979.0,28.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbb6569e/Laurent-Bonnart
+2009-2010,2010,Marseille,Ligue 1,Lucho González,ARG,MF,28,1981.0,26.2,5.0,,24.0,,,0.92,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/e59b83c0/Lucho-Gonzalez
+2009-2010,2010,Marseille,Ligue 1,Mamadou Niang,SEN,FW,29,1979.0,27.5,18.0,,53.0,,,1.93,,0.28,,3.0,3.0,,,,,,,https://fbref.com/en/players/5eb504fb/Mamadou-Niang
+2009-2010,2010,Marseille,Ligue 1,Mathieu Valbuena,FRA,"FW,MF",24,1984.0,19.0,5.0,,19.0,,,1.0,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/7a4cea18/Mathieu-Valbuena
+2009-2010,2010,Marseille,Ligue 1,Pape M'Bow,SEN,"DF,MF",21,1988.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/28268c9a/Pape-MBow
+2009-2010,2010,Marseille,Ligue 1,Souleymane Diawara,SEN,DF,30,1978.0,37.0,4.0,,13.0,,,0.35,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1de9074/Souleymane-Diawara
+2009-2010,2010,Marseille,Ligue 1,Steve Mandanda,FRA,GK,24,1985.0,35.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d2d5cc8/Steve-Mandanda
+2009-2010,2010,Marseille,Ligue 1,Stéphane Mbia,CMR,"DF,MF",23,1986.0,24.6,2.0,,9.0,,,0.37,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/c39d9657/Stephane-Mbia
+2009-2010,2010,Marseille,Ligue 1,Taye Taiwo,NGA,DF,24,1985.0,24.0,3.0,,14.0,,,0.58,,0.07,,2.0,2.0,,,,,,,https://fbref.com/en/players/1e437f1f/Taye-Taiwo
+2009-2010,2010,Marseille,Ligue 1,Vitorino Hilton,BRA,DF,31,1977.0,9.5,1.0,,2.0,,,0.21,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4bbea9f/Vitorino-Hilton
+2009-2010,2010,Marseille,Ligue 1,Édouard Cissé,FRA,MF,31,1978.0,26.9,1.0,,4.0,,,0.15,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/4fe329a7/Edouard-Cisse
+2009-2010,2010,Monaco,Ligue 1,Adriano,BRA,DF,27,1982.0,14.6,0.0,,2.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9350581/Adriano
+2009-2010,2010,Monaco,Ligue 1,Alejandro Alonso,ARG,MF,27,1982.0,25.6,2.0,,11.0,,,0.43,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/52c2dde2/Alejandro-Alonso
+2009-2010,2010,Monaco,Ligue 1,Cédric Mongongu,COD,DF,20,1989.0,32.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/13f4ca73/Cedric-Mongongu
+2009-2010,2010,Monaco,Ligue 1,Diego Pérez,URU,MF,29,1980.0,19.5,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9590d6c5/Diego-Perez
+2009-2010,2010,Monaco,Ligue 1,Djamel Bakar,COM,"FW,MF",20,1989.0,2.8,0.0,,3.0,,,1.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c2a312a/Djamel-Bakar
+2009-2010,2010,Monaco,Ligue 1,Djimi Traoré,MLI,DF,29,1980.0,27.7,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8c992d8/Djimi-Traore
+2009-2010,2010,Monaco,Ligue 1,Eduardo Costa,BRA,MF,26,1982.0,13.8,0.0,,2.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cde088c9/Eduardo-Costa
+2009-2010,2010,Monaco,Ligue 1,Eiður Guðjohnsen,ISL,"FW,MF",30,1978.0,5.4,0.0,,1.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/32fc9ff2/Eidur-Gudjohnsen
+2009-2010,2010,Monaco,Ligue 1,François Modesto,FRA,"DF,MF",30,1978.0,23.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6691423e/Francois-Modesto
+2009-2010,2010,Monaco,Ligue 1,Frédéric Nimani,CTA,FW,20,1988.0,3.2,1.0,,6.0,,,1.85,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/698e5cb8/Frederic-Nimani
+2009-2010,2010,Monaco,Ligue 1,Igor Lolo,CIV,DF,27,1982.0,9.7,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a087695/Igor-Lolo
+2009-2010,2010,Monaco,Ligue 1,Jean-Jacques Gosso,CIV,"DF,MF",26,1983.0,6.3,0.0,,2.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/63614ee5/Jean-Jacques-Gosso
+2009-2010,2010,Monaco,Ligue 1,Jerko Leko,CRO,MF,29,1980.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f4e22d7/Jerko-Leko
+2009-2010,2010,Monaco,Ligue 1,Juan Pablo Pino,COL,"FW,MF",22,1987.0,8.6,0.0,,7.0,,,0.82,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/596ba335/Juan-Pablo-Pino
+2009-2010,2010,Monaco,Ligue 1,Lukman Haruna,NGA,MF,18,1990.0,13.3,3.0,,7.0,,,0.53,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/df1dddfb/Lukman-Haruna
+2009-2010,2010,Monaco,Ligue 1,Mathieu Coutadeur,FRA,MF,23,1986.0,11.9,0.0,,6.0,,,0.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef8ae23b/Mathieu-Coutadeur
+2009-2010,2010,Monaco,Ligue 1,Moussa Maâzou,NIG,FW,20,1988.0,11.1,6.0,,20.0,,,1.8,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e3a2bd9/Moussa-Maazou
+2009-2010,2010,Monaco,Ligue 1,Nenê,BRA,"FW,MF",28,1981.0,33.2,14.0,,62.0,,,1.87,,0.18,,3.0,4.0,,,,,,,https://fbref.com/en/players/265ebd37/Nene
+2009-2010,2010,Monaco,Ligue 1,Nicolas Nkoulou,CMR,DF,19,1990.0,21.8,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/93cf32a8/Nicolas-Nkoulou
+2009-2010,2010,Monaco,Ligue 1,Park Chu-young,KOR,"FW,MF",24,1985.0,23.2,8.0,,26.0,,,1.12,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9fa272a/Park-Chu-young
+2009-2010,2010,Monaco,Ligue 1,Serge Gakpé,TOG,"FW,MF",22,1987.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf4053e2/Serge-Gakpe
+2009-2010,2010,Monaco,Ligue 1,Stéphane Ruffier,FRA,GK,22,1986.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cac76a72/Stephane-Ruffier
+2009-2010,2010,Monaco,Ligue 1,Sébastien Puygrenier,FRA,DF,27,1982.0,35.9,2.0,,5.0,,,0.14,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/13b1fd46/Sebastien-Puygrenier
+2009-2010,2010,Monaco,Ligue 1,Thomas Mangani,FRA,MF,22,1987.0,10.3,0.0,,2.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c801616a/Thomas-Mangani
+2009-2010,2010,Monaco,Ligue 1,Vincent Muratori,FRA,DF,21,1987.0,10.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/66673812/Vincent-Muratori
+2009-2010,2010,Monaco,Ligue 1,Yannick Sagbo,CIV,FW,21,1988.0,3.7,0.0,,6.0,,,1.6,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8320d584/Yannick-Sagbo
+2009-2010,2010,Monaco,Ligue 1,Yohan Mollo,FRA,"DF,FW",20,1989.0,9.6,0.0,,4.0,,,0.41,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/74950bcc/Yohan-Mollo
+2009-2010,2010,Monaco,Ligue 1,Yohann Thuram-Ulien,FRA,GK,20,1988.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3e78488/Yohann-Thuram-Ulien
+2009-2010,2010,Montpellier,Ligue 1,Abdelhamid El Kaoutari,MAR,DF,19,1990.0,20.3,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/494a3a41/Abdelhamid-El-Kaoutari
+2009-2010,2010,Montpellier,Ligue 1,Bengali-Fodé Koita,GUI,"FW,MF",18,1990.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cbd4822d/Bengali-Fode-Koita
+2009-2010,2010,Montpellier,Ligue 1,Bryan Dabo,BFA,MF,17,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c53083ad/Bryan-Dabo
+2009-2010,2010,Montpellier,Ligue 1,Cyril Jeunechamp,FRA,"DF,MF",33,1975.0,24.6,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0738014e/Cyril-Jeunechamp
+2009-2010,2010,Montpellier,Ligue 1,Emir Spahić,BIH,DF,28,1980.0,33.4,2.0,,5.0,,,0.15,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/009633c8/Emir-Spahic
+2009-2010,2010,Montpellier,Ligue 1,Garry Bocaly,FRA,DF,21,1988.0,8.7,0.0,,2.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d627659/Garry-Bocaly
+2009-2010,2010,Montpellier,Ligue 1,Geoffrey Dernis,FRA,"FW,MF",28,1980.0,6.8,3.0,,8.0,,,1.18,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a50eab9/Geoffrey-Dernis
+2009-2010,2010,Montpellier,Ligue 1,Geoffrey Jourdren,FRA,GK,23,1986.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/aaa7b6bf/Geoffrey-Jourdren
+2009-2010,2010,Montpellier,Ligue 1,Grégory Lacombe,FRA,MF,27,1982.0,2.7,0.0,,3.0,,,1.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/60dd94ab/Gregory-Lacombe
+2009-2010,2010,Montpellier,Ligue 1,Jamel Saihi,TUN,MF,22,1987.0,10.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b29dd71/Jamel-Saihi
+2009-2010,2010,Montpellier,Ligue 1,Joris Marveaux,MTQ,MF,26,1982.0,28.0,4.0,,14.0,,,0.5,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/df8795f4/Joris-Marveaux
+2009-2010,2010,Montpellier,Ligue 1,Karim Aït-Fana,MAR,"FW,MF",20,1989.0,23.3,5.0,,21.0,,,0.9,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4f090b8/Karim-Ait-Fana
+2009-2010,2010,Montpellier,Ligue 1,Lilian Compan,FRA,FW,32,1977.0,4.1,3.0,,5.0,,,1.22,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/f656bf65/Lilian-Compan
+2009-2010,2010,Montpellier,Ligue 1,Mapou Yanga-Mbiwa,FRA,DF,20,1989.0,35.5,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/20573d10/Mapou-Yanga-Mbiwa
+2009-2010,2010,Montpellier,Ligue 1,Mourad Benhamida,FRA,DF,23,1986.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/95d849bb/Mourad-Benhamida
+2009-2010,2010,Montpellier,Ligue 1,Nenad Džodić,SRB,"DF,MF",32,1977.0,16.6,4.0,,9.0,,,0.54,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/b35fe1d6/Nenad-Dzodic
+2009-2010,2010,Montpellier,Ligue 1,Philippe Delaye,FRA,MF,34,1975.0,2.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0bc96090/Philippe-Delaye
+2009-2010,2010,Montpellier,Ligue 1,Romain Pitau,FRA,MF,31,1977.0,34.8,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a45ccf1/Romain-Pitau
+2009-2010,2010,Montpellier,Ligue 1,Souleymane Camara,SEN,FW,26,1982.0,30.3,9.0,,28.0,,,0.93,,0.21,,3.0,3.0,,,,,,,https://fbref.com/en/players/c58270f8/Souleymane-Camara
+2009-2010,2010,Montpellier,Ligue 1,Tino Costa,ARG,MF,24,1985.0,29.6,7.0,,38.0,,,1.28,,0.13,,2.0,3.0,,,,,,,https://fbref.com/en/players/8f747a86/Tino-Costa
+2009-2010,2010,Montpellier,Ligue 1,Víctor Montaño,COL,FW,25,1984.0,33.7,11.0,,40.0,,,1.19,,0.25,,1.0,2.0,,,,,,,https://fbref.com/en/players/bcd514bc/Victor-Montano
+2009-2010,2010,Montpellier,Ligue 1,Xavier Collin,FRA,DF,34,1974.0,11.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d3610ee/Xavier-Collin
+2009-2010,2010,Montpellier,Ligue 1,Younès Belhanda,MAR,"FW,MF",19,1990.0,20.7,1.0,,6.0,,,0.29,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/e204ec12/Younes-Belhanda
+2009-2010,2010,Nancy,Ligue 1,Aatif Chahechouhe,MAR,MF,23,1986.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb300266/Aatif-Chahechouhe
+2009-2010,2010,Nancy,Ligue 1,Abdeslam Ouaddou,MAR,"DF,MF",30,1978.0,19.2,1.0,,3.0,,,0.16,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/02bb0e65/Abdeslam-Ouaddou
+2009-2010,2010,Nancy,Ligue 1,Alfred N'Diaye,SEN,"DF,MF",19,1990.0,15.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7789bf63/Alfred-NDiaye
+2009-2010,2010,Nancy,Ligue 1,André Luiz,BRA,DF,29,1980.0,30.8,3.0,,8.0,,,0.26,,0.25,,1.0,2.0,,,,,,,https://fbref.com/en/players/1cebf8fa/Andre-Luiz
+2009-2010,2010,Nancy,Ligue 1,Bakaye Traoré,MLI,MF,24,1985.0,14.3,1.0,,6.0,,,0.42,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/84f75519/Bakaye-Traore
+2009-2010,2010,Nancy,Ligue 1,Benjamin Gavanon,FRA,MF,28,1980.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b5835a51/Benjamin-Gavanon
+2009-2010,2010,Nancy,Ligue 1,Bocundji Ca,GNB,MF,22,1986.0,10.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/13f455c2/Bocundji-Ca
+2009-2010,2010,Nancy,Ligue 1,Cheick Diabaté,MLI,FW,21,1988.0,0.1,0.0,,2.0,,,16.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/95cfe655/Cheick-Diabate
+2009-2010,2010,Nancy,Ligue 1,Chris Malonga,CGO,MF,22,1987.0,16.6,4.0,,12.0,,,0.72,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/44ff4af6/Chris-Malonga
+2009-2010,2010,Nancy,Ligue 1,Damien Gregorini,FRA,GK,30,1979.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1edb2e8f/Damien-Gregorini
+2009-2010,2010,Nancy,Ligue 1,Damián Macaluso,URU,DF,29,1980.0,10.4,1.0,,3.0,,,0.29,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c78f2b1a/Damian-Macaluso
+2009-2010,2010,Nancy,Ligue 1,Djamel Bakar,COM,"FW,MF",20,1989.0,15.6,2.0,,14.0,,,0.9,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c2a312a/Djamel-Bakar
+2009-2010,2010,Nancy,Ligue 1,Florian Marange,FRA,DF,23,1986.0,13.3,0.0,,4.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e8628cc/Florian-Marange
+2009-2010,2010,Nancy,Ligue 1,Floyd Ayité,TOG,"FW,MF",20,1988.0,3.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd5888a0/Floyd-Ayite
+2009-2010,2010,Nancy,Ligue 1,Gennaro Bracigliano,FRA,GK,29,1980.0,32.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e812b0c/Gennaro-Bracigliano
+2009-2010,2010,Nancy,Ligue 1,Issiar Dia,SEN,"FW,MF",22,1987.0,27.0,8.0,,24.0,,,0.89,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/32d787c2/Issiar-Dia
+2009-2010,2010,Nancy,Ligue 1,Jonathan Brison,FRA,"DF,MF",26,1983.0,21.8,2.0,,6.0,,,0.28,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0bd9792/Jonathan-Brison
+2009-2010,2010,Nancy,Ligue 1,Jordan Lotiès,FRA,DF,24,1984.0,19.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/64864d05/Jordan-Loties
+2009-2010,2010,Nancy,Ligue 1,Joël Sami,COD,DF,24,1984.0,19.2,1.0,,2.0,,,0.1,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/62ec9d5e/Joel-Sami
+2009-2010,2010,Nancy,Ligue 1,Julien Féret,FRA,MF,27,1982.0,35.1,5.0,,18.0,,,0.51,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac62861c/Julien-Feret
+2009-2010,2010,Nancy,Ligue 1,Michaël Chrétien,MAR,DF,25,1984.0,17.6,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/28375a19/Michael-Chretien
+2009-2010,2010,Nancy,Ligue 1,Pascal Berenguer,FRA,MF,28,1981.0,28.8,2.0,,10.0,,,0.35,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/9036cb27/Pascal-Berenguer
+2009-2010,2010,Nancy,Ligue 1,Paul Alo'o,CMR,FW,25,1983.0,14.2,4.0,,16.0,,,1.13,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b37963b/Paul-Aloo
+2009-2010,2010,Nancy,Ligue 1,Reynald Lemaître,FRA,"DF,MF",26,1983.0,20.0,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff44edbb/Reynald-Lemaitre
+2009-2010,2010,Nancy,Ligue 1,Samba Diakité,MLI,MF,20,1989.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6bc6f173/Samba-Diakite
+2009-2010,2010,Nancy,Ligue 1,Youssouf Hadji,MAR,"FW,MF",29,1980.0,23.8,11.0,,35.0,,,1.47,,0.26,,2.0,2.0,,,,,,,https://fbref.com/en/players/6ae62163/Youssouf-Hadji
+2009-2010,2010,Nice,Ligue 1,Abeiku Quansah,GHA,"FW,MF",18,1990.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b32246dc/Abeiku-Quansah
+2009-2010,2010,Nice,Ligue 1,Alain Cantareil,FRA,DF,25,1983.0,6.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fb62ab99/Alain-Cantareil
+2009-2010,2010,Nice,Ligue 1,Anthony Mounier,FRA,"FW,MF",21,1987.0,22.5,2.0,,18.0,,,0.8,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9255c9a/Anthony-Mounier
+2009-2010,2010,Nice,Ligue 1,Chaouki Ben Saada,TUN,"FW,MF",25,1984.0,18.3,6.0,,22.0,,,1.2,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/61d618fa/Chaouki-Ben-Saada
+2009-2010,2010,Nice,Ligue 1,David Hellebuyck,FRA,MF,30,1979.0,26.4,2.0,,10.0,,,0.38,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/370ae664/David-Hellebuyck
+2009-2010,2010,Nice,Ligue 1,David Ospina,COL,GK,20,1988.0,36.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/82b1198a/David-Ospina
+2009-2010,2010,Nice,Ligue 1,Didier Digard,FRA,MF,23,1986.0,9.6,1.0,,1.0,,,0.1,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/557f1466/Didier-Digard
+2009-2010,2010,Nice,Ligue 1,Drissa Diakité,MLI,"DF,MF",24,1985.0,28.7,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2db38ed0/Drissa-Diakite
+2009-2010,2010,Nice,Ligue 1,Emerse Faé,CIV,MF,25,1984.0,26.0,4.0,,17.0,,,0.65,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/a52e21fa/Emerse-Fae
+2009-2010,2010,Nice,Ligue 1,Grégory Paisley,FRA,DF,32,1977.0,25.5,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c787be7/Gregory-Paisley
+2009-2010,2010,Nice,Ligue 1,Gérald Cid,FRA,DF,26,1983.0,10.9,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/33433569/Gerald-Cid
+2009-2010,2010,Nice,Ligue 1,Habib Bamogo,BFA,FW,27,1982.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/db50d95f/Habib-Bamogo
+2009-2010,2010,Nice,Ligue 1,Ismaël Gace,FRA,DF,22,1986.0,18.7,1.0,,1.0,,,0.05,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/83818538/Ismael-Gace
+2009-2010,2010,Nice,Ligue 1,Julien Berthomier,FRA,DF,19,1990.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7fdea4a/Julien-Berthomier
+2009-2010,2010,Nice,Ligue 1,Julien Sablé,FRA,MF,28,1980.0,18.5,0.0,,8.0,,,0.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3eec50d0/Julien-Sable
+2009-2010,2010,Nice,Ligue 1,Kafoumba Coulibaly,CIV,MF,23,1985.0,22.7,1.0,,6.0,,,0.26,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/62317599/Kafoumba-Coulibaly
+2009-2010,2010,Nice,Ligue 1,Larrys Mabiala,COD,DF,21,1987.0,17.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5bdec47f/Larrys-Mabiala
+2009-2010,2010,Nice,Ligue 1,Lionel Letizi,FRA,GK,36,1973.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b7bf7e0/Lionel-Letizi
+2009-2010,2010,Nice,Ligue 1,Loïc Rémy,FRA,FW,22,1987.0,31.9,14.0,,49.0,,,1.54,,0.24,,2.0,2.0,,,,,,,https://fbref.com/en/players/5c2da10f/Loic-Remy
+2009-2010,2010,Nice,Ligue 1,Mahamane Traoré,MLI,MF,20,1988.0,7.7,1.0,,5.0,,,0.65,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/da5a5a29/Mahamane-Traore
+2009-2010,2010,Nice,Ligue 1,Mamadou Bagayoko,MLI,FW,30,1979.0,17.8,1.0,,8.0,,,0.45,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc579188/Mamadou-Bagayoko
+2009-2010,2010,Nice,Ligue 1,Mickaël Poté,BEN,FW,24,1984.0,5.6,2.0,,5.0,,,0.89,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/27b89843/Mickael-Pote
+2009-2010,2010,Nice,Ligue 1,Olivier Echouafni,FRA,MF,36,1972.0,13.8,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8c67e6e/Olivier-Echouafni
+2009-2010,2010,Nice,Ligue 1,Onyekachi Apam,NGA,DF,22,1986.0,22.4,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/40965cd3/Onyekachi-Apam
+2009-2010,2010,Nice,Ligue 1,Renato Civelli,ARG,DF,25,1983.0,17.0,1.0,,1.0,,,0.06,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/71bc7742/Renato-Civelli
+2009-2010,2010,Nice,Ligue 1,Éric Mouloungui,GAB,"FW,MF",25,1984.0,6.8,2.0,,7.0,,,1.03,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/739f184a/Eric-Mouloungui
+2009-2010,2010,Paris S-G,Ligue 1,Apoula Edel,ARM,GK,23,1986.0,22.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a9a4b943/Apoula-Edel
+2009-2010,2010,Paris S-G,Ligue 1,Ceará,BRA,DF,29,1980.0,25.7,0.0,,7.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1d326d9/Ceara
+2009-2010,2010,Paris S-G,Ligue 1,Christophe Jallet,FRA,DF,25,1983.0,26.4,3.0,,12.0,,,0.46,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/46d50339/Christophe-Jallet
+2009-2010,2010,Paris S-G,Ligue 1,Claude Makélélé,FRA,MF,36,1973.0,30.0,1.0,,4.0,,,0.13,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c27d01de/Claude-Makelele
+2009-2010,2010,Paris S-G,Ligue 1,Clément Chantôme,FRA,MF,21,1987.0,11.3,2.0,,11.0,,,0.97,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1df248c/Clement-Chantome
+2009-2010,2010,Paris S-G,Ligue 1,Granddi Ngoyi,COD,MF,21,1988.0,8.7,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/570b6a34/Granddi-Ngoyi
+2009-2010,2010,Paris S-G,Ligue 1,Grégory Bourillon,FRA,"DF,MF",25,1984.0,2.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e59a941/Gregory-Bourillon
+2009-2010,2010,Paris S-G,Ligue 1,Grégory Coupet,FRA,GK,36,1972.0,15.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/80e389fb/Gregory-Coupet
+2009-2010,2010,Paris S-G,Ligue 1,Guillaume Hoarau,FRA,FW,25,1984.0,17.1,6.0,,28.0,,,1.63,,0.14,,2.0,2.0,,,,,,,https://fbref.com/en/players/cff7dcb0/Guillaume-Hoarau
+2009-2010,2010,Paris S-G,Ligue 1,Jean-Eudes Maurice,HAI,"FW,MF",23,1986.0,6.4,1.0,,2.0,,,0.31,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/089436e6/Jean-Eudes-Maurice
+2009-2010,2010,Paris S-G,Ligue 1,Jérémy Clément,FRA,MF,24,1984.0,31.8,3.0,,5.0,,,0.16,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/06cb3efe/Jeremy-Clement
+2009-2010,2010,Paris S-G,Ligue 1,Ludovic Giuly,FRA,"FW,MF",33,1976.0,21.7,3.0,,21.0,,,0.97,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/028d362d/Ludovic-Giuly
+2009-2010,2010,Paris S-G,Ligue 1,Mamadou Sakho,FRA,DF,19,1990.0,31.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/87935cf3/Mamadou-Sakho
+2009-2010,2010,Paris S-G,Ligue 1,Mateja Kežman,SRB,FW,30,1979.0,4.4,2.0,,8.0,,,1.82,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/41985204/Mateja-Kezman
+2009-2010,2010,Paris S-G,Ligue 1,Mevlüt Erdinç,TUR,FW,22,1987.0,26.7,15.0,,51.0,,,1.91,,0.29,,0.0,1.0,,,,,,,https://fbref.com/en/players/3b99b9e1/Mevlut-Erdinc
+2009-2010,2010,Paris S-G,Ligue 1,Péguy Luyindula,FRA,"FW,MF",30,1979.0,23.7,6.0,,25.0,,,1.05,,0.2,,1.0,1.0,,,,,,,https://fbref.com/en/players/cedc0a16/Peguy-Luyindula
+2009-2010,2010,Paris S-G,Ligue 1,Sammy Traoré,MLI,DF,33,1976.0,21.0,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f04b42e/Sammy-Traore
+2009-2010,2010,Paris S-G,Ligue 1,Stéphane Sessègnon,BEN,"FW,MF",25,1984.0,26.1,3.0,,26.0,,,1.0,,0.12,,0.0,0.0,,,,,,,https://fbref.com/en/players/35c5f9b1/Stephane-Sessegnon
+2009-2010,2010,Paris S-G,Ligue 1,Sylvain Armand,FRA,DF,28,1980.0,33.0,2.0,,6.0,,,0.18,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfa036c3/Sylvain-Armand
+2009-2010,2010,Paris S-G,Ligue 1,Tripy Makonda,FRA,DF,19,1990.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0713cf26/Tripy-Makonda
+2009-2010,2010,Paris S-G,Ligue 1,Younousse Sankharé,SEN,MF,19,1989.0,8.6,1.0,,4.0,,,0.47,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c650629d/Younousse-Sankhare
+2009-2010,2010,Paris S-G,Ligue 1,Zoumana Camara,FRA,DF,30,1979.0,22.1,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/dd8ab3d6/Zoumana-Camara
+2009-2010,2010,Rennes,Ligue 1,Abdoulaye Diallo,SEN,GK,17,1992.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/26383ea5/Abdoulaye-Diallo
+2009-2010,2010,Rennes,Ligue 1,Alexander Tettey,NOR,MF,23,1986.0,20.1,0.0,,5.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/75566759/Alexander-Tettey
+2009-2010,2010,Rennes,Ligue 1,Asamoah Gyan,GHA,FW,23,1985.0,23.1,13.0,,41.0,,,1.77,,0.27,,2.0,2.0,,,,,,,https://fbref.com/en/players/7f7bbbc2/Asamoah-Gyan
+2009-2010,2010,Rennes,Ligue 1,Bruno Cheyrou,FRA,MF,31,1978.0,5.6,0.0,,2.0,,,0.35,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9655ab80/Bruno-Cheyrou
+2009-2010,2010,Rennes,Ligue 1,Carlos Bocanegra,USA,DF,30,1979.0,23.3,1.0,,3.0,,,0.13,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c76a89aa/Carlos-Bocanegra
+2009-2010,2010,Rennes,Ligue 1,Fabien Lemoine,FRA,MF,22,1987.0,26.0,0.0,,4.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/54d51e22/Fabien-Lemoine
+2009-2010,2010,Rennes,Ligue 1,Ismaël Bangoura,GUI,FW,24,1985.0,18.8,6.0,,30.0,,,1.59,,0.17,,1.0,1.0,,,,,,,https://fbref.com/en/players/d255c356/Ismael-Bangoura
+2009-2010,2010,Rennes,Ligue 1,Jimmy Briand,FRA,"FW,MF",23,1985.0,17.9,5.0,,12.0,,,0.67,,0.33,,1.0,1.0,,,,,,,https://fbref.com/en/players/f83c8d6c/Jimmy-Briand
+2009-2010,2010,Rennes,Ligue 1,Jirès Kembo Ekoko,FRA,FW,21,1988.0,7.3,1.0,,9.0,,,1.24,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f88e2f2/Jires-Kembo-Ekoko
+2009-2010,2010,Rennes,Ligue 1,Junichi Inamoto,JPN,MF,29,1979.0,3.2,0.0,,1.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ca74b294/Junichi-Inamoto
+2009-2010,2010,Rennes,Ligue 1,Jérôme Leroy,FRA,MF,34,1974.0,25.8,5.0,,20.0,,,0.78,,0.2,,1.0,1.0,,,,,,,https://fbref.com/en/players/a6607cb6/Jerome-Leroy
+2009-2010,2010,Rennes,Ligue 1,Kader Mangane,SEN,"DF,MF",26,1983.0,33.2,4.0,,9.0,,,0.27,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/dbb10755/Kader-Mangane
+2009-2010,2010,Rennes,Ligue 1,Kévin Théophile-Catherine,FRA,DF,19,1989.0,1.0,0.0,,1.0,,,0.96,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b994195/Kevin-Theophile-Catherine
+2009-2010,2010,Rennes,Ligue 1,Lucien Aubey,CGO,DF,25,1984.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/01f95168/Lucien-Aubey
+2009-2010,2010,Rennes,Ligue 1,Mickaël Pagis,FRA,FW,35,1973.0,0.7,0.0,,2.0,,,2.86,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9381879/Mickael-Pagis
+2009-2010,2010,Rennes,Ligue 1,Moussa Sow,SEN,"FW,MF",23,1986.0,10.8,3.0,,17.0,,,1.57,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/663fc476/Moussa-Sow
+2009-2010,2010,Rennes,Ligue 1,Nicolas Douchez,FRA,GK,29,1980.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/65df6f31/Nicolas-Douchez
+2009-2010,2010,Rennes,Ligue 1,Olivier Thomert,MTQ,"FW,MF",29,1980.0,0.9,0.0,,1.0,,,1.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/acda6c9d/Olivier-Thomert
+2009-2010,2010,Rennes,Ligue 1,Petter Hansson,SWE,DF,32,1976.0,34.0,1.0,,6.0,,,0.18,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5520936/Petter-Hansson
+2009-2010,2010,Rennes,Ligue 1,Rod Fanni,FRA,DF,27,1981.0,38.0,0.0,,2.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/28c4631c/Rod-Fanni
+2009-2010,2010,Rennes,Ligue 1,Romain Danzé,FRA,"DF,MF",23,1986.0,22.1,2.0,,4.0,,,0.18,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5876fca/Romain-Danze
+2009-2010,2010,Rennes,Ligue 1,Sylvain Marveaux,FRA,"FW,MF",23,1986.0,30.0,10.0,,34.0,,,1.13,,0.26,,1.0,1.0,,,,,,,https://fbref.com/en/players/4ef705ab/Sylvain-Marveaux
+2009-2010,2010,Rennes,Ligue 1,Tongo Doumbia,MLI,MF,19,1989.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/29a506e1/Tongo-Doumbia
+2009-2010,2010,Rennes,Ligue 1,Yann M'Vila,FRA,MF,19,1990.0,32.9,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4133fa1/Yann-MVila
+2009-2010,2010,Saint-Étienne,Ligue 1,Augusto Fernández,ARG,MF,23,1986.0,7.0,1.0,,2.0,,,0.28,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/78c40e94/Augusto-Fernandez
+2009-2010,2010,Saint-Étienne,Ligue 1,Bakary Sako,MLI,MF,21,1988.0,19.2,1.0,,15.0,,,0.78,,0.07,,0.0,0.0,,,,,,,https://fbref.com/en/players/381d7d54/Bakary-Sako
+2009-2010,2010,Saint-Étienne,Ligue 1,Blaise Matuidi,FRA,MF,22,1987.0,33.8,1.0,,9.0,,,0.27,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0cddebe/Blaise-Matuidi
+2009-2010,2010,Saint-Étienne,Ligue 1,Boubacar Mansaly,SEN,MF,21,1988.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1f92f1c/Boubacar-Mansaly
+2009-2010,2010,Saint-Étienne,Ligue 1,Boubacar Sanogo,CIV,FW,26,1982.0,12.8,1.0,,13.0,,,1.02,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/db512619/Boubacar-Sanogo
+2009-2010,2010,Saint-Étienne,Ligue 1,Christophe Landrin,FRA,MF,32,1977.0,15.3,1.0,,3.0,,,0.2,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/06fdad54/Christophe-Landrin
+2009-2010,2010,Saint-Étienne,Ligue 1,Cédric Varrault,FRA,DF,29,1980.0,19.9,1.0,,1.0,,,0.05,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cb8dc58/Cedric-Varrault
+2009-2010,2010,Saint-Étienne,Ligue 1,David Gigliotti,FRA,FW,24,1985.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5bf469be/David-Gigliotti
+2009-2010,2010,Saint-Étienne,Ligue 1,Dimitri Payet,FRA,"FW,MF",22,1987.0,27.1,2.0,,18.0,,,0.66,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/58ae47b2/Dimitri-Payet
+2009-2010,2010,Saint-Étienne,Ligue 1,Emmanuel Rivière,FRA,FW,19,1990.0,19.3,8.0,,29.0,,,1.51,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/2bae5658/Emmanuel-Riviere
+2009-2010,2010,Saint-Étienne,Ligue 1,Gelson Fernandes,SUI,MF,22,1986.0,28.9,0.0,,7.0,,,0.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e58987d/Gelson-Fernandes
+2009-2010,2010,Saint-Étienne,Ligue 1,Gonzalo Bergessio,ARG,FW,25,1984.0,25.6,5.0,,30.0,,,1.17,,0.13,,1.0,2.0,,,,,,,https://fbref.com/en/players/da001952/Gonzalo-Bergessio
+2009-2010,2010,Saint-Étienne,Ligue 1,Guirane N'Daw,SEN,"DF,MF",25,1984.0,30.4,0.0,,7.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc61ee7a/Guirane-NDaw
+2009-2010,2010,Saint-Étienne,Ligue 1,Helton Dos Reis,FRA,"DF,FW",21,1988.0,3.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f48629bf/Helton-Dos-Reis
+2009-2010,2010,Saint-Étienne,Ligue 1,Ilan,BRA,FW,28,1980.0,7.9,2.0,,4.0,,,0.51,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0a36f0c/Ilan
+2009-2010,2010,Saint-Étienne,Ligue 1,Josuha Guilavogui,FRA,"DF,MF",18,1990.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6c43eec/Josuha-Guilavogui
+2009-2010,2010,Saint-Étienne,Ligue 1,Jérémie Janot,FRA,GK,31,1977.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/20881853/Jeremie-Janot
+2009-2010,2010,Saint-Étienne,Ligue 1,Kevin Mirallas,BEL,"FW,MF",21,1987.0,13.7,0.0,,10.0,,,0.73,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa51343f/Kevin-Mirallas
+2009-2010,2010,Saint-Étienne,Ligue 1,Loïc Perrin,FRA,"DF,MF",23,1985.0,14.5,2.0,,5.0,,,0.34,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b200d45/Loic-Perrin
+2009-2010,2010,Saint-Étienne,Ligue 1,Maodomalick Faye,SEN,FW,21,1987.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7fa0cc29/Maodomalick-Faye
+2009-2010,2010,Saint-Étienne,Ligue 1,Mouhamadou Dabo,FRA,DF,22,1986.0,21.2,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/78853b7b/Mouhamadou-Dabo
+2009-2010,2010,Saint-Étienne,Ligue 1,Moustapha Bayal Sall,SEN,DF,23,1985.0,7.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/74577256/Moustapha-Bayal-Sall
+2009-2010,2010,Saint-Étienne,Ligue 1,Pape Diakhaté,SEN,DF,25,1984.0,18.0,1.0,,2.0,,,0.11,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/84340e6d/Pape-Diakhate
+2009-2010,2010,Saint-Étienne,Ligue 1,Stathis Tavlaridis,GRE,DF,29,1980.0,5.1,0.0,,1.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8be432df/Stathis-Tavlaridis
+2009-2010,2010,Saint-Étienne,Ligue 1,Sylvain Monsoreau,FRA,DF,28,1981.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8aaad440/Sylvain-Monsoreau
+2009-2010,2010,Saint-Étienne,Ligue 1,Yoann Andreu,FRA,DF,20,1989.0,8.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/872cd68c/Yoann-Andreu
+2009-2010,2010,Saint-Étienne,Ligue 1,Yohan Benalouane,TUN,DF,22,1987.0,27.4,1.0,,2.0,,,0.07,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/8309b068/Yohan-Benalouane
+2009-2010,2010,Saint-Étienne,Ligue 1,Yohan Hautcœur,FRA,MF,27,1981.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7110aaf/Yohan-Hautcoeur
+2009-2010,2010,Sochaux,Ligue 1,Benjamin Gavanon,FRA,MF,28,1980.0,20.8,1.0,,4.0,,,0.19,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/b5835a51/Benjamin-Gavanon
+2009-2010,2010,Sochaux,Ligue 1,Bojan Jokić,SVN,"DF,MF",23,1986.0,4.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ac44cc2/Bojan-Jokic
+2009-2010,2010,Sochaux,Ligue 1,Boukary Dramé,SEN,"DF,MF",24,1985.0,20.3,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5cd894b/Boukary-Drame
+2009-2010,2010,Sochaux,Ligue 1,Brown Ideye,NGA,FW,20,1988.0,16.2,2.0,,16.0,,,0.99,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/f519b556/Brown-Ideye
+2009-2010,2010,Sochaux,Ligue 1,Carlão,BRA,"DF,MF",23,1986.0,9.0,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d863fdc/Carlao
+2009-2010,2010,Sochaux,Ligue 1,Charlie Davies,USA,FW,23,1986.0,6.1,2.0,,7.0,,,1.15,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/f30e4466/Charlie-Davies
+2009-2010,2010,Sochaux,Ligue 1,Damien Perquis,POL,DF,25,1984.0,32.0,3.0,,8.0,,,0.25,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/c33b3de1/Damien-Perquis
+2009-2010,2010,Sochaux,Ligue 1,Frédéric Duplus,FRA,"DF,MF",19,1990.0,8.7,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e76681ed/Frederic-Duplus
+2009-2010,2010,Sochaux,Ligue 1,Geoffrey Tulasne,FRA,MF,21,1988.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f233d1a4/Geoffrey-Tulasne
+2009-2010,2010,Sochaux,Ligue 1,Ivan Stevanović,SRB,DF,26,1983.0,5.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/97c52e57/Ivan-Stevanovic
+2009-2010,2010,Sochaux,Ligue 1,Jacques Faty,SEN,DF,25,1984.0,31.3,1.0,,8.0,,,0.26,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0ff01ff/Jacques-Faty
+2009-2010,2010,Sochaux,Ligue 1,Jérémie Bréchet,FRA,"DF,MF",29,1979.0,32.2,2.0,,6.0,,,0.19,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/2a13c80b/Jeremie-Brechet
+2009-2010,2010,Sochaux,Ligue 1,Loïc Poujol,FRA,MF,20,1989.0,7.8,0.0,,1.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/16ddc7fe/Loic-Poujol
+2009-2010,2010,Sochaux,Ligue 1,Marvin Martin,FRA,MF,21,1988.0,32.2,2.0,,16.0,,,0.5,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4319ee8/Marvin-Martin
+2009-2010,2010,Sochaux,Ligue 1,Mathieu Peybernes,FRA,DF,18,1990.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/34c872d2/Mathieu-Peybernes
+2009-2010,2010,Sochaux,Ligue 1,Matthieu Dreyer,FRA,GK,20,1989.0,7.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbf83734/Matthieu-Dreyer
+2009-2010,2010,Sochaux,Ligue 1,Maxime Josse,FRA,"DF,MF",22,1987.0,5.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cf343e2/Maxime-Josse
+2009-2010,2010,Sochaux,Ligue 1,Nicolas Maurice-Belay,FRA,"FW,MF",24,1985.0,32.3,0.0,,7.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a8e4f0c/Nicolas-Maurice-Belay
+2009-2010,2010,Sochaux,Ligue 1,Rafaël Dias,FRA,MF,18,1991.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d45a265f/Rafael-Dias
+2009-2010,2010,Sochaux,Ligue 1,Ryad Boudebouz,ALG,"FW,MF",19,1990.0,20.0,3.0,,12.0,,,0.6,,0.17,,1.0,1.0,,,,,,,https://fbref.com/en/players/1001ae82/Ryad-Boudebouz
+2009-2010,2010,Sochaux,Ligue 1,Serdar Gürler,TUR,"FW,MF",17,1991.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d2ad5c0/Serdar-Gurler
+2009-2010,2010,Sochaux,Ligue 1,Sloan Privat,FRA,FW,20,1989.0,4.1,2.0,,8.0,,,1.97,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/4df04a86/Sloan-Privat
+2009-2010,2010,Sochaux,Ligue 1,Stéphane Dalmat,FRA,MF,30,1979.0,26.6,4.0,,20.0,,,0.75,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/d5fe3aa1/Stephane-Dalmat
+2009-2010,2010,Sochaux,Ligue 1,Teddy Richert,FRA,GK,34,1974.0,30.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/18b03203/Teddy-Richert
+2009-2010,2010,Sochaux,Ligue 1,Vincent Nogueira,FRA,MF,21,1988.0,8.5,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/268c3cfc/Vincent-Nogueira
+2009-2010,2010,Sochaux,Ligue 1,Václav Svěrkoš,CZE,FW,25,1983.0,18.7,2.0,,16.0,,,0.86,,0.06,,1.0,2.0,,,,,,,https://fbref.com/en/players/5d11f4ea/Vaclav-Sverkos
+2009-2010,2010,Sochaux,Ligue 1,Yassin Mikari,TUN,"DF,MF",26,1983.0,27.7,2.0,,10.0,,,0.36,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/64f5a574/Yassin-Mikari
+2009-2010,2010,Sochaux,Ligue 1,Édouard Butin,FRA,FW,21,1988.0,7.9,1.0,,5.0,,,0.63,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/7eeac466/Edouard-Butin
+2009-2010,2010,Toulouse,Ligue 1,Adrien Regattin,MAR,"FW,MF",17,1991.0,0.7,0.0,,1.0,,,1.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b87a2715/Adrien-Regattin
+2009-2010,2010,Toulouse,Ligue 1,Ahmed Soukouna,FRA,FW,19,1990.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9fc3ab7c/Ahmed-Soukouna
+2009-2010,2010,Toulouse,Ligue 1,Albin Ebondo,FRA,DF,25,1984.0,26.4,1.0,,6.0,,,0.23,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d66654d/Albin-Ebondo
+2009-2010,2010,Toulouse,Ligue 1,Alexandre N'Gadi,FRA,MF,18,1990.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c66246be/Alexandre-NGadi
+2009-2010,2010,Toulouse,Ligue 1,André-Pierre Gignac,FRA,"FW,MF",23,1985.0,30.2,8.0,,65.0,,,2.15,,0.12,,0.0,0.0,,,,,,,https://fbref.com/en/players/585e1b85/Andre-Pierre-Gignac
+2009-2010,2010,Toulouse,Ligue 1,Anthony Loustallot,FRA,GK,17,1992.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/12563670/Anthony-Loustallot
+2009-2010,2010,Toulouse,Ligue 1,Antoine Devaux,FRA,"DF,MF",24,1985.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8af9e002/Antoine-Devaux
+2009-2010,2010,Toulouse,Ligue 1,Cheikh M'Bengue,SEN,DF,21,1988.0,29.1,1.0,,2.0,,,0.07,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/88fdac8b/Cheikh-MBengue
+2009-2010,2010,Toulouse,Ligue 1,Colin Kazim-Richards,TUR,"FW,MF",22,1986.0,10.8,2.0,,10.0,,,0.93,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/ca9e7345/Colin-Kazim-Richards
+2009-2010,2010,Toulouse,Ligue 1,Daniel Braaten,NOR,"FW,MF",27,1982.0,22.1,4.0,,11.0,,,0.5,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/81a4581a/Daniel-Braaten
+2009-2010,2010,Toulouse,Ligue 1,Daniel Congré,FRA,DF,24,1985.0,32.5,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f5b4635/Daniel-Congre
+2009-2010,2010,Toulouse,Ligue 1,Dany Nounkeu,CMR,DF,23,1986.0,17.0,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/819a94a2/Dany-Nounkeu
+2009-2010,2010,Toulouse,Ligue 1,Fodé Mansaré,GUI,"DF,FW",27,1981.0,2.5,0.0,,1.0,,,0.4,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b9236adc/Fode-Mansare
+2009-2010,2010,Toulouse,Ligue 1,Franck Tabanou,FRA,"DF,FW",20,1989.0,26.2,4.0,,14.0,,,0.53,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/15e1afd5/Franck-Tabanou
+2009-2010,2010,Toulouse,Ligue 1,Jean-Joël Perrier-Doumbé,CMR,DF,30,1978.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/90352958/Jean-Joel-Perrier-Doumbe
+2009-2010,2010,Toulouse,Ligue 1,Kévin Dupuis,FRA,FW,22,1987.0,2.6,1.0,,4.0,,,1.54,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ed196a7/Kevin-Dupuis
+2009-2010,2010,Toulouse,Ligue 1,Luan,BRA,"FW,MF",20,1988.0,5.3,1.0,,3.0,,,0.57,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4e81704/Luan
+2009-2010,2010,Toulouse,Ligue 1,Marc Vidal,FRA,GK,18,1991.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2fe83ffb/Marc-Vidal
+2009-2010,2010,Toulouse,Ligue 1,Mathieu Berson,FRA,MF,29,1980.0,13.6,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/31d48214/Mathieu-Berson
+2009-2010,2010,Toulouse,Ligue 1,Mathieu Valverde,FRA,GK,26,1983.0,7.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5732d732/Mathieu-Valverde
+2009-2010,2010,Toulouse,Ligue 1,Mauro Cetto,ARG,DF,27,1982.0,15.1,0.0,,3.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d530ac16/Mauro-Cetto
+2009-2010,2010,Toulouse,Ligue 1,Mohamed Fofana,MLI,DF,24,1985.0,15.9,1.0,,1.0,,,0.06,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e65ec26/Mohamed-Fofana
+2009-2010,2010,Toulouse,Ligue 1,Moussa Sissoko,FRA,MF,19,1989.0,35.5,7.0,,23.0,,,0.65,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/2acd49b9/Moussa-Sissoko
+2009-2010,2010,Toulouse,Ligue 1,Olivier Blondel,FRA,GK,30,1979.0,11.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ccfbb10d/Olivier-Blondel
+2009-2010,2010,Toulouse,Ligue 1,Pantxi Sirieix,FRA,MF,28,1980.0,9.3,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6dd61a7/Pantxi-Sirieix
+2009-2010,2010,Toulouse,Ligue 1,Paulo Machado,POR,MF,23,1986.0,25.2,5.0,,16.0,,,0.64,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4ad1288/Paulo-Machado
+2009-2010,2010,Toulouse,Ligue 1,Xavier Pentecôte,FRA,FW,22,1986.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/56cbdc98/Xavier-Pentecote
+2009-2010,2010,Toulouse,Ligue 1,Yohann Pelé,FRA,GK,26,1982.0,16.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/76806215/Yohann-Pele
+2009-2010,2010,Toulouse,Ligue 1,Étienne Capoue,FRA,MF,21,1988.0,30.5,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5acc4a10/Etienne-Capoue
+2009-2010,2010,Toulouse,Ligue 1,Étienne Didot,FRA,MF,26,1983.0,22.4,1.0,,7.0,,,0.31,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2aa8ac0/Etienne-Didot
+2009-2010,2010,Valenciennes,Ligue 1,Benjamin Angoua,CIV,DF,22,1986.0,15.0,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/de715534/Benjamin-Angoua
+2009-2010,2010,Valenciennes,Ligue 1,Bobo Baldé,GUI,DF,33,1975.0,6.8,1.0,,1.0,,,0.15,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/60c76531/Bobo-Balde
+2009-2010,2010,Valenciennes,Ligue 1,Carlos Sánchez,COL,"DF,MF",23,1986.0,28.0,5.0,,17.0,,,0.61,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/50b51fac/Carlos-Sanchez
+2009-2010,2010,Valenciennes,Ligue 1,David Ducourtioux,FRA,"DF,MF",31,1978.0,25.2,3.0,,11.0,,,0.44,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/0a1f8ddf/David-Ducourtioux
+2009-2010,2010,Valenciennes,Ligue 1,Fahid Ben Khalfallah,TUN,"FW,MF",26,1982.0,26.0,7.0,,23.0,,,0.89,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/d189a874/Fahid-Ben-Khalfallah
+2009-2010,2010,Valenciennes,Ligue 1,Filip Šebo,SVK,FW,25,1984.0,0.8,1.0,,2.0,,,2.4,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/02eed6de/Filip-Sebo
+2009-2010,2010,Valenciennes,Ligue 1,Foued Kadir,ALG,MF,25,1983.0,13.8,1.0,,6.0,,,0.44,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/0136606c/Foued-Kadir
+2009-2010,2010,Valenciennes,Ligue 1,Gaël Danic,FRA,MF,27,1981.0,19.8,2.0,,14.0,,,0.71,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a529d5a/Gael-Danic
+2009-2010,2010,Valenciennes,Ligue 1,Gaëtan Bong,CMR,DF,21,1988.0,23.0,2.0,,8.0,,,0.35,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfd5e123/Gaetan-Bong
+2009-2010,2010,Valenciennes,Ligue 1,Grégory Pujol,FRA,FW,29,1980.0,21.5,6.0,,19.0,,,0.89,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/fa669152/Gregory-Pujol
+2009-2010,2010,Valenciennes,Ligue 1,Grégory Wimbée,FRA,GK,37,1971.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6e3ff84/Gregory-Wimbee
+2009-2010,2010,Valenciennes,Ligue 1,Guy N'dy Assembé,CMR,GK,23,1986.0,17.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b41e280e/Guy-Ndy-Assembe
+2009-2010,2010,Valenciennes,Ligue 1,Jacques Abardonado,FRA,DF,31,1978.0,11.6,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ecab07ee/Jacques-Abardonado
+2009-2010,2010,Valenciennes,Ligue 1,Jean-Louis Leca,FRA,GK,23,1985.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/edbe46dc/Jean-Louis-Leca
+2009-2010,2010,Valenciennes,Ligue 1,Johan Audel,MTQ,"FW,MF",25,1983.0,19.6,7.0,,22.0,,,1.12,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/216f70c6/Johan-Audel
+2009-2010,2010,Valenciennes,Ligue 1,José Saez,FRA,MF,27,1982.0,8.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/49f37d05/Jose-Saez
+2009-2010,2010,Valenciennes,Ligue 1,Karba Bangoura,GUI,MF,23,1986.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5eb179a/Karba-Bangoura
+2009-2010,2010,Valenciennes,Ligue 1,Luigi Pieroni,BEL,FW,28,1980.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9094c16e/Luigi-Pieroni
+2009-2010,2010,Valenciennes,Ligue 1,Mamadou Samassa,MLI,FW,23,1986.0,11.5,7.0,,16.0,,,1.39,,0.38,,1.0,2.0,,,,,,,https://fbref.com/en/players/f5ce7201/Mamadou-Samassa
+2009-2010,2010,Valenciennes,Ligue 1,Milan Biševac,SRB,DF,25,1983.0,30.5,2.0,,6.0,,,0.2,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/a51728e3/Milan-Bisevac
+2009-2010,2010,Valenciennes,Ligue 1,Nam Tae-hee,KOR,MF,18,1991.0,1.0,0.0,,1.0,,,0.99,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/484e9d32/Nam-Tae-hee
+2009-2010,2010,Valenciennes,Ligue 1,Nicolas Penneteau,FRA,GK,28,1981.0,19.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3870f7c3/Nicolas-Penneteau
+2009-2010,2010,Valenciennes,Ligue 1,Rafael Schmitz,BRA,DF,28,1980.0,7.5,1.0,,1.0,,,0.13,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/148e746e/Rafael-Schmitz
+2009-2010,2010,Valenciennes,Ligue 1,Renaud Cohade,FRA,MF,24,1984.0,26.8,1.0,,2.0,,,0.07,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/4e7d66f8/Renaud-Cohade
+2009-2010,2010,Valenciennes,Ligue 1,Rudy Mater,FRA,DF,28,1980.0,25.6,2.0,,5.0,,,0.2,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c474d1f/Rudy-Mater
+2009-2010,2010,Valenciennes,Ligue 1,Rémi Gomis,SEN,MF,25,1984.0,31.4,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/539f3173/Remi-Gomis
+2009-2010,2010,Valenciennes,Ligue 1,Siaka Tiéné,CIV,DF,27,1982.0,25.2,1.0,,6.0,,,0.24,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/d57aef1b/Siaka-Tiene

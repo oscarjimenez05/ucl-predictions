@@ -1,0 +1,616 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2023-2024,2024,Atalanta,Serie A,Ademola Lookman,NGA,"FW,MF",26-223,1997.0,20.4,10.0,66.0,23.0,34.8,3.23,1.13,0.15,0.43,14.3,0.0,0.0,0.0,8.6,8.6,0.13,1.4,1.4,https://fbref.com/en/players/7c104bb7/Ademola-Lookman
+2023-2024,2024,Atalanta,Serie A,Aleksei Miranchuk,RUS,"MF,FW",28-226,1995.0,12.7,3.0,35.0,21.0,60.0,2.76,1.65,0.09,0.14,16.3,0.0,0.0,0.0,5.0,5.0,0.14,-2.0,-2.0,https://fbref.com/en/players/a9aa0d1d/Aleksei-Miranchuk
+2023-2024,2024,Atalanta,Serie A,Berat Djimsiti,ALB,DF,31-101,1993.0,31.3,0.0,13.0,0.0,0.0,0.42,0.0,0.0,,10.6,0.0,0.0,0.0,0.8,0.8,0.06,-0.8,-0.8,https://fbref.com/en/players/6eee05f1/Berat-Djimsiti
+2023-2024,2024,Atalanta,Serie A,Charles De Ketelaere,BEL,"FW,MF",23-081,2001.0,21.7,10.0,44.0,24.0,54.5,2.03,1.11,0.2,0.38,14.2,1.0,1.0,0.0,7.1,6.3,0.14,2.9,2.7,https://fbref.com/en/players/2ef7c612/Charles-De-Ketelaere
+2023-2024,2024,Atalanta,Serie A,Davide Zappacosta,ITA,DF,31-354,1992.0,20.7,2.0,37.0,10.0,27.0,1.78,0.48,0.05,0.2,17.1,0.0,0.0,0.0,2.2,2.2,0.06,-0.2,-0.2,https://fbref.com/en/players/7fe90ccd/Davide-Zappacosta
+2023-2024,2024,Atalanta,Serie A,Duván Zapata,COL,FW,33-059,1991.0,1.2,1.0,5.0,2.0,40.0,4.02,1.61,0.2,0.5,12.3,0.0,0.0,0.0,0.4,0.4,0.08,0.6,0.6,https://fbref.com/en/players/d3de9af0/Duvan-Zapata
+2023-2024,2024,Atalanta,Serie A,El Bilal Touré,MLI,FW,22-240,2001.0,4.2,2.0,12.0,4.0,33.3,2.86,0.95,0.17,0.5,15.2,0.0,0.0,0.0,1.2,1.2,0.1,0.8,0.8,https://fbref.com/en/players/47c609d5/El-Bilal-Toure
+2023-2024,2024,Atalanta,Serie A,Emil Holm,SWE,DF,24-017,2000.0,9.9,1.0,24.0,8.0,33.3,2.42,0.81,0.04,0.13,11.3,0.0,0.0,0.0,2.7,2.7,0.11,-1.7,-1.7,https://fbref.com/en/players/c2357b65/Emil-Holm
+2023-2024,2024,Atalanta,Serie A,Francesco Rossi,ITA,GK,33-033,1991.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7b5f516f/Francesco-Rossi
+2023-2024,2024,Atalanta,Serie A,Gianluca Scamacca,ITA,FW,25-150,1999.0,15.8,12.0,58.0,25.0,43.1,3.68,1.59,0.21,0.48,15.3,0.0,0.0,0.0,6.1,6.1,0.11,5.9,5.9,https://fbref.com/en/players/8790f988/Gianluca-Scamacca
+2023-2024,2024,Atalanta,Serie A,Giorgio Scalvini,ITA,DF,20-171,2003.0,27.3,0.0,18.0,5.0,27.8,0.66,0.18,0.0,0.0,14.1,0.0,0.0,0.0,1.4,1.4,0.08,-1.4,-1.4,https://fbref.com/en/players/1e9aa637/Giorgio-Scalvini
+2023-2024,2024,Atalanta,Serie A,Giovanni Bonfanti,ITA,DF,21-134,2003.0,1.0,0.0,1.0,0.0,0.0,1.01,0.0,0.0,,5.9,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/938d8a55/Giovanni-Bonfanti
+2023-2024,2024,Atalanta,Serie A,Hans Hateboer,NED,DF,30-142,1994.0,12.3,0.0,10.0,3.0,30.0,0.81,0.24,0.0,0.0,17.3,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/3b333ac3/Hans-Hateboer
+2023-2024,2024,Atalanta,Serie A,Isak Hien,SWE,DF,25-138,1999.0,9.4,0.0,3.0,2.0,66.7,0.32,0.21,0.0,0.0,9.3,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/12806697/Isak-Hien
+2023-2024,2024,Atalanta,Serie A,José Luis Palomino,ARG,DF,34-146,1990.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/921f6058/Jose-Luis-Palomino
+2023-2024,2024,Atalanta,Serie A,Juan Musso,ARG,GK,30-024,1994.0,11.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a111cf41/Juan-Musso
+2023-2024,2024,Atalanta,Serie A,Leonardo Mendicino,ITA,MF,17-340,2006.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dac2bed8/Leonardo-Mendicino
+2023-2024,2024,Atalanta,Serie A,Luis Muriel,COL,"FW,MF",33-044,1991.0,4.5,2.0,23.0,9.0,39.1,5.06,1.98,0.09,0.22,23.6,0.0,0.0,4.0,1.5,1.5,0.07,0.5,0.5,https://fbref.com/en/players/eb2fe5b6/Luis-Muriel
+2023-2024,2024,Atalanta,Serie A,Marco Carnesecchi,ITA,GK,23-334,2000.0,25.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8ec56e62/Marco-Carnesecchi
+2023-2024,2024,Atalanta,Serie A,Mario Pašalić,CRO,"MF,FW",29-111,1995.0,21.8,6.0,38.0,16.0,42.1,1.74,0.73,0.11,0.25,14.5,2.0,2.0,0.0,7.1,5.5,0.15,-1.1,-1.5,https://fbref.com/en/players/e599253a/Mario-Pasalic
+2023-2024,2024,Atalanta,Serie A,Marten de Roon,NED,"MF,DF",33-062,1991.0,28.9,0.0,16.0,3.0,18.8,0.55,0.1,0.0,0.0,24.5,0.0,0.0,0.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/2a1beb34/Marten-de-Roon
+2023-2024,2024,Atalanta,Serie A,Matteo Ruggeri,ITA,DF,21-324,2002.0,26.2,0.0,11.0,4.0,36.4,0.42,0.15,0.0,0.0,17.0,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/ae9898c5/Matteo-Ruggeri
+2023-2024,2024,Atalanta,Serie A,Michel Ndary Adopo,FRA,MF,23-316,2000.0,1.2,0.0,1.0,1.0,100.0,0.83,0.83,0.0,0.0,9.4,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/599d91d0/Michel-Ndary-Adopo
+2023-2024,2024,Atalanta,Serie A,Mitchel Bakker,NED,DF,23-345,2000.0,4.2,1.0,5.0,1.0,20.0,1.18,0.24,0.2,1.0,14.8,0.0,0.0,0.0,0.2,0.2,0.04,0.8,0.8,https://fbref.com/en/players/a8567629/Mitchel-Bakker
+2023-2024,2024,Atalanta,Serie A,Nadir Zortea,ITA,DF,24-346,1999.0,1.7,1.0,2.0,1.0,50.0,1.21,0.6,0.5,1.0,22.2,0.0,0.0,0.0,0.1,0.1,0.04,0.9,0.9,https://fbref.com/en/players/82598b71/Nadir-Zortea
+2023-2024,2024,Atalanta,Serie A,Rafael Tolói,ITA,DF,33-233,1990.0,9.9,0.0,3.0,0.0,0.0,0.3,0.0,0.0,,19.5,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/c56dc39e/Rafael-Toloi
+2023-2024,2024,Atalanta,Serie A,Sead Kolašinac,BIH,DF,30-345,1993.0,24.2,1.0,13.0,5.0,38.5,0.54,0.21,0.08,0.2,12.3,0.0,0.0,0.0,1.3,1.3,0.1,-0.3,-0.3,https://fbref.com/en/players/3935e52e/Sead-Kolasinac
+2023-2024,2024,Atalanta,Serie A,Teun Koopmeiners,NED,MF,26-092,1998.0,28.2,12.0,51.0,16.0,31.4,1.81,0.57,0.2,0.63,18.5,2.0,2.0,2.0,6.4,4.8,0.1,5.6,5.2,https://fbref.com/en/players/a26fb8aa/Teun-Koopmeiners
+2023-2024,2024,Atalanta,Serie A,Éderson,BRA,MF,24-328,1999.0,30.9,6.0,38.0,11.0,28.9,1.23,0.36,0.16,0.55,18.1,0.0,0.0,0.0,3.5,3.5,0.09,2.5,2.5,https://fbref.com/en/players/a9202def/Ederson
+2023-2024,2024,Bologna,Serie A,Alexis Saelemaekers,BEL,"FW,MF",24-338,1999.0,21.0,4.0,29.0,10.0,34.5,1.38,0.48,0.14,0.4,23.2,0.0,0.0,4.0,2.6,2.6,0.09,1.4,1.4,https://fbref.com/en/players/ee251371/Alexis-Saelemaekers
+2023-2024,2024,Bologna,Serie A,Charalambos Lykogiannis,GRE,DF,30-221,1993.0,10.0,2.0,15.0,4.0,26.7,1.49,0.4,0.13,0.5,21.9,0.0,0.0,4.0,1.3,1.3,0.08,0.7,0.7,https://fbref.com/en/players/5efc5389/Charalambos-Lykogiannis
+2023-2024,2024,Bologna,Serie A,Dan Ndoye,SUI,"FW,MF",23-218,2000.0,19.7,1.0,41.0,16.0,39.0,2.08,0.81,0.02,0.06,16.7,0.0,0.0,0.0,4.9,4.9,0.13,-3.9,-3.9,https://fbref.com/en/players/8e697a8f/Dan-Ndoye
+2023-2024,2024,Bologna,Serie A,Federico Ravaglia,ITA,GK,24-201,1999.0,5.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6662d731/Federico-Ravaglia
+2023-2024,2024,Bologna,Serie A,Giovanni Fabbian,ITA,"MF,FW",21-137,2003.0,11.7,5.0,28.0,10.0,35.7,2.38,0.85,0.18,0.5,14.5,0.0,0.0,0.0,4.2,4.2,0.15,0.8,0.8,https://fbref.com/en/players/f97f9188/Giovanni-Fabbian
+2023-2024,2024,Bologna,Serie A,Jens Odgaard,DEN,"FW,MF",25-060,1999.0,4.8,2.0,11.0,2.0,18.2,2.3,0.42,0.18,1.0,18.9,0.0,0.0,0.0,1.5,1.5,0.13,0.5,0.5,https://fbref.com/en/players/75374ee7/Jens-Odgaard
+2023-2024,2024,Bologna,Serie A,Jesper Karlsson,SWE,FW,25-310,1998.0,3.8,0.0,6.0,4.0,66.7,1.57,1.05,0.0,0.0,26.8,0.0,0.0,1.0,0.4,0.4,0.07,-0.4,-0.4,https://fbref.com/en/players/7952d0c2/Jesper-Karlsson
+2023-2024,2024,Bologna,Serie A,Jhon Lucumí,COL,DF,25-339,1998.0,24.6,0.0,11.0,2.0,18.2,0.45,0.08,0.0,0.0,16.1,0.0,0.0,0.0,0.8,0.8,0.08,-0.8,-0.8,https://fbref.com/en/players/80490d7f/Jhon-Lucumi
+2023-2024,2024,Bologna,Serie A,Joshua Zirkzee,NED,FW,23-008,2001.0,30.7,11.0,84.0,29.0,34.5,2.74,0.95,0.11,0.31,17.8,2.0,2.0,3.0,9.0,7.4,0.09,2.0,1.6,https://fbref.com/en/players/028e70b9/Joshua-Zirkzee
+2023-2024,2024,Bologna,Serie A,Kacper Urbanski,POL,"MF,FW",19-266,2004.0,10.3,0.0,17.0,6.0,35.3,1.65,0.58,0.0,0.0,17.6,0.0,0.0,0.0,1.1,1.1,0.07,-1.1,-1.1,https://fbref.com/en/players/2d9d9e42/Kacper-Urbanski
+2023-2024,2024,Bologna,Serie A,Kevin Bonifazi,ITA,DF,28-011,1996.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fb77bfef/Kevin-Bonifazi
+2023-2024,2024,Bologna,Serie A,Lewis Ferguson,SCO,MF,24-280,1999.0,30.1,6.0,60.0,20.0,33.3,1.99,0.66,0.1,0.3,16.0,0.0,0.0,0.0,5.4,5.4,0.09,0.6,0.6,https://fbref.com/en/players/ee64a822/Lewis-Ferguson
+2023-2024,2024,Bologna,Serie A,Lorenzo De Silvestri,ITA,DF,36-007,1988.0,7.5,2.0,4.0,2.0,50.0,0.53,0.27,0.5,1.0,17.8,0.0,0.0,0.0,0.2,0.2,0.05,1.8,1.8,https://fbref.com/en/players/e74f0e59/Lorenzo-De-Silvestri
+2023-2024,2024,Bologna,Serie A,Michel Aebischer,SUI,MF,27-145,1997.0,24.8,0.0,18.0,5.0,27.8,0.73,0.2,0.0,0.0,22.4,0.0,0.0,0.0,1.1,1.1,0.06,-1.1,-1.1,https://fbref.com/en/players/f9c927de/Michel-Aebischer
+2023-2024,2024,Bologna,Serie A,Nicola Bagnolini,ITA,GK,20-077,2004.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ad263695/Nicola-Bagnolini
+2023-2024,2024,Bologna,Serie A,Nicolás Domínguez,ARG,MF,25-337,1998.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/20b3a502/Nicolas-Dominguez
+2023-2024,2024,Bologna,Serie A,Nikola Moro,CRO,MF,26-079,1998.0,9.3,1.0,11.0,1.0,9.1,1.18,0.11,0.09,1.0,22.1,0.0,0.0,1.0,0.7,0.7,0.06,0.3,0.3,https://fbref.com/en/players/ff579c7e/Nikola-Moro
+2023-2024,2024,Bologna,Serie A,Oussama El Azzouzi,MAR,MF,23-001,2001.0,6.1,2.0,2.0,2.0,100.0,0.33,0.33,1.0,1.0,9.5,0.0,0.0,0.0,0.5,0.5,0.24,1.5,1.5,https://fbref.com/en/players/85f476cc/Oussama-El-Azzouzi
+2023-2024,2024,Bologna,Serie A,Remo Freuler,SUI,MF,32-045,1992.0,29.2,1.0,14.0,4.0,28.6,0.48,0.14,0.07,0.25,17.4,0.0,0.0,0.0,1.2,1.2,0.09,-0.2,-0.2,https://fbref.com/en/players/98d2c2c4/Remo-Freuler
+2023-2024,2024,Bologna,Serie A,Riccardo Calafiori,ITA,DF,22-011,2002.0,26.1,2.0,17.0,6.0,35.3,0.65,0.23,0.12,0.33,17.9,0.0,0.0,0.0,1.4,1.4,0.08,0.6,0.6,https://fbref.com/en/players/aded8e6f/Riccardo-Calafiori
+2023-2024,2024,Bologna,Serie A,Riccardo Orsolini,ITA,"FW,MF",27-127,1997.0,19.9,10.0,55.0,22.0,40.0,2.76,1.1,0.15,0.36,18.1,2.0,3.0,5.0,7.4,5.0,0.09,2.6,3.0,https://fbref.com/en/players/e14ec482/Riccardo-Orsolini
+2023-2024,2024,Bologna,Serie A,Sam Beukema,NED,DF,25-195,1998.0,28.3,1.0,12.0,4.0,33.3,0.42,0.14,0.08,0.25,9.7,0.0,0.0,0.0,1.9,1.9,0.16,-0.9,-0.9,https://fbref.com/en/players/de13cee5/Sam-Beukema
+2023-2024,2024,Bologna,Serie A,Santiago Castro,ARG,FW,19-244,2004.0,2.7,1.0,7.0,3.0,42.9,2.6,1.12,0.14,0.33,19.6,0.0,0.0,0.0,1.0,1.0,0.14,0.0,0.0,https://fbref.com/en/players/ee5565ae/Santiago-Castro
+2023-2024,2024,Bologna,Serie A,Stefan Posch,AUT,DF,27-016,1997.0,26.8,1.0,18.0,4.0,22.2,0.67,0.15,0.06,0.25,19.3,0.0,0.0,0.0,1.2,1.2,0.07,-0.2,-0.2,https://fbref.com/en/players/7f609bfc/Stefan-Posch
+2023-2024,2024,Bologna,Serie A,Sydney van Hooijdonk,NED,FW,24-114,2000.0,2.4,0.0,5.0,1.0,20.0,2.12,0.42,0.0,0.0,18.1,0.0,0.0,1.0,0.6,0.6,0.12,-0.6,-0.6,https://fbref.com/en/players/5b418e15/Sydney-van-Hooijdonk
+2023-2024,2024,Bologna,Serie A,Tommaso Corazza,ITA,DF,19-336,2004.0,2.2,0.0,1.0,0.0,0.0,0.46,0.0,0.0,,12.8,0.0,0.0,0.0,0.1,0.1,0.1,-0.1,-0.1,https://fbref.com/en/players/c1b9b13c/Tommaso-Corazza
+2023-2024,2024,Bologna,Serie A,Victor Bernth Kristiansen,DEN,DF,21-166,2002.0,25.6,0.0,6.0,2.0,33.3,0.23,0.08,0.0,0.0,18.8,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/505486d6/Victor-Bernth-Kristiansen
+2023-2024,2024,Bologna,Serie A,Łukasz Skorupski,POL,GK,33-025,1991.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ab4449d6/Lukasz-Skorupski
+2023-2024,2024,Cagliari,Serie A,Adam Obert,SVK,DF,21-281,2002.0,10.5,0.0,3.0,3.0,100.0,0.29,0.29,0.0,0.0,18.8,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/aa25ce92/Adam-Obert
+2023-2024,2024,Cagliari,Serie A,Alberto Dossena,ITA,DF,25-230,1998.0,33.1,2.0,24.0,6.0,25.0,0.73,0.18,0.08,0.33,11.3,0.0,0.0,0.0,2.2,2.2,0.09,-0.2,-0.2,https://fbref.com/en/players/61efb926/Alberto-Dossena
+2023-2024,2024,Cagliari,Serie A,Alessandro Deiola,ITA,MF,28-303,1995.0,17.9,1.0,25.0,6.0,24.0,1.4,0.34,0.04,0.17,17.2,0.0,0.0,2.0,2.5,2.5,0.1,-1.5,-1.5,https://fbref.com/en/players/7f267d66/Alessandro-Deiola
+2023-2024,2024,Cagliari,Serie A,Alessandro Di Pardo,ITA,"DF,MF",24-317,1999.0,4.0,0.0,3.0,0.0,0.0,0.75,0.0,0.0,,24.1,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/e0ce7038/Alessandro-Di-Pardo
+2023-2024,2024,Cagliari,Serie A,Andrea Petagna,ITA,FW,28-335,1995.0,11.1,1.0,20.0,8.0,40.0,1.81,0.72,0.05,0.13,13.7,0.0,0.0,0.0,1.6,1.6,0.08,-0.6,-0.6,https://fbref.com/en/players/03f946ed/Andrea-Petagna
+2023-2024,2024,Cagliari,Serie A,Antoine Makoumbou,CGO,MF,25-317,1998.0,30.0,1.0,8.0,2.0,25.0,0.27,0.07,0.13,0.5,21.4,0.0,0.0,0.0,0.7,0.7,0.09,0.3,0.3,https://fbref.com/en/players/f37f3522/Antoine-Makoumbou
+2023-2024,2024,Cagliari,Serie A,Boris Radunović,SRB,GK,28-004,1996.0,7.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0dfce079/Boris-Radunovic
+2023-2024,2024,Cagliari,Serie A,Edoardo Goldaniga,ITA,DF,30-210,1993.0,11.2,0.0,4.0,3.0,75.0,0.36,0.27,0.0,0.0,7.9,0.0,0.0,0.0,0.5,0.5,0.14,-0.5,-0.5,https://fbref.com/en/players/4b029b31/Edoardo-Goldaniga
+2023-2024,2024,Cagliari,Serie A,Eldor Shomurodov,UZB,"FW,MF",28-336,1995.0,10.4,3.0,21.0,7.0,33.3,2.02,0.67,0.14,0.43,11.9,0.0,0.0,0.0,3.5,3.5,0.19,-0.5,-0.5,https://fbref.com/en/players/57469b2d/Eldor-Shomurodov
+2023-2024,2024,Cagliari,Serie A,Gabriele Zappa,ITA,DF,24-160,1999.0,28.5,1.0,19.0,5.0,26.3,0.67,0.18,0.05,0.2,18.7,0.0,0.0,0.0,1.5,1.5,0.08,-0.5,-0.5,https://fbref.com/en/players/ca3db240/Gabriele-Zappa
+2023-2024,2024,Cagliari,Serie A,Gaetano Oristanio,ITA,"FW,MF",21-245,2002.0,12.3,2.0,23.0,5.0,21.7,1.87,0.41,0.09,0.4,18.9,0.0,0.0,1.0,1.8,1.8,0.08,0.2,0.2,https://fbref.com/en/players/5cfc74fc/Gaetano-Oristanio
+2023-2024,2024,Cagliari,Serie A,Gianluca Gaetano,ITA,"FW,MF",24-025,2000.0,8.3,4.0,13.0,5.0,38.5,1.57,0.6,0.23,0.6,22.5,1.0,1.0,0.0,1.3,0.5,0.04,2.7,2.5,https://fbref.com/en/players/3b387cc7/Gianluca-Gaetano
+2023-2024,2024,Cagliari,Serie A,Gianluca Lapadula,PER,FW,34-113,1990.0,13.4,3.0,34.0,10.0,29.4,2.54,0.75,0.06,0.2,14.2,1.0,1.0,2.0,4.8,4.1,0.12,-1.8,-2.1,https://fbref.com/en/players/2ead2809/Gianluca-Lapadula
+2023-2024,2024,Cagliari,Serie A,Ibrahim Sulemana,GHA,MF,21-008,2003.0,14.9,2.0,13.0,3.0,23.1,0.87,0.2,0.15,0.67,23.2,0.0,0.0,0.0,0.8,0.8,0.06,1.2,1.2,https://fbref.com/en/players/230c3f3a/Ibrahim-Sulemana
+2023-2024,2024,Cagliari,Serie A,Jakub Jankto,CZE,"MF,FW",28-132,1996.0,9.7,1.0,12.0,5.0,41.7,1.24,0.52,0.08,0.2,13.4,0.0,0.0,0.0,1.5,1.5,0.12,-0.5,-0.5,https://fbref.com/en/players/1ea5f91c/Jakub-Jankto
+2023-2024,2024,Cagliari,Serie A,Kingstone Mutandwa,ZAM,"FW,MF",21-146,2003.0,0.4,1.0,2.0,1.0,50.0,4.62,2.31,0.5,1.0,19.1,0.0,0.0,0.0,0.1,0.1,0.04,0.9,0.9,https://fbref.com/en/players/cbe32194/Kingstone-Mutandwa
+2023-2024,2024,Cagliari,Serie A,Leonardo Pavoletti,ITA,FW,35-186,1988.0,7.0,4.0,25.0,9.0,36.0,3.58,1.29,0.16,0.44,11.3,0.0,0.0,0.0,2.6,2.6,0.1,1.4,1.4,https://fbref.com/en/players/d37b0350/Leonardo-Pavoletti
+2023-2024,2024,Cagliari,Serie A,Marco Mancosu,ITA,"MF,FW",35-282,1988.0,1.7,0.0,6.0,0.0,0.0,3.46,0.0,0.0,,29.7,0.0,1.0,1.0,1.2,0.5,0.08,-1.2,-0.5,https://fbref.com/en/players/2c3a6c21/Marco-Mancosu
+2023-2024,2024,Cagliari,Serie A,Mateusz Wieteska,POL,DF,27-109,1997.0,10.7,0.0,4.0,0.0,0.0,0.37,0.0,0.0,,9.8,0.0,0.0,0.0,0.3,0.3,0.08,-0.3,-0.3,https://fbref.com/en/players/3ecc8c5f/Mateusz-Wieteska
+2023-2024,2024,Cagliari,Serie A,Matteo Prati,ITA,MF,20-154,2003.0,21.9,1.0,36.0,10.0,27.8,1.64,0.46,0.03,0.1,22.6,0.0,0.0,2.0,2.0,2.0,0.06,-1.0,-1.0,https://fbref.com/en/players/d8363914/Matteo-Prati
+2023-2024,2024,Cagliari,Serie A,Nahitan Nández,URU,"MF,DF",28-154,1995.0,26.0,2.0,22.0,5.0,22.7,0.85,0.19,0.05,0.2,18.1,1.0,1.0,0.0,3.7,2.9,0.13,-1.7,-1.9,https://fbref.com/en/players/95facda1/Nahitan-Nandez
+2023-2024,2024,Cagliari,Serie A,Nicolas Viola,ITA,"MF,FW",34-231,1989.0,13.4,5.0,37.0,11.0,29.7,2.76,0.82,0.14,0.45,22.3,0.0,1.0,6.0,3.4,2.6,0.07,1.6,2.4,https://fbref.com/en/players/45392b06/Nicolas-Viola
+2023-2024,2024,Cagliari,Serie A,Pantelis Hatzidiakos,GRE,DF,27-133,1997.0,9.5,0.0,4.0,1.0,25.0,0.42,0.11,0.0,0.0,14.0,0.0,0.0,0.0,0.4,0.4,0.1,-0.4,-0.4,https://fbref.com/en/players/78a3c38e/Pantelis-Hatzidiakos
+2023-2024,2024,Cagliari,Serie A,Paulo Azzi,BRA,"DF,MF",29-320,1994.0,10.6,0.0,21.0,2.0,9.5,1.99,0.19,0.0,0.0,20.0,0.0,0.0,0.0,1.2,1.2,0.06,-1.2,-1.2,https://fbref.com/en/players/967ac202/Paulo-Azzi
+2023-2024,2024,Cagliari,Serie A,Simone Aresti,ITA,GK,38-076,1986.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a9eaccda/Simone-Aresti
+2023-2024,2024,Cagliari,Serie A,Simone Scuffet,ITA,GK,27-365,1996.0,31.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/41bd99ea/Simone-Scuffet
+2023-2024,2024,Cagliari,Serie A,Tommaso Augello,ITA,DF,29-274,1994.0,26.9,1.0,10.0,3.0,30.0,0.37,0.11,0.1,0.33,24.1,0.0,0.0,1.0,0.5,0.5,0.05,0.5,0.5,https://fbref.com/en/players/3cd3b384/Tommaso-Augello
+2023-2024,2024,Cagliari,Serie A,Yerry Mina,COL,DF,29-250,1994.0,13.5,2.0,2.0,1.0,50.0,0.15,0.07,0.5,1.0,17.2,1.0,1.0,0.0,1.3,0.5,0.25,0.7,0.5,https://fbref.com/en/players/6d5701f2/Yerry-Mina
+2023-2024,2024,Cagliari,Serie A,Zito Luvumbo,ANG,"FW,MF",22-082,2002.0,21.6,4.0,51.0,16.0,31.4,2.36,0.74,0.08,0.25,17.3,0.0,0.0,0.0,4.0,4.0,0.08,0.0,0.0,https://fbref.com/en/players/b09e0873/Zito-Luvumbo
+2023-2024,2024,Empoli,Serie A,Alberto Cerri,ITA,FW,28-044,1996.0,6.1,1.0,10.0,3.0,30.0,1.65,0.5,0.1,0.33,10.8,0.0,0.0,0.0,1.2,1.2,0.12,-0.2,-0.2,https://fbref.com/en/players/1079c685/Alberto-Cerri
+2023-2024,2024,Empoli,Serie A,Alberto Grassi,ITA,MF,29-084,1995.0,20.1,0.0,23.0,5.0,21.7,1.15,0.25,0.0,0.0,20.0,0.0,0.0,1.0,1.1,1.1,0.05,-1.1,-1.1,https://fbref.com/en/players/6cc97b6a/Alberto-Grassi
+2023-2024,2024,Empoli,Serie A,Andrea Sodero,ITA,MF,19-297,2004.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/364e2d13/Andrea-Sodero
+2023-2024,2024,Empoli,Serie A,Ardian Ismajli,ALB,DF,27-243,1996.0,22.7,0.0,5.0,0.0,0.0,0.22,0.0,0.0,,10.0,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/6b635f5c/Ardian-Ismajli
+2023-2024,2024,Empoli,Serie A,Bartosz Bereszyński,POL,DF,31-323,1992.0,19.6,0.0,3.0,1.0,33.3,0.15,0.05,0.0,0.0,27.8,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/61b3978f/Bartosz-Bereszynski
+2023-2024,2024,Empoli,Serie A,Daniel Maldini,ITA,"FW,MF",22-232,2001.0,2.9,0.0,9.0,2.0,22.2,3.08,0.68,0.0,0.0,26.4,0.0,0.0,2.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/801831fe/Daniel-Maldini
+2023-2024,2024,Empoli,Serie A,Elia Caprile,ITA,GK,22-279,2001.0,23.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/97d7afbd/Elia-Caprile
+2023-2024,2024,Empoli,Serie A,Emmanuel Ekong,SWE,FW,21-340,2002.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c20892ee/Emmanuel-Ekong
+2023-2024,2024,Empoli,Serie A,Emmanuel Gyasi,GHA,"DF,FW",30-140,1994.0,20.9,1.0,16.0,6.0,37.5,0.77,0.29,0.06,0.17,10.5,0.0,0.0,0.0,3.5,3.5,0.22,-2.5,-2.5,https://fbref.com/en/players/f9758dae/Emmanuel-Gyasi
+2023-2024,2024,Empoli,Serie A,Etrit Berisha,ALB,GK,35-081,1989.0,14.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ee833569/Etrit-Berisha
+2023-2024,2024,Empoli,Serie A,Filippo Ranocchia,ITA,"MF,DF",23-016,2001.0,5.3,0.0,6.0,2.0,33.3,1.13,0.38,0.0,0.0,26.6,0.0,0.0,2.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/d9ebed1c/Filippo-Ranocchia
+2023-2024,2024,Empoli,Serie A,Francesco Caputo,ITA,FW,36-298,1987.0,14.1,3.0,22.0,9.0,40.9,1.56,0.64,0.09,0.22,11.7,1.0,1.0,0.0,3.4,2.6,0.12,-0.4,-0.6,https://fbref.com/en/players/5bd72174/Francesco-Caputo
+2023-2024,2024,Empoli,Serie A,Giacomo Corona,ITA,FW,20-096,2004.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d9f83409/Giacomo-Corona
+2023-2024,2024,Empoli,Serie A,Giuseppe Pezzella,ITA,DF,26-183,1997.0,12.1,0.0,3.0,2.0,66.7,0.25,0.17,0.0,0.0,20.5,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/149c5f5d/Giuseppe-Pezzella
+2023-2024,2024,Empoli,Serie A,Jacopo Fazzini,ITA,MF,21-075,2003.0,13.7,1.0,23.0,4.0,17.4,1.68,0.29,0.04,0.25,19.8,0.0,0.0,2.0,1.2,1.2,0.05,-0.2,-0.2,https://fbref.com/en/players/06b08c45/Jacopo-Fazzini
+2023-2024,2024,Empoli,Serie A,Liam Henderson,SCO,MF,28-035,1996.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d7918b13/Liam-Henderson
+2023-2024,2024,Empoli,Serie A,Liberato Cacace,NZL,DF,23-246,2000.0,21.2,0.0,13.0,2.0,15.4,0.61,0.09,0.0,0.0,24.6,0.0,0.0,0.0,0.4,0.4,0.03,-0.4,-0.4,https://fbref.com/en/players/dd86e8e4/Liberato-Cacace
+2023-2024,2024,Empoli,Serie A,M'Baye Niang,SEN,FW,29-163,1994.0,7.9,6.0,20.0,5.0,25.0,2.54,0.64,0.1,0.4,16.9,4.0,4.0,0.0,5.4,2.3,0.11,0.6,-0.3,https://fbref.com/en/players/2054d037/MBaye-Niang
+2023-2024,2024,Empoli,Serie A,Matteo Cancellieri,ITA,"FW,MF",22-108,2002.0,19.9,4.0,40.0,12.0,30.0,2.01,0.6,0.1,0.33,16.6,0.0,0.0,1.0,4.7,4.7,0.12,-0.7,-0.7,https://fbref.com/en/players/b6a1cdf9/Matteo-Cancellieri
+2023-2024,2024,Empoli,Serie A,Mattia Destro,ITA,"FW,MF",33-071,1991.0,4.1,0.0,11.0,4.0,36.4,2.7,0.98,0.0,0.0,15.0,0.0,0.0,0.0,1.2,1.2,0.11,-1.2,-1.2,https://fbref.com/en/players/d7d32194/Mattia-Destro
+2023-2024,2024,Empoli,Serie A,Nicolas Haas,SUI,MF,28-128,1996.0,1.0,0.0,1.0,1.0,100.0,1.0,1.0,0.0,0.0,14.5,0.0,0.0,0.0,0.1,0.1,0.1,-0.1,-0.1,https://fbref.com/en/players/fa449bba/Nicolas-Haas
+2023-2024,2024,Empoli,Serie A,Nicolò Cambiaghi,ITA,"FW,MF",23-154,2000.0,28.4,1.0,71.0,17.0,23.9,2.5,0.6,0.01,0.06,19.8,0.0,0.0,0.0,3.9,3.9,0.05,-2.9,-2.9,https://fbref.com/en/players/91ff775f/Nicolo-Cambiaghi
+2023-2024,2024,Empoli,Serie A,Roberto Piccoli,ITA,FW,23-124,2001.0,0.4,0.0,1.0,0.0,0.0,2.31,0.0,0.0,,16.3,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/1cadaf34/Roberto-Piccoli
+2023-2024,2024,Empoli,Serie A,Răzvan Marin,ROU,MF,28-007,1996.0,20.2,0.0,35.0,9.0,25.7,1.73,0.45,0.0,0.0,29.7,0.0,0.0,10.0,1.1,1.1,0.03,-1.1,-1.1,https://fbref.com/en/players/7fac99d4/Razvan-Marin
+2023-2024,2024,Empoli,Serie A,Samuele Perisan,ITA,GK,26-283,1997.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/00a17eba/Samuele-Perisan
+2023-2024,2024,Empoli,Serie A,Sebastian Walukiewicz,POL,DF,24-055,2000.0,22.8,0.0,4.0,2.0,50.0,0.18,0.09,0.0,0.0,18.5,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/217875a4/Sebastian-Walukiewicz
+2023-2024,2024,Empoli,Serie A,Sebastiano Luperto,ITA,DF,27-267,1996.0,37.8,1.0,19.0,3.0,15.8,0.5,0.08,0.05,0.33,15.1,0.0,0.0,0.0,1.7,1.7,0.09,-0.7,-0.7,https://fbref.com/en/players/997fff07/Sebastiano-Luperto
+2023-2024,2024,Empoli,Serie A,Simone Bastoni,ITA,"MF,DF",27-207,1996.0,8.3,1.0,7.0,1.0,14.3,0.85,0.12,0.14,1.0,21.9,0.0,0.0,2.0,0.4,0.4,0.06,0.6,0.6,https://fbref.com/en/players/1ac232b8/Simone-Bastoni
+2023-2024,2024,Empoli,Serie A,Steven Shpendi,ALB,"FW,MF",21-011,2003.0,4.6,0.0,7.0,3.0,42.9,1.53,0.66,0.0,0.0,16.8,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/fd987f24/Steven-Shpendi
+2023-2024,2024,Empoli,Serie A,Szymon Żurkowski,POL,MF,26-248,1997.0,9.6,4.0,16.0,6.0,37.5,1.66,0.62,0.25,0.67,18.1,0.0,0.0,0.0,1.0,1.0,0.06,3.0,3.0,https://fbref.com/en/players/4e1d5e59/Szymon-Zurkowski
+2023-2024,2024,Empoli,Serie A,Tommaso Baldanzi,ITA,"MF,FW",21-068,2003.0,8.3,2.0,14.0,6.0,42.9,1.69,0.72,0.14,0.33,20.0,0.0,0.0,0.0,2.1,2.1,0.15,-0.1,-0.1,https://fbref.com/en/players/102e2599/Tommaso-Baldanzi
+2023-2024,2024,Empoli,Serie A,Tyronne Ebuehi,NGA,DF,28-166,1995.0,12.2,0.0,5.0,1.0,20.0,0.41,0.08,0.0,0.0,15.6,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/6af30900/Tyronne-Ebuehi
+2023-2024,2024,Empoli,Serie A,Viktor Kovalenko,UKR,MF,28-106,1996.0,6.8,1.0,11.0,4.0,36.4,1.62,0.59,0.09,0.25,13.9,0.0,0.0,0.0,0.9,0.9,0.08,0.1,0.1,https://fbref.com/en/players/9d60028d/Viktor-Kovalenko
+2023-2024,2024,Empoli,Serie A,Youssef Maleh,MAR,MF,25-282,1998.0,28.9,0.0,18.0,2.0,11.1,0.62,0.07,0.0,0.0,20.1,0.0,0.0,2.0,1.6,1.6,0.09,-1.6,-1.6,https://fbref.com/en/players/4c8845f7/Youssef-Maleh
+2023-2024,2024,Fiorentina,Serie A,Alfred Duncan,GHA,MF,31-081,1993.0,20.1,2.0,22.0,6.0,27.3,1.09,0.3,0.09,0.33,23.8,0.0,0.0,0.0,1.3,1.3,0.06,0.7,0.7,https://fbref.com/en/players/528492ea/Alfred-Duncan
+2023-2024,2024,Fiorentina,Serie A,Andrea Belotti,ITA,FW,30-162,1993.0,9.5,1.0,31.0,7.0,22.6,3.25,0.73,0.03,0.14,14.3,0.0,0.0,0.0,2.8,2.8,0.09,-1.8,-1.8,https://fbref.com/en/players/d705ba44/Andrea-Belotti
+2023-2024,2024,Fiorentina,Serie A,Antonín Barák,CZE,"MF,FW",29-179,1994.0,8.9,2.0,20.0,8.0,40.0,2.24,0.89,0.1,0.25,16.9,0.0,0.0,1.0,1.5,1.5,0.08,0.5,0.5,https://fbref.com/en/players/01efac19/Antonin-Barak
+2023-2024,2024,Fiorentina,Serie A,Arthur Melo,BRA,MF,27-292,1996.0,22.1,2.0,11.0,5.0,45.5,0.5,0.23,0.09,0.2,28.6,1.0,1.0,0.0,1.0,0.3,0.02,1.0,0.7,https://fbref.com/en/players/48b3dd60/Arthur-Melo
+2023-2024,2024,Fiorentina,Serie A,Christian Kouamé,CIV,FW,26-176,1997.0,11.8,2.0,24.0,7.0,29.2,2.03,0.59,0.08,0.29,17.0,0.0,0.0,0.0,1.9,1.9,0.08,0.1,0.1,https://fbref.com/en/players/58e933d2/Christian-Kouame
+2023-2024,2024,Fiorentina,Serie A,Cristiano Biraghi,ITA,DF,31-272,1992.0,25.2,2.0,16.0,5.0,31.3,0.64,0.2,0.13,0.4,28.1,0.0,1.0,7.0,1.6,0.8,0.05,0.4,1.2,https://fbref.com/en/players/9e1577aa/Cristiano-Biraghi
+2023-2024,2024,Fiorentina,Serie A,Davide Faraoni,ITA,DF,32-218,1991.0,4.3,0.0,3.0,1.0,33.3,0.69,0.23,0.0,0.0,18.5,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/aae9d04a/Davide-Faraoni
+2023-2024,2024,Fiorentina,Serie A,Dodô,BRA,DF,25-195,1998.0,5.8,0.0,2.0,1.0,50.0,0.34,0.17,0.0,0.0,19.9,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/b5f7d10b/Dodo
+2023-2024,2024,Fiorentina,Serie A,Fabiano Parisi,ITA,DF,23-203,2000.0,16.2,0.0,12.0,2.0,16.7,0.74,0.12,0.0,0.0,19.4,0.0,0.0,0.0,0.9,0.9,0.08,-0.9,-0.9,https://fbref.com/en/players/0967845b/Fabiano-Parisi
+2023-2024,2024,Fiorentina,Serie A,Gaetano Castrovilli,ITA,"FW,MF",27-103,1997.0,3.4,1.0,5.0,2.0,40.0,1.49,0.6,0.2,0.5,14.9,0.0,0.0,0.0,0.3,0.3,0.07,0.7,0.7,https://fbref.com/en/players/0728bebe/Gaetano-Castrovilli
+2023-2024,2024,Fiorentina,Serie A,Giacomo Bonaventura,ITA,MF,34-282,1989.0,25.3,8.0,51.0,13.0,25.5,2.02,0.51,0.16,0.62,20.2,0.0,1.0,1.0,5.7,4.4,0.09,2.3,3.6,https://fbref.com/en/players/d995ed27/Giacomo-Bonaventura
+2023-2024,2024,Fiorentina,Serie A,Gino Infantino,ARG,MF,21-011,2003.0,0.9,0.0,1.0,0.0,0.0,1.1,0.0,0.0,,29.3,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/546c7f68/Gino-Infantino
+2023-2024,2024,Fiorentina,Serie A,Jonathan Ikone,FRA,FW,26-028,1998.0,18.5,3.0,39.0,15.0,38.5,2.1,0.81,0.08,0.2,16.1,0.0,0.0,0.0,4.6,4.6,0.12,-1.6,-1.6,https://fbref.com/en/players/42eaa028/Jonathan-Ikone
+2023-2024,2024,Fiorentina,Serie A,Josip Brekalo,CRO,FW,25-342,1998.0,7.2,1.0,9.0,4.0,44.4,1.24,0.55,0.11,0.25,19.3,0.0,0.0,0.0,0.4,0.4,0.04,0.6,0.6,https://fbref.com/en/players/d4a2533d/Josip-Brekalo
+2023-2024,2024,Fiorentina,Serie A,Lorenzo Amatucci,ITA,MF,20-115,2004.0,0.2,0.0,1.0,0.0,0.0,4.09,0.0,0.0,,29.5,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/13b9e2fb/Lorenzo-Amatucci
+2023-2024,2024,Fiorentina,Serie A,Luca Ranieri,ITA,DF,25-037,1999.0,21.9,2.0,10.0,3.0,30.0,0.46,0.14,0.2,0.67,8.8,0.0,0.0,0.0,0.9,0.9,0.09,1.1,1.1,https://fbref.com/en/players/8c63fae5/Luca-Ranieri
+2023-2024,2024,Fiorentina,Serie A,Lucas Beltrán,ARG,"FW,MF",23-062,2001.0,18.0,6.0,28.0,7.0,25.0,1.56,0.39,0.18,0.71,15.6,1.0,1.0,0.0,3.7,2.9,0.1,2.3,2.1,https://fbref.com/en/players/482d2bc3/Lucas-Beltran
+2023-2024,2024,Fiorentina,Serie A,Lucas Martínez Quarta,ARG,DF,28-020,1996.0,24.5,5.0,24.0,7.0,29.2,0.98,0.29,0.21,0.71,10.2,0.0,0.0,0.0,2.7,2.7,0.11,2.3,2.3,https://fbref.com/en/players/3ec3c1c9/Lucas-Martinez-Quarta
+2023-2024,2024,Fiorentina,Serie A,M'Bala Nzola,ANG,FW,27-286,1996.0,17.2,3.0,31.0,12.0,38.7,1.8,0.7,0.06,0.17,12.5,1.0,1.0,0.0,4.5,3.7,0.12,-1.5,-1.7,https://fbref.com/en/players/a4948e67/MBala-Nzola
+2023-2024,2024,Fiorentina,Serie A,Maxime Lopez,FRA,MF,26-178,1997.0,7.9,0.0,4.0,2.0,50.0,0.51,0.25,0.0,0.0,20.7,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/20094685/Maxime-Lopez
+2023-2024,2024,Fiorentina,Serie A,Michael Kayode,ITA,DF,19-325,2004.0,21.9,1.0,7.0,2.0,28.6,0.32,0.09,0.14,0.5,20.3,0.0,0.0,0.0,0.5,0.5,0.07,0.5,0.5,https://fbref.com/en/players/e19660a8/Michael-Kayode
+2023-2024,2024,Fiorentina,Serie A,Nicolás González,ARG,FW,26-054,1998.0,20.3,11.0,81.0,31.0,38.3,3.99,1.53,0.12,0.32,16.4,1.0,3.0,2.0,10.3,8.0,0.1,0.7,2.0,https://fbref.com/en/players/2374aaca/Nicolas-Gonzalez
+2023-2024,2024,Fiorentina,Serie A,Nikola Milenković,SRB,DF,26-231,1997.0,27.9,0.0,10.0,3.0,30.0,0.36,0.11,0.0,0.0,19.9,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/bee704fc/Nikola-Milenkovic
+2023-2024,2024,Fiorentina,Serie A,Oliver Christensen,DEN,GK,25-069,1999.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/af104654/Oliver-Christensen
+2023-2024,2024,Fiorentina,Serie A,Pietro Comuzzo,ITA,"DF,FW",19-100,2005.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5e3ecc35/Pietro-Comuzzo
+2023-2024,2024,Fiorentina,Serie A,Pietro Terracciano,ITA,GK,34-083,1990.0,33.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e1b0a70d/Pietro-Terracciano
+2023-2024,2024,Fiorentina,Serie A,Riccardo Sottil,ITA,FW,24-362,1999.0,12.3,2.0,34.0,13.0,38.2,2.77,1.06,0.06,0.15,17.0,0.0,0.0,1.0,2.6,2.6,0.08,-0.6,-0.6,https://fbref.com/en/players/94816803/Riccardo-Sottil
+2023-2024,2024,Fiorentina,Serie A,Rolando Mandragora,ITA,MF,26-336,1997.0,17.6,3.0,30.0,11.0,36.7,1.7,0.62,0.1,0.27,20.6,0.0,0.0,1.0,3.5,3.5,0.12,-0.5,-0.5,https://fbref.com/en/players/c7259b83/Rolando-Mandragora
+2023-2024,2024,Fiorentina,Serie A,Yerry Mina,COL,"DF,MF",29-250,1994.0,0.5,0.0,1.0,0.0,0.0,2.05,0.0,0.0,,15.8,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/6d5701f2/Yerry-Mina
+2023-2024,2024,Frosinone,Serie A,Abdou Harroui,NED,"MF,FW",26-138,1998.0,11.3,3.0,32.0,11.0,34.4,2.83,0.97,0.06,0.18,21.1,1.0,1.0,0.0,3.1,2.3,0.07,-0.1,-0.3,https://fbref.com/en/players/65fd099c/Abdou-Harroui
+2023-2024,2024,Frosinone,Serie A,Anthony Oyono,GAB,DF,23-048,2001.0,13.3,0.0,4.0,1.0,25.0,0.3,0.08,0.0,0.0,19.1,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/68b7e72e/Anthony-Oyono
+2023-2024,2024,Frosinone,Serie A,Arijon Ibrahimović,GER,"FW,DF",18-171,2005.0,5.3,1.0,12.0,4.0,33.3,2.28,0.76,0.08,0.25,20.7,0.0,0.0,0.0,0.8,0.8,0.07,0.2,0.2,https://fbref.com/en/players/f5c4fd91/Arijon-Ibrahimovic
+2023-2024,2024,Frosinone,Serie A,Caleb Okoli,ITA,DF,22-322,2001.0,32.4,0.0,13.0,3.0,23.1,0.4,0.09,0.0,0.0,11.7,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/8ec109e6/Caleb-Okoli
+2023-2024,2024,Frosinone,Serie A,Demba Seck,SEN,"FW,MF",23-110,2001.0,3.3,0.0,7.0,2.0,28.6,2.11,0.6,0.0,0.0,16.8,0.0,0.0,0.0,1.1,1.1,0.16,-1.1,-1.1,https://fbref.com/en/players/16463a79/Demba-Seck
+2023-2024,2024,Frosinone,Serie A,Emanuele Valeri,ITA,DF,25-175,1998.0,13.1,0.0,19.0,3.0,15.8,1.45,0.23,0.0,0.0,24.4,0.0,0.0,0.0,0.9,0.9,0.05,-0.9,-0.9,https://fbref.com/en/players/ec52b661/Emanuele-Valeri
+2023-2024,2024,Frosinone,Serie A,Enzo Barrenechea,ARG,MF,23-008,2001.0,31.2,0.0,20.0,3.0,15.0,0.64,0.1,0.0,0.0,22.8,0.0,0.0,2.0,0.6,0.6,0.03,-0.6,-0.6,https://fbref.com/en/players/6caffe81/Enzo-Barrenechea
+2023-2024,2024,Frosinone,Serie A,Farés Ghedjemis,FRA,"FW,MF",21-267,2002.0,2.0,0.0,3.0,2.0,66.7,1.48,0.99,0.0,0.0,17.5,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/14aac43e/Fares-Ghedjemis
+2023-2024,2024,Frosinone,Serie A,Francesco Gelli,ITA,"MF,DF",27-228,1996.0,17.3,0.0,10.0,3.0,30.0,0.58,0.17,0.0,0.0,18.3,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/986693ed/Francesco-Gelli
+2023-2024,2024,Frosinone,Serie A,Gennaro Borrelli,ITA,FW,24-081,2000.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/04c4edc1/Gennaro-Borrelli
+2023-2024,2024,Frosinone,Serie A,Giorgi Kvernadze,GEO,"FW,DF",21-113,2003.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/70006831/Giorgi-Kvernadze
+2023-2024,2024,Frosinone,Serie A,Giuseppe Caso,ITA,"FW,MF",25-173,1998.0,4.6,0.0,7.0,4.0,57.1,1.51,0.86,0.0,0.0,19.4,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/099a2de5/Giuseppe-Caso
+2023-2024,2024,Frosinone,Serie A,Ilario Monterisi,ITA,DF,22-163,2001.0,16.3,2.0,5.0,3.0,60.0,0.31,0.18,0.4,0.67,8.7,0.0,0.0,0.0,1.1,1.1,0.22,0.9,0.9,https://fbref.com/en/players/31b252fc/Ilario-Monterisi
+2023-2024,2024,Frosinone,Serie A,Jaime Báez,URU,"FW,MF",29-035,1995.0,5.6,1.0,9.0,2.0,22.2,1.62,0.36,0.11,0.5,23.5,0.0,0.0,1.0,0.5,0.5,0.05,0.5,0.5,https://fbref.com/en/players/dfd24c07/Jaime-Baez
+2023-2024,2024,Frosinone,Serie A,Kaio Jorge,BRA,FW,22-127,2002.0,9.0,3.0,25.0,12.0,48.0,2.77,1.33,0.08,0.17,14.9,1.0,2.0,1.0,5.4,3.8,0.16,-2.4,-1.8,https://fbref.com/en/players/0cf465f2/Kaio-Jorge
+2023-2024,2024,Frosinone,Serie A,Karlo Lulić,CRO,MF,28-020,1996.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5dde403b/Karlo-Lulic
+2023-2024,2024,Frosinone,Serie A,Kevin Bonifazi,ITA,DF,28-011,1996.0,3.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fb77bfef/Kevin-Bonifazi
+2023-2024,2024,Frosinone,Serie A,Luca Garritano,ITA,"MF,DF",30-109,1994.0,5.4,0.0,12.0,3.0,25.0,2.23,0.56,0.0,0.0,18.9,0.0,0.0,1.0,0.7,0.7,0.06,-0.7,-0.7,https://fbref.com/en/players/1ceeae3e/Luca-Garritano
+2023-2024,2024,Frosinone,Serie A,Luca Mazzitelli,ITA,MF,28-197,1995.0,24.6,5.0,49.0,18.0,36.7,2.0,0.73,0.1,0.28,23.0,0.0,0.0,3.0,2.3,2.3,0.05,2.7,2.7,https://fbref.com/en/players/dc61b402/Luca-Mazzitelli
+2023-2024,2024,Frosinone,Serie A,Luigi Canotto,ITA,FW,30-011,1994.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/911080b1/Luigi-Canotto
+2023-2024,2024,Frosinone,Serie A,Marco Brescianini,ITA,MF,24-131,2000.0,25.8,4.0,31.0,10.0,32.3,1.2,0.39,0.13,0.4,19.9,0.0,0.0,2.0,2.3,2.3,0.07,1.7,1.7,https://fbref.com/en/players/dfd56738/Marco-Brescianini
+2023-2024,2024,Frosinone,Serie A,Marvin Cuni,ALB,FW,22-325,2001.0,5.9,1.0,10.0,2.0,20.0,1.69,0.34,0.1,0.5,14.3,0.0,0.0,1.0,1.3,1.3,0.13,-0.3,-0.3,https://fbref.com/en/players/1d45fd81/Marvin-Cuni
+2023-2024,2024,Frosinone,Serie A,Mateus Lusuardi,BRA,DF,20-143,2004.0,2.4,0.0,1.0,0.0,0.0,0.41,0.0,0.0,,9.9,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/0704d719/Mateus-Lusuardi
+2023-2024,2024,Frosinone,Serie A,Matìas Soulé,ARG,"FW,MF",21-045,2003.0,34.7,11.0,77.0,18.0,23.4,2.22,0.52,0.08,0.33,22.2,5.0,6.0,7.0,10.5,5.7,0.07,0.5,0.3,https://fbref.com/en/players/c13ddd3e/Matias-Soule
+2023-2024,2024,Frosinone,Serie A,Mehdi Bourabia,MAR,MF,32-297,1991.0,2.2,0.0,2.0,0.0,0.0,0.9,0.0,0.0,,17.9,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/0d077b88/Mehdi-Bourabia
+2023-2024,2024,Frosinone,Serie A,Michele Cerofolini,ITA,GK,25-147,1999.0,7.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/efdeaff3/Michele-Cerofolini
+2023-2024,2024,Frosinone,Serie A,Nadir Zortea,ITA,DF,24-346,1999.0,14.0,1.0,10.0,4.0,40.0,0.72,0.29,0.1,0.25,22.3,0.0,0.0,0.0,0.4,0.4,0.04,0.6,0.6,https://fbref.com/en/players/82598b71/Nadir-Zortea
+2023-2024,2024,Frosinone,Serie A,Pol Lirola,ESP,DF,26-291,1997.0,17.1,2.0,9.0,3.0,33.3,0.53,0.18,0.22,0.67,19.0,0.0,0.0,0.0,1.3,1.3,0.15,0.7,0.7,https://fbref.com/en/players/ff800ed8/Pol-Lirola
+2023-2024,2024,Frosinone,Serie A,Przemysław Szymiński,POL,MF,29-341,1994.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9b3099d6/Przemyslaw-Szyminski
+2023-2024,2024,Frosinone,Serie A,Reinier,BRA,"MF,FW",22-132,2002.0,11.8,2.0,14.0,6.0,42.9,1.19,0.51,0.14,0.33,16.3,0.0,0.0,0.0,1.3,1.3,0.09,0.7,0.7,https://fbref.com/en/players/6b21b7b5/Reinier
+2023-2024,2024,Frosinone,Serie A,Riccardo Marchizza,ITA,DF,26-065,1998.0,12.8,0.0,8.0,3.0,37.5,0.63,0.24,0.0,0.0,24.4,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/91d0fabf/Riccardo-Marchizza
+2023-2024,2024,Frosinone,Serie A,Simone Romagnoli,ITA,DF,34-111,1990.0,30.2,1.0,12.0,1.0,8.3,0.4,0.03,0.08,1.0,8.8,0.0,0.0,0.0,1.2,1.2,0.1,-0.2,-0.2,https://fbref.com/en/players/09899de8/Simone-Romagnoli
+2023-2024,2024,Frosinone,Serie A,Stefano Turati,ITA,GK,22-268,2001.0,30.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bf168004/Stefano-Turati
+2023-2024,2024,Frosinone,Serie A,Walid Cheddira,MAR,FW,26-129,1998.0,23.6,7.0,59.0,26.0,44.1,2.5,1.1,0.1,0.23,14.1,1.0,1.0,0.0,9.0,8.2,0.14,-2.0,-2.2,https://fbref.com/en/players/0545a08e/Walid-Cheddira
+2023-2024,2024,Genoa,Serie A,Aarón Martín,ESP,DF,27-038,1997.0,15.3,0.0,5.0,0.0,0.0,0.33,0.0,0.0,,24.8,0.0,0.0,2.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/2f3e911a/Aaron-Martin
+2023-2024,2024,Genoa,Serie A,Alan Matturro,URU,DF,19-232,2004.0,1.2,0.0,1.0,0.0,0.0,0.85,0.0,0.0,,7.5,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/547c0119/Alan-Matturro
+2023-2024,2024,Genoa,Serie A,Albert Guðmundsson,ISL,"FW,MF",26-350,1997.0,33.5,14.0,52.0,19.0,36.5,1.55,0.57,0.19,0.53,20.8,4.0,5.0,8.0,9.9,5.8,0.11,4.1,4.2,https://fbref.com/en/players/b79858d5/Albert-Gudmundsson
+2023-2024,2024,Genoa,Serie A,Alessandro Vogliacco,ITA,DF,25-259,1998.0,13.0,0.0,5.0,0.0,0.0,0.38,0.0,0.0,,13.9,0.0,0.0,0.0,0.4,0.4,0.08,-0.4,-0.4,https://fbref.com/en/players/6841f107/Alessandro-Vogliacco
+2023-2024,2024,Genoa,Serie A,Berkan Kutlu,TUR,MF,26-126,1998.0,2.2,0.0,4.0,1.0,25.0,1.81,0.45,0.0,0.0,16.9,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/794364d7/Berkan-Kutlu
+2023-2024,2024,Genoa,Serie A,Caleb Ekuban,GHA,FW,30-068,1994.0,12.6,4.0,27.0,12.0,44.4,2.15,0.95,0.15,0.33,14.7,0.0,0.0,0.0,2.9,2.9,0.11,1.1,1.1,https://fbref.com/en/players/7afbd2c3/Caleb-Ekuban
+2023-2024,2024,Genoa,Serie A,Christos Papadopoulos,GRE,FW,19-211,2004.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e19bc88c/Christos-Papadopoulos
+2023-2024,2024,Genoa,Serie A,Daniele Sommariva,ITA,GK,26-317,1997.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a8e7f7e9/Daniele-Sommariva
+2023-2024,2024,Genoa,Serie A,David Akpan Ankeye,NGA,FW,22-106,2002.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8c4b95af/David-Akpan-Ankeye
+2023-2024,2024,Genoa,Serie A,Davide Biraschi,ITA,DF,29-333,1994.0,1.0,1.0,1.0,1.0,100.0,1.0,1.0,1.0,1.0,9.6,0.0,0.0,0.0,0.1,0.1,0.1,0.9,0.9,https://fbref.com/en/players/64cd167d/Davide-Biraschi
+2023-2024,2024,Genoa,Serie A,Djed Spence,ENG,DF,23-295,2000.0,9.5,0.0,2.0,0.0,0.0,0.21,0.0,0.0,,11.9,0.0,0.0,0.0,0.2,0.2,0.09,-0.2,-0.2,https://fbref.com/en/players/9bc9a519/Djed-Spence
+2023-2024,2024,Genoa,Serie A,Emil Bohinen,NOR,MF,25-079,1999.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c83c203f/Emil-Bohinen
+2023-2024,2024,Genoa,Serie A,Filip Jagiełło,POL,MF,26-296,1997.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4cdcbc14/Filip-Jagiello
+2023-2024,2024,Genoa,Serie A,George Pușcaș,ROU,FW,28-052,1996.0,2.1,0.0,11.0,5.0,45.5,5.18,2.36,0.0,0.0,12.9,0.0,0.0,0.0,2.1,2.1,0.19,-2.1,-2.1,https://fbref.com/en/players/c23c8e0d/George-Puscas
+2023-2024,2024,Genoa,Serie A,Giorgio Cittadini,ITA,DF,22-042,2002.0,1.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e4ba67f2/Giorgio-Cittadini
+2023-2024,2024,Genoa,Serie A,Johan Vásquez,MEX,DF,25-221,1998.0,31.7,1.0,34.0,10.0,29.4,1.07,0.32,0.03,0.1,13.6,0.0,0.0,0.0,1.9,1.9,0.05,-0.9,-0.9,https://fbref.com/en/players/5eaed77a/Johan-Vasquez
+2023-2024,2024,Genoa,Serie A,Josep Martinez,ESP,GK,26-003,1998.0,36.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/11d8aff0/Josep-Martinez
+2023-2024,2024,Genoa,Serie A,Junior Messias,BRA,"MF,DF",33-017,1991.0,11.7,1.0,22.0,3.0,13.6,1.88,0.26,0.05,0.33,18.2,0.0,0.0,1.0,1.6,1.6,0.07,-0.6,-0.6,https://fbref.com/en/players/f49c4ae9/Junior-Messias
+2023-2024,2024,Genoa,Serie A,Kevin Strootman,NED,MF,34-107,1990.0,13.4,0.0,1.0,0.0,0.0,0.07,0.0,0.0,,24.5,0.0,0.0,0.0,0.1,0.1,0.08,-0.1,-0.1,https://fbref.com/en/players/ef2e5e1a/Kevin-Strootman
+2023-2024,2024,Genoa,Serie A,Koni De Winter,BEL,DF,21-353,2002.0,26.4,0.0,11.0,1.0,9.1,0.42,0.04,0.0,0.0,9.9,0.0,0.0,0.0,0.8,0.8,0.07,-0.8,-0.8,https://fbref.com/en/players/f4797849/Koni-De-Winter
+2023-2024,2024,Genoa,Serie A,Mateo Retegui,ITA,FW,25-031,1999.0,24.6,7.0,62.0,22.0,35.5,2.52,0.89,0.1,0.27,14.3,1.0,1.0,0.0,5.8,5.0,0.08,1.2,1.0,https://fbref.com/en/players/e7695e6c/Mateo-Retegui
+2023-2024,2024,Genoa,Serie A,Mattia Bani,ITA,DF,30-172,1993.0,25.6,2.0,9.0,5.0,55.6,0.35,0.2,0.22,0.4,9.1,0.0,0.0,0.0,1.2,1.2,0.14,0.8,0.8,https://fbref.com/en/players/0821331c/Mattia-Bani
+2023-2024,2024,Genoa,Serie A,Milan Badelj,CRO,MF,35-095,1989.0,28.2,1.0,21.0,4.0,19.0,0.75,0.14,0.05,0.25,19.1,0.0,0.0,0.0,1.4,1.4,0.07,-0.4,-0.4,https://fbref.com/en/players/e8c930bb/Milan-Badelj
+2023-2024,2024,Genoa,Serie A,Morten Frendrup,DEN,MF,23-053,2001.0,34.9,2.0,30.0,4.0,13.3,0.86,0.11,0.07,0.5,20.5,0.0,0.0,0.0,1.7,1.7,0.06,0.3,0.3,https://fbref.com/en/players/f4d60499/Morten-Frendrup
+2023-2024,2024,Genoa,Serie A,Morten Thorsby,NOR,MF,28-025,1996.0,12.9,2.0,13.0,6.0,46.2,1.01,0.47,0.15,0.33,12.2,0.0,0.0,0.0,1.8,1.8,0.14,0.2,0.2,https://fbref.com/en/players/d1b49282/Morten-Thorsby
+2023-2024,2024,Genoa,Serie A,Nicola Leali,ITA,GK,31-103,1993.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5f9970a0/Nicola-Leali
+2023-2024,2024,Genoa,Serie A,Pablo Galdames Millán,CHI,"MF,DF",27-152,1996.0,0.1,0.0,1.0,1.0,100.0,8.18,8.18,0.0,0.0,14.1,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/dd403465/Pablo-Galdames-Millan
+2023-2024,2024,Genoa,Serie A,Radu Drăgușin,ROU,DF,22-117,2002.0,19.0,2.0,17.0,4.0,23.5,0.89,0.21,0.12,0.5,12.5,0.0,0.0,0.0,1.0,1.0,0.06,1.0,1.0,https://fbref.com/en/players/620922ed/Radu-Dragusin
+2023-2024,2024,Genoa,Serie A,Ridgeciano Haps,SUR,DF,30-353,1993.0,8.6,0.0,4.0,0.0,0.0,0.47,0.0,0.0,,18.6,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/c8d7131c/Ridgeciano-Haps
+2023-2024,2024,Genoa,Serie A,Ruslan Malinovskyi,UKR,MF,31-026,1993.0,17.2,4.0,39.0,13.0,33.3,2.27,0.76,0.1,0.31,29.6,0.0,0.0,10.0,1.1,1.1,0.03,2.9,2.9,https://fbref.com/en/players/48d5bd33/Ruslan-Malinovskyi
+2023-2024,2024,Genoa,Serie A,Seydou Fini,ITA,"DF,FW",17-363,2006.0,0.4,0.0,2.0,0.0,0.0,5.14,0.0,0.0,,18.3,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/6411925d/Seydou-Fini
+2023-2024,2024,Genoa,Serie A,Silvan Hefti,SUI,"MF,DF",26-218,1997.0,1.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f8342731/Silvan-Hefti
+2023-2024,2024,Genoa,Serie A,Stefano Sabelli,ITA,DF,31-138,1993.0,27.0,0.0,9.0,3.0,33.3,0.33,0.11,0.0,0.0,18.6,0.0,0.0,0.0,0.8,0.8,0.08,-0.8,-0.8,https://fbref.com/en/players/0ccac09c/Stefano-Sabelli
+2023-2024,2024,Genoa,Serie A,Vitinha,POR,"FW,MF",24-076,2000.0,3.2,2.0,14.0,5.0,35.7,4.42,1.58,0.14,0.4,14.4,0.0,0.0,0.0,1.1,1.1,0.08,0.9,0.9,https://fbref.com/en/players/74d4cec6/Vitinha
+2023-2024,2024,Hellas Verona,Serie A,Alphadjo Cissè,ITA,FW,17-221,2006.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d079becb/Alphadjo-Cisse
+2023-2024,2024,Hellas Verona,Serie A,Bruno Amione,ARG,DF,22-148,2002.0,6.4,0.0,5.0,3.0,60.0,0.78,0.47,0.0,0.0,9.3,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/2df7cc43/Bruno-Amione
+2023-2024,2024,Hellas Verona,Serie A,Charlys,BRA,MF,20-101,2004.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/eff9c9ea/Charlys
+2023-2024,2024,Hellas Verona,Serie A,Cyril Ngonge,BEL,"FW,MF",24-004,2000.0,15.9,6.0,42.0,14.0,33.3,2.64,0.88,0.14,0.43,18.2,0.0,0.0,4.0,4.2,3.4,0.08,1.8,2.6,https://fbref.com/en/players/2b8360f1/Cyril-Ngonge
+2023-2024,2024,Hellas Verona,Serie A,Daniel Bandeira,POR,MF,24-049,2000.0,5.0,0.0,3.0,0.0,0.0,0.61,0.0,0.0,,28.5,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/56fca564/Daniel-Bandeira
+2023-2024,2024,Hellas Verona,Serie A,Darko Lazović,SRB,"FW,MF",33-258,1990.0,21.4,3.0,33.0,13.0,39.4,1.54,0.61,0.06,0.15,20.7,1.0,1.0,2.0,2.8,2.0,0.06,0.2,0.0,https://fbref.com/en/players/5128bde4/Darko-Lazovic
+2023-2024,2024,Hellas Verona,Serie A,Davide Faraoni,ITA,DF,32-218,1991.0,6.7,0.0,7.0,1.0,14.3,1.05,0.15,0.0,0.0,17.0,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/aae9d04a/Davide-Faraoni
+2023-2024,2024,Hellas Verona,Serie A,Diego Coppola,ITA,DF,20-154,2003.0,18.2,2.0,13.0,3.0,23.1,0.72,0.17,0.15,0.67,8.3,0.0,0.0,0.0,1.2,1.2,0.09,0.8,0.8,https://fbref.com/en/players/22ae86f9/Diego-Coppola
+2023-2024,2024,Hellas Verona,Serie A,Elayis Tavsan,NED,"MF,FW",23-030,2001.0,0.6,0.0,3.0,1.0,33.3,5.4,1.8,0.0,0.0,23.9,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/928143e7/Elayis-Tavsan
+2023-2024,2024,Hellas Verona,Serie A,Fabien Centonze,FRA,DF,28-135,1996.0,7.5,0.0,1.0,0.0,0.0,0.13,0.0,0.0,,33.3,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/3c6bbbab/Fabien-Centonze
+2023-2024,2024,Hellas Verona,Serie A,Federico Bonazzoli,ITA,"FW,MF",27-009,1997.0,11.3,3.0,27.0,13.0,48.1,2.39,1.15,0.11,0.23,18.6,0.0,0.0,0.0,2.9,2.9,0.11,0.1,0.1,https://fbref.com/en/players/bf57eaab/Federico-Bonazzoli
+2023-2024,2024,Hellas Verona,Serie A,Filippo Terracciano,ITA,DF,21-112,2003.0,14.4,0.0,8.0,3.0,37.5,0.56,0.21,0.0,0.0,21.3,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/5cbb5ad6/Filippo-Terracciano
+2023-2024,2024,Hellas Verona,Serie A,Giangiacomo Magnani,ITA,DF,28-239,1995.0,27.2,0.0,11.0,2.0,18.2,0.41,0.07,0.0,0.0,13.4,0.0,0.0,0.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/cce9f582/Giangiacomo-Magnani
+2023-2024,2024,Hellas Verona,Serie A,Isak Hien,SWE,DF,25-138,1999.0,9.6,0.0,4.0,1.0,25.0,0.42,0.1,0.0,0.0,9.0,0.0,0.0,0.0,0.4,0.4,0.11,-0.4,-0.4,https://fbref.com/en/players/12806697/Isak-Hien
+2023-2024,2024,Hellas Verona,Serie A,Jackson Tchatchoua,CMR,DF,22-259,2001.0,19.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/aeca7743/Jackson-Tchatchoua
+2023-2024,2024,Hellas Verona,Serie A,Jordi Mboula,ESP,"FW,MF",25-075,1999.0,3.4,0.0,4.0,1.0,25.0,1.17,0.29,0.0,0.0,15.9,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/4887118d/Jordi-Mboula
+2023-2024,2024,Hellas Verona,Serie A,Josh Doig,SCO,DF,22-012,2002.0,9.2,0.0,5.0,1.0,20.0,0.54,0.11,0.0,0.0,19.8,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/2f69d881/Josh-Doig
+2023-2024,2024,Hellas Verona,Serie A,Juan Cruz,ARG,"FW,MF",24-316,1999.0,1.2,0.0,1.0,0.0,0.0,0.83,0.0,0.0,,26.3,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/72f5b81f/Juan-Cruz
+2023-2024,2024,Hellas Verona,Serie A,Juan David Cabal,COL,DF,23-143,2001.0,16.6,0.0,12.0,3.0,25.0,0.72,0.18,0.0,0.0,17.2,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/ef6eef89/Juan-David-Cabal
+2023-2024,2024,Hellas Verona,Serie A,Karol Świderski,POL,"FW,MF",27-128,1997.0,5.6,2.0,15.0,6.0,40.0,2.68,1.07,0.13,0.33,13.7,0.0,0.0,0.0,1.7,1.7,0.12,0.3,0.3,https://fbref.com/en/players/41723204/Karol-Swiderski
+2023-2024,2024,Hellas Verona,Serie A,Lorenzo Montipò,ITA,GK,28-100,1996.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c1d95617/Lorenzo-Montipo
+2023-2024,2024,Hellas Verona,Serie A,Martin Hongla,CMR,MF,26-075,1998.0,12.0,0.0,3.0,0.0,0.0,0.25,0.0,0.0,,23.6,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/b85bf253/Martin-Hongla
+2023-2024,2024,Hellas Verona,Serie A,Michael Folorunsho,ITA,"MF,FW",26-113,1998.0,30.9,5.0,47.0,14.0,29.8,1.52,0.45,0.11,0.36,19.8,0.0,0.0,0.0,4.0,3.9,0.08,1.0,1.1,https://fbref.com/en/players/c391a179/Michael-Folorunsho
+2023-2024,2024,Hellas Verona,Serie A,Milan Đurić,BIH,FW,34-008,1990.0,13.4,5.0,22.0,13.0,59.1,1.64,0.97,0.18,0.31,12.5,1.0,3.0,0.0,4.5,2.2,0.1,0.5,1.8,https://fbref.com/en/players/405f6586/Milan-Djuric
+2023-2024,2024,Hellas Verona,Serie A,Ondrej Duda,SVK,MF,29-177,1994.0,27.3,1.0,23.0,6.0,26.1,0.84,0.22,0.04,0.17,23.5,0.0,1.0,3.0,2.2,1.4,0.06,-1.2,-0.4,https://fbref.com/en/players/79ca3e23/Ondrej-Duda
+2023-2024,2024,Hellas Verona,Serie A,Paweł Dawidowicz,POL,DF,29-010,1995.0,23.8,0.0,9.0,1.0,11.1,0.38,0.04,0.0,0.0,11.5,0.0,0.0,0.0,0.5,0.5,0.06,-0.5,-0.5,https://fbref.com/en/players/16bb656a/Pawel-Dawidowicz
+2023-2024,2024,Hellas Verona,Serie A,Reda Belahyane,FRA,MF,19-364,2004.0,1.0,0.0,1.0,1.0,100.0,1.0,1.0,0.0,0.0,26.6,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/705a1642/Reda-Belahyane
+2023-2024,2024,Hellas Verona,Serie A,Riccardo Saponara,ITA,"FW,MF",32-161,1991.0,3.8,0.0,5.0,1.0,20.0,1.32,0.26,0.0,0.0,25.6,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/3bb7af3b/Riccardo-Saponara
+2023-2024,2024,Hellas Verona,Serie A,Rúben Vinagre,POR,"DF,FW",25-051,1999.0,3.1,0.0,2.0,0.0,0.0,0.64,0.0,0.0,,31.5,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/b937e490/Ruben-Vinagre
+2023-2024,2024,Hellas Verona,Serie A,Simone Perilli,ITA,GK,29-144,1995.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b9e11c1d/Simone-Perilli
+2023-2024,2024,Hellas Verona,Serie A,Stefan Mitrović,SRB,"FW,MF",21-289,2002.0,4.3,0.0,7.0,1.0,14.3,1.61,0.23,0.0,0.0,15.1,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/232b3da4/Stefan-Mitrovic
+2023-2024,2024,Hellas Verona,Serie A,Suat Serdar,GER,MF,27-049,1997.0,18.4,0.0,22.0,7.0,31.8,1.19,0.38,0.0,0.0,22.4,0.0,0.0,0.0,1.0,1.0,0.05,-1.0,-1.0,https://fbref.com/en/players/b3325a30/Suat-Serdar
+2023-2024,2024,Hellas Verona,Serie A,Thomas Henry,FRA,FW,29-253,1994.0,3.7,3.0,13.0,7.0,53.8,3.5,1.89,0.23,0.43,13.9,0.0,1.0,0.0,3.3,2.5,0.19,-0.3,0.5,https://fbref.com/en/players/9ef42479/Thomas-Henry
+2023-2024,2024,Hellas Verona,Serie A,Tijjani Noslin,NED,"FW,MF",24-328,1999.0,14.9,5.0,36.0,15.0,41.7,2.42,1.01,0.14,0.33,17.4,0.0,0.0,0.0,3.6,3.6,0.1,1.4,1.4,https://fbref.com/en/players/2f067cf2/Tijjani-Noslin
+2023-2024,2024,Hellas Verona,Serie A,Tomáš Suslov,SVK,"MF,FW",21-358,2002.0,23.2,3.0,51.0,15.0,29.4,2.19,0.65,0.04,0.13,25.8,1.0,1.0,4.0,3.5,2.6,0.05,-0.5,-0.6,https://fbref.com/en/players/83fe71b8/Tomas-Suslov
+2023-2024,2024,Hellas Verona,Serie A,Yayah Kallon,SLE,FW,22-335,2001.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f95f49d2/Yayah-Kallon
+2023-2024,2024,Inter,Serie A,Alessandro Bastoni,ITA,DF,25-047,1999.0,25.2,1.0,15.0,6.0,40.0,0.6,0.24,0.07,0.17,13.3,0.0,0.0,0.0,1.2,1.2,0.08,-0.2,-0.2,https://fbref.com/en/players/75b86fb3/Alessandro-Bastoni
+2023-2024,2024,Inter,Serie A,Alexis Sánchez,CHI,"FW,MF",35-163,1988.0,8.5,2.0,17.0,5.0,29.4,2.01,0.59,0.06,0.2,16.4,1.0,1.0,2.0,3.2,2.5,0.14,-1.2,-1.5,https://fbref.com/en/players/2c0f8e9e/Alexis-Sanchez
+2023-2024,2024,Inter,Serie A,Benjamin Pavard,FRA,DF,28-063,1996.0,18.6,0.0,15.0,5.0,33.3,0.81,0.27,0.0,0.0,18.7,0.0,0.0,0.0,0.7,0.7,0.05,-0.7,-0.7,https://fbref.com/en/players/45a03961/Benjamin-Pavard
+2023-2024,2024,Inter,Serie A,Carlos Augusto,BRA,DF,25-144,1999.0,19.2,0.0,22.0,6.0,27.3,1.15,0.31,0.0,0.0,17.1,0.0,0.0,0.0,1.0,1.0,0.05,-1.0,-1.0,https://fbref.com/en/players/8d3cd59d/Carlos-Augusto
+2023-2024,2024,Inter,Serie A,Davide Frattesi,ITA,MF,24-221,1999.0,10.6,6.0,32.0,13.0,40.6,3.02,1.23,0.19,0.46,11.4,0.0,0.0,0.0,7.1,7.1,0.22,-1.1,-1.1,https://fbref.com/en/players/2a7d27c1/Davide-Frattesi
+2023-2024,2024,Inter,Serie A,Davy Klaassen,NED,MF,31-099,1993.0,2.3,0.0,1.0,0.0,0.0,0.44,0.0,0.0,,20.2,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/15fd5593/Davy-Klaassen
+2023-2024,2024,Inter,Serie A,Denzel Dumfries,NED,DF,28-042,1996.0,18.2,4.0,24.0,6.0,25.0,1.32,0.33,0.17,0.67,11.8,0.0,0.0,0.0,2.3,2.3,0.09,1.7,1.7,https://fbref.com/en/players/481c9ece/Denzel-Dumfries
+2023-2024,2024,Inter,Serie A,Ebenezer Akinsanmiro,NGA,MF,19-187,2004.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3ad34015/Ebenezer-Akinsanmiro
+2023-2024,2024,Inter,Serie A,Emil Audero,ITA,GK,27-133,1997.0,3.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/649b01d8/Emil-Audero
+2023-2024,2024,Inter,Serie A,Federico Dimarco,ITA,DF,26-202,1997.0,23.1,5.0,51.0,19.0,37.3,2.21,0.82,0.1,0.26,21.0,0.0,0.0,3.0,2.9,2.7,0.05,2.1,2.3,https://fbref.com/en/players/970b8574/Federico-Dimarco
+2023-2024,2024,Inter,Serie A,Francesco Acerbi,ITA,DF,36-110,1988.0,26.5,3.0,15.0,6.0,40.0,0.57,0.23,0.2,0.5,12.0,0.0,0.0,0.0,1.6,1.6,0.11,1.4,1.4,https://fbref.com/en/players/b96b595c/Francesco-Acerbi
+2023-2024,2024,Inter,Serie A,Hakan Çalhanoğlu,TUR,MF,30-112,1994.0,28.4,13.0,52.0,13.0,25.0,1.83,0.46,0.06,0.23,29.5,10.0,10.0,12.0,10.1,2.3,0.04,2.9,0.7,https://fbref.com/en/players/cd0fa27b/Hakan-Calhanoglu
+2023-2024,2024,Inter,Serie A,Henrikh Mkhitaryan,ARM,MF,35-130,1989.0,30.9,2.0,39.0,6.0,15.4,1.26,0.19,0.05,0.33,19.5,0.0,0.0,0.0,3.6,3.6,0.09,-1.6,-1.6,https://fbref.com/en/players/dd0daf32/Henrikh-Mkhitaryan
+2023-2024,2024,Inter,Serie A,Juan Cuadrado,COL,DF,36-004,1988.0,3.0,0.0,5.0,0.0,0.0,1.69,0.0,0.0,,19.7,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/0ab1f153/Juan-Cuadrado
+2023-2024,2024,Inter,Serie A,Kristjan Asllani,ALB,MF,22-082,2002.0,8.7,1.0,15.0,4.0,26.7,1.72,0.46,0.07,0.25,27.1,0.0,0.0,1.0,0.6,0.6,0.04,0.4,0.4,https://fbref.com/en/players/0fdcef0e/Kristjan-Asllani
+2023-2024,2024,Inter,Serie A,Lautaro Martínez,ARG,FW,26-282,1997.0,29.5,24.0,105.0,44.0,41.9,3.56,1.49,0.21,0.5,14.2,2.0,3.0,0.0,17.6,15.3,0.15,6.4,6.7,https://fbref.com/en/players/f7036e1c/Lautaro-Martinez
+2023-2024,2024,Inter,Serie A,Lucien Agoume,FRA,MF,22-111,2002.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8bc8829a/Lucien-Agoume
+2023-2024,2024,Inter,Serie A,Marcus Thuram,FRA,FW,26-298,1997.0,29.9,13.0,77.0,29.0,37.7,2.58,0.97,0.17,0.45,11.8,0.0,0.0,0.0,14.3,14.3,0.19,-1.3,-1.3,https://fbref.com/en/players/6f8cd6d0/Marcus-Thuram
+2023-2024,2024,Inter,Serie A,Marko Arnautović,AUT,FW,35-041,1989.0,8.9,5.0,17.0,9.0,52.9,1.91,1.01,0.29,0.56,11.5,0.0,0.0,0.0,5.0,5.0,0.29,0.0,0.0,https://fbref.com/en/players/00459419/Marko-Arnautovic
+2023-2024,2024,Inter,Serie A,Matteo Darmian,ITA,DF,34-180,1989.0,26.7,2.0,10.0,5.0,50.0,0.37,0.19,0.2,0.4,15.7,0.0,0.0,0.0,1.2,1.2,0.12,0.8,0.8,https://fbref.com/en/players/96e0490d/Matteo-Darmian
+2023-2024,2024,Inter,Serie A,Nicolò Barella,ITA,MF,27-113,1997.0,31.6,2.0,40.0,12.0,30.0,1.26,0.38,0.05,0.17,18.2,0.0,0.0,0.0,5.1,5.1,0.13,-3.1,-3.1,https://fbref.com/en/players/6928979a/Nicolo-Barella
+2023-2024,2024,Inter,Serie A,Raffaele Di Gennaro,ITA,GK,30-240,1993.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7a4050d5/Raffaele-Di-Gennaro
+2023-2024,2024,Inter,Serie A,Stefan de Vrij,NED,DF,32-115,1992.0,17.6,1.0,10.0,3.0,30.0,0.57,0.17,0.1,0.33,12.3,0.0,0.0,0.0,0.6,0.6,0.06,0.4,0.4,https://fbref.com/en/players/d0d8dd44/Stefan-de-Vrij
+2023-2024,2024,Inter,Serie A,Stefano Sensi,ITA,MF,28-299,1995.0,0.5,0.0,2.0,0.0,0.0,3.91,0.0,0.0,,28.5,0.0,0.0,1.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/b70bde8f/Stefano-Sensi
+2023-2024,2024,Inter,Serie A,Tajon Buchanan,CAN,DF,25-112,1999.0,1.8,1.0,4.0,1.0,25.0,2.24,0.56,0.25,1.0,18.9,0.0,0.0,0.0,0.2,0.2,0.05,0.8,0.8,https://fbref.com/en/players/3aca6420/Tajon-Buchanan
+2023-2024,2024,Inter,Serie A,Yann Aurel Bisseck,GER,DF,23-183,2000.0,10.0,2.0,12.0,4.0,33.3,1.19,0.4,0.17,0.5,12.7,0.0,0.0,0.0,0.9,0.9,0.07,1.1,1.1,https://fbref.com/en/players/3963c25b/Yann-Aurel-Bisseck
+2023-2024,2024,Inter,Serie A,Yann Sommer,SUI,GK,35-165,1988.0,34.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/420c18a1/Yann-Sommer
+2023-2024,2024,Juventus,Serie A,Adrien Rabiot,FRA,MF,29-057,1995.0,29.5,5.0,38.0,16.0,42.1,1.29,0.54,0.13,0.31,16.9,0.0,0.0,0.0,3.5,3.4,0.09,1.5,1.6,https://fbref.com/en/players/8794e251/Adrien-Rabiot
+2023-2024,2024,Juventus,Serie A,Alex Sandro,BRA,DF,33-125,1991.0,8.0,1.0,5.0,1.0,20.0,0.62,0.12,0.2,1.0,8.2,0.0,0.0,0.0,0.4,0.4,0.08,0.6,0.6,https://fbref.com/en/players/0d82903c/Alex-Sandro
+2023-2024,2024,Juventus,Serie A,Andrea Cambiaso,ITA,"DF,FW",24-100,2000.0,26.4,2.0,29.0,8.0,27.6,1.1,0.3,0.07,0.25,18.6,0.0,0.0,0.0,2.2,2.2,0.08,-0.2,-0.2,https://fbref.com/en/players/247ed022/Andrea-Cambiaso
+2023-2024,2024,Juventus,Serie A,Arkadiusz Milik,POL,FW,30-092,1994.0,10.2,4.0,37.0,13.0,35.1,3.62,1.27,0.11,0.31,13.6,0.0,0.0,3.0,5.1,5.1,0.14,-1.1,-1.1,https://fbref.com/en/players/85613cf0/Arkadiusz-Milik
+2023-2024,2024,Juventus,Serie A,Carlo Pinsoglio,ITA,GK,34-075,1990.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f6a06749/Carlo-Pinsoglio
+2023-2024,2024,Juventus,Serie A,Carlos Alcaraz,ARG,MF,21-182,2002.0,4.2,0.0,11.0,2.0,18.2,2.61,0.47,0.0,0.0,24.0,0.0,0.0,2.0,0.4,0.4,0.03,-0.4,-0.4,https://fbref.com/en/players/4abac767/Carlos-Alcaraz
+2023-2024,2024,Juventus,Serie A,Daniele Rugani,ITA,DF,29-306,1994.0,13.2,2.0,8.0,2.0,25.0,0.61,0.15,0.25,1.0,7.3,0.0,0.0,0.0,1.6,1.6,0.3,0.4,0.4,https://fbref.com/en/players/14b8fcdf/Daniele-Rugani
+2023-2024,2024,Juventus,Serie A,Danilo,BRA,DF,32-320,1991.0,27.2,1.0,17.0,2.0,11.8,0.62,0.07,0.06,0.5,19.1,0.0,0.0,0.0,1.3,1.3,0.08,-0.3,-0.3,https://fbref.com/en/players/94b2001f/Danilo
+2023-2024,2024,Juventus,Serie A,Dean Huijsen,ESP,DF,19-046,2005.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/87278bce/Dean-Huijsen
+2023-2024,2024,Juventus,Serie A,Dušan Vlahović,SRB,FW,24-123,2000.0,25.6,16.0,106.0,35.0,33.0,4.14,1.37,0.13,0.4,15.8,2.0,4.0,7.0,16.6,13.3,0.13,-0.6,0.7,https://fbref.com/en/players/79443529/Dusan-Vlahovic
+2023-2024,2024,Juventus,Serie A,Fabio Miretti,ITA,MF,20-301,2003.0,12.3,1.0,20.0,3.0,15.0,1.63,0.24,0.05,0.33,20.4,0.0,0.0,0.0,1.2,1.2,0.06,-0.2,-0.2,https://fbref.com/en/players/34693494/Fabio-Miretti
+2023-2024,2024,Juventus,Serie A,Federico Chiesa,ITA,FW,26-218,1997.0,24.4,9.0,74.0,25.0,33.8,3.03,1.02,0.11,0.32,19.2,1.0,1.0,5.0,6.4,5.6,0.08,2.6,2.4,https://fbref.com/en/players/b0f7e36c/Federico-Chiesa
+2023-2024,2024,Juventus,Serie A,Federico Gatti,ITA,DF,25-341,1998.0,29.3,4.0,35.0,7.0,20.0,1.19,0.24,0.11,0.57,14.3,0.0,0.0,0.0,5.5,5.5,0.16,-1.5,-1.5,https://fbref.com/en/players/18dd3219/Federico-Gatti
+2023-2024,2024,Juventus,Serie A,Filip Kostić,SRB,DF,31-211,1992.0,20.2,0.0,21.0,2.0,9.5,1.04,0.1,0.0,0.0,22.1,0.0,0.0,0.0,0.7,0.7,0.03,-0.7,-0.7,https://fbref.com/en/players/b1cd37e6/Filip-Kostic
+2023-2024,2024,Juventus,Serie A,Gleison Bremer,BRA,DF,27-073,1997.0,35.9,3.0,18.0,4.0,22.2,0.5,0.11,0.17,0.75,13.4,0.0,0.0,0.0,1.4,1.4,0.08,1.6,1.6,https://fbref.com/en/players/5fd5ed86/Gleison-Bremer
+2023-2024,2024,Juventus,Serie A,Hans Nicolussi Caviglia,ITA,MF,23-347,2000.0,3.0,0.0,3.0,0.0,0.0,1.01,0.0,0.0,,25.9,0.0,0.0,1.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/b136c945/Hans-Nicolussi-Caviglia
+2023-2024,2024,Juventus,Serie A,Joseph Nonge,BEL,MF,19-015,2005.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/23d73767/Joseph-Nonge
+2023-2024,2024,Juventus,Serie A,Kenan Yıldız,TUR,"FW,DF",19-026,2005.0,10.6,2.0,19.0,7.0,36.8,1.8,0.66,0.11,0.29,16.6,0.0,0.0,0.0,1.6,1.6,0.09,0.4,0.4,https://fbref.com/en/players/d8cda243/Kenan-Yildiz
+2023-2024,2024,Juventus,Serie A,Leonardo Cerri,ITA,DF,21-087,2003.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/58e08f40/Leonardo-Cerri
+2023-2024,2024,Juventus,Serie A,Manuel Locatelli,ITA,MF,26-143,1998.0,33.4,1.0,24.0,3.0,12.5,0.72,0.09,0.04,0.33,22.3,0.0,0.0,0.0,1.3,1.3,0.06,-0.3,-0.3,https://fbref.com/en/players/a8a874f1/Manuel-Locatelli
+2023-2024,2024,Juventus,Serie A,Mattia De Sciglio,ITA,DF,31-223,1992.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ae4e2852/Mattia-De-Sciglio
+2023-2024,2024,Juventus,Serie A,Mattia Perin,ITA,GK,31-202,1992.0,2.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4c62d0c8/Mattia-Perin
+2023-2024,2024,Juventus,Serie A,Moise Kean,ITA,FW,24-092,2000.0,7.3,0.0,16.0,3.0,18.8,2.2,0.41,0.0,0.0,15.4,0.0,0.0,0.0,2.1,2.1,0.13,-2.1,-2.1,https://fbref.com/en/players/3d50bcdb/Moise-Kean
+2023-2024,2024,Juventus,Serie A,Nicolò Fagioli,ITA,MF,23-108,2001.0,4.9,0.0,6.0,2.0,33.3,1.24,0.41,0.0,0.0,20.1,0.0,0.0,1.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/366be751/Nicolo-Fagioli
+2023-2024,2024,Juventus,Serie A,Nikola Sekulov,ITA,FW,22-102,2002.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b2e08cb6/Nikola-Sekulov
+2023-2024,2024,Juventus,Serie A,Paul Pogba,FRA,MF,31-076,1993.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/867239d3/Paul-Pogba
+2023-2024,2024,Juventus,Serie A,Samuel Iling-Junior,ENG,"DF,MF",20-239,2003.0,9.0,1.0,9.0,4.0,44.4,1.0,0.44,0.11,0.25,15.5,0.0,0.0,0.0,0.7,0.7,0.08,0.3,0.3,https://fbref.com/en/players/ba492306/Samuel-Iling-Junior
+2023-2024,2024,Juventus,Serie A,Tiago Djaló,POR,DF,24-051,2000.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b2336681/Tiago-Djalo
+2023-2024,2024,Juventus,Serie A,Timothy Weah,USA,"DF,FW",24-098,2000.0,14.0,0.0,12.0,2.0,16.7,0.86,0.14,0.0,0.0,20.0,0.0,0.0,0.0,1.5,1.5,0.13,-1.5,-1.5,https://fbref.com/en/players/8eec784d/Timothy-Weah
+2023-2024,2024,Juventus,Serie A,Weston McKennie,USA,"MF,DF",25-276,1998.0,28.8,0.0,23.0,5.0,21.7,0.8,0.17,0.0,0.0,10.5,0.0,0.0,0.0,3.0,3.0,0.13,-3.0,-3.0,https://fbref.com/en/players/01c3aff5/Weston-McKennie
+2023-2024,2024,Juventus,Serie A,Wojciech Szczęsny,POL,GK,34-042,1990.0,35.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/01b8a2b2/Wojciech-Szczesny
+2023-2024,2024,Lazio,Serie A,Adam Marušić,MNE,DF,31-226,1992.0,34.4,1.0,8.0,3.0,37.5,0.23,0.09,0.13,0.33,19.9,0.0,0.0,0.0,0.4,0.4,0.05,0.6,0.6,https://fbref.com/en/players/d4535821/Adam-Marusic
+2023-2024,2024,Lazio,Serie A,Alessio Romagnoli,ITA,DF,29-139,1995.0,26.8,0.0,11.0,5.0,45.5,0.41,0.19,0.0,0.0,12.0,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/3ead85f9/Alessio-Romagnoli
+2023-2024,2024,Lazio,Serie A,Christos Mandas,GRE,GK,22-256,2001.0,8.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f794e9ab/Christos-Mandas
+2023-2024,2024,Lazio,Serie A,Ciro Immobile,ITA,FW,34-100,1990.0,18.4,7.0,45.0,19.0,42.2,2.45,1.04,0.07,0.16,13.5,4.0,4.0,0.0,9.7,6.6,0.15,-2.7,-3.6,https://fbref.com/en/players/4431aed2/Ciro-Immobile
+2023-2024,2024,Lazio,Serie A,Daichi Kamada,JPN,MF,27-299,1996.0,17.2,2.0,29.0,8.0,27.6,1.69,0.47,0.07,0.25,20.7,0.0,0.0,0.0,1.8,1.8,0.06,0.2,0.2,https://fbref.com/en/players/15b287da/Daichi-Kamada
+2023-2024,2024,Lazio,Serie A,Danilo Cataldi,ITA,MF,29-298,1994.0,15.1,1.0,12.0,2.0,16.7,0.79,0.13,0.08,0.5,27.8,0.0,0.0,0.0,0.4,0.4,0.03,0.6,0.6,https://fbref.com/en/players/ba3d3bea/Danilo-Cataldi
+2023-2024,2024,Lazio,Serie A,Elseid Hysaj,ALB,DF,30-100,1994.0,13.3,0.0,2.0,1.0,50.0,0.15,0.08,0.0,0.0,18.1,0.0,0.0,0.0,0.2,0.2,0.12,-0.2,-0.2,https://fbref.com/en/players/2f3452eb/Elseid-Hysaj
+2023-2024,2024,Lazio,Serie A,Felipe Anderson,BRA,"FW,MF",31-045,1993.0,30.8,5.0,43.0,11.0,25.6,1.4,0.36,0.12,0.45,17.3,0.0,0.0,1.0,4.4,4.4,0.1,0.6,0.6,https://fbref.com/en/players/9f1893b9/Felipe-Anderson
+2023-2024,2024,Lazio,Serie A,Gustav Isaksen,DEN,FW,23-041,2001.0,11.9,3.0,23.0,9.0,39.1,1.93,0.75,0.13,0.33,20.0,0.0,0.0,3.0,1.6,1.6,0.07,1.4,1.4,https://fbref.com/en/players/5715bb71/Gustav-Isaksen
+2023-2024,2024,Lazio,Serie A,Ivan Provedel,ITA,GK,30-074,1994.0,30.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/277da414/Ivan-Provedel
+2023-2024,2024,Lazio,Serie A,Luca Pellegrini,ITA,DF,25-084,1999.0,8.7,1.0,7.0,1.0,14.3,0.8,0.11,0.14,1.0,26.6,0.0,0.0,1.0,0.2,0.2,0.03,0.8,0.8,https://fbref.com/en/players/3b61c9ec/Luca-Pellegrini
+2023-2024,2024,Lazio,Serie A,Luis Alberto,ESP,MF,31-245,1992.0,25.7,5.0,56.0,15.0,26.8,2.18,0.58,0.09,0.33,22.0,0.0,0.0,4.0,4.7,4.7,0.08,0.3,0.3,https://fbref.com/en/players/5294a83f/Luis-Alberto
+2023-2024,2024,Lazio,Serie A,Manuel Lazzari,ITA,DF,30-183,1993.0,18.6,0.0,8.0,2.0,25.0,0.43,0.11,0.0,0.0,22.1,0.0,0.0,0.0,1.0,1.0,0.13,-1.0,-1.0,https://fbref.com/en/players/02caf6e0/Manuel-Lazzari
+2023-2024,2024,Lazio,Serie A,Mario Gila,ESP,DF,23-275,2000.0,20.1,0.0,8.0,2.0,25.0,0.4,0.1,0.0,0.0,16.2,0.0,0.0,0.0,0.5,0.5,0.07,-0.5,-0.5,https://fbref.com/en/players/9c435456/Mario-Gila
+2023-2024,2024,Lazio,Serie A,Mattia Zaccagni,ITA,"FW,MF",28-349,1995.0,21.7,6.0,42.0,13.0,31.0,1.93,0.6,0.14,0.46,17.6,0.0,0.0,3.0,4.7,4.7,0.12,1.3,1.3,https://fbref.com/en/players/d85c238b/Mattia-Zaccagni
+2023-2024,2024,Lazio,Serie A,Mattéo Guendouzi,FRA,MF,25-046,1999.0,26.3,2.0,26.0,6.0,23.1,0.99,0.23,0.08,0.33,19.2,0.0,0.0,0.0,1.6,1.6,0.06,0.4,0.4,https://fbref.com/en/players/5ea8ef20/Matteo-Guendouzi
+2023-2024,2024,Lazio,Serie A,Matías Vecino,URU,MF,32-280,1991.0,12.8,6.0,33.0,11.0,33.3,2.58,0.86,0.18,0.55,15.7,0.0,0.0,0.0,3.7,3.7,0.11,2.3,2.3,https://fbref.com/en/players/44ac04e9/Matias-Vecino
+2023-2024,2024,Lazio,Serie A,Nicolò Casale,ITA,DF,26-106,1998.0,17.3,0.0,7.0,1.0,14.3,0.4,0.06,0.0,0.0,16.4,0.0,0.0,0.0,0.9,0.9,0.12,-0.9,-0.9,https://fbref.com/en/players/3f5f38fb/Nicolo-Casale
+2023-2024,2024,Lazio,Serie A,Nicolò Rovella,ITA,MF,22-178,2001.0,14.6,0.0,5.0,1.0,20.0,0.34,0.07,0.0,0.0,26.4,0.0,0.0,1.0,0.6,0.6,0.12,-0.6,-0.6,https://fbref.com/en/players/e58cbfd5/Nicolo-Rovella
+2023-2024,2024,Lazio,Serie A,Patric,ESP,DF,31-043,1993.0,17.9,2.0,6.0,2.0,33.3,0.34,0.11,0.33,1.0,19.5,0.0,0.0,0.0,1.4,1.4,0.23,0.6,0.6,https://fbref.com/en/players/f7223718/Patric
+2023-2024,2024,Lazio,Serie A,Pedro,ESP,"FW,MF",36-307,1987.0,9.1,1.0,11.0,4.0,36.4,1.21,0.44,0.09,0.25,20.0,0.0,0.0,1.0,1.5,1.5,0.14,-0.5,-0.5,https://fbref.com/en/players/3ca7254a/Pedro
+2023-2024,2024,Lazio,Serie A,Valentín Castellanos,ARG,FW,25-240,1998.0,18.7,4.0,54.0,19.0,35.2,2.89,1.02,0.07,0.21,13.3,0.0,0.0,1.0,7.3,7.3,0.14,-3.3,-3.3,https://fbref.com/en/players/da76bab4/Valentin-Castellanos
+2023-2024,2024,Lecce,Serie A,Ahmed Touba,ALG,DF,26-079,1998.0,3.1,0.0,1.0,0.0,0.0,0.32,0.0,0.0,,7.1,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/f25de136/Ahmed-Touba
+2023-2024,2024,Lecce,Serie A,Alexis Blin,FRA,MF,27-257,1996.0,18.2,0.0,13.0,2.0,15.4,0.71,0.11,0.0,0.0,13.9,0.0,0.0,0.0,1.1,1.1,0.08,-1.1,-1.1,https://fbref.com/en/players/c69ef855/Alexis-Blin
+2023-2024,2024,Lecce,Serie A,Antonino Gallo,ITA,DF,24-146,2000.0,27.7,0.0,15.0,3.0,20.0,0.54,0.11,0.0,0.0,22.0,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/c74d63ac/Antonino-Gallo
+2023-2024,2024,Lecce,Serie A,Federico Baschirotto,ITA,DF,27-253,1996.0,36.6,0.0,17.0,6.0,35.3,0.46,0.16,0.0,0.0,10.8,0.0,0.0,0.0,1.7,1.5,0.09,-1.7,-1.5,https://fbref.com/en/players/5a08ee41/Federico-Baschirotto
+2023-2024,2024,Lecce,Serie A,Federico Di Francesco,ITA,"FW,MF",29-351,1994.0,0.2,1.0,2.0,1.0,50.0,12.0,6.0,0.5,1.0,31.9,0.0,0.0,0.0,0.1,0.1,0.04,0.9,0.9,https://fbref.com/en/players/1fca9171/Federico-Di-Francesco
+2023-2024,2024,Lecce,Serie A,Gabriel Strefezza,BRA,FW,27-042,1997.0,12.4,1.0,27.0,5.0,18.5,2.19,0.4,0.0,0.0,22.8,1.0,1.0,1.0,2.5,1.7,0.06,-1.5,-1.7,https://fbref.com/en/players/ac4a4508/Gabriel-Strefezza
+2023-2024,2024,Lecce,Serie A,Hamza Rafia,TUN,MF,25-058,1999.0,13.4,1.0,16.0,3.0,18.8,1.2,0.22,0.06,0.33,22.6,0.0,0.0,0.0,0.8,0.8,0.05,0.2,0.2,https://fbref.com/en/players/6b587d3d/Hamza-Rafia
+2023-2024,2024,Lecce,Serie A,Jeppe Corfitzen,DEN,FW,19-153,2004.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3f7e5a98/Jeppe-Corfitzen
+2023-2024,2024,Lecce,Serie A,Joan Gonzàlez,ESP,MF,22-119,2002.0,14.3,1.0,13.0,5.0,38.5,0.91,0.35,0.08,0.2,18.3,0.0,0.0,0.0,1.2,1.2,0.09,-0.2,-0.2,https://fbref.com/en/players/f025eade/Joan-Gonzalez
+2023-2024,2024,Lecce,Serie A,Lameck Banda,ZAM,FW,23-122,2001.0,15.0,2.0,50.0,23.0,46.0,3.33,1.53,0.04,0.09,19.8,0.0,0.0,1.0,3.6,3.6,0.07,-1.6,-1.6,https://fbref.com/en/players/8a6de8c7/Lameck-Banda
+2023-2024,2024,Lecce,Serie A,Lorenzo Venuti,ITA,DF,29-048,1995.0,4.0,0.0,3.0,1.0,33.3,0.74,0.25,0.0,0.0,25.9,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/983ff2c7/Lorenzo-Venuti
+2023-2024,2024,Lecce,Serie A,Marcin Listkowski,POL,FW,26-110,1998.0,0.1,0.0,1.0,0.0,0.0,11.25,0.0,0.0,,24.5,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/a3695ac2/Marcin-Listkowski
+2023-2024,2024,Lecce,Serie A,Marin Pongračić,CRO,DF,26-262,1997.0,35.8,0.0,13.0,3.0,23.1,0.36,0.08,0.0,0.0,13.5,0.0,0.0,0.0,1.2,1.2,0.09,-1.2,-1.2,https://fbref.com/en/players/2a6cd437/Marin-Pongracic
+2023-2024,2024,Lecce,Serie A,Medon Berisha,ALB,"FW,MF",20-222,2003.0,2.3,0.0,2.0,0.0,0.0,0.88,0.0,0.0,,17.6,0.0,0.0,0.0,0.2,0.2,0.09,-0.2,-0.2,https://fbref.com/en/players/9d376bef/Medon-Berisha
+2023-2024,2024,Lecce,Serie A,Mohamed Kaba,FRA,MF,22-216,2001.0,15.3,0.0,14.0,6.0,42.9,0.91,0.39,0.0,0.0,18.4,0.0,0.0,0.0,1.2,1.2,0.08,-1.2,-1.2,https://fbref.com/en/players/517cfb19/Mohamed-Kaba
+2023-2024,2024,Lecce,Serie A,Nicola Sansone,ITA,"FW,MF",32-263,1991.0,8.5,2.0,23.0,5.0,21.7,2.7,0.59,0.09,0.4,18.9,0.0,0.0,2.0,2.8,2.8,0.12,-0.8,-0.8,https://fbref.com/en/players/7eb97a8e/Nicola-Sansone
+2023-2024,2024,Lecce,Serie A,Nikola Krstović,MNE,FW,24-055,2000.0,26.4,7.0,89.0,20.0,22.5,3.38,0.76,0.07,0.3,15.9,1.0,3.0,2.0,11.6,9.2,0.1,-4.6,-3.2,https://fbref.com/en/players/473803c9/Nikola-Krstovic
+2023-2024,2024,Lecce,Serie A,Patrick Dorgu,DEN,"DF,MF",19-217,2004.0,17.4,2.0,18.0,7.0,38.9,1.04,0.4,0.11,0.29,17.8,0.0,0.0,0.0,2.0,2.0,0.11,0.0,0.0,https://fbref.com/en/players/e6536124/Patrick-Dorgu
+2023-2024,2024,Lecce,Serie A,Pontus Almqvist,SWE,"FW,MF",24-325,1999.0,23.4,2.0,40.0,15.0,37.5,1.71,0.64,0.05,0.13,19.7,0.0,0.0,0.0,2.3,2.3,0.06,-0.3,-0.3,https://fbref.com/en/players/0917188a/Pontus-Almqvist
+2023-2024,2024,Lecce,Serie A,Rareș-Cătălin Burnete,ROU,FW,20-120,2004.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7c4b4e36/Rares-Catalin-Burnete
+2023-2024,2024,Lecce,Serie A,Remi Oudin,FRA,"MF,FW",27-194,1996.0,20.2,3.0,34.0,8.0,23.5,1.68,0.4,0.09,0.38,23.8,0.0,0.0,4.0,1.8,1.8,0.05,1.2,1.2,https://fbref.com/en/players/ea02beaf/Remi-Oudin
+2023-2024,2024,Lecce,Serie A,Roberto Piccoli,ITA,FW,23-124,2001.0,15.3,5.0,56.0,20.0,35.7,3.66,1.31,0.07,0.2,16.5,1.0,1.0,1.0,6.4,5.6,0.1,-1.4,-1.6,https://fbref.com/en/players/1cadaf34/Roberto-Piccoli
+2023-2024,2024,Lecce,Serie A,Santiago Pierotti,ARG,"MF,FW",23-057,2001.0,2.2,0.0,7.0,3.0,42.9,3.15,1.35,0.0,0.0,17.0,0.0,0.0,0.0,0.5,0.5,0.07,-0.5,-0.5,https://fbref.com/en/players/ec315772/Santiago-Pierotti
+2023-2024,2024,Lecce,Serie A,Valentin Gendrey,FRA,DF,23-344,2000.0,33.8,2.0,18.0,5.0,27.8,0.53,0.15,0.11,0.4,12.6,0.0,0.0,0.0,1.6,1.6,0.09,0.4,0.4,https://fbref.com/en/players/822ed0ec/Valentin-Gendrey
+2023-2024,2024,Lecce,Serie A,Wladimiro Falcone,ITA,GK,29-048,1995.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9f5a610b/Wladimiro-Falcone
+2023-2024,2024,Lecce,Serie A,Ylber Ramadani,ALB,MF,28-048,1996.0,33.0,1.0,31.0,6.0,19.4,0.94,0.18,0.03,0.17,27.6,0.0,0.0,0.0,1.0,1.0,0.03,0.0,0.0,https://fbref.com/en/players/ef3c876b/Ylber-Ramadani
+2023-2024,2024,Milan,Serie A,Alejandro Jiménez,ESP,DF,19-022,2005.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/faa13947/Alejandro-Jimenez
+2023-2024,2024,Milan,Serie A,Alessandro Florenzi,ITA,DF,33-080,1991.0,19.2,1.0,32.0,10.0,31.3,1.66,0.52,0.03,0.1,25.4,0.0,0.0,4.0,1.7,1.7,0.05,-0.7,-0.7,https://fbref.com/en/players/e288d4b3/Alessandro-Florenzi
+2023-2024,2024,Milan,Serie A,Antonio Mirante,ITA,GK,40-327,1983.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/30223b33/Antonio-Mirante
+2023-2024,2024,Milan,Serie A,Chaka Traorè,CIV,FW,19-159,2004.0,0.2,1.0,1.0,1.0,100.0,4.5,4.5,1.0,1.0,17.3,0.0,0.0,0.0,0.1,0.1,0.08,0.9,0.9,https://fbref.com/en/players/ee6e2b92/Chaka-Traore
+2023-2024,2024,Milan,Serie A,Christian Pulisic,USA,"FW,MF",25-255,1998.0,28.9,12.0,65.0,31.0,47.7,2.25,1.07,0.18,0.39,15.7,0.0,0.0,0.0,8.0,8.0,0.12,4.0,4.0,https://fbref.com/en/players/1bf33a9a/Christian-Pulisic
+2023-2024,2024,Milan,Serie A,Davide Bartesaghi,ITA,"DF,MF",18-153,2005.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7e0b6c50/Davide-Bartesaghi
+2023-2024,2024,Milan,Serie A,Davide Calabria,ITA,DF,27-176,1996.0,24.3,1.0,21.0,8.0,38.1,0.86,0.33,0.05,0.13,18.3,0.0,0.0,0.0,1.3,1.3,0.06,-0.3,-0.3,https://fbref.com/en/players/2146785a/Davide-Calabria
+2023-2024,2024,Milan,Serie A,Fikayo Tomori,ENG,DF,26-163,1997.0,23.6,4.0,17.0,7.0,41.2,0.72,0.3,0.24,0.57,9.9,0.0,0.0,0.0,3.7,3.7,0.22,0.3,0.3,https://fbref.com/en/players/7edfbb8a/Fikayo-Tomori
+2023-2024,2024,Milan,Serie A,Filippo Terracciano,ITA,"DF,FW",21-112,2003.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5cbb5ad6/Filippo-Terracciano
+2023-2024,2024,Milan,Serie A,Francesco Camarda,ITA,FW,16-081,2008.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1956a64b/Francesco-Camarda
+2023-2024,2024,Milan,Serie A,Ismaël Bennacer,ALG,MF,26-181,1997.0,12.8,2.0,11.0,1.0,9.1,0.86,0.08,0.09,1.0,21.6,1.0,1.0,1.0,1.7,0.9,0.08,0.3,0.1,https://fbref.com/en/players/db092d3b/Ismael-Bennacer
+2023-2024,2024,Milan,Serie A,Jan-Carlo Simic,SRB,DF,19-028,2005.0,1.6,1.0,2.0,1.0,50.0,1.23,0.62,0.5,1.0,6.2,0.0,0.0,0.0,0.6,0.6,0.31,0.4,0.4,https://fbref.com/en/players/c9fc39ce/Jan-Carlo-Simic
+2023-2024,2024,Milan,Serie A,Kevin Zeroli,ITA,MF,19-140,2005.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7d6d4395/Kevin-Zeroli
+2023-2024,2024,Milan,Serie A,Lapo Nava,ITA,GK,20-129,2004.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c0f732e1/Lapo-Nava
+2023-2024,2024,Milan,Serie A,Luka Jović,SRB,FW,26-159,1997.0,9.7,6.0,22.0,12.0,54.5,2.26,1.23,0.27,0.5,11.3,0.0,0.0,0.0,4.9,4.9,0.23,1.1,1.1,https://fbref.com/en/players/4d8cd038/Luka-Jovic
+2023-2024,2024,Milan,Serie A,Luka Romero,ARG,"FW,MF",19-194,2004.0,1.0,0.0,1.0,0.0,0.0,1.02,0.0,0.0,,9.5,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/ca6edaa0/Luka-Romero
+2023-2024,2024,Milan,Serie A,Malick Thiaw,GER,DF,22-296,2001.0,18.0,0.0,5.0,1.0,20.0,0.28,0.06,0.0,0.0,12.7,0.0,0.0,0.0,0.6,0.6,0.12,-0.6,-0.6,https://fbref.com/en/players/ff5ea0bf/Malick-Thiaw
+2023-2024,2024,Milan,Serie A,Marco Pellegrino,,DF,,,0.8,0.0,1.0,1.0,100.0,1.32,1.32,0.0,0.0,12.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/18950a80/Marco-Pellegrino
+2023-2024,2024,Milan,Serie A,Marco Sportiello,ITA,GK,32-020,1992.0,7.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ac4003af/Marco-Sportiello
+2023-2024,2024,Milan,Serie A,Matteo Gabbia,ITA,DF,24-222,1999.0,14.2,2.0,11.0,5.0,45.5,0.78,0.35,0.18,0.4,12.4,0.0,0.0,0.0,1.6,1.6,0.14,0.4,0.4,https://fbref.com/en/players/c235e803/Matteo-Gabbia
+2023-2024,2024,Milan,Serie A,Mattia Caldara,ITA,DF,30-025,1994.0,0.4,0.0,1.0,0.0,0.0,2.73,0.0,0.0,,5.4,0.0,0.0,0.0,0.2,0.2,0.21,-0.2,-0.2,https://fbref.com/en/players/ac7e640b/Mattia-Caldara
+2023-2024,2024,Milan,Serie A,Mike Maignan,FRA,GK,28-332,1995.0,29.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fcb38f57/Mike-Maignan
+2023-2024,2024,Milan,Serie A,Noah Okafor,SUI,"FW,MF",24-006,2000.0,9.9,6.0,22.0,14.0,63.6,2.23,1.42,0.27,0.43,13.9,0.0,0.0,0.0,3.8,3.8,0.17,2.2,2.2,https://fbref.com/en/players/ca607d59/Noah-Okafor
+2023-2024,2024,Milan,Serie A,Olivier Giroud,FRA,FW,37-243,1986.0,26.3,15.0,72.0,29.0,40.3,2.74,1.1,0.15,0.38,12.6,4.0,5.0,2.0,14.2,10.2,0.14,0.8,0.8,https://fbref.com/en/players/16ceb862/Olivier-Giroud
+2023-2024,2024,Milan,Serie A,Pierre Kalulu,FRA,DF,23-360,2000.0,4.2,0.0,2.0,0.0,0.0,0.48,0.0,0.0,,11.2,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/85f7d1be/Pierre-Kalulu
+2023-2024,2024,Milan,Serie A,Rade Krunić,BIH,MF,30-236,1993.0,7.6,0.0,2.0,0.0,0.0,0.26,0.0,0.0,,10.0,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/817c6964/Rade-Krunic
+2023-2024,2024,Milan,Serie A,Rafael Leão,POR,FW,24-355,1999.0,27.9,9.0,70.0,24.0,34.3,2.51,0.86,0.13,0.38,17.1,0.0,0.0,0.0,10.0,10.0,0.14,-1.0,-1.0,https://fbref.com/en/players/20730eae/Rafael-Leao
+2023-2024,2024,Milan,Serie A,Ruben Loftus-Cheek,ENG,MF,28-128,1996.0,23.0,6.0,40.0,14.0,35.0,1.74,0.61,0.15,0.43,16.6,0.0,0.0,0.0,3.7,3.7,0.09,2.3,2.3,https://fbref.com/en/players/e97fd090/Ruben-Loftus-Cheek
+2023-2024,2024,Milan,Serie A,Samuel Chukwueze,NGA,FW,25-008,1999.0,11.3,1.0,28.0,8.0,28.6,2.48,0.71,0.04,0.13,17.7,0.0,0.0,0.0,1.7,1.7,0.06,-0.7,-0.7,https://fbref.com/en/players/b8a642fc/Samuel-Chukwueze
+2023-2024,2024,Milan,Serie A,Simon Kjær,DEN,DF,35-065,1989.0,13.0,0.0,6.0,0.0,0.0,0.46,0.0,0.0,,11.0,0.0,0.0,0.0,0.5,0.5,0.08,-0.5,-0.5,https://fbref.com/en/players/8b8a56ce/Simon-Kjaer
+2023-2024,2024,Milan,Serie A,Theo Hernández,FRA,DF,26-237,1997.0,31.0,5.0,55.0,16.0,29.1,1.77,0.52,0.07,0.25,20.7,1.0,2.0,2.0,4.9,3.4,0.06,0.1,0.6,https://fbref.com/en/players/d4c9725f/Theo-Hernandez
+2023-2024,2024,Milan,Serie A,Tijjani Reijnders,NED,MF,25-306,1998.0,31.3,3.0,44.0,9.0,20.5,1.4,0.29,0.07,0.33,20.1,0.0,0.0,0.0,3.2,3.2,0.07,-0.2,-0.2,https://fbref.com/en/players/afb61630/Tijjani-Reijnders
+2023-2024,2024,Milan,Serie A,Tommaso Pobega,ITA,MF,24-320,1999.0,3.5,0.0,5.0,4.0,80.0,1.41,1.13,0.0,0.0,16.9,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/55a1cac2/Tommaso-Pobega
+2023-2024,2024,Milan,Serie A,Yacine Adli,FRA,MF,23-306,2000.0,15.6,1.0,4.0,1.0,25.0,0.26,0.06,0.25,1.0,19.8,0.0,0.0,0.0,0.3,0.3,0.07,0.7,0.7,https://fbref.com/en/players/26777636/Yacine-Adli
+2023-2024,2024,Milan,Serie A,Yunus Musah,USA,"MF,FW",21-183,2002.0,16.4,0.0,14.0,5.0,35.7,0.85,0.3,0.0,0.0,20.7,0.0,0.0,0.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/b51b1b9c/Yunus-Musah
+2023-2024,2024,Monza,Serie A,Alessandro Sorrentino,ITA,GK,22-057,2002.0,6.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8ef2452a/Alessandro-Sorrentino
+2023-2024,2024,Monza,Serie A,Alessio Zerbin,ITA,"DF,FW",25-088,1999.0,7.6,0.0,6.0,2.0,33.3,0.79,0.26,0.0,0.0,20.1,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/d19ef4ef/Alessio-Zerbin
+2023-2024,2024,Monza,Serie A,Andrea Carboni,ITA,DF,23-116,2001.0,16.5,1.0,18.0,4.0,22.2,1.09,0.24,0.06,0.25,15.4,0.0,0.0,0.0,1.2,1.2,0.07,-0.2,-0.2,https://fbref.com/en/players/f7e2af2c/Andrea-Carboni
+2023-2024,2024,Monza,Serie A,Andrea Colpani,ITA,"MF,FW",25-019,1999.0,29.5,8.0,65.0,19.0,29.2,2.2,0.64,0.12,0.42,19.9,0.0,0.0,9.0,4.8,4.8,0.07,3.2,3.2,https://fbref.com/en/players/6499048c/Andrea-Colpani
+2023-2024,2024,Monza,Serie A,Andrea Ferraris,ITA,MF,21-098,2003.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/da69a0ef/Andrea-Ferraris
+2023-2024,2024,Monza,Serie A,Armando Izzo,ITA,DF,32-089,1992.0,18.3,0.0,5.0,3.0,60.0,0.27,0.16,0.0,0.0,12.1,0.0,0.0,0.0,0.7,0.7,0.14,-0.7,-0.7,https://fbref.com/en/players/89976232/Armando-Izzo
+2023-2024,2024,Monza,Serie A,Daniel Maldini,ITA,"MF,FW",22-232,2001.0,3.7,4.0,12.0,5.0,41.7,3.24,1.35,0.33,0.8,20.0,0.0,0.0,1.0,1.3,1.3,0.11,2.7,2.7,https://fbref.com/en/players/801831fe/Daniel-Maldini
+2023-2024,2024,Monza,Serie A,Danilo D'Ambrosio,ITA,DF,35-264,1988.0,17.1,0.0,14.0,4.0,28.6,0.82,0.23,0.0,0.0,15.0,0.0,0.0,0.0,0.7,0.7,0.05,-0.7,-0.7,https://fbref.com/en/players/44eb9093/Danilo-DAmbrosio
+2023-2024,2024,Monza,Serie A,Dany Mota,POR,"FW,MF",26-028,1998.0,22.8,4.0,38.0,11.0,28.9,1.67,0.48,0.11,0.36,14.4,0.0,0.0,0.0,3.6,3.6,0.09,0.4,0.4,https://fbref.com/en/players/efc9e31f/Dany-Mota
+2023-2024,2024,Monza,Serie A,Davide Bettella,ITA,MF,24-053,2000.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2edcd048/Davide-Bettella
+2023-2024,2024,Monza,Serie A,Gianluca Caprari,ITA,"MF,FW",30-305,1993.0,3.2,0.0,8.0,0.0,0.0,2.53,0.0,0.0,,19.6,0.0,0.0,1.0,0.7,0.7,0.09,-0.7,-0.7,https://fbref.com/en/players/54e53b7e/Gianluca-Caprari
+2023-2024,2024,Monza,Serie A,Giorgio Cittadini,ITA,DF,22-042,2002.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e4ba67f2/Giorgio-Cittadini
+2023-2024,2024,Monza,Serie A,Giorgos Kyriakopoulos,GRE,DF,28-115,1996.0,19.0,0.0,24.0,2.0,8.3,1.26,0.11,0.0,0.0,20.8,0.0,0.0,1.0,1.2,1.2,0.05,-1.2,-1.2,https://fbref.com/en/players/0a483542/Giorgos-Kyriakopoulos
+2023-2024,2024,Monza,Serie A,Giulio Donati,ITA,DF,34-115,1990.0,0.4,0.0,1.0,1.0,100.0,2.5,2.5,0.0,0.0,27.3,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/22051fbe/Giulio-Donati
+2023-2024,2024,Monza,Serie A,Jean-Daniel Akpa-Akpro,CIV,MF,31-232,1992.0,7.8,0.0,7.0,3.0,42.9,0.89,0.38,0.0,0.0,26.6,0.0,0.0,0.0,0.5,0.5,0.08,-0.5,-0.5,https://fbref.com/en/players/fdf4b948/Jean-Daniel-Akpa-Akpro
+2023-2024,2024,Monza,Serie A,Lorenzo Colombo,ITA,FW,22-083,2002.0,15.1,4.0,37.0,10.0,27.0,2.45,0.66,0.11,0.4,17.2,0.0,0.0,0.0,3.6,3.6,0.1,0.4,0.4,https://fbref.com/en/players/04df29a5/Lorenzo-Colombo
+2023-2024,2024,Monza,Serie A,Luca Caldirola,ITA,DF,33-119,1991.0,23.8,1.0,9.0,2.0,22.2,0.38,0.08,0.11,0.5,10.8,0.0,0.0,0.0,0.5,0.5,0.05,0.5,0.5,https://fbref.com/en/players/226008f1/Luca-Caldirola
+2023-2024,2024,Monza,Serie A,Matteo Pessina,ITA,MF,27-039,1997.0,35.8,6.0,22.0,8.0,36.4,0.61,0.22,0.09,0.25,20.2,4.0,5.0,0.0,6.3,2.4,0.11,-0.3,-0.4,https://fbref.com/en/players/780e3631/Matteo-Pessina
+2023-2024,2024,Monza,Serie A,Michele Di Gregorio,ITA,GK,26-308,1997.0,31.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4e0c8d66/Michele-Di-Gregorio
+2023-2024,2024,Monza,Serie A,Milan Đurić,BIH,FW,34-008,1990.0,14.0,4.0,26.0,6.0,23.1,1.86,0.43,0.15,0.67,10.7,0.0,0.0,0.0,3.0,3.0,0.11,1.0,1.0,https://fbref.com/en/players/405f6586/Milan-Djuric
+2023-2024,2024,Monza,Serie A,Mirko Marić,CRO,FW,29-014,1995.0,3.2,1.0,7.0,2.0,28.6,2.2,0.63,0.14,0.5,10.4,0.0,0.0,0.0,0.9,0.9,0.12,0.1,0.1,https://fbref.com/en/players/78338347/Mirko-Maric
+2023-2024,2024,Monza,Serie A,Pablo Marí,ESP,DF,30-273,1993.0,29.1,0.0,8.0,1.0,12.5,0.28,0.03,0.0,0.0,13.9,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/aa54ec6f/Pablo-Mari
+2023-2024,2024,Monza,Serie A,Papu Gómez,ARG,"MF,FW",36-105,1988.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6e4df551/Papu-Gomez
+2023-2024,2024,Monza,Serie A,Patrick Ciurria,ITA,"DF,MF",29-111,1995.0,17.8,0.0,28.0,7.0,25.0,1.58,0.39,0.0,0.0,22.6,0.0,0.0,0.0,1.5,1.5,0.05,-1.5,-1.5,https://fbref.com/en/players/5de3866c/Patrick-Ciurria
+2023-2024,2024,Monza,Serie A,Pedro Pereira,POR,DF,26-129,1998.0,9.3,0.0,3.0,0.0,0.0,0.32,0.0,0.0,,14.9,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/c77be0cf/Pedro-Pereira
+2023-2024,2024,Monza,Serie A,Pepín,EQG,"MF,FW",27-290,1996.0,2.7,0.0,5.0,0.0,0.0,1.87,0.0,0.0,,26.2,0.0,0.0,2.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/7afb1573/Pepin
+2023-2024,2024,Monza,Serie A,Roberto Gagliardini,ITA,"MF,DF",30-053,1994.0,26.2,1.0,36.0,9.0,25.0,1.37,0.34,0.03,0.11,17.8,0.0,0.0,1.0,2.9,2.9,0.08,-1.9,-1.9,https://fbref.com/en/players/ce30bfc8/Roberto-Gagliardini
+2023-2024,2024,Monza,Serie A,Samuele Birindelli,ITA,DF,24-316,1999.0,22.4,0.0,25.0,9.0,36.0,1.12,0.4,0.0,0.0,18.1,0.0,0.0,0.0,1.1,1.1,0.04,-1.1,-1.1,https://fbref.com/en/players/204ac005/Samuele-Birindelli
+2023-2024,2024,Monza,Serie A,Samuele Vignato,ITA,"MF,FW",20-096,2004.0,3.8,1.0,7.0,4.0,57.1,1.84,1.05,0.14,0.25,15.1,0.0,0.0,0.0,1.7,1.7,0.24,-0.7,-0.7,https://fbref.com/en/players/a14d0ab0/Samuele-Vignato
+2023-2024,2024,Monza,Serie A,Valentin Carboni,ARG,"MF,FW",19-086,2005.0,13.0,2.0,23.0,7.0,30.4,1.77,0.54,0.09,0.29,18.3,0.0,0.0,0.0,2.3,2.3,0.1,-0.3,-0.3,https://fbref.com/en/players/707b98f1/Valentin-Carboni
+2023-2024,2024,Monza,Serie A,Warren Bondo,FRA,MF,20-258,2003.0,16.4,1.0,17.0,4.0,23.5,1.04,0.24,0.06,0.25,20.8,0.0,0.0,0.0,0.9,0.9,0.06,0.1,0.1,https://fbref.com/en/players/0def2376/Warren-Bondo
+2023-2024,2024,Napoli,Serie A,Alessandro Zanoli,ITA,"DF,FW",23-240,2000.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3b12b11f/Alessandro-Zanoli
+2023-2024,2024,Napoli,Serie A,Alessio Zerbin,ITA,"FW,DF",25-088,1999.0,1.7,0.0,3.0,1.0,33.3,1.8,0.6,0.0,0.0,18.7,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/d19ef4ef/Alessio-Zerbin
+2023-2024,2024,Napoli,Serie A,Alex Meret,ITA,GK,27-069,1997.0,30.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9413b19f/Alex-Meret
+2023-2024,2024,Napoli,Serie A,Amir Rrahmani,KVX,DF,30-096,1994.0,28.9,3.0,25.0,8.0,32.0,0.87,0.28,0.12,0.38,12.0,0.0,0.0,0.0,2.2,2.2,0.09,0.8,0.8,https://fbref.com/en/players/4b3e1a38/Amir-Rrahmani
+2023-2024,2024,Napoli,Serie A,Andre-Frank Zambo Anguissa,CMR,MF,28-196,1995.0,31.0,0.0,33.0,6.0,18.2,1.07,0.19,0.0,0.0,16.6,0.0,0.0,0.0,3.4,3.3,0.1,-3.4,-3.3,https://fbref.com/en/players/6bb2c084/Andre-Frank-Zambo-Anguissa
+2023-2024,2024,Napoli,Serie A,Cyril Ngonge,BEL,FW,24-004,2000.0,3.5,1.0,17.0,5.0,29.4,4.86,1.43,0.06,0.2,17.7,0.0,0.0,2.0,1.0,1.0,0.06,0.0,0.0,https://fbref.com/en/players/2b8360f1/Cyril-Ngonge
+2023-2024,2024,Napoli,Serie A,Diego Demme,GER,MF,32-191,1991.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dc3fa3b5/Diego-Demme
+2023-2024,2024,Napoli,Serie A,Elif Elmas,MKD,"FW,MF",24-249,1999.0,3.8,2.0,6.0,6.0,100.0,1.59,1.59,0.33,0.33,19.1,0.0,0.0,0.0,0.5,0.5,0.08,1.5,1.5,https://fbref.com/en/players/cf007308/Elif-Elmas
+2023-2024,2024,Napoli,Serie A,Giacomo Raspadori,ITA,"FW,MF",24-102,2000.0,17.6,5.0,60.0,24.0,40.0,3.41,1.36,0.08,0.21,18.8,0.0,1.0,4.0,5.9,4.5,0.07,-0.9,0.5,https://fbref.com/en/players/6e058f06/Giacomo-Raspadori
+2023-2024,2024,Napoli,Serie A,Gianluca Gaetano,ITA,MF,24-025,2000.0,1.8,1.0,9.0,4.0,44.4,5.03,2.24,0.11,0.25,22.2,0.0,0.0,0.0,0.6,0.6,0.07,0.4,0.4,https://fbref.com/en/players/3b387cc7/Gianluca-Gaetano
+2023-2024,2024,Napoli,Serie A,Giovanni Di Lorenzo,ITA,DF,30-300,1993.0,35.9,1.0,37.0,6.0,16.2,1.03,0.17,0.03,0.17,13.4,0.0,0.0,0.0,3.1,3.1,0.08,-2.1,-2.1,https://fbref.com/en/players/230a2fac/Giovanni-Di-Lorenzo
+2023-2024,2024,Napoli,Serie A,Giovanni Simeone,ARG,FW,28-330,1995.0,8.9,1.0,35.0,12.0,34.3,3.94,1.35,0.03,0.08,14.6,0.0,0.0,0.0,3.4,3.4,0.1,-2.4,-2.4,https://fbref.com/en/players/343c0d52/Giovanni-Simeone
+2023-2024,2024,Napoli,Serie A,Hamed Junior Traorè,CIV,MF,24-104,2000.0,4.2,0.0,10.0,3.0,30.0,2.36,0.71,0.0,0.0,22.6,0.0,0.0,0.0,0.9,0.9,0.09,-0.9,-0.9,https://fbref.com/en/players/570bb4b9/Hamed-Junior-Traore
+2023-2024,2024,Napoli,Serie A,Jens Cajuste,SWE,MF,24-294,1999.0,11.3,0.0,16.0,3.0,18.8,1.42,0.27,0.0,0.0,16.5,0.0,0.0,0.0,1.5,1.5,0.09,-1.5,-1.5,https://fbref.com/en/players/928a4a61/Jens-Cajuste
+2023-2024,2024,Napoli,Serie A,Jesper Lindstrøm,DEN,"FW,MF",24-091,2000.0,4.8,0.0,14.0,2.0,14.3,2.93,0.42,0.0,0.0,21.4,0.0,0.0,1.0,0.7,0.7,0.05,-0.7,-0.7,https://fbref.com/en/players/37dc1a48/Jesper-Lindstrom
+2023-2024,2024,Napoli,Serie A,Juan Jesus,BRA,DF,32-355,1991.0,23.5,1.0,8.0,2.0,25.0,0.34,0.09,0.13,0.5,8.9,0.0,0.0,0.0,1.3,1.3,0.16,-0.3,-0.3,https://fbref.com/en/players/79083382/Juan-Jesus
+2023-2024,2024,Napoli,Serie A,Khvicha Kvaratskhelia,GEO,FW,23-108,2001.0,30.4,11.0,128.0,45.0,35.2,4.21,1.48,0.09,0.24,18.8,0.0,0.0,4.0,11.1,11.1,0.09,-0.1,-0.1,https://fbref.com/en/players/dea88efd/Khvicha-Kvaratskhelia
+2023-2024,2024,Napoli,Serie A,Leander Dendoncker,BEL,MF,29-045,1995.0,0.3,0.0,1.0,0.0,0.0,3.75,0.0,0.0,,28.2,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/5a7301ae/Leander-Dendoncker
+2023-2024,2024,Napoli,Serie A,Leo Skiri Østigård,NOR,DF,24-184,1999.0,18.1,1.0,7.0,1.0,14.3,0.39,0.06,0.14,1.0,13.2,0.0,0.0,0.0,0.6,0.6,0.09,0.4,0.4,https://fbref.com/en/players/b35a7399/Leo-Skiri-Ostigard
+2023-2024,2024,Napoli,Serie A,Mathías Olivera,URU,DF,26-212,1997.0,17.4,1.0,12.0,1.0,8.3,0.69,0.06,0.08,1.0,11.7,0.0,0.0,0.0,0.5,0.5,0.05,0.5,0.5,https://fbref.com/en/players/41c12f75/Mathias-Olivera
+2023-2024,2024,Napoli,Serie A,Matteo Politano,ITA,FW,30-301,1993.0,26.2,8.0,72.0,15.0,20.8,2.75,0.57,0.08,0.4,21.5,2.0,3.0,4.0,7.1,4.8,0.07,0.9,1.2,https://fbref.com/en/players/5e861944/Matteo-Politano
+2023-2024,2024,Napoli,Serie A,Mário Rui,POR,DF,33-003,1991.0,13.4,0.0,5.0,2.0,40.0,0.37,0.15,0.0,0.0,31.7,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/0b5a292a/Mario-Rui
+2023-2024,2024,Napoli,Serie A,Natan,BRA,DF,23-114,2001.0,10.6,0.0,6.0,1.0,16.7,0.57,0.09,0.0,0.0,14.1,0.0,0.0,0.0,0.4,0.4,0.07,-0.4,-0.4,https://fbref.com/en/players/94bccc82/Natan
+2023-2024,2024,Napoli,Serie A,Nikita Contini Baranovsky,ITA,GK,28-009,1996.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e95069bb/Nikita-Contini-Baranovsky
+2023-2024,2024,Napoli,Serie A,Pasquale Mazzocchi,ITA,DF,28-308,1995.0,4.8,0.0,5.0,1.0,20.0,1.05,0.21,0.0,0.0,24.5,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/eb0ec070/Pasquale-Mazzocchi
+2023-2024,2024,Napoli,Serie A,Pierluigi Gollini,ITA,GK,29-073,1995.0,7.0,0.0,1.0,0.0,0.0,0.14,0.0,0.0,,12.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/f0f7f62f/Pierluigi-Gollini
+2023-2024,2024,Napoli,Serie A,Piotr Zieliński,POL,MF,30-010,1994.0,21.4,3.0,29.0,8.0,27.6,1.36,0.37,0.07,0.25,21.4,1.0,1.0,3.0,2.6,1.8,0.06,0.4,0.2,https://fbref.com/en/players/a5296e55/Piotr-Zielinski
+2023-2024,2024,Napoli,Serie A,Stanislav Lobotka,SVK,MF,29-187,1994.0,36.5,0.0,14.0,4.0,28.6,0.38,0.11,0.0,0.0,26.9,0.0,0.0,0.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/e1cbb531/Stanislav-Lobotka
+2023-2024,2024,Napoli,Serie A,Victor Osimhen,NGA,FW,25-153,1998.0,22.0,15.0,85.0,36.0,42.4,3.86,1.63,0.14,0.33,13.4,3.0,5.0,0.0,15.4,11.4,0.13,-0.4,0.6,https://fbref.com/en/players/8c90fd7a/Victor-Osimhen
+2023-2024,2024,Roma,Serie A,Andrea Belotti,ITA,FW,30-162,1993.0,7.5,3.0,15.0,8.0,53.3,1.99,1.06,0.2,0.38,13.9,0.0,0.0,0.0,2.4,2.4,0.16,0.6,0.6,https://fbref.com/en/players/d705ba44/Andrea-Belotti
+2023-2024,2024,Roma,Serie A,Angeliño,ESP,DF,27-147,1997.0,12.7,0.0,8.0,2.0,25.0,0.63,0.16,0.0,0.0,24.1,0.0,0.0,0.0,0.2,0.2,0.02,-0.2,-0.2,https://fbref.com/en/players/30941e96/Angelino
+2023-2024,2024,Roma,Serie A,Bryan Cristante,ITA,"MF,DF",29-088,1995.0,36.5,3.0,54.0,8.0,14.8,1.48,0.22,0.06,0.38,17.2,0.0,0.0,0.0,4.0,4.0,0.07,-1.0,-1.0,https://fbref.com/en/players/16657b95/Bryan-Cristante
+2023-2024,2024,Roma,Serie A,Chris Smalling,ENG,DF,34-190,1989.0,4.3,0.0,1.0,1.0,100.0,0.23,0.23,0.0,0.0,7.1,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/b6964eb6/Chris-Smalling
+2023-2024,2024,Roma,Serie A,Dean Huijsen,ESP,DF,19-046,2005.0,5.7,2.0,6.0,2.0,33.3,1.06,0.35,0.33,1.0,11.0,0.0,0.0,0.0,0.4,0.4,0.07,1.6,1.6,https://fbref.com/en/players/87278bce/Dean-Huijsen
+2023-2024,2024,Roma,Serie A,Diego Llorente,ESP,DF,30-288,1993.0,24.1,1.0,9.0,4.0,44.4,0.37,0.17,0.11,0.25,19.8,0.0,0.0,1.0,0.3,0.3,0.04,0.7,0.7,https://fbref.com/en/players/bba30585/Diego-Llorente
+2023-2024,2024,Roma,Serie A,Edoardo Bove,ITA,MF,22-014,2002.0,19.8,0.0,19.0,6.0,31.6,0.96,0.3,0.0,0.0,17.8,0.0,0.0,0.0,2.0,2.0,0.1,-2.0,-2.0,https://fbref.com/en/players/ae94a6c5/Edoardo-Bove
+2023-2024,2024,Roma,Serie A,Gianluca Mancini,ITA,DF,28-043,1996.0,31.9,4.0,19.0,7.0,36.8,0.6,0.22,0.21,0.57,12.2,0.0,0.0,0.0,1.9,1.9,0.1,2.1,2.1,https://fbref.com/en/players/5aa53281/Gianluca-Mancini
+2023-2024,2024,Roma,Serie A,Houssem Aouar,ALG,"MF,FW",25-335,1998.0,8.4,4.0,12.0,7.0,58.3,1.43,0.83,0.33,0.57,13.3,0.0,0.0,0.0,2.3,2.3,0.19,1.7,1.7,https://fbref.com/en/players/a5db0bec/Houssem-Aouar
+2023-2024,2024,Roma,Serie A,João Costa,BRA,"MF,FW",19-063,2005.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/26952edc/Joao-Costa
+2023-2024,2024,Roma,Serie A,Leandro Paredes,ARG,MF,29-336,1994.0,29.3,3.0,29.0,3.0,10.3,0.99,0.1,0.0,0.0,28.6,3.0,3.0,4.0,3.3,1.0,0.03,-0.3,-1.0,https://fbref.com/en/players/dff153a4/Leandro-Paredes
+2023-2024,2024,Roma,Serie A,Leonardo Spinazzola,ITA,DF,31-066,1993.0,14.6,1.0,8.0,3.0,37.5,0.55,0.21,0.13,0.33,23.6,0.0,0.0,0.0,0.2,0.2,0.03,0.8,0.8,https://fbref.com/en/players/3626daea/Leonardo-Spinazzola
+2023-2024,2024,Roma,Serie A,Lorenzo Pellegrini,ITA,MF,27-346,1996.0,20.7,8.0,46.0,19.0,41.3,2.23,0.92,0.15,0.37,19.8,1.0,1.0,5.0,4.8,4.0,0.09,3.2,3.0,https://fbref.com/en/players/4a5a45c7/Lorenzo-Pellegrini
+2023-2024,2024,Roma,Serie A,Mile Svilar,SRB,GK,24-277,1999.0,15.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bcf5058a/Mile-Svilar
+2023-2024,2024,Roma,Serie A,Niccolò Pisilli,ITA,MF,19-250,2004.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c84dcc88/Niccolo-Pisilli
+2023-2024,2024,Roma,Serie A,Nicola Zalewski,POL,"DF,FW",22-128,2002.0,10.8,0.0,16.0,1.0,6.3,1.49,0.09,0.0,0.0,19.8,0.0,0.0,0.0,0.8,0.8,0.05,-0.8,-0.8,https://fbref.com/en/players/45191c29/Nicola-Zalewski
+2023-2024,2024,Roma,Serie A,Obite N'Dicka,CIV,DF,24-284,1999.0,24.1,0.0,9.0,1.0,11.1,0.37,0.04,0.0,0.0,13.2,0.0,0.0,0.0,1.0,1.0,0.11,-1.0,-1.0,https://fbref.com/en/players/441197b8/Obite-NDicka
+2023-2024,2024,Roma,Serie A,Ola Solbakken,NOR,FW,25-266,1998.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/78f13530/Ola-Solbakken
+2023-2024,2024,Roma,Serie A,Paulo Dybala,ARG,"FW,MF",30-197,1993.0,21.8,13.0,52.0,16.0,30.8,2.39,0.74,0.12,0.38,21.2,7.0,7.0,5.0,10.6,5.1,0.1,2.4,0.9,https://fbref.com/en/players/e0921a4f/Paulo-Dybala
+2023-2024,2024,Roma,Serie A,Rasmus Kristensen,DEN,DF,26-324,1997.0,19.4,1.0,9.0,2.0,22.2,0.46,0.1,0.11,0.5,12.0,0.0,0.0,0.0,0.5,0.5,0.06,0.5,0.5,https://fbref.com/en/players/39769cff/Rasmus-Kristensen
+2023-2024,2024,Roma,Serie A,Renato Sanches,POR,MF,26-286,1997.0,1.6,1.0,2.0,1.0,50.0,1.23,0.62,0.5,1.0,19.1,0.0,0.0,0.0,0.1,0.1,0.04,0.9,0.9,https://fbref.com/en/players/032f894e/Renato-Sanches
+2023-2024,2024,Roma,Serie A,Riccardo Pagano,ITA,"MF,DF",19-184,2004.0,0.6,0.0,1.0,0.0,0.0,1.76,0.0,0.0,,22.8,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/b5b9bde7/Riccardo-Pagano
+2023-2024,2024,Roma,Serie A,Rick Karsdorp,NED,DF,29-109,1995.0,13.2,0.0,8.0,1.0,12.5,0.6,0.08,0.0,0.0,16.7,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/9f84febe/Rick-Karsdorp
+2023-2024,2024,Roma,Serie A,Romelu Lukaku,BEL,FW,31-017,1993.0,29.3,13.0,64.0,27.0,42.2,2.18,0.92,0.2,0.48,14.1,0.0,1.0,0.0,9.8,9.0,0.14,3.2,4.0,https://fbref.com/en/players/5eae500a/Romelu-Lukaku
+2023-2024,2024,Roma,Serie A,Rui Patrício,POR,GK,36-105,1988.0,23.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/79b0d6a0/Rui-Patricio
+2023-2024,2024,Roma,Serie A,Sardar Azmoun,IRN,"FW,MF",29-150,1995.0,6.5,3.0,16.0,7.0,43.8,2.46,1.08,0.19,0.43,13.1,0.0,0.0,0.0,2.9,2.9,0.2,0.1,0.1,https://fbref.com/en/players/10549b49/Sardar-Azmoun
+2023-2024,2024,Roma,Serie A,Stephan El Shaarawy,ITA,"FW,DF",31-216,1992.0,19.3,3.0,40.0,10.0,25.0,2.07,0.52,0.08,0.3,19.1,0.0,0.0,1.0,2.5,2.5,0.06,0.5,0.5,https://fbref.com/en/players/d3aaad90/Stephan-El-Shaarawy
+2023-2024,2024,Roma,Serie A,Tammy Abraham,ENG,FW,26-241,1997.0,2.7,1.0,4.0,2.0,50.0,1.49,0.74,0.25,0.5,11.9,0.0,0.0,0.0,0.6,0.6,0.15,0.4,0.4,https://fbref.com/en/players/f586779e/Tammy-Abraham
+2023-2024,2024,Roma,Serie A,Tommaso Baldanzi,ITA,"FW,MF",21-068,2003.0,5.8,0.0,15.0,3.0,20.0,2.61,0.52,0.0,0.0,18.0,0.0,0.0,0.0,0.9,0.9,0.06,-0.9,-0.9,https://fbref.com/en/players/102e2599/Tommaso-Baldanzi
+2023-2024,2024,Roma,Serie A,Zeki Çelik,TUR,DF,27-103,1997.0,7.5,0.0,2.0,1.0,50.0,0.27,0.13,0.0,0.0,11.1,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/31a62dc7/Zeki-Celik
+2023-2024,2024,Salernitana,Serie A,Agustín Martegani,ARG,MF,24-010,2000.0,8.1,1.0,15.0,4.0,26.7,1.85,0.49,0.07,0.25,24.3,0.0,0.0,0.0,0.6,0.6,0.04,0.4,0.4,https://fbref.com/en/players/591bf874/Agustin-Martegani
+2023-2024,2024,Salernitana,Serie A,Alessandro Zanoli,ITA,DF,23-240,2000.0,10.2,0.0,3.0,1.0,33.3,0.29,0.1,0.0,0.0,12.7,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/3b12b11f/Alessandro-Zanoli
+2023-2024,2024,Salernitana,Serie A,Andres Sfait,ROU,"DF,MF",19-173,2004.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4fb7cc15/Andres-Sfait
+2023-2024,2024,Salernitana,Serie A,Antonio Candreva,ITA,"MF,FW",37-092,1987.0,30.6,6.0,64.0,20.0,31.3,2.09,0.65,0.08,0.25,21.2,1.0,1.0,3.0,4.9,4.1,0.06,1.1,0.9,https://fbref.com/en/players/356c9002/Antonio-Candreva
+2023-2024,2024,Salernitana,Serie A,Benoît Costil,FRA,GK,36-332,1987.0,13.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2434f24a/Benoit-Costil
+2023-2024,2024,Salernitana,Serie A,Boulaye Dia,SEN,"FW,MF",27-196,1996.0,12.7,4.0,28.0,9.0,32.1,2.2,0.71,0.11,0.33,16.0,1.0,1.0,0.0,3.9,3.1,0.11,0.1,-0.1,https://fbref.com/en/players/244bc2c8/Boulaye-Dia
+2023-2024,2024,Salernitana,Serie A,Chukwubuikem Ikwuemesi,NGA,FW,22-299,2001.0,11.8,1.0,22.0,8.0,36.4,1.87,0.68,0.05,0.13,16.1,0.0,0.0,0.0,2.4,2.4,0.11,-1.4,-1.4,https://fbref.com/en/players/c6db4f29/Chukwubuikem-Ikwuemesi
+2023-2024,2024,Salernitana,Serie A,Domagoj Bradarić,CRO,DF,24-172,1999.0,30.5,0.0,19.0,4.0,21.1,0.62,0.13,0.0,0.0,22.3,0.0,0.0,0.0,0.8,0.8,0.04,-0.8,-0.8,https://fbref.com/en/players/8bbe2df5/Domagoj-Bradaric
+2023-2024,2024,Salernitana,Serie A,Dylan Bronn,TUN,"DF,MF",28-346,1995.0,0.6,0.0,1.0,0.0,0.0,1.73,0.0,0.0,,13.2,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/edd81e2a/Dylan-Bronn
+2023-2024,2024,Salernitana,Serie A,Emanuel Vignato,ITA,"MF,FW",23-280,2000.0,3.5,0.0,1.0,0.0,0.0,0.29,0.0,0.0,,15.6,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/ec5dae45/Emanuel-Vignato
+2023-2024,2024,Salernitana,Serie A,Emil Bohinen,NOR,MF,25-079,1999.0,5.9,0.0,4.0,0.0,0.0,0.67,0.0,0.0,,24.3,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/c83c203f/Emil-Bohinen
+2023-2024,2024,Salernitana,Serie A,Erik Botheim,NOR,"FW,MF",24-141,2000.0,3.5,0.0,1.0,0.0,0.0,0.28,0.0,0.0,,15.8,0.0,0.0,0.0,0.1,0.1,0.11,-0.1,-0.1,https://fbref.com/en/players/3d13d9e4/Erik-Botheim
+2023-2024,2024,Salernitana,Serie A,Federico Fazio,ARG,DF,37-074,1987.0,15.1,1.0,8.0,2.0,25.0,0.53,0.13,0.13,0.5,11.5,0.0,0.0,0.0,0.4,0.4,0.05,0.6,0.6,https://fbref.com/en/players/4e358a2d/Federico-Fazio
+2023-2024,2024,Salernitana,Serie A,Flavius Daniliuc,AUT,DF,23-033,2001.0,8.3,0.0,2.0,0.0,0.0,0.24,0.0,0.0,,15.4,0.0,0.0,0.0,0.2,0.2,0.12,-0.2,-0.2,https://fbref.com/en/players/7ef972c3/Flavius-Daniliuc
+2023-2024,2024,Salernitana,Serie A,Gerardo Fusco,ITA,FW,19-012,2005.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f83f6de1/Gerardo-Fusco
+2023-2024,2024,Salernitana,Serie A,Giulio Maggiore,ITA,MF,26-079,1998.0,20.0,4.0,23.0,10.0,43.5,1.15,0.5,0.17,0.4,14.2,0.0,0.0,0.0,2.3,2.3,0.1,1.7,1.7,https://fbref.com/en/players/957e4c87/Giulio-Maggiore
+2023-2024,2024,Salernitana,Serie A,Grigoris Kastanos,CYP,"MF,DF",26-121,1998.0,16.4,3.0,30.0,10.0,33.3,1.82,0.61,0.1,0.3,20.6,0.0,0.0,1.0,2.9,2.9,0.1,0.1,0.1,https://fbref.com/en/players/2a82aa85/Grigoris-Kastanos
+2023-2024,2024,Salernitana,Serie A,Guillermo Ochoa,MEX,GK,38-322,1985.0,21.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1e9bde92/Guillermo-Ochoa
+2023-2024,2024,Salernitana,Serie A,Iron Gomis,FRA,MF,24-204,1999.0,1.5,0.0,3.0,1.0,33.3,2.01,0.67,0.0,0.0,17.1,0.0,0.0,0.0,0.6,0.6,0.19,-0.6,-0.6,https://fbref.com/en/players/1d50130f/Iron-Gomis
+2023-2024,2024,Salernitana,Serie A,Jovane Cabral,CPV,"MF,FW",25-351,1998.0,7.5,1.0,25.0,9.0,36.0,3.32,1.19,0.04,0.11,20.2,0.0,0.0,0.0,1.2,1.2,0.05,-0.2,-0.2,https://fbref.com/en/players/e34e086c/Jovane-Cabral
+2023-2024,2024,Salernitana,Serie A,Junior Sambia,FRA,"DF,MF",27-266,1996.0,11.5,1.0,12.0,4.0,33.3,1.05,0.35,0.08,0.25,25.9,0.0,0.0,5.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/24eb7ed6/Junior-Sambia
+2023-2024,2024,Salernitana,Serie A,Jérôme Boateng,GER,DF,35-270,1988.0,2.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2db2fd7b/Jerome-Boateng
+2023-2024,2024,Salernitana,Serie A,Kostas Manolas,GRE,DF,32-351,1991.0,5.4,0.0,2.0,0.0,0.0,0.37,0.0,0.0,,9.9,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/c707411f/Kostas-Manolas
+2023-2024,2024,Salernitana,Serie A,Lassana Coulibaly,MLI,MF,28-050,1996.0,23.1,0.0,13.0,3.0,23.1,0.56,0.13,0.0,0.0,20.5,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/85a44ecc/Lassana-Coulibaly
+2023-2024,2024,Salernitana,Serie A,Lorenzo Pirola,ITA,DF,22-100,2002.0,22.1,1.0,15.0,4.0,26.7,0.68,0.18,0.07,0.25,13.8,0.0,0.0,0.0,0.9,0.9,0.06,0.1,0.1,https://fbref.com/en/players/caec77da/Lorenzo-Pirola
+2023-2024,2024,Salernitana,Serie A,Loum Tchaouna,FRA,"FW,MF",20-265,2003.0,23.3,4.0,44.0,15.0,34.1,1.89,0.64,0.09,0.27,20.3,0.0,0.0,0.0,2.6,2.6,0.06,1.4,1.4,https://fbref.com/en/players/a3c8b4d3/Loum-Tchaouna
+2023-2024,2024,Salernitana,Serie A,Mamadou Coulibaly,SEN,DF,25-117,1999.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c976160c/Mamadou-Coulibaly
+2023-2024,2024,Salernitana,Serie A,Marco Pellegrino,,DF,,,6.1,0.0,2.0,0.0,0.0,0.33,0.0,0.0,,11.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/18950a80/Marco-Pellegrino
+2023-2024,2024,Salernitana,Serie A,Mateusz Łęgowski,POL,MF,21-122,2003.0,12.7,0.0,7.0,1.0,14.3,0.55,0.08,0.0,0.0,20.5,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/75c62731/Mateusz-Legowski
+2023-2024,2024,Salernitana,Serie A,Matteo Lovato,ITA,DF,24-106,2000.0,10.5,0.0,1.0,0.0,0.0,0.1,0.0,0.0,,10.9,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/5fa57166/Matteo-Lovato
+2023-2024,2024,Salernitana,Serie A,Niccolò Pierozzi,ITA,DF,22-261,2001.0,9.7,1.0,8.0,2.0,25.0,0.83,0.21,0.13,0.5,15.8,0.0,0.0,0.0,0.2,0.2,0.03,0.8,0.8,https://fbref.com/en/players/3649ece2/Niccolo-Pierozzi
+2023-2024,2024,Salernitana,Serie A,Norbert Gyömbér,SVK,DF,31-332,1992.0,19.6,0.0,4.0,0.0,0.0,0.2,0.0,0.0,,13.7,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/0be276c6/Norbert-Gyomber
+2023-2024,2024,Salernitana,Serie A,Pasquale Mazzocchi,ITA,DF,28-308,1995.0,14.1,0.0,8.0,1.0,12.5,0.57,0.07,0.0,0.0,28.6,0.0,0.0,1.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/eb0ec070/Pasquale-Mazzocchi
+2023-2024,2024,Salernitana,Serie A,Shon Weissman,ISR,"FW,DF",28-106,1996.0,5.5,1.0,6.0,1.0,16.7,1.09,0.18,0.17,1.0,11.2,0.0,0.0,0.0,1.0,1.0,0.17,0.0,0.0,https://fbref.com/en/players/379dc075/Shon-Weissman
+2023-2024,2024,Salernitana,Serie A,Simeon Nwankwo,NGA,FW,32-023,1992.0,7.6,3.0,13.0,7.0,53.8,1.71,0.92,0.23,0.43,10.6,0.0,0.0,0.0,2.7,2.7,0.21,0.3,0.3,https://fbref.com/en/players/80dbbd10/Simeon-Nwankwo
+2023-2024,2024,Salernitana,Serie A,Toma Bašić,CRO,MF,27-187,1996.0,12.9,0.0,12.0,1.0,8.3,0.93,0.08,0.0,0.0,27.0,0.0,0.0,1.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/80556f08/Toma-Basic
+2023-2024,2024,Salernitana,Serie A,Triantafyllos Pasaridīs,GRE,DF,27-316,1996.0,5.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6416adf0/Triantafyllos-Pasaridis
+2023-2024,2024,Salernitana,Serie A,Trivante Stewart,JAM,"FW,MF",24-069,2000.0,1.1,0.0,2.0,1.0,50.0,1.8,0.9,0.0,0.0,22.7,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/75bd6f48/Trivante-Stewart
+2023-2024,2024,Salernitana,Serie A,Vincenzo Fiorillo,ITA,GK,34-138,1990.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a2565f79/Vincenzo-Fiorillo
+2023-2024,2024,Sassuolo,Serie A,Alessio Cragno,ITA,GK,29-337,1994.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f554e29b/Alessio-Cragno
+2023-2024,2024,Sassuolo,Serie A,Andrea Consigli,ITA,GK,37-124,1987.0,35.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8cabdc1e/Andrea-Consigli
+2023-2024,2024,Sassuolo,Serie A,Andrea Pinamonti,ITA,FW,25-011,1999.0,34.2,11.0,80.0,19.0,23.8,2.34,0.56,0.11,0.47,16.4,2.0,3.0,0.0,8.9,6.6,0.08,2.1,2.4,https://fbref.com/en/players/08aa9cd1/Andrea-Pinamonti
+2023-2024,2024,Sassuolo,Serie A,Armand Lauriente,FRA,FW,25-178,1998.0,32.3,5.0,84.0,30.0,35.7,2.6,0.93,0.06,0.17,21.6,0.0,0.0,11.0,5.7,5.7,0.07,-0.7,-0.7,https://fbref.com/en/players/2d22cea7/Armand-Lauriente
+2023-2024,2024,Sassuolo,Serie A,Cristian Volpato,ITA,"MF,FW",20-197,2003.0,7.2,1.0,12.0,6.0,50.0,1.67,0.84,0.08,0.17,23.2,0.0,0.0,0.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/72f87f25/Cristian-Volpato
+2023-2024,2024,Sassuolo,Serie A,Daniel Boloca,ROU,MF,25-160,1998.0,22.5,1.0,13.0,4.0,30.8,0.58,0.18,0.08,0.25,26.3,0.0,0.0,0.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/85f7ed25/Daniel-Boloca
+2023-2024,2024,Sassuolo,Serie A,Domenico Berardi,ITA,FW,29-303,1994.0,15.9,9.0,46.0,19.0,41.3,2.89,1.19,0.09,0.21,23.3,5.0,5.0,2.0,6.5,2.6,0.06,2.5,1.4,https://fbref.com/en/players/53a0e358/Domenico-Berardi
+2023-2024,2024,Sassuolo,Serie A,Emil Ceide,NOR,"FW,MF",22-270,2001.0,2.0,0.0,2.0,0.0,0.0,1.02,0.0,0.0,,20.3,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/98a84572/Emil-Ceide
+2023-2024,2024,Sassuolo,Serie A,Filippo Missori,ITA,DF,20-067,2004.0,3.0,0.0,4.0,1.0,25.0,1.35,0.34,0.0,0.0,16.6,0.0,0.0,0.0,0.3,0.3,0.07,-0.3,-0.3,https://fbref.com/en/players/2d3d7c0d/Filippo-Missori
+2023-2024,2024,Sassuolo,Serie A,Gian Marco Ferrari,ITA,DF,32-105,1992.0,25.2,1.0,16.0,6.0,37.5,0.63,0.24,0.06,0.17,12.2,0.0,0.0,0.0,1.6,1.6,0.1,-0.6,-0.6,https://fbref.com/en/players/8650af85/Gian-Marco-Ferrari
+2023-2024,2024,Sassuolo,Serie A,Grégoire Defrel,MTQ,"FW,MF",32-348,1991.0,8.4,1.0,12.0,3.0,25.0,1.43,0.36,0.08,0.33,21.5,0.0,0.0,0.0,1.0,1.0,0.08,0.0,0.0,https://fbref.com/en/players/854ee61a/Gregoire-Defrel
+2023-2024,2024,Sassuolo,Serie A,Jeremy Toljan,GER,DF,29-296,1994.0,23.1,0.0,12.0,3.0,25.0,0.52,0.13,0.0,0.0,18.6,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/a96e5dc0/Jeremy-Toljan
+2023-2024,2024,Sassuolo,Serie A,Josh Doig,SCO,DF,22-012,2002.0,14.9,0.0,8.0,2.0,25.0,0.54,0.13,0.0,0.0,20.9,0.0,0.0,0.0,0.2,0.2,0.02,-0.2,-0.2,https://fbref.com/en/players/2f69d881/Josh-Doig
+2023-2024,2024,Sassuolo,Serie A,Justin Kumi,ITA,FW,19-319,2004.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2d5f2ff0/Justin-Kumi
+2023-2024,2024,Sassuolo,Serie A,Kevin Miranda,ITA,DF,21-081,2003.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9bd97418/Kevin-Miranda
+2023-2024,2024,Sassuolo,Serie A,Kristian Thorstvedt,NOR,MF,25-078,1999.0,26.6,6.0,42.0,15.0,35.7,1.58,0.56,0.14,0.4,15.8,0.0,0.0,0.0,4.4,4.4,0.1,1.6,1.6,https://fbref.com/en/players/76ff8d0d/Kristian-Thorstvedt
+2023-2024,2024,Sassuolo,Serie A,Luca Lipani,ITA,MF,19-012,2005.0,4.3,0.0,3.0,1.0,33.3,0.7,0.23,0.0,0.0,13.7,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/1dc5a029/Luca-Lipani
+2023-2024,2024,Sassuolo,Serie A,Marash Kumbulla,ALB,DF,24-112,2000.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a40819d9/Marash-Kumbulla
+2023-2024,2024,Sassuolo,Serie A,Marcus Pedersen,NOR,DF,23-319,2000.0,17.9,0.0,3.0,0.0,0.0,0.17,0.0,0.0,,24.9,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/596cc50e/Marcus-Pedersen
+2023-2024,2024,Sassuolo,Serie A,Martin Erlic,CRO,DF,26-127,1998.0,29.1,1.0,8.0,3.0,37.5,0.28,0.1,0.13,0.33,10.2,0.0,0.0,0.0,1.0,1.0,0.12,0.0,0.0,https://fbref.com/en/players/0fee6bda/Martin-Erlic
+2023-2024,2024,Sassuolo,Serie A,Matheus Henrique,BRA,MF,26-163,1997.0,27.8,2.0,19.0,7.0,36.8,0.68,0.25,0.11,0.29,20.7,0.0,0.0,0.0,2.3,2.3,0.12,-0.3,-0.3,https://fbref.com/en/players/a2d9f138/Matheus-Henrique
+2023-2024,2024,Sassuolo,Serie A,Mattia Viti,ITA,DF,22-127,2002.0,10.9,1.0,4.0,1.0,25.0,0.37,0.09,0.25,1.0,6.3,0.0,0.0,0.0,1.0,1.0,0.24,0.0,0.0,https://fbref.com/en/players/75438a9a/Mattia-Viti
+2023-2024,2024,Sassuolo,Serie A,Matías Viña,URU,DF,26-203,1997.0,11.3,0.0,8.0,2.0,25.0,0.71,0.18,0.0,0.0,22.3,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/08eb3b58/Matias-Vina
+2023-2024,2024,Sassuolo,Serie A,Maxime Lopez,FRA,MF,26-178,1997.0,1.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/20094685/Maxime-Lopez
+2023-2024,2024,Sassuolo,Serie A,Nedim Bajrami,ALB,"MF,FW",25-092,1999.0,14.6,2.0,32.0,9.0,28.1,2.2,0.62,0.06,0.22,21.8,0.0,0.0,3.0,2.5,2.5,0.08,-0.5,-0.5,https://fbref.com/en/players/f42d6c13/Nedim-Bajrami
+2023-2024,2024,Sassuolo,Serie A,Pedro Obiang,EQG,MF,32-064,1992.0,5.0,0.0,2.0,0.0,0.0,0.4,0.0,0.0,,28.8,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/ba1e04b3/Pedro-Obiang
+2023-2024,2024,Sassuolo,Serie A,Ruan,BRA,DF,24-358,1999.0,16.8,0.0,7.0,2.0,28.6,0.42,0.12,0.0,0.0,10.6,0.0,0.0,0.0,0.5,0.5,0.07,-0.5,-0.5,https://fbref.com/en/players/a378a02a/Ruan
+2023-2024,2024,Sassuolo,Serie A,Samu Castillejo,ESP,"FW,MF",29-133,1995.0,6.0,0.0,6.0,2.0,33.3,1.01,0.34,0.0,0.0,16.6,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/130a7a3f/Samu-Castillejo
+2023-2024,2024,Sassuolo,Serie A,Samuele Mulattieri,ITA,"FW,MF",23-236,2000.0,5.1,0.0,13.0,5.0,38.5,2.53,0.97,0.0,0.0,11.5,0.0,0.0,0.0,1.6,1.6,0.12,-1.6,-1.6,https://fbref.com/en/players/30297946/Samuele-Mulattieri
+2023-2024,2024,Sassuolo,Serie A,Uroš Račić,SRB,MF,26-074,1998.0,9.1,1.0,17.0,4.0,23.5,1.87,0.44,0.06,0.25,24.3,0.0,0.0,2.0,0.8,0.8,0.05,0.2,0.2,https://fbref.com/en/players/faed84db/Uros-Racic
+2023-2024,2024,Torino,Serie A,Adam Masina,MAR,DF,30-149,1994.0,11.4,0.0,5.0,1.0,20.0,0.44,0.09,0.0,0.0,13.4,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/de0f152c/Adam-Masina
+2023-2024,2024,Torino,Serie A,Adrien Tameze,CMR,"DF,MF",30-116,1994.0,23.8,0.0,9.0,0.0,0.0,0.38,0.0,0.0,,13.0,0.0,0.0,0.0,0.7,0.7,0.08,-0.7,-0.7,https://fbref.com/en/players/8da74c05/Adrien-Tameze
+2023-2024,2024,Torino,Serie A,Alessandro Buongiorno,ITA,DF,24-359,1999.0,28.1,3.0,13.0,6.0,46.2,0.46,0.21,0.23,0.5,9.5,0.0,0.0,0.0,1.6,1.6,0.12,1.4,1.4,https://fbref.com/en/players/4ae67f27/Alessandro-Buongiorno
+2023-2024,2024,Torino,Serie A,Alessandro Dellavalle,ITA,DF,20-019,2004.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/227f25be/Alessandro-Dellavalle
+2023-2024,2024,Torino,Serie A,Antonio Sanabria,PAR,"FW,MF",28-087,1996.0,23.7,5.0,52.0,14.0,26.9,2.19,0.59,0.06,0.21,12.7,2.0,2.0,0.0,9.3,7.7,0.15,-4.3,-4.7,https://fbref.com/en/players/0a447501/Antonio-Sanabria
+2023-2024,2024,Torino,Serie A,Brandon Soppy,FRA,DF,22-099,2002.0,2.0,0.0,1.0,0.0,0.0,0.51,0.0,0.0,,25.1,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/28f66c2e/Brandon-Soppy
+2023-2024,2024,Torino,Serie A,David Okereke,NGA,"FW,MF",26-275,1997.0,2.8,0.0,8.0,5.0,62.5,2.86,1.79,0.0,0.0,19.8,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/d125f22f/David-Okereke
+2023-2024,2024,Torino,Serie A,David Zima,CZE,DF,23-204,2000.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/acf7e795/David-Zima
+2023-2024,2024,Torino,Serie A,Demba Seck,SEN,MF,23-110,2001.0,4.7,0.0,9.0,2.0,22.2,1.91,0.42,0.0,0.0,17.6,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/16463a79/Demba-Seck
+2023-2024,2024,Torino,Serie A,Duván Zapata,COL,FW,33-059,1991.0,32.0,12.0,99.0,38.0,38.4,3.09,1.19,0.12,0.32,13.3,0.0,0.0,0.0,10.9,10.9,0.11,1.1,1.1,https://fbref.com/en/players/d3de9af0/Duvan-Zapata
+2023-2024,2024,Torino,Serie A,Gvidas Gineitis,LTU,MF,20-045,2004.0,6.0,0.0,9.0,2.0,22.2,1.51,0.33,0.0,0.0,26.8,0.0,0.0,3.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/548bd0de/Gvidas-Gineitis
+2023-2024,2024,Torino,Serie A,Ivan Ilić,SRB,MF,23-074,2001.0,23.3,3.0,27.0,11.0,40.7,1.16,0.47,0.11,0.27,22.4,0.0,0.0,6.0,2.1,2.1,0.08,0.9,0.9,https://fbref.com/en/players/bb376bed/Ivan-Ilic
+2023-2024,2024,Torino,Serie A,Karol Linetty,POL,MF,29-118,1995.0,20.6,0.0,16.0,1.0,6.3,0.78,0.05,0.0,0.0,25.4,0.0,0.0,0.0,0.5,0.5,0.03,-0.5,-0.5,https://fbref.com/en/players/d023d70f/Karol-Linetty
+2023-2024,2024,Torino,Serie A,Koffi Djidji,CIV,DF,31-182,1992.0,8.4,0.0,2.0,0.0,0.0,0.24,0.0,0.0,,23.0,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/933d3b51/Koffi-Djidji
+2023-2024,2024,Torino,Serie A,Luca Gemello,ITA,GK,23-332,2000.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/53e494ec/Luca-Gemello
+2023-2024,2024,Torino,Serie A,Matteo Lovato,ITA,DF,24-106,2000.0,6.0,0.0,1.0,0.0,0.0,0.17,0.0,0.0,,12.4,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/5fa57166/Matteo-Lovato
+2023-2024,2024,Torino,Serie A,Mërgim Vojvoda,KVX,DF,29-119,1995.0,15.3,0.0,9.0,4.0,44.4,0.59,0.26,0.0,0.0,21.0,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/be2706c0/Mergim-Vojvoda
+2023-2024,2024,Torino,Serie A,Nemanja Radonjić,SRB,"MF,FW",28-105,1996.0,4.2,3.0,12.0,5.0,41.7,2.89,1.2,0.25,0.6,16.6,0.0,0.0,0.0,1.7,1.7,0.14,1.3,1.3,https://fbref.com/en/players/0630eb63/Nemanja-Radonjic
+2023-2024,2024,Torino,Serie A,Nikola Vlašić,CRO,"MF,FW",26-239,1997.0,29.0,3.0,46.0,11.0,23.9,1.59,0.38,0.07,0.27,20.1,0.0,0.0,1.0,2.4,2.4,0.05,0.6,0.6,https://fbref.com/en/players/aa8e289e/Nikola-Vlasic
+2023-2024,2024,Torino,Serie A,Perr Schuurs,NED,DF,24-186,1999.0,8.6,1.0,7.0,1.0,14.3,0.82,0.12,0.14,1.0,25.5,0.0,0.0,0.0,0.7,0.7,0.1,0.3,0.3,https://fbref.com/en/players/e613313c/Perr-Schuurs
+2023-2024,2024,Torino,Serie A,Pietro Pellegri,ITA,FW,23-074,2001.0,8.4,1.0,13.0,4.0,30.8,1.55,0.48,0.08,0.25,10.2,0.0,0.0,0.0,1.0,1.0,0.08,0.0,0.0,https://fbref.com/en/players/a44d3a3c/Pietro-Pellegri
+2023-2024,2024,Torino,Serie A,Raoul Bellanova,ITA,DF,24-013,2000.0,33.8,1.0,32.0,3.0,9.4,0.95,0.09,0.03,0.33,16.6,0.0,0.0,0.0,2.0,2.0,0.06,-1.0,-1.0,https://fbref.com/en/players/e3756e72/Raoul-Bellanova
+2023-2024,2024,Torino,Serie A,Ricardo Rodríguez,SUI,DF,31-279,1992.0,30.8,1.0,11.0,2.0,18.2,0.36,0.06,0.09,0.5,27.2,0.0,0.0,2.0,0.3,0.3,0.03,0.7,0.7,https://fbref.com/en/players/7f78ad23/Ricardo-Rodriguez
+2023-2024,2024,Torino,Serie A,Saba Sazonov,GEO,DF,22-119,2002.0,4.0,0.0,1.0,0.0,0.0,0.25,0.0,0.0,,3.0,0.0,0.0,0.0,0.2,0.2,0.16,-0.2,-0.2,https://fbref.com/en/players/645dffbf/Saba-Sazonov
+2023-2024,2024,Torino,Serie A,Samuele Ricci,ITA,MF,22-283,2001.0,26.6,1.0,30.0,5.0,16.7,1.13,0.19,0.03,0.2,22.7,0.0,0.0,0.0,1.3,1.3,0.04,-0.3,-0.3,https://fbref.com/en/players/9823be92/Samuele-Ricci
+2023-2024,2024,Torino,Serie A,Simone Verdi,ITA,FW,31-323,1992.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0375723e/Simone-Verdi
+2023-2024,2024,Torino,Serie A,Valentino Lazaro,AUT,"DF,MF",28-067,1996.0,22.2,0.0,17.0,4.0,23.5,0.77,0.18,0.0,0.0,16.2,0.0,0.0,3.0,1.7,1.7,0.1,-1.7,-1.7,https://fbref.com/en/players/016ff750/Valentino-Lazaro
+2023-2024,2024,Torino,Serie A,Vanja Milinković-Savić,SRB,GK,27-100,1997.0,36.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9fa26bc2/Vanja-Milinkovic-Savic
+2023-2024,2024,Torino,Serie A,Yann Karamoh,FRA,"MF,FW",25-327,1998.0,1.8,0.0,2.0,1.0,50.0,1.11,0.56,0.0,0.0,14.0,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/8b66d9cc/Yann-Karamoh
+2023-2024,2024,Torino,Serie A,Zanos Savva,CYP,"DF,MF",18-186,2005.0,0.3,1.0,1.0,1.0,100.0,3.21,3.21,1.0,1.0,8.2,0.0,0.0,0.0,0.2,0.2,0.16,0.8,0.8,https://fbref.com/en/players/82f8d2f4/Zanos-Savva
+2023-2024,2024,Udinese,Serie A,Adam Masina,MAR,DF,30-149,1994.0,0.7,0.0,1.0,1.0,100.0,1.41,1.41,0.0,0.0,21.9,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/de0f152c/Adam-Masina
+2023-2024,2024,Udinese,Serie A,Antonio Tikvić,CRO,DF,20-039,2004.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d1ac669b/Antonio-Tikvic
+2023-2024,2024,Udinese,Serie A,Axel Guessand,FRA,DF,19-206,2004.0,0.5,0.0,1.0,0.0,0.0,2.0,0.0,0.0,,12.5,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/e04dca4a/Axel-Guessand
+2023-2024,2024,Udinese,Serie A,Beto,GNB,FW,26-120,1998.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ed5c0319/Beto
+2023-2024,2024,Udinese,Serie A,Brenner,BRA,"MF,FW",24-135,2000.0,2.1,0.0,4.0,2.0,50.0,1.9,0.95,0.0,0.0,15.9,0.0,0.0,0.0,0.4,0.4,0.1,-0.4,-0.4,https://fbref.com/en/players/279508bf/Brenner
+2023-2024,2024,Udinese,Serie A,Christian Kabasele,BEL,DF,33-096,1991.0,9.6,1.0,7.0,2.0,28.6,0.73,0.21,0.14,0.5,9.0,0.0,0.0,0.0,1.2,1.2,0.17,-0.2,-0.2,https://fbref.com/en/players/914ab9a1/Christian-Kabasele
+2023-2024,2024,Udinese,Serie A,Domingos Quina,POR,MF,24-194,1999.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/41fb0f4e/Domingos-Quina
+2023-2024,2024,Udinese,Serie A,Enzo Ebosse,CMR,DF,25-080,1999.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9ba7b4fa/Enzo-Ebosse
+2023-2024,2024,Udinese,Serie A,Festy Ebosele,IRL,DF,21-302,2002.0,18.9,0.0,16.0,5.0,31.3,0.85,0.26,0.0,0.0,21.1,0.0,0.0,0.0,0.8,0.8,0.05,-0.8,-0.8,https://fbref.com/en/players/dbfa4f16/Festy-Ebosele
+2023-2024,2024,Udinese,Serie A,Florian Thauvin,FRA,FW,31-125,1993.0,19.0,5.0,47.0,14.0,29.8,2.47,0.74,0.09,0.29,18.2,1.0,1.0,4.0,4.7,3.9,0.08,0.3,0.1,https://fbref.com/en/players/2b9fdeea/Florian-Thauvin
+2023-2024,2024,Udinese,Serie A,Hassane Kamara,CIV,DF,30-086,1994.0,24.7,1.0,26.0,8.0,30.8,1.05,0.32,0.04,0.13,20.9,0.0,0.0,0.0,1.9,1.9,0.07,-0.9,-0.9,https://fbref.com/en/players/19a12bed/Hassane-Kamara
+2023-2024,2024,Udinese,Serie A,Isaac Success,NGA,"FW,MF",28-144,1996.0,9.8,1.0,18.0,4.0,22.2,1.84,0.41,0.06,0.25,16.9,0.0,1.0,0.0,2.7,1.9,0.11,-1.7,-0.9,https://fbref.com/en/players/f573a8bf/Isaac-Success
+2023-2024,2024,Udinese,Serie A,Jaka Bijol,SVN,DF,25-115,1999.0,23.2,0.0,15.0,2.0,13.3,0.65,0.09,0.0,0.0,9.1,0.0,0.0,0.0,1.9,1.9,0.13,-1.9,-1.9,https://fbref.com/en/players/6fdac234/Jaka-Bijol
+2023-2024,2024,Udinese,Serie A,Jordan Zemura,ZIM,DF,24-198,1999.0,11.5,1.0,5.0,3.0,60.0,0.43,0.26,0.2,0.33,13.0,0.0,0.0,0.0,0.8,0.8,0.16,0.2,0.2,https://fbref.com/en/players/e8271ad9/Jordan-Zemura
+2023-2024,2024,Udinese,Serie A,João Ferreira,POR,DF,23-069,2001.0,20.2,0.0,3.0,0.0,0.0,0.15,0.0,0.0,,17.1,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/fb37a645/Joao-Ferreira
+2023-2024,2024,Udinese,Serie A,Keinan Davis,ENG,"FW,MF",26-107,1998.0,2.1,1.0,6.0,3.0,50.0,2.9,1.45,0.17,0.33,14.9,0.0,0.0,0.0,0.5,0.5,0.08,0.5,0.5,https://fbref.com/en/players/9deaf2c8/Keinan-Davis
+2023-2024,2024,Udinese,Serie A,Kingsley Ehizibue,NED,DF,29-005,1995.0,10.6,0.0,18.0,3.0,16.7,1.7,0.28,0.0,0.0,18.5,0.0,0.0,0.0,1.3,1.3,0.07,-1.3,-1.3,https://fbref.com/en/players/76b2817e/Kingsley-Ehizibue
+2023-2024,2024,Udinese,Serie A,Lautaro Gianetti,ARG,DF,30-199,1993.0,7.0,1.0,3.0,2.0,66.7,0.43,0.29,0.33,0.5,9.7,0.0,0.0,0.0,0.4,0.4,0.13,0.6,0.6,https://fbref.com/en/players/e08ac719/Lautaro-Gianetti
+2023-2024,2024,Udinese,Serie A,Lazar Samardzic,SRB,MF,22-096,2002.0,26.4,6.0,56.0,16.0,28.6,2.12,0.61,0.09,0.31,25.7,1.0,1.0,13.0,3.5,2.8,0.05,2.5,2.2,https://fbref.com/en/players/217c93a1/Lazar-Samardzic
+2023-2024,2024,Udinese,Serie A,Lorenzo Lucca,ITA,FW,23-263,2000.0,28.8,8.0,61.0,25.0,41.0,2.12,0.87,0.13,0.32,12.9,0.0,0.0,1.0,7.8,7.8,0.13,0.2,0.2,https://fbref.com/en/players/83c06f3a/Lorenzo-Lucca
+2023-2024,2024,Udinese,Serie A,Maduka Okoye,NGA,GK,24-276,1999.0,21.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ab5c36dd/Maduka-Okoye
+2023-2024,2024,Udinese,Serie A,Marco Silvestri,ITA,GK,33-089,1991.0,17.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0d422df7/Marco-Silvestri
+2023-2024,2024,Udinese,Serie A,Marley Aké,FRA,FW,23-146,2001.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/414e1f69/Marley-Ake
+2023-2024,2024,Udinese,Serie A,Martín Payero,ARG,MF,25-262,1998.0,20.0,2.0,38.0,8.0,21.1,1.9,0.4,0.05,0.25,22.9,0.0,0.0,1.0,1.5,1.5,0.04,0.5,0.5,https://fbref.com/en/players/bdbff2b5/Martin-Payero
+2023-2024,2024,Udinese,Serie A,Nehuén Pérez,ARG,DF,23-341,2000.0,36.0,0.0,20.0,2.0,10.0,0.56,0.06,0.0,0.0,12.3,0.0,0.0,0.0,1.3,1.3,0.07,-1.3,-1.3,https://fbref.com/en/players/f7c491f1/Nehuen-Perez
+2023-2024,2024,Udinese,Serie A,Oier Zarraga,ESP,MF,25-147,1999.0,4.5,2.0,6.0,2.0,33.3,1.34,0.45,0.33,1.0,19.7,0.0,0.0,0.0,0.6,0.6,0.1,1.4,1.4,https://fbref.com/en/players/968a1c2f/Oier-Zarraga
+2023-2024,2024,Udinese,Serie A,Roberto Pereyra,ARG,"FW,MF",33-144,1991.0,20.6,4.0,26.0,8.0,30.8,1.26,0.39,0.12,0.38,15.9,1.0,1.0,0.0,3.5,2.7,0.11,0.5,0.3,https://fbref.com/en/players/75f2c59f/Roberto-Pereyra
+2023-2024,2024,Udinese,Serie A,Sandi Lovrić,SVN,MF,26-063,1998.0,22.1,1.0,43.0,12.0,27.9,1.95,0.54,0.02,0.08,22.1,0.0,0.0,2.0,3.5,3.5,0.08,-2.5,-2.5,https://fbref.com/en/players/966eea58/Sandi-Lovric
+2023-2024,2024,Udinese,Serie A,Simone Pafundi,ITA,MF,18-106,2006.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8daee720/Simone-Pafundi
+2023-2024,2024,Udinese,Serie A,Thomas Kristensen,DEN,DF,22-134,2002.0,23.3,0.0,10.0,3.0,30.0,0.43,0.13,0.0,0.0,11.2,0.0,0.0,0.0,1.1,1.1,0.11,-1.1,-1.1,https://fbref.com/en/players/fadf9a05/Thomas-Kristensen
+2023-2024,2024,Udinese,Serie A,Vivaldo Semedo,POR,FW,19-123,2005.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b6baba31/Vivaldo-Semedo
+2023-2024,2024,Udinese,Serie A,Walace,BRA,MF,29-056,1995.0,36.0,2.0,27.0,9.0,33.3,0.75,0.25,0.07,0.22,27.3,0.0,0.0,0.0,0.8,0.8,0.03,1.2,1.2,https://fbref.com/en/players/26db8853/Walace

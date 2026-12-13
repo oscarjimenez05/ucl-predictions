@@ -1,0 +1,552 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2011-2012,2012,Athletic Club,La Liga,Ander Herrera,ESP,MF,21,1989.0,23.7,1.0,,10.0,,,0.42,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/436a9dd0/Ander-Herrera
+2011-2012,2012,Athletic Club,La Liga,Ander Iturraspe,ESP,MF,22,1989.0,30.2,1.0,,2.0,,,0.07,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6dce77a5/Ander-Iturraspe
+2011-2012,2012,Athletic Club,La Liga,Andoni Iraola,ESP,"DF,MF",29,1982.0,32.7,1.0,,4.0,,,0.12,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4bbed41/Andoni-Iraola
+2011-2012,2012,Athletic Club,La Liga,Borja Ekiza,ESP,DF,23,1988.0,13.9,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6465e1c9/Borja-Ekiza
+2011-2012,2012,Athletic Club,La Liga,Carlos Gurpegui,ESP,"DF,MF",30,1980.0,5.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6920be59/Carlos-Gurpegui
+2011-2012,2012,Athletic Club,La Liga,David López,ESP,MF,28,1982.0,4.5,1.0,,5.0,,,1.1,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/a698164e/David-Lopez
+2011-2012,2012,Athletic Club,La Liga,Fernando Amorebieta,VEN,DF,26,1985.0,25.9,3.0,,4.0,,,0.15,,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2bbc0ec/Fernando-Amorebieta
+2011-2012,2012,Athletic Club,La Liga,Fernando Llorente,ESP,FW,26,1985.0,24.8,17.0,,43.0,,,1.73,,0.4,,0.0,1.0,,,,,,,https://fbref.com/en/players/82dbf623/Fernando-Llorente
+2011-2012,2012,Athletic Club,La Liga,Gaizka Toquero,ESP,"FW,MF",26,1984.0,17.3,4.0,,10.0,,,0.58,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/b78144a6/Gaizka-Toquero
+2011-2012,2012,Athletic Club,La Liga,Gorka Iraizoz,ESP,GK,30,1981.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/26f2473f/Gorka-Iraizoz
+2011-2012,2012,Athletic Club,La Liga,Ibai Gómez,ESP,"FW,MF",21,1989.0,9.9,0.0,,11.0,,,1.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d2a3d5f/Ibai-Gomez
+2011-2012,2012,Athletic Club,La Liga,Igor Gabilondo,ESP,MF,32,1979.0,8.3,2.0,,4.0,,,0.48,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ce0dff0/Igor-Gabilondo
+2011-2012,2012,Athletic Club,La Liga,Igor Martínez,ESP,"FW,MF",22,1989.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c68990c2/Igor-Martinez
+2011-2012,2012,Athletic Club,La Liga,Iker Muniain,ESP,"FW,MF",18,1992.0,29.4,2.0,,21.0,,,0.71,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/c05dfb74/Iker-Muniain
+2011-2012,2012,Athletic Club,La Liga,Iñigo Pérez,ESP,MF,23,1988.0,11.0,0.0,,5.0,,,0.45,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bc61cc65/Inigo-Perez
+2011-2012,2012,Athletic Club,La Liga,Javi Martínez,ESP,"DF,MF",22,1988.0,28.4,4.0,,10.0,,,0.35,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f97771d/Javi-Martinez
+2011-2012,2012,Athletic Club,La Liga,Jon Aurtenetxe,ESP,DF,19,1992.0,27.7,1.0,,5.0,,,0.18,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/74b0e3ce/Jon-Aurtenetxe
+2011-2012,2012,Athletic Club,La Liga,Jonás Ramalho,ESP,DF,18,1993.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/be3a0121/Jonas-Ramalho
+2011-2012,2012,Athletic Club,La Liga,Markel Susaeta,ESP,"FW,MF",23,1987.0,33.0,6.0,,26.0,,,0.79,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/6fd1ba62/Markel-Susaeta
+2011-2012,2012,Athletic Club,La Liga,Mikel San José,ESP,"DF,MF",22,1989.0,18.2,2.0,,7.0,,,0.38,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/003a5c72/Mikel-San-Jose
+2011-2012,2012,Athletic Club,La Liga,Raúl Fernández,ESP,GK,23,1988.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6fb59070/Raul-Fernandez
+2011-2012,2012,Athletic Club,La Liga,Óscar de Marcos,ESP,"DF,FW",22,1989.0,32.4,4.0,,15.0,,,0.46,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f323c71/Oscar-de-Marcos
+2011-2012,2012,Atlético Madrid,La Liga,Adrián López,ESP,FW,23,1988.0,27.8,7.0,,30.0,,,1.08,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/88a359d4/Adrian-Lopez
+2011-2012,2012,Atlético Madrid,La Liga,Antonio López,ESP,"DF,MF",29,1981.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e55190d5/Antonio-Lopez
+2011-2012,2012,Atlético Madrid,La Liga,Arda Turan,TUR,"FW,MF",24,1987.0,23.9,3.0,,19.0,,,0.8,,0.16,,0.0,0.0,,,,,,,https://fbref.com/en/players/017ab4d4/Arda-Turan
+2011-2012,2012,Atlético Madrid,La Liga,Diego,BRA,MF,26,1985.0,24.3,3.0,,22.0,,,0.91,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/255a478a/Diego
+2011-2012,2012,Atlético Madrid,La Liga,Diego Godín,URU,DF,25,1986.0,25.1,2.0,,8.0,,,0.32,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc4f85b1/Diego-Godin
+2011-2012,2012,Atlético Madrid,La Liga,Eduardo Salvio,ARG,"FW,MF",21,1990.0,18.0,3.0,,18.0,,,1.0,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f424f35/Eduardo-Salvio
+2011-2012,2012,Atlético Madrid,La Liga,Filipe Luís,BRA,DF,25,1985.0,36.0,0.0,,6.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4ed2628/Filipe-Luis
+2011-2012,2012,Atlético Madrid,La Liga,Fran Mérida,ESP,MF,21,1990.0,0.8,0.0,,2.0,,,2.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e50f929/Fran-Merida
+2011-2012,2012,Atlético Madrid,La Liga,Gabi,ESP,MF,28,1983.0,29.1,2.0,,13.0,,,0.45,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/65d750b5/Gabi
+2011-2012,2012,Atlético Madrid,La Liga,José Antonio Reyes,ESP,MF,27,1983.0,7.9,0.0,,11.0,,,1.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/19058f02/Jose-Antonio-Reyes
+2011-2012,2012,Atlético Madrid,La Liga,Juanfran,ESP,"DF,MF",26,1985.0,22.9,0.0,,3.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfd8d664/Juanfran
+2011-2012,2012,Atlético Madrid,La Liga,Koke,ESP,MF,19,1992.0,12.0,2.0,,7.0,,,0.58,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/55126f3b/Koke
+2011-2012,2012,Atlético Madrid,La Liga,Luis Amaranto Perea,COL,DF,32,1979.0,12.3,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff1988a5/Luis-Amaranto-Perea
+2011-2012,2012,Atlético Madrid,La Liga,Mario Suárez,ESP,MF,24,1987.0,21.7,0.0,,5.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7106f0a0/Mario-Suarez
+2011-2012,2012,Atlético Madrid,La Liga,Miranda,BRA,DF,26,1984.0,25.5,1.0,,2.0,,,0.08,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/314f2124/Miranda
+2011-2012,2012,Atlético Madrid,La Liga,Paulo Assunção,BRA,MF,31,1980.0,5.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/41b7a8cf/Paulo-Assuncao
+2011-2012,2012,Atlético Madrid,La Liga,Pedro Martín,ESP,FW,19,1992.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/99ee29b5/Pedro-Martin
+2011-2012,2012,Atlético Madrid,La Liga,Pizzi,POR,"FW,MF",21,1989.0,2.7,1.0,,5.0,,,1.84,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/96094cbc/Pizzi
+2011-2012,2012,Atlético Madrid,La Liga,Radamel Falcao,COL,FW,25,1986.0,32.6,24.0,,67.0,,,2.06,,0.28,,5.0,6.0,,,,,,,https://fbref.com/en/players/66116290/Radamel-Falcao
+2011-2012,2012,Atlético Madrid,La Liga,Sergio Asenjo,ESP,GK,22,1989.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f0ea33f/Sergio-Asenjo
+2011-2012,2012,Atlético Madrid,La Liga,Sílvio,POR,DF,23,1987.0,7.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ec6e2549/Silvio
+2011-2012,2012,Atlético Madrid,La Liga,Thibaut Courtois,BEL,GK,19,1992.0,36.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1840e36d/Thibaut-Courtois
+2011-2012,2012,Atlético Madrid,La Liga,Tiago Mendes,POR,MF,30,1981.0,19.0,0.0,,6.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e0f7b89/Tiago-Mendes
+2011-2012,2012,Atlético Madrid,La Liga,Álvaro Domínguez,ESP,DF,22,1989.0,22.6,3.0,,7.0,,,0.31,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd0a9411/Alvaro-Dominguez
+2011-2012,2012,Barcelona,La Liga,Adriano,BRA,"DF,MF",26,1984.0,19.1,1.0,,10.0,,,0.52,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d8586c4/Adriano
+2011-2012,2012,Barcelona,La Liga,Alexis Sánchez,CHI,"FW,MF",22,1988.0,18.5,12.0,,27.0,,,1.46,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c0f8e9e/Alexis-Sanchez
+2011-2012,2012,Barcelona,La Liga,Andreu Fontàs,ESP,DF,21,1989.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f138d5a/Andreu-Fontas
+2011-2012,2012,Barcelona,La Liga,Andrés Iniesta,ESP,MF,27,1984.0,20.6,2.0,,17.0,,,0.83,,0.12,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfd65a29/Andres-Iniesta
+2011-2012,2012,Barcelona,La Liga,Carles Puyol,ESP,DF,33,1978.0,21.2,3.0,,5.0,,,0.24,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c0bda9b/Carles-Puyol
+2011-2012,2012,Barcelona,La Liga,Cesc Fàbregas,ESP,"FW,MF",24,1987.0,21.5,9.0,,28.0,,,1.31,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/33508c78/Cesc-Fabregas
+2011-2012,2012,Barcelona,La Liga,Cristian Tello,ESP,"FW,MF",19,1991.0,5.1,3.0,,9.0,,,1.78,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/72a99e38/Cristian-Tello
+2011-2012,2012,Barcelona,La Liga,Dani Alves,BRA,"DF,MF",28,1983.0,29.7,2.0,,8.0,,,0.27,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c9e99e49/Dani-Alves
+2011-2012,2012,Barcelona,La Liga,David Villa,ESP,"FW,MF",29,1981.0,10.0,5.0,,16.0,,,1.6,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/ade08a67/David-Villa
+2011-2012,2012,Barcelona,La Liga,Gerard Deulofeu,ESP,"FW,MF",17,1994.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/39583cfd/Gerard-Deulofeu
+2011-2012,2012,Barcelona,La Liga,Gerard Piqué,ESP,DF,24,1987.0,16.4,2.0,,8.0,,,0.49,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/adfc9123/Gerard-Pique
+2011-2012,2012,Barcelona,La Liga,Ibrahim Afellay,NED,"FW,MF",25,1986.0,1.3,0.0,,1.0,,,0.78,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a8c6673/Ibrahim-Afellay
+2011-2012,2012,Barcelona,La Liga,Isaac Cuenca,ESP,"FW,MF",20,1991.0,12.0,2.0,,7.0,,,0.59,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/24e9421b/Isaac-Cuenca
+2011-2012,2012,Barcelona,La Liga,Javier Mascherano,ARG,"DF,MF",27,1984.0,30.4,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5070881b/Javier-Mascherano
+2011-2012,2012,Barcelona,La Liga,Jonathan dos Santos,MEX,MF,21,1990.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/91872dec/Jonathan-dos-Santos
+2011-2012,2012,Barcelona,La Liga,José Manuel Pinto,ESP,GK,35,1975.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a3cd9b7/Jose-Manuel-Pinto
+2011-2012,2012,Barcelona,La Liga,Lionel Messi,ARG,"FW,MF",24,1987.0,36.3,50.0,,114.0,,,3.14,,0.35,,10.0,11.0,,,,,,,https://fbref.com/en/players/d70ce98e/Lionel-Messi
+2011-2012,2012,Barcelona,La Liga,Marc Bartra,ESP,DF,20,1991.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b742cc0d/Marc-Bartra
+2011-2012,2012,Barcelona,La Liga,Marc Muniesa,ESP,"DF,MF",19,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4db76f57/Marc-Muniesa
+2011-2012,2012,Barcelona,La Liga,Martín Montoya,ESP,DF,20,1991.0,4.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5cec2487/Martin-Montoya
+2011-2012,2012,Barcelona,La Liga,Maxwell,BRA,DF,29,1981.0,4.7,0.0,,1.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f08cece/Maxwell
+2011-2012,2012,Barcelona,La Liga,Pedro,ESP,"FW,MF",24,1987.0,18.0,5.0,,25.0,,,1.39,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ca7254a/Pedro
+2011-2012,2012,Barcelona,La Liga,Sergi Roberto,ESP,"DF,MF",19,1992.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/335fa267/Sergi-Roberto
+2011-2012,2012,Barcelona,La Liga,Sergio Busquets,ESP,MF,23,1988.0,27.0,1.0,,4.0,,,0.15,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ab0ea87/Sergio-Busquets
+2011-2012,2012,Barcelona,La Liga,Seydou Keita,MLI,MF,31,1980.0,15.0,3.0,,7.0,,,0.47,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/500c4e9b/Seydou-Keita
+2011-2012,2012,Barcelona,La Liga,Thiago Alcántara,ESP,MF,20,1991.0,20.3,2.0,,10.0,,,0.49,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/77e84962/Thiago-Alcantara
+2011-2012,2012,Barcelona,La Liga,Víctor Valdés,ESP,GK,29,1982.0,35.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e029e404/Victor-Valdes
+2011-2012,2012,Barcelona,La Liga,Xavi,ESP,MF,31,1980.0,24.0,10.0,,18.0,,,0.75,,0.56,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1b4188c/Xavi
+2011-2012,2012,Barcelona,La Liga,Éric Abidal,FRA,DF,31,1979.0,19.6,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/016828bd/Eric-Abidal
+2011-2012,2012,Betis,La Liga,Alejandro Pozuelo,ESP,"FW,MF",19,1991.0,11.4,2.0,,3.0,,,0.26,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e1280ff/Alejandro-Pozuelo
+2011-2012,2012,Betis,La Liga,Antonio Amaya,ESP,DF,28,1983.0,10.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfe5ba41/Antonio-Amaya
+2011-2012,2012,Betis,La Liga,Beñat Etxebarria,ESP,MF,24,1987.0,29.2,6.0,,27.0,,,0.93,,0.19,,1.0,1.0,,,,,,,https://fbref.com/en/players/b037bd4f/Benat-Etxebarria
+2011-2012,2012,Betis,La Liga,Casto,ESP,GK,29,1982.0,21.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/95b4ffb3/Casto
+2011-2012,2012,Betis,La Liga,Chechu,ESP,DF,29,1982.0,32.1,1.0,,2.0,,,0.06,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e98f3a6a/Chechu
+2011-2012,2012,Betis,La Liga,Duško Tošić,SRB,DF,26,1985.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/523057ea/Dusko-Tosic
+2011-2012,2012,Betis,La Liga,Ezequiel Calvente,ESP,"FW,MF",20,1991.0,1.2,0.0,,1.0,,,0.83,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/633ea214/Ezequiel-Calvente
+2011-2012,2012,Betis,La Liga,Fabricio,ESP,GK,23,1987.0,15.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/af245161/Fabricio
+2011-2012,2012,Betis,La Liga,Iriney,BRA,MF,30,1981.0,28.2,0.0,,6.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/09296fcc/Iriney
+2011-2012,2012,Betis,La Liga,Iñaki Goitia,ESP,GK,29,1982.0,1.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f10b901/Inaki-Goitia
+2011-2012,2012,Betis,La Liga,Javier Chica,ESP,DF,26,1985.0,13.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/991b2cec/Javier-Chica
+2011-2012,2012,Betis,La Liga,Javier Matilla,ESP,MF,22,1988.0,4.3,0.0,,1.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/35fa45cc/Javier-Matilla
+2011-2012,2012,Betis,La Liga,Jefferson Montero,ECU,"FW,MF",21,1989.0,22.3,1.0,,13.0,,,0.58,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/fa6561bf/Jefferson-Montero
+2011-2012,2012,Betis,La Liga,Jonathan Pereira,ESP,FW,24,1987.0,16.5,4.0,,16.0,,,0.97,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/806ab4b6/Jonathan-Pereira
+2011-2012,2012,Betis,La Liga,Jorge Molina,ESP,FW,29,1982.0,14.1,6.0,,19.0,,,1.35,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/43f71e77/Jorge-Molina
+2011-2012,2012,Betis,La Liga,José Cañas,ESP,MF,24,1987.0,17.8,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab77f2d9/Jose-Canas
+2011-2012,2012,Betis,La Liga,José Isidoro,ESP,DF,24,1986.0,9.9,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb00a819/Jose-Isidoro
+2011-2012,2012,Betis,La Liga,Juanma,ESP,MF,30,1981.0,8.7,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4f22926/Juanma
+2011-2012,2012,Betis,La Liga,Mario,ESP,DF,29,1982.0,10.0,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6ede7f4/Mario
+2011-2012,2012,Betis,La Liga,Momo,ESP,MF,29,1982.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9857e65d/Momo
+2011-2012,2012,Betis,La Liga,Nacho,ESP,"DF,MF",31,1980.0,36.7,1.0,,2.0,,,0.05,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/07537011/Nacho
+2011-2012,2012,Betis,La Liga,Nono,ESP,MF,18,1993.0,1.1,0.0,,1.0,,,0.9,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0bd57693/Nono
+2011-2012,2012,Betis,La Liga,Nélson Marcos,POR,DF,28,1983.0,13.4,1.0,,2.0,,,0.15,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0d41afb/Nelson-Marcos
+2011-2012,2012,Betis,La Liga,Paulão,BRA,DF,29,1982.0,16.6,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/63783925/Paulao
+2011-2012,2012,Betis,La Liga,Roque Santa Cruz,PAR,FW,29,1981.0,21.8,7.0,,19.0,,,0.87,,0.37,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f2107eb/Roque-Santa-Cruz
+2011-2012,2012,Betis,La Liga,Rubén Castro,ESP,"FW,MF",30,1981.0,32.8,16.0,,51.0,,,1.56,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/d109f62b/Ruben-Castro
+2011-2012,2012,Betis,La Liga,Salva Sevilla,ESP,MF,27,1984.0,16.0,2.0,,10.0,,,0.63,,0.0,,2.0,2.0,,,,,,,https://fbref.com/en/players/75bd85ea/Salva-Sevilla
+2011-2012,2012,Betis,La Liga,Sergio,ESP,MF,18,1992.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6c6e9460/Sergio
+2011-2012,2012,Betis,La Liga,Ustaritz,ESP,DF,28,1983.0,5.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/49f85a05/Ustaritz
+2011-2012,2012,Betis,La Liga,Álex Martínez,ESP,"DF,MF",20,1990.0,1.3,0.0,,1.0,,,0.76,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1c805cf/Alex-Martinez
+2011-2012,2012,Betis,La Liga,Álvaro Vadillo,ESP,"FW,MF",16,1994.0,1.3,0.0,,1.0,,,0.8,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/61b62b33/Alvaro-Vadillo
+2011-2012,2012,Espanyol,La Liga,Bacari,GAM,FW,23,1988.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/318ad79c/Bacari
+2011-2012,2012,Espanyol,La Liga,Christian Alfonso,ESP,MF,22,1989.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ecfe11fd/Christian-Alfonso
+2011-2012,2012,Espanyol,La Liga,Cristian Gómez,ESP,MF,22,1989.0,10.2,1.0,,2.0,,,0.2,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9b41da8/Cristian-Gomez
+2011-2012,2012,Espanyol,La Liga,Cristian Álvarez,ARG,GK,25,1985.0,22.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/87e89eb4/Cristian-Alvarez
+2011-2012,2012,Espanyol,La Liga,Dídac Vilà,ESP,DF,22,1989.0,37.0,2.0,,5.0,,,0.14,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/bad38a94/Didac-Vila
+2011-2012,2012,Espanyol,La Liga,Ernesto Galán,ESP,DF,25,1986.0,10.6,0.0,,3.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7e4af593/Ernesto-Galan
+2011-2012,2012,Espanyol,La Liga,Héctor Moreno,MEX,DF,23,1988.0,35.0,3.0,,8.0,,,0.23,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d311e8d/Hector-Moreno
+2011-2012,2012,Espanyol,La Liga,Javi López,ESP,"DF,MF",25,1986.0,25.4,1.0,,4.0,,,0.16,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/ffad706e/Javi-Lopez
+2011-2012,2012,Espanyol,La Liga,Javi Márquez,ESP,MF,25,1986.0,6.5,0.0,,4.0,,,0.61,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/40c7cdd2/Javi-Marquez
+2011-2012,2012,Espanyol,La Liga,Jesús Dátolo,ARG,MF,27,1984.0,2.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/49e7b005/Jesus-Datolo
+2011-2012,2012,Espanyol,La Liga,Joan Verdú,ESP,MF,28,1983.0,34.7,5.0,,25.0,,,0.72,,0.16,,1.0,1.0,,,,,,,https://fbref.com/en/players/61508522/Joan-Verdu
+2011-2012,2012,Espanyol,La Liga,Jordi Amat,IDN,DF,19,1992.0,7.1,0.0,,1.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d70a2141/Jordi-Amat
+2011-2012,2012,Espanyol,La Liga,Juan Forlín,ARG,"DF,MF",23,1988.0,25.0,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab9ca65d/Juan-Forlin
+2011-2012,2012,Espanyol,La Liga,Juan Ángel Albín,URU,"FW,MF",25,1986.0,1.8,1.0,,3.0,,,1.63,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6be43cc9/Juan-Angel-Albin
+2011-2012,2012,Espanyol,La Liga,Kalu Uche,NGA,"FW,MF",28,1982.0,10.0,6.0,,17.0,,,1.69,,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cc97b1d/Kalu-Uche
+2011-2012,2012,Espanyol,La Liga,Kiko Casilla,ESP,GK,24,1986.0,15.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/58bc7d18/Kiko-Casilla
+2011-2012,2012,Espanyol,La Liga,Luis García,ESP,"FW,MF",30,1981.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/70df8d7c/Luis-Garcia
+2011-2012,2012,Espanyol,La Liga,Paul Quaye,GHA,MF,15,1995.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0c861e47/Paul-Quaye
+2011-2012,2012,Espanyol,La Liga,Philippe Coutinho,BRA,"FW,MF",19,1992.0,13.1,5.0,,16.0,,,1.22,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ef89a37/Philippe-Coutinho
+2011-2012,2012,Espanyol,La Liga,Raúl Baena,ESP,MF,22,1989.0,23.8,1.0,,3.0,,,0.13,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/df9c9276/Raul-Baena
+2011-2012,2012,Espanyol,La Liga,Raúl Rodríguez,ESP,DF,23,1987.0,27.0,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/815a6c71/Raul-Rodriguez
+2011-2012,2012,Espanyol,La Liga,Romaric,CIV,MF,28,1983.0,20.9,3.0,,21.0,,,1.01,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/9bb5c5e0/Romaric
+2011-2012,2012,Espanyol,La Liga,Rui Fonte,POR,"FW,MF",21,1990.0,8.1,1.0,,5.0,,,0.62,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ff8ef56/Rui-Fonte
+2011-2012,2012,Espanyol,La Liga,Sergio García,ESP,"FW,MF",28,1983.0,19.6,5.0,,22.0,,,1.12,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/2bee98fd/Sergio-Garcia
+2011-2012,2012,Espanyol,La Liga,Thievy Bifouma,CGO,"FW,MF",19,1992.0,12.8,1.0,,12.0,,,0.94,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/5978dc3c/Thievy-Bifouma
+2011-2012,2012,Espanyol,La Liga,Vladimír Weiss,SVK,"FW,MF",21,1989.0,20.0,2.0,,9.0,,,0.45,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e17dfc7/Vladimir-Weiss
+2011-2012,2012,Espanyol,La Liga,Víctor Sánchez,ESP,"DF,MF",23,1987.0,5.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad4d0985/Victor-Sanchez
+2011-2012,2012,Espanyol,La Liga,Walter Pandiani,URU,FW,35,1976.0,3.2,3.0,,5.0,,,1.54,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/11899bb1/Walter-Pandiani
+2011-2012,2012,Espanyol,La Liga,Álvaro Vázquez,ESP,FW,20,1991.0,17.8,5.0,,16.0,,,0.9,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2d8675a/Alvaro-Vazquez
+2011-2012,2012,Getafe,La Liga,Abdelaziz Barrada,MAR,MF,22,1989.0,24.0,4.0,,8.0,,,0.33,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/89dac314/Abdelaziz-Barrada
+2011-2012,2012,Getafe,La Liga,Adrián Colunga,ESP,"FW,MF",26,1984.0,1.3,0.0,,2.0,,,1.57,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2212dd4e/Adrian-Colunga
+2011-2012,2012,Getafe,La Liga,Alberto Lopo,ESP,DF,31,1980.0,14.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/17cd5bb7/Alberto-Lopo
+2011-2012,2012,Getafe,La Liga,Alexis,ESP,DF,25,1985.0,11.0,1.0,,3.0,,,0.27,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/db0cd1ae/Alexis
+2011-2012,2012,Getafe,La Liga,Cata Díaz,ARG,DF,32,1979.0,36.0,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c9112443/Cata-Diaz
+2011-2012,2012,Getafe,La Liga,Dani Güiza,ESP,FW,30,1980.0,16.9,4.0,,26.0,,,1.54,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/d863ea53/Dani-Guiza
+2011-2012,2012,Getafe,La Liga,Diego Castro,ESP,"FW,MF",29,1982.0,24.6,7.0,,16.0,,,0.65,,0.38,,1.0,1.0,,,,,,,https://fbref.com/en/players/3ddc0a25/Diego-Castro
+2011-2012,2012,Getafe,La Liga,Hugo Fraile,ESP,"FW,MF",24,1987.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/168ec9a3/Hugo-Fraile
+2011-2012,2012,Getafe,La Liga,Jaime Gavilán,ESP,MF,26,1985.0,11.3,1.0,,14.0,,,1.24,,0.07,,0.0,0.0,,,,,,,https://fbref.com/en/players/95de0931/Jaime-Gavilan
+2011-2012,2012,Getafe,La Liga,Javier Arizmendi,ESP,"FW,MF",27,1984.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/14a6c075/Javier-Arizmendi
+2011-2012,2012,Getafe,La Liga,Javier Casquero,ESP,MF,35,1976.0,18.8,1.0,,5.0,,,0.27,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab6daa16/Javier-Casquero
+2011-2012,2012,Getafe,La Liga,Jordi Codina,ESP,GK,29,1982.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/812088cd/Jordi-Codina
+2011-2012,2012,Getafe,La Liga,Juan Rodríguez,ESP,MF,29,1982.0,10.1,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/25c3c939/Juan-Rodriguez
+2011-2012,2012,Getafe,La Liga,Juan Valera Espín,ESP,"DF,MF",26,1984.0,29.7,1.0,,5.0,,,0.17,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/947fa33c/Juan-Valera-Espin
+2011-2012,2012,Getafe,La Liga,Mané,ESP,"DF,MF",29,1981.0,19.3,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b015a27/Mane
+2011-2012,2012,Getafe,La Liga,Mehdi Lacen,ALG,MF,27,1984.0,26.9,1.0,,3.0,,,0.11,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/a3a306f6/Mehdi-Lacen
+2011-2012,2012,Getafe,La Liga,Miguel Torres,ESP,DF,25,1986.0,18.1,1.0,,2.0,,,0.11,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/44b61913/Miguel-Torres
+2011-2012,2012,Getafe,La Liga,Miguel Ángel Moyá,ESP,GK,27,1984.0,36.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/011d8c56/Miguel-Angel-Moya
+2011-2012,2012,Getafe,La Liga,Miku,VEN,FW,25,1985.0,32.3,12.0,,27.0,,,0.84,,0.37,,2.0,2.0,,,,,,,https://fbref.com/en/players/4eba9598/Miku
+2011-2012,2012,Getafe,La Liga,Míchel,ESP,MF,25,1985.0,17.8,1.0,,3.0,,,0.17,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d425e6e/Michel
+2011-2012,2012,Getafe,La Liga,Pablo Sarabia,ESP,"FW,MF",19,1992.0,10.2,0.0,,4.0,,,0.39,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9744ff80/Pablo-Sarabia
+2011-2012,2012,Getafe,La Liga,Pedro León,ESP,"FW,MF",24,1986.0,6.8,2.0,,7.0,,,1.02,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/d66b9872/Pedro-Leon
+2011-2012,2012,Getafe,La Liga,Pedro Ríos,ESP,MF,29,1981.0,15.0,2.0,,5.0,,,0.33,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/96ef8f9f/Pedro-Rios
+2011-2012,2012,Getafe,La Liga,Rafa,ESP,"DF,MF",26,1985.0,8.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b89dbcc/Rafa
+2011-2012,2012,Getafe,La Liga,Rubén Pérez,ESP,MF,22,1989.0,7.9,0.0,,1.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c7bc9bd/Ruben-Perez
+2011-2012,2012,Getafe,La Liga,Samuel Sáiz,ESP,"FW,MF",20,1991.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/13e0eb29/Samuel-Saiz
+2011-2012,2012,Getafe,La Liga,Tsepo Masilela,RSA,DF,26,1985.0,11.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1812ff9/Tsepo-Masilela
+2011-2012,2012,Getafe,La Liga,Álex Pérez,ESP,DF,19,1991.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8dac6f70/Alex-Perez
+2011-2012,2012,Getafe,La Liga,Álvaro Arroyo,ESP,DF,23,1988.0,2.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2fa39c5/Alvaro-Arroyo
+2011-2012,2012,Granada,La Liga,Abel Gómez Moreno,ESP,MF,29,1982.0,16.7,1.0,,11.0,,,0.66,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/b09801d8/Abel-Gomez-Moreno
+2011-2012,2012,Granada,La Liga,Alexandre Geijo,ESP,FW,29,1982.0,12.6,2.0,,6.0,,,0.48,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0787e61/Alexandre-Geijo
+2011-2012,2012,Granada,La Liga,Allan Nyom,CMR,"DF,MF",23,1988.0,31.3,0.0,,6.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/97572117/Allan-Nyom
+2011-2012,2012,Granada,La Liga,Borja Gómez Pérez,ESP,DF,23,1988.0,19.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/95abfdfd/Borja-Gomez-Perez
+2011-2012,2012,Granada,La Liga,Carlos Martins,POR,MF,29,1982.0,22.3,3.0,,16.0,,,0.72,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/23cfa96c/Carlos-Martins
+2011-2012,2012,Granada,La Liga,Dani Benítez,ESP,MF,24,1987.0,24.9,0.0,,31.0,,,1.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/51c34a32/Dani-Benitez
+2011-2012,2012,Granada,La Liga,David Cortés,ESP,DF,31,1979.0,8.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/99d15abd/David-Cortes
+2011-2012,2012,Granada,La Liga,Diego Mainz,ESP,DF,28,1982.0,19.8,1.0,,6.0,,,0.3,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/95db62b7/Diego-Mainz
+2011-2012,2012,Granada,La Liga,Fran Rico,ESP,MF,23,1987.0,13.4,2.0,,3.0,,,0.22,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/eda29127/Fran-Rico
+2011-2012,2012,Granada,La Liga,Franco Jara,ARG,FW,23,1988.0,22.8,3.0,,15.0,,,0.66,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/413cce14/Franco-Jara
+2011-2012,2012,Granada,La Liga,Guilherme Siqueira,BRA,"DF,MF",25,1986.0,33.8,6.0,,10.0,,,0.3,,0.2,,4.0,4.0,,,,,,,https://fbref.com/en/players/3770a135/Guilherme-Siqueira
+2011-2012,2012,Granada,La Liga,Hassan Yebda,ALG,MF,27,1984.0,10.5,0.0,,4.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4907d688/Hassan-Yebda
+2011-2012,2012,Granada,La Liga,Henrique Almeida,BRA,FW,20,1991.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8aa2f2e3/Henrique-Almeida
+2011-2012,2012,Granada,La Liga,Ikechukwu Uche,NGA,FW,27,1984.0,25.5,3.0,,21.0,,,0.82,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba7c6d25/Ikechukwu-Uche
+2011-2012,2012,Granada,La Liga,Jaime Romero,ESP,"FW,MF",21,1990.0,6.4,1.0,,8.0,,,1.25,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/e28205f4/Jaime-Romero
+2011-2012,2012,Granada,La Liga,Júlio César,BRA,GK,24,1986.0,16.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4213f59/Julio-Cesar
+2011-2012,2012,Granada,La Liga,Manuel Lucena,ESP,DF,28,1982.0,2.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/86ea2bff/Manuel-Lucena
+2011-2012,2012,Granada,La Liga,Mikel Rico,ESP,MF,26,1984.0,33.7,3.0,,15.0,,,0.45,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/def69cd0/Mikel-Rico
+2011-2012,2012,Granada,La Liga,Moisés Hurtado,ESP,MF,30,1981.0,13.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ea7254b/Moises-Hurtado
+2011-2012,2012,Granada,La Liga,Noé Pamarot,FRA,DF,32,1979.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6036afc6/Noe-Pamarot
+2011-2012,2012,Granada,La Liga,Odion Ighalo,NGA,FW,22,1989.0,18.2,6.0,,24.0,,,1.32,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/03622183/Odion-Ighalo
+2011-2012,2012,Granada,La Liga,Pape Diakhaté,SEN,DF,27,1984.0,10.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/84340e6d/Pape-Diakhate
+2011-2012,2012,Granada,La Liga,Roberto,ESP,GK,32,1979.0,22.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/95cf42ac/Roberto
+2011-2012,2012,Granada,La Liga,Yohan Mollo,FRA,"DF,FW",22,1989.0,2.5,0.0,,1.0,,,0.4,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/74950bcc/Yohan-Mollo
+2011-2012,2012,Granada,La Liga,Íñigo López,ESP,DF,29,1982.0,27.3,4.0,,7.0,,,0.26,,0.57,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c61ca86/Inigo-Lopez
+2011-2012,2012,Levante,La Liga,Abdelkader Ghezzal,ALG,FW,26,1984.0,9.5,2.0,,7.0,,,0.74,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/9152a181/Abdelkader-Ghezzal
+2011-2012,2012,Levante,La Liga,Arouna Koné,CIV,FW,27,1983.0,32.5,15.0,,44.0,,,1.36,,0.34,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9a72ca4/Arouna-Kone
+2011-2012,2012,Levante,La Liga,Asier del Horno,ESP,DF,30,1981.0,11.7,0.0,,3.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb525f4a/Asier-del-Horno
+2011-2012,2012,Levante,La Liga,Carlos Aranda,ESP,FW,31,1980.0,2.2,0.0,,2.0,,,0.92,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b60c45d/Carlos-Aranda
+2011-2012,2012,Levante,La Liga,David Navarro,ESP,DF,31,1980.0,3.0,0.0,,1.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5dbdb37b/David-Navarro
+2011-2012,2012,Levante,La Liga,Gustavo Cabral,ARG,DF,25,1985.0,15.2,1.0,,3.0,,,0.2,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/92b4a127/Gustavo-Cabral
+2011-2012,2012,Levante,La Liga,Gustavo Munúa,URU,GK,33,1978.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7e384992/Gustavo-Munua
+2011-2012,2012,Levante,La Liga,Javi Venta,ESP,DF,35,1975.0,24.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc3efd36/Javi-Venta
+2011-2012,2012,Levante,La Liga,Javier Farinós,ESP,MF,33,1978.0,19.2,1.0,,6.0,,,0.31,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/d9b0f08e/Javier-Farinos
+2011-2012,2012,Levante,La Liga,José Barkero,ESP,MF,32,1979.0,27.6,7.0,,19.0,,,0.69,,0.21,,3.0,3.0,,,,,,,https://fbref.com/en/players/89a1b23c/Jose-Barkero
+2011-2012,2012,Levante,La Liga,José Higón,ESP,MF,20,1991.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/562194e6/Jose-Higon
+2011-2012,2012,Levante,La Liga,Juanfran,ESP,DF,35,1976.0,28.9,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d8a22e59/Juanfran
+2011-2012,2012,Levante,La Liga,Juanlu,ESP,MF,31,1980.0,11.9,6.0,,11.0,,,0.92,,0.55,,0.0,0.0,,,,,,,https://fbref.com/en/players/94b88487/Juanlu
+2011-2012,2012,Levante,La Liga,Keylor Navas,CRC,GK,24,1986.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ecada4fc/Keylor-Navas
+2011-2012,2012,Levante,La Liga,Miguel Pallardó,ESP,MF,24,1986.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6c3dfe68/Miguel-Pallardo
+2011-2012,2012,Levante,La Liga,Nabil El Zhar,MAR,"FW,MF",24,1986.0,9.8,0.0,,8.0,,,0.82,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/37f96552/Nabil-El-Zhar
+2011-2012,2012,Levante,La Liga,Nano,ESP,DF,31,1980.0,16.0,2.0,,3.0,,,0.19,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d6dd9f9/Nano
+2011-2012,2012,Levante,La Liga,Pedro Botelho,BRA,"DF,MF",21,1989.0,10.1,0.0,,4.0,,,0.4,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f933029/Pedro-Botelho
+2011-2012,2012,Levante,La Liga,Pedro López Muñoz,ESP,DF,27,1983.0,17.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a60823a4/Pedro-Lopez-Munoz
+2011-2012,2012,Levante,La Liga,Rafa Jordà,ESP,FW,27,1984.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/05e805eb/Rafa-Jorda
+2011-2012,2012,Levante,La Liga,Roger Martí,ESP,FW,20,1991.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ae4e09a/Roger-Marti
+2011-2012,2012,Levante,La Liga,Rubén Suárez,ESP,MF,32,1979.0,11.1,8.0,,14.0,,,1.26,,0.29,,4.0,4.0,,,,,,,https://fbref.com/en/players/addc6eca/Ruben-Suarez
+2011-2012,2012,Levante,La Liga,Sergio Ballesteros,ESP,DF,35,1975.0,37.0,1.0,,5.0,,,0.14,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/29863c56/Sergio-Ballesteros
+2011-2012,2012,Levante,La Liga,Valdo,CPV,"FW,MF",30,1981.0,31.5,6.0,,10.0,,,0.32,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d34e206/Valdo
+2011-2012,2012,Levante,La Liga,Vicente Iborra,ESP,MF,23,1988.0,25.7,0.0,,4.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad1ffcfd/Vicente-Iborra
+2011-2012,2012,Levante,La Liga,Xavi Torres,ESP,MF,24,1986.0,30.1,5.0,,10.0,,,0.33,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b51ad2f/Xavi-Torres
+2011-2012,2012,Levante,La Liga,Óscar Serrano,ESP,MF,29,1981.0,2.6,0.0,,1.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c862ecc5/Oscar-Serrano
+2011-2012,2012,Mallorca,La Liga,Abdón Prats,ESP,FW,18,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d1b060e2/Abdon-Prats
+2011-2012,2012,Mallorca,La Liga,Akihiro Ienaga,JPN,"FW,MF",25,1986.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/69dab98d/Akihiro-Ienaga
+2011-2012,2012,Mallorca,La Liga,Alejandro Alfaro,ESP,"FW,MF",24,1986.0,13.9,2.0,,14.0,,,1.01,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c293728/Alejandro-Alfaro
+2011-2012,2012,Mallorca,La Liga,Chico,ESP,DF,24,1987.0,32.3,0.0,,3.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/95825cf2/Chico
+2011-2012,2012,Mallorca,La Liga,Chory Castro,URU,"FW,MF",26,1984.0,28.1,6.0,,30.0,,,1.07,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cc3d96e/Chory-Castro
+2011-2012,2012,Mallorca,La Liga,Dudu Aouate,ISR,GK,33,1977.0,36.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d1b3701/Dudu-Aouate
+2011-2012,2012,Mallorca,La Liga,Emilio Nsue,EQG,"DF,FW",21,1989.0,22.0,3.0,,17.0,,,0.77,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c9bc4fa/Emilio-Nsue
+2011-2012,2012,Mallorca,La Liga,Fernando Tissone,ARG,MF,25,1986.0,20.0,0.0,,5.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e224238d/Fernando-Tissone
+2011-2012,2012,Mallorca,La Liga,Gianni Zuiverloon,NED,DF,24,1986.0,6.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/22d7fe43/Gianni-Zuiverloon
+2011-2012,2012,Mallorca,La Liga,Iván Ramis,ESP,DF,26,1984.0,33.0,2.0,,6.0,,,0.18,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2be40f2/Ivan-Ramis
+2011-2012,2012,Mallorca,La Liga,Jonathan de Guzmán,NED,MF,23,1987.0,1.0,0.0,,2.0,,,2.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1bcca8b8/Jonathan-de-Guzman
+2011-2012,2012,Mallorca,La Liga,José Luis Martí,ESP,MF,36,1975.0,23.7,1.0,,4.0,,,0.17,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/111c668a/Jose-Luis-Marti
+2011-2012,2012,Mallorca,La Liga,José Nunes,POR,DF,34,1977.0,11.0,2.0,,3.0,,,0.27,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/adacff32/Jose-Nunes
+2011-2012,2012,Mallorca,La Liga,João Victor,BRA,"DF,MF",22,1988.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dbc94b4c/Joao-Victor
+2011-2012,2012,Mallorca,La Liga,Juan Calatayud,ESP,GK,31,1979.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1714283/Juan-Calatayud
+2011-2012,2012,Mallorca,La Liga,Kevin,ESP,DF,21,1989.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/38ccaadc/Kevin
+2011-2012,2012,Mallorca,La Liga,Martí Crespí,ESP,DF,24,1987.0,5.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb2d18be/Marti-Crespi
+2011-2012,2012,Mallorca,La Liga,Marvin Ogunjimi,BEL,FW,23,1987.0,2.4,0.0,,1.0,,,0.41,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/93c93fd1/Marvin-Ogunjimi
+2011-2012,2012,Mallorca,La Liga,Michael Pereira,FRA,"FW,MF",23,1987.0,24.5,2.0,,15.0,,,0.61,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/2969ccd2/Michael-Pereira
+2011-2012,2012,Mallorca,La Liga,Pablo Cáceres,URU,DF,26,1985.0,26.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/781de8f2/Pablo-Caceres
+2011-2012,2012,Mallorca,La Liga,Pablo Marí,ESP,DF,17,1993.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa54ec6f/Pablo-Mari
+2011-2012,2012,Mallorca,La Liga,Pau Cendrós,ESP,DF,24,1987.0,20.9,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b9c9388/Pau-Cendros
+2011-2012,2012,Mallorca,La Liga,Pedro Bigas,ESP,"DF,MF",20,1990.0,11.4,0.0,,3.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/697295b1/Pedro-Bigas
+2011-2012,2012,Mallorca,La Liga,Sergio Tejera,ESP,MF,21,1990.0,7.9,0.0,,6.0,,,0.76,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d5734ef/Sergio-Tejera
+2011-2012,2012,Mallorca,La Liga,Tomer Hemed,ISR,FW,24,1987.0,17.7,8.0,,15.0,,,0.85,,0.2,,5.0,5.0,,,,,,,https://fbref.com/en/players/27d7453c/Tomer-Hemed
+2011-2012,2012,Mallorca,La Liga,Tomás Pina Isla,ESP,MF,23,1987.0,24.1,1.0,,5.0,,,0.21,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/e54bd0a2/Tomas-Pina-Isla
+2011-2012,2012,Mallorca,La Liga,Víctor Casadesús,ESP,FW,26,1985.0,29.7,9.0,,22.0,,,0.74,,0.41,,0.0,0.0,,,,,,,https://fbref.com/en/players/73cd0a2a/Victor-Casadesus
+2011-2012,2012,Mallorca,La Liga,Álvaro Giménez,ESP,"FW,MF",20,1991.0,7.6,2.0,,5.0,,,0.66,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/18017beb/Alvaro-Gimenez
+2011-2012,2012,Málaga,La Liga,Apoño,ESP,MF,27,1984.0,2.3,1.0,,3.0,,,1.28,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/02503ca3/Apono
+2011-2012,2012,Málaga,La Liga,Carlos Kameni,CMR,GK,27,1984.0,8.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/867c7fb3/Carlos-Kameni
+2011-2012,2012,Málaga,La Liga,Diego Buonanotte,ARG,"FW,MF",23,1988.0,4.0,0.0,,4.0,,,0.99,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4680cb30/Diego-Buonanotte
+2011-2012,2012,Málaga,La Liga,Duda,POR,"DF,FW",31,1980.0,12.8,1.0,,4.0,,,0.31,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/13d41642/Duda
+2011-2012,2012,Málaga,La Liga,Eliseu,POR,"DF,MF",27,1983.0,18.2,2.0,,12.0,,,0.66,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/981869fc/Eliseu
+2011-2012,2012,Málaga,La Liga,Enzo Maresca,ITA,MF,31,1980.0,9.3,2.0,,6.0,,,0.65,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a899d99/Enzo-Maresca
+2011-2012,2012,Málaga,La Liga,Francisco Portillo,ESP,MF,21,1990.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e010ff4/Francisco-Portillo
+2011-2012,2012,Málaga,La Liga,Ignacio Camacho,ESP,MF,21,1990.0,9.1,1.0,,3.0,,,0.33,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ed9b33a/Ignacio-Camacho
+2011-2012,2012,Málaga,La Liga,Isco,ESP,"FW,MF",19,1992.0,27.9,5.0,,34.0,,,1.22,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0b4bb3e/Isco
+2011-2012,2012,Málaga,La Liga,Jesús Gámez,ESP,DF,26,1985.0,24.0,0.0,,3.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd1d1cbb/Jesus-Gamez
+2011-2012,2012,Málaga,La Liga,Joaquín,ESP,"FW,MF",30,1981.0,18.7,2.0,,16.0,,,0.86,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c5b14d2/Joaquin
+2011-2012,2012,Málaga,La Liga,Joris Mathijsen,NED,DF,31,1980.0,27.9,0.0,,4.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5758c29f/Joris-Mathijsen
+2011-2012,2012,Málaga,La Liga,Juanmi,ESP,"FW,MF",18,1993.0,2.4,1.0,,2.0,,,0.83,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/84399660/Juanmi
+2011-2012,2012,Málaga,La Liga,Jérémy Toulalan,FRA,"DF,MF",27,1983.0,24.4,3.0,,4.0,,,0.16,,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/7adea561/Jeremy-Toulalan
+2011-2012,2012,Málaga,La Liga,Júlio Baptista,BRA,"FW,MF",29,1981.0,3.6,1.0,,5.0,,,1.39,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/44557475/Julio-Baptista
+2011-2012,2012,Málaga,La Liga,Martín Demichelis,ARG,"DF,MF",30,1980.0,33.6,2.0,,5.0,,,0.15,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9c7102a/Martin-Demichelis
+2011-2012,2012,Málaga,La Liga,Nacho Monreal,ESP,DF,25,1986.0,28.5,0.0,,5.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4cb83cc/Nacho-Monreal
+2011-2012,2012,Málaga,La Liga,Recio,ESP,MF,20,1991.0,3.5,0.0,,1.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/54073b28/Recio
+2011-2012,2012,Málaga,La Liga,Rubén,ESP,GK,27,1984.0,2.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/24279b8b/Ruben
+2011-2012,2012,Málaga,La Liga,Ruud van Nistelrooy,NED,FW,35,1976.0,13.0,4.0,,18.0,,,1.39,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/80a30989/Ruud-van-Nistelrooy
+2011-2012,2012,Málaga,La Liga,Salomón Rondón,VEN,FW,21,1989.0,27.5,11.0,,44.0,,,1.6,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/b318a643/Salomon-Rondon
+2011-2012,2012,Málaga,La Liga,Santi Cazorla,ESP,MF,26,1984.0,35.8,9.0,,32.0,,,0.89,,0.28,,0.0,1.0,,,,,,,https://fbref.com/en/players/e2e9c250/Santi-Cazorla
+2011-2012,2012,Málaga,La Liga,Seba Fernández,URU,FW,26,1985.0,15.9,5.0,,18.0,,,1.13,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ea14d54/Seba-Fernandez
+2011-2012,2012,Málaga,La Liga,Sergio Sánchez,ESP,DF,25,1986.0,15.7,0.0,,2.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/83a83b0a/Sergio-Sanchez
+2011-2012,2012,Málaga,La Liga,Weligton Oliveira,BRA,DF,31,1979.0,19.0,1.0,,4.0,,,0.21,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce8c6861/Weligton-Oliveira
+2011-2012,2012,Málaga,La Liga,Willy Caballero,ARG,GK,29,1981.0,26.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a179d516/Willy-Caballero
+2011-2012,2012,Osasuna,La Liga,Andrés Fernández,ESP,GK,24,1986.0,37.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/307fcd26/Andres-Fernandez
+2011-2012,2012,Osasuna,La Liga,Asier Riesgo,ESP,GK,27,1983.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/581c5276/Asier-Riesgo
+2011-2012,2012,Osasuna,La Liga,Damià Abella,ESP,"DF,MF",29,1982.0,25.1,0.0,,4.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e35b4a15/Damia-Abella
+2011-2012,2012,Osasuna,La Liga,David Timor,ESP,"DF,MF",21,1989.0,9.3,0.0,,5.0,,,0.54,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/174651c8/David-Timor
+2011-2012,2012,Osasuna,La Liga,Dejan Lekić,SRB,FW,26,1985.0,8.8,4.0,,9.0,,,1.02,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/f73b1a65/Dejan-Lekic
+2011-2012,2012,Osasuna,La Liga,Eneko Satrústegui,ESP,DF,20,1990.0,8.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7ce700f/Eneko-Satrustegui
+2011-2012,2012,Osasuna,La Liga,Enrique Sola,ESP,FW,25,1986.0,5.6,0.0,,2.0,,,0.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bef2e50e/Enrique-Sola
+2011-2012,2012,Osasuna,La Liga,Francisco Puñal,ESP,MF,35,1975.0,33.9,0.0,,7.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/408ec22e/Francisco-Punal
+2011-2012,2012,Osasuna,La Liga,Ibrahima Baldé,SEN,FW,22,1989.0,15.2,7.0,,15.0,,,0.99,,0.47,,0.0,0.0,,,,,,,https://fbref.com/en/players/573b6680/Ibrahima-Balde
+2011-2012,2012,Osasuna,La Liga,Ion Echaide,ESP,DF,23,1988.0,1.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ad367bb/Ion-Echaide
+2011-2012,2012,Osasuna,La Liga,Javad Nekounam,IRN,MF,30,1980.0,27.8,5.0,,16.0,,,0.57,,0.25,,1.0,1.0,,,,,,,https://fbref.com/en/players/baccd726/Javad-Nekounam
+2011-2012,2012,Osasuna,La Liga,Javier Calleja,ESP,MF,33,1978.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c99e7de/Javier-Calleja
+2011-2012,2012,Osasuna,La Liga,Jukka Raitala,FIN,DF,22,1988.0,11.8,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/67b054d1/Jukka-Raitala
+2011-2012,2012,Osasuna,La Liga,Lolo,ESP,"DF,MF",26,1984.0,17.3,1.0,,4.0,,,0.23,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/31c71140/Lolo
+2011-2012,2012,Osasuna,La Liga,Manuel Onwu,ESP,FW,23,1988.0,1.6,0.0,,1.0,,,0.63,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/344376b6/Manuel-Onwu
+2011-2012,2012,Osasuna,La Liga,Marc Bertrán,ESP,DF,29,1982.0,26.1,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/89a12cef/Marc-Bertran
+2011-2012,2012,Osasuna,La Liga,Marcos,ESP,DF,21,1989.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2b79f32/Marcos
+2011-2012,2012,Osasuna,La Liga,Miguel Flaño,ESP,DF,26,1984.0,27.7,1.0,,1.0,,,0.04,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1662668d/Miguel-Flano
+2011-2012,2012,Osasuna,La Liga,Nino,ESP,"FW,MF",31,1980.0,31.0,6.0,,27.0,,,0.87,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/03dc5b1f/Nino
+2011-2012,2012,Osasuna,La Liga,Raoul Loé,CMR,MF,22,1989.0,5.7,0.0,,1.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/afcf961b/Raoul-Loe
+2011-2012,2012,Osasuna,La Liga,Raúl García,ESP,"FW,MF",25,1986.0,28.5,11.0,,40.0,,,1.41,,0.28,,0.0,1.0,,,,,,,https://fbref.com/en/players/b418dbd4/Raul-Garcia
+2011-2012,2012,Osasuna,La Liga,Roberto Torres,ESP,MF,22,1989.0,0.4,0.0,,1.0,,,2.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d733aa38/Roberto-Torres
+2011-2012,2012,Osasuna,La Liga,Roland Lamah,BEL,"FW,MF",23,1987.0,21.9,1.0,,21.0,,,0.96,,0.05,,0.0,0.0,,,,,,,https://fbref.com/en/players/336a36fb/Roland-Lamah
+2011-2012,2012,Osasuna,La Liga,Rovérsio,BRA,DF,27,1984.0,13.3,2.0,,3.0,,,0.23,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba50a22c/Roversio
+2011-2012,2012,Osasuna,La Liga,Rubén,ESP,DF,29,1982.0,7.7,0.0,,2.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0c06281/Ruben
+2011-2012,2012,Osasuna,La Liga,Sergio,ESP,DF,34,1977.0,18.8,1.0,,3.0,,,0.16,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/7688c579/Sergio
+2011-2012,2012,Osasuna,La Liga,Xavi Annunziata,ESP,"FW,MF",23,1987.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e146dbda/Xavi-Annunziata
+2011-2012,2012,Osasuna,La Liga,Álvaro Cejudo,ESP,MF,27,1984.0,26.2,4.0,,18.0,,,0.69,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/a39b23eb/Alvaro-Cejudo
+2011-2012,2012,Racing Sant,La Liga,Adrián González,ESP,MF,23,1988.0,26.2,3.0,,21.0,,,0.8,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/57ebd662/Adrian-Gonzalez
+2011-2012,2012,Racing Sant,La Liga,Alexandros Tziolis,GRE,MF,26,1985.0,6.8,0.0,,3.0,,,0.44,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/99138b2e/Alexandros-Tziolis
+2011-2012,2012,Racing Sant,La Liga,Ariel Nahuelpán,ARG,FW,23,1987.0,5.2,2.0,,4.0,,,0.76,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/3334db7c/Ariel-Nahuelpan
+2011-2012,2012,Racing Sant,La Liga,Bernardo Espinosa,COL,DF,22,1989.0,24.5,2.0,,6.0,,,0.24,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/4242011c/Bernardo-Espinosa
+2011-2012,2012,Racing Sant,La Liga,Borja García,ESP,DF,21,1990.0,0.3,0.0,,1.0,,,3.91,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/13c3bec9/Borja-Garcia
+2011-2012,2012,Racing Sant,La Liga,Christian,ESP,DF,25,1985.0,15.1,1.0,,4.0,,,0.26,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d5a68fe/Christian
+2011-2012,2012,Racing Sant,La Liga,Cristhian Stuani,URU,"FW,MF",24,1986.0,24.1,9.0,,23.0,,,0.96,,0.22,,4.0,4.0,,,,,,,https://fbref.com/en/players/220c11f1/Cristhian-Stuani
+2011-2012,2012,Racing Sant,La Liga,Daniel Sotres,ESP,GK,18,1993.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0a02a8fa/Daniel-Sotres
+2011-2012,2012,Racing Sant,La Liga,Domingo Cisma,ESP,DF,29,1982.0,24.4,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d85b73c/Domingo-Cisma
+2011-2012,2012,Racing Sant,La Liga,Edu Bedia,ESP,MF,22,1989.0,7.8,0.0,,4.0,,,0.51,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2dc8077c/Edu-Bedia
+2011-2012,2012,Racing Sant,La Liga,Francis,ESP,"DF,MF",29,1981.0,20.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee4c7c24/Francis
+2011-2012,2012,Racing Sant,La Liga,Gonzalo Colsa,ESP,MF,32,1979.0,13.5,1.0,,5.0,,,0.37,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/6fa12b44/Gonzalo-Colsa
+2011-2012,2012,Racing Sant,La Liga,Jaime Isuardi,ESP,FW,19,1992.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb844581/Jaime-Isuardi
+2011-2012,2012,Racing Sant,La Liga,Jairo Samperio,ESP,"FW,MF",18,1993.0,13.9,2.0,,8.0,,,0.58,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0a0c18f/Jairo-Samperio
+2011-2012,2012,Racing Sant,La Liga,Javi Martínez,ESP,FW,21,1989.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/95e8b24a/Javi-Martinez
+2011-2012,2012,Racing Sant,La Liga,José Picón,ESP,DF,23,1988.0,2.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6960a69e/Jose-Picon
+2011-2012,2012,Racing Sant,La Liga,Julián Luque Conde,ESP,"FW,MF",19,1992.0,6.5,0.0,,5.0,,,0.77,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/61d8d347/Julian-Luque-Conde
+2011-2012,2012,Racing Sant,La Liga,Kennedy Bakircioglü,SWE,MF,30,1980.0,3.3,0.0,,2.0,,,0.6,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6792b79/Kennedy-Bakircioglu
+2011-2012,2012,Racing Sant,La Liga,Khouma Babacar,SEN,FW,18,1993.0,3.8,0.0,,3.0,,,0.79,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/422ec08a/Khouma-Babacar
+2011-2012,2012,Racing Sant,La Liga,Lautaro Acosta,ARG,"FW,MF",23,1988.0,14.0,2.0,,6.0,,,0.43,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/2a3af4d5/Lautaro-Acosta
+2011-2012,2012,Racing Sant,La Liga,Mamadou Koné,CIV,FW,19,1991.0,4.4,0.0,,3.0,,,0.68,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/85b9dca0/Mamadou-Kone
+2011-2012,2012,Racing Sant,La Liga,Manuel Arana,ESP,MF,26,1984.0,22.5,2.0,,8.0,,,0.36,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/81fac4d9/Manuel-Arana
+2011-2012,2012,Racing Sant,La Liga,Marc Torrejón,ESP,DF,25,1986.0,26.8,1.0,,4.0,,,0.15,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d7ff2c4/Marc-Torrejon
+2011-2012,2012,Racing Sant,La Liga,Marcos Gullón,ESP,MF,22,1989.0,7.5,0.0,,1.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/80a6cb7f/Marcos-Gullon
+2011-2012,2012,Racing Sant,La Liga,Mario Fernández,ESP,GK,23,1988.0,12.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/02c89cb6/Mario-Fernandez
+2011-2012,2012,Racing Sant,La Liga,Osmar,ESP,"DF,MF",23,1988.0,6.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8598175c/Osmar
+2011-2012,2012,Racing Sant,La Liga,Papakouli Diop,SEN,MF,25,1986.0,31.7,1.0,,10.0,,,0.32,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/7329018e/Papakouli-Diop
+2011-2012,2012,Racing Sant,La Liga,Pedro Munitis,ESP,FW,36,1975.0,21.9,0.0,,4.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/61b5cd53/Pedro-Munitis
+2011-2012,2012,Racing Sant,La Liga,Quique Rivero,ESP,MF,19,1992.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0204d102/Quique-Rivero
+2011-2012,2012,Racing Sant,La Liga,Toño,ESP,GK,31,1979.0,24.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ed4ea81/Tono
+2011-2012,2012,Racing Sant,La Liga,Álvaro González,ESP,DF,21,1990.0,33.6,1.0,,11.0,,,0.33,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/42dcf26d/Alvaro-Gonzalez
+2011-2012,2012,Racing Sant,La Liga,Óscar Serrano,ESP,MF,29,1981.0,4.6,0.0,,1.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c862ecc5/Oscar-Serrano
+2011-2012,2012,Rayo Vallecano,La Liga,Aitor Núñez,ESP,DF,23,1987.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/511e3986/Aitor-Nunez
+2011-2012,2012,Rayo Vallecano,La Liga,Alberto Perea,ESP,"FW,MF",20,1990.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5496cc91/Alberto-Perea
+2011-2012,2012,Rayo Vallecano,La Liga,Alejandro Arribas,ESP,DF,22,1989.0,33.2,1.0,,4.0,,,0.12,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc29324e/Alejandro-Arribas
+2011-2012,2012,Rayo Vallecano,La Liga,Andrija Delibašić,MNE,FW,30,1981.0,6.9,1.0,,6.0,,,0.86,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/4de03033/Andrija-Delibasic
+2011-2012,2012,Rayo Vallecano,La Liga,Dani Giménez,ESP,GK,28,1983.0,10.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c218bf9/Dani-Gimenez
+2011-2012,2012,Rayo Vallecano,La Liga,Daniel Pacheco,ESP,"FW,MF",20,1991.0,3.2,0.0,,2.0,,,0.63,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b2a4b8d/Daniel-Pacheco
+2011-2012,2012,Rayo Vallecano,La Liga,David Cobeño,ESP,GK,29,1982.0,14.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/df7b0840/David-Cobeno
+2011-2012,2012,Rayo Vallecano,La Liga,Diego Benito Rey,ESP,MF,22,1988.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/049c2adb/Diego-Benito-Rey
+2011-2012,2012,Rayo Vallecano,La Liga,Diego Costa,ESP,FW,22,1988.0,14.6,9.0,,23.0,,,1.58,,0.3,,2.0,2.0,,,,,,,https://fbref.com/en/players/a190d597/Diego-Costa
+2011-2012,2012,Rayo Vallecano,La Liga,Emiliano Armenteros,ARG,MF,25,1986.0,10.9,2.0,,9.0,,,0.82,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/66475fb9/Emiliano-Armenteros
+2011-2012,2012,Rayo Vallecano,La Liga,Javi Fuego,ESP,MF,27,1984.0,30.4,0.0,,4.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e8fc160/Javi-Fuego
+2011-2012,2012,Rayo Vallecano,La Liga,Joel Robles,ESP,GK,21,1990.0,13.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cda0b317/Joel-Robles
+2011-2012,2012,Rayo Vallecano,La Liga,Jordi,ESP,DF,24,1987.0,17.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/744a8a7c/Jordi
+2011-2012,2012,Rayo Vallecano,La Liga,Jorge Pulido,ESP,DF,20,1991.0,12.5,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/978cd030/Jorge-Pulido
+2011-2012,2012,Rayo Vallecano,La Liga,José Manuel Casado,ESP,DF,24,1986.0,30.8,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0b6d20e/Jose-Manuel-Casado
+2011-2012,2012,Rayo Vallecano,La Liga,José María Movilla,ESP,MF,36,1975.0,30.9,2.0,,15.0,,,0.48,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ac170a8/Jose-Maria-Movilla
+2011-2012,2012,Rayo Vallecano,La Liga,Koke,ESP,FW,28,1983.0,1.6,1.0,,2.0,,,1.23,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/9ce4fff8/Koke
+2011-2012,2012,Rayo Vallecano,La Liga,Lass Bangoura,GUI,"FW,MF",19,1992.0,17.3,3.0,,7.0,,,0.4,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/740f39d4/Lass-Bangoura
+2011-2012,2012,Rayo Vallecano,La Liga,Michu,ESP,"FW,MF",25,1986.0,36.4,15.0,,50.0,,,1.37,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/98429b7b/Michu
+2011-2012,2012,Rayo Vallecano,La Liga,Mikel Labaka,ESP,DF,30,1980.0,10.9,1.0,,3.0,,,0.28,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/e83de90d/Mikel-Labaka
+2011-2012,2012,Rayo Vallecano,La Liga,Míchel,ESP,MF,35,1975.0,2.8,0.0,,1.0,,,0.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/19b3b837/Michel
+2011-2012,2012,Rayo Vallecano,La Liga,Néstor Susaeta,ESP,"FW,MF",26,1984.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff0c8ca6/Nestor-Susaeta
+2011-2012,2012,Rayo Vallecano,La Liga,Pape Maly Diamanka,SEN,MF,21,1990.0,3.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d289e13/Pape-Maly-Diamanka
+2011-2012,2012,Rayo Vallecano,La Liga,Pedro Botelho,BRA,"DF,MF",21,1989.0,7.9,1.0,,2.0,,,0.25,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f933029/Pedro-Botelho
+2011-2012,2012,Rayo Vallecano,La Liga,Piti,ESP,"FW,MF",30,1981.0,26.2,3.0,,26.0,,,0.99,,0.08,,1.0,1.0,,,,,,,https://fbref.com/en/players/ab530738/Piti
+2011-2012,2012,Rayo Vallecano,La Liga,Rafa García,ESP,MF,25,1986.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bebdff6f/Rafa-Garcia
+2011-2012,2012,Rayo Vallecano,La Liga,Rayco García Dauta,ESP,FW,24,1987.0,2.4,0.0,,1.0,,,0.41,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/018ce429/Rayco-Garcia-Dauta
+2011-2012,2012,Rayo Vallecano,La Liga,Raúl Bravo,ESP,DF,30,1981.0,4.4,0.0,,2.0,,,0.46,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/65b9e56b/Raul-Bravo
+2011-2012,2012,Rayo Vallecano,La Liga,Raúl Tamudo,ESP,FW,33,1977.0,18.0,9.0,,29.0,,,1.61,,0.31,,0.0,1.0,,,,,,,https://fbref.com/en/players/c026089c/Raul-Tamudo
+2011-2012,2012,Rayo Vallecano,La Liga,Rober Correa,ESP,DF,18,1992.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/46bd3a5b/Rober-Correa
+2011-2012,2012,Rayo Vallecano,La Liga,Roberto Trashorras,ESP,MF,30,1981.0,18.6,2.0,,13.0,,,0.7,,0.08,,1.0,1.0,,,,,,,https://fbref.com/en/players/5252fdf5/Roberto-Trashorras
+2011-2012,2012,Rayo Vallecano,La Liga,Tito,ESP,DF,26,1985.0,35.1,1.0,,3.0,,,0.09,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cefa219/Tito
+2011-2012,2012,Real Madrid,La Liga,Antonio Adán,ESP,GK,24,1987.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/65d62814/Antonio-Adan
+2011-2012,2012,Real Madrid,La Liga,Cristiano Ronaldo,POR,"FW,MF",26,1985.0,37.2,46.0,,113.0,,,3.04,,0.3,,12.0,13.0,,,,,,,https://fbref.com/en/players/dea698d9/Cristiano-Ronaldo
+2011-2012,2012,Real Madrid,La Liga,Esteban Granero,ESP,MF,24,1987.0,7.1,0.0,,5.0,,,0.7,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b17ed86/Esteban-Granero
+2011-2012,2012,Real Madrid,La Liga,Fábio Coentrão,POR,DF,23,1988.0,13.7,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f8bd0a6/Fabio-Coentrao
+2011-2012,2012,Real Madrid,La Liga,Gonzalo Higuaín,ARG,"FW,MF",23,1987.0,19.0,22.0,,34.0,,,1.79,,0.65,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a08491a/Gonzalo-Higuain
+2011-2012,2012,Real Madrid,La Liga,Hamit Altıntop,TUR,"DF,MF",28,1982.0,1.8,1.0,,1.0,,,0.55,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/98e33da5/Hamit-Altintop
+2011-2012,2012,Real Madrid,La Liga,Iker Casillas,ESP,GK,30,1981.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ddbb0da/Iker-Casillas
+2011-2012,2012,Real Madrid,La Liga,Jesé,ESP,"FW,MF",18,1993.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a537185/Jese
+2011-2012,2012,Real Madrid,La Liga,José Callejón,ESP,"FW,MF",24,1987.0,7.9,5.0,,11.0,,,1.39,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/78841da9/Jose-Callejon
+2011-2012,2012,Real Madrid,La Liga,Kaká,BRA,"FW,MF",29,1982.0,15.3,5.0,,14.0,,,0.91,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2d6ea70/Kaka
+2011-2012,2012,Real Madrid,La Liga,Karim Benzema,FRA,FW,23,1987.0,24.9,21.0,,53.0,,,2.13,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/70d74ece/Karim-Benzema
+2011-2012,2012,Real Madrid,La Liga,Lassana Diarra,FRA,MF,26,1985.0,12.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/79584585/Lassana-Diarra
+2011-2012,2012,Real Madrid,La Liga,Marcelo,BRA,"DF,MF",23,1988.0,30.2,3.0,,9.0,,,0.3,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/603116a7/Marcelo
+2011-2012,2012,Real Madrid,La Liga,Mesut Özil,GER,MF,22,1988.0,28.4,4.0,,13.0,,,0.46,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/16380240/Mesut-Ozil
+2011-2012,2012,Real Madrid,La Liga,Nuri Şahin,TUR,MF,22,1988.0,1.4,0.0,,1.0,,,0.69,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4081572/Nuri-Sahin
+2011-2012,2012,Real Madrid,La Liga,Pepe,POR,"DF,MF",28,1983.0,28.3,1.0,,6.0,,,0.21,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/c906ce0f/Pepe
+2011-2012,2012,Real Madrid,La Liga,Raphaël Varane,FRA,"DF,MF",18,1993.0,7.6,1.0,,2.0,,,0.26,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f8e9423/Raphael-Varane
+2011-2012,2012,Real Madrid,La Liga,Raúl Albiol,ESP,DF,25,1985.0,6.9,0.0,,2.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4bd414c1/Raul-Albiol
+2011-2012,2012,Real Madrid,La Liga,Ricardo Carvalho,POR,DF,33,1978.0,6.7,0.0,,1.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/57e7081e/Ricardo-Carvalho
+2011-2012,2012,Real Madrid,La Liga,Sami Khedira,GER,MF,24,1987.0,21.0,2.0,,8.0,,,0.38,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/38ac43d3/Sami-Khedira
+2011-2012,2012,Real Madrid,La Liga,Sergio Ramos,ESP,DF,25,1986.0,33.9,3.0,,7.0,,,0.21,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/08511d65/Sergio-Ramos
+2011-2012,2012,Real Madrid,La Liga,Xabi Alonso,ESP,MF,29,1981.0,34.9,1.0,,4.0,,,0.11,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc001a06/Xabi-Alonso
+2011-2012,2012,Real Madrid,La Liga,Álvaro Arbeloa,ESP,DF,28,1983.0,24.6,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6dc73abd/Alvaro-Arbeloa
+2011-2012,2012,Real Madrid,La Liga,Álvaro Morata,ESP,FW,18,1992.0,0.1,0.0,,1.0,,,9.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/129af0db/Alvaro-Morata
+2011-2012,2012,Real Madrid,La Liga,Ángel Di María,ARG,"FW,MF",23,1988.0,14.7,5.0,,23.0,,,1.56,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/19cda00b/Angel-Di-Maria
+2011-2012,2012,Real Sociedad,La Liga,Alberto de la Bella,ESP,DF,25,1985.0,20.2,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8497faf7/Alberto-de-la-Bella
+2011-2012,2012,Real Sociedad,La Liga,Antoine Griezmann,FRA,"FW,MF",20,1991.0,29.1,7.0,,33.0,,,1.13,,0.21,,0.0,1.0,,,,,,,https://fbref.com/en/players/df69b544/Antoine-Griezmann
+2011-2012,2012,Real Sociedad,La Liga,Asier Illarramendi,ESP,MF,21,1990.0,15.6,0.0,,3.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ce0b5ba/Asier-Illarramendi
+2011-2012,2012,Real Sociedad,La Liga,Carlos Martínez,ESP,DF,25,1986.0,18.7,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9b0cc38/Carlos-Martinez
+2011-2012,2012,Real Sociedad,La Liga,Carlos Vela,MEX,"FW,MF",22,1989.0,27.5,12.0,,34.0,,,1.24,,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0cd04e0/Carlos-Vela
+2011-2012,2012,Real Sociedad,La Liga,Claudio Bravo,CHI,GK,28,1983.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/10072610/Claudio-Bravo
+2011-2012,2012,Real Sociedad,La Liga,Dani Estrada,ESP,"DF,MF",24,1987.0,25.1,2.0,,5.0,,,0.2,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/519412fd/Dani-Estrada
+2011-2012,2012,Real Sociedad,La Liga,David Zurutuza,ESP,MF,25,1986.0,27.9,3.0,,8.0,,,0.29,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9bda115/David-Zurutuza
+2011-2012,2012,Real Sociedad,La Liga,Diego Ifrán,URU,FW,24,1987.0,5.4,1.0,,10.0,,,1.84,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/59e3e40f/Diego-Ifran
+2011-2012,2012,Real Sociedad,La Liga,Eñaut Zubikarai,ESP,GK,27,1984.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e92d0ec/Enaut-Zubikarai
+2011-2012,2012,Real Sociedad,La Liga,Gorka Elustondo,ESP,"DF,MF",24,1987.0,15.6,1.0,,3.0,,,0.19,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b309e55/Gorka-Elustondo
+2011-2012,2012,Real Sociedad,La Liga,Imanol Agirretxe,ESP,FW,24,1987.0,24.3,10.0,,38.0,,,1.57,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/c84c1afc/Imanol-Agirretxe
+2011-2012,2012,Real Sociedad,La Liga,Ion Ansotegi,ESP,DF,29,1982.0,8.3,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/72b26e8e/Ion-Ansotegi
+2011-2012,2012,Real Sociedad,La Liga,Iñigo Martínez,ESP,DF,20,1991.0,24.4,3.0,,6.0,,,0.25,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/3fc45c73/Inigo-Martinez
+2011-2012,2012,Real Sociedad,La Liga,Jeffrey Sarpong,NED,MF,22,1988.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cabfd01c/Jeffrey-Sarpong
+2011-2012,2012,Real Sociedad,La Liga,Joseba Llorente,ESP,FW,31,1979.0,3.3,0.0,,4.0,,,1.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ddb98947/Joseba-Llorente
+2011-2012,2012,Real Sociedad,La Liga,Liassine Cadamuro,ALG,DF,23,1988.0,13.7,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e3a83cb9/Liassine-Cadamuro
+2011-2012,2012,Real Sociedad,La Liga,Markel Bergara,ESP,MF,25,1986.0,7.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/04a65a8f/Markel-Bergara
+2011-2012,2012,Real Sociedad,La Liga,McDonald Mariga,KEN,MF,24,1987.0,10.6,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e88e5e34/McDonald-Mariga
+2011-2012,2012,Real Sociedad,La Liga,Mikel Aranburu,ESP,MF,32,1979.0,23.8,2.0,,4.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9452d85a/Mikel-Aranburu
+2011-2012,2012,Real Sociedad,La Liga,Mikel González,ESP,DF,25,1985.0,24.5,1.0,,1.0,,,0.04,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cc5bd9c/Mikel-Gonzalez
+2011-2012,2012,Real Sociedad,La Liga,Rubén Pardo,ESP,MF,18,1992.0,4.0,1.0,,1.0,,,0.25,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2306bfde/Ruben-Pardo
+2011-2012,2012,Real Sociedad,La Liga,Vadim Demidov,NOR,"DF,MF",24,1986.0,20.4,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/59f3b22d/Vadim-Demidov
+2011-2012,2012,Real Sociedad,La Liga,Xabi Prieto,ESP,MF,27,1983.0,25.6,2.0,,8.0,,,0.31,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/d054d8b0/Xabi-Prieto
+2011-2012,2012,Sevilla,La Liga,Alberto Moreno,ESP,"DF,MF",19,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/11b9265b/Alberto-Moreno
+2011-2012,2012,Sevilla,La Liga,Alexis,ESP,DF,25,1985.0,1.0,1.0,,1.0,,,1.0,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/db0cd1ae/Alexis
+2011-2012,2012,Sevilla,La Liga,Andrés Palop,ESP,GK,37,1973.0,13.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9ab4e785/Andres-Palop
+2011-2012,2012,Sevilla,La Liga,Antonio Luna,ESP,DF,20,1991.0,10.3,1.0,,3.0,,,0.29,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed239245/Antonio-Luna
+2011-2012,2012,Sevilla,La Liga,Baba Diawara,SEN,FW,23,1988.0,4.5,3.0,,6.0,,,1.33,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/09b7100a/Baba-Diawara
+2011-2012,2012,Sevilla,La Liga,Cala,ESP,DF,21,1989.0,6.8,1.0,,1.0,,,0.15,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe05804b/Cala
+2011-2012,2012,Sevilla,La Liga,Coke,ESP,DF,24,1987.0,24.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d8f8441/Coke
+2011-2012,2012,Sevilla,La Liga,Deivid,ESP,"DF,MF",22,1989.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1c76662/Deivid
+2011-2012,2012,Sevilla,La Liga,Diego Perotti,ARG,"FW,MF",23,1988.0,11.1,0.0,,8.0,,,0.72,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a40d5a0c/Diego-Perotti
+2011-2012,2012,Sevilla,La Liga,Emiliano Armenteros,ARG,MF,25,1986.0,5.4,0.0,,3.0,,,0.55,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/66475fb9/Emiliano-Armenteros
+2011-2012,2012,Sevilla,La Liga,Emir Spahić,BIH,DF,30,1980.0,21.3,0.0,,3.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/009633c8/Emir-Spahic
+2011-2012,2012,Sevilla,La Liga,Federico Fazio,ARG,DF,24,1987.0,25.0,2.0,,6.0,,,0.24,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e358a2d/Federico-Fazio
+2011-2012,2012,Sevilla,La Liga,Fernando Navarro,ESP,DF,29,1982.0,33.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a3f6fae/Fernando-Navarro
+2011-2012,2012,Sevilla,La Liga,Frédéric Kanouté,MLI,FW,33,1977.0,14.3,4.0,,12.0,,,0.84,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a24d5b6/Frederic-Kanoute
+2011-2012,2012,Sevilla,La Liga,Gary Medel,CHI,"DF,MF",23,1987.0,29.2,2.0,,5.0,,,0.17,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/563a68ad/Gary-Medel
+2011-2012,2012,Sevilla,La Liga,Hiroshi Ibusuki,JPN,FW,20,1991.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/715bdbe9/Hiroshi-Ibusuki
+2011-2012,2012,Sevilla,La Liga,Ivan Rakitić,CRO,MF,23,1988.0,21.4,0.0,,8.0,,,0.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/89f951b5/Ivan-Rakitic
+2011-2012,2012,Sevilla,La Liga,Javi Varas,ESP,GK,28,1982.0,25.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6db3da37/Javi-Varas
+2011-2012,2012,Sevilla,La Liga,Jesús Navas,ESP,"DF,FW",25,1985.0,37.0,5.0,,30.0,,,0.81,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f10bd22/Jesus-Navas
+2011-2012,2012,Sevilla,La Liga,José Antonio Reyes,ESP,MF,27,1983.0,13.1,1.0,,13.0,,,0.99,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/19058f02/Jose-Antonio-Reyes
+2011-2012,2012,Sevilla,La Liga,José Campaña,ESP,MF,18,1993.0,4.9,0.0,,2.0,,,0.41,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/61220da2/Jose-Campana
+2011-2012,2012,Sevilla,La Liga,Julien Escudé,FRA,DF,31,1979.0,23.2,1.0,,5.0,,,0.22,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/6aa5bd41/Julien-Escude
+2011-2012,2012,Sevilla,La Liga,Luis Alberto,ESP,"FW,MF",18,1992.0,0.9,0.0,,1.0,,,1.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5294a83f/Luis-Alberto
+2011-2012,2012,Sevilla,La Liga,Manu del Moral,ESP,FW,27,1984.0,24.6,10.0,,35.0,,,1.42,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/1026f88d/Manu-del-Moral
+2011-2012,2012,Sevilla,La Liga,Martín Cáceres,URU,DF,24,1987.0,13.0,1.0,,5.0,,,0.38,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/e94d79e3/Martin-Caceres
+2011-2012,2012,Sevilla,La Liga,Piotr Trochowski,GER,MF,27,1984.0,24.6,1.0,,18.0,,,0.73,,0.06,,0.0,1.0,,,,,,,https://fbref.com/en/players/6cae08d5/Piotr-Trochowski
+2011-2012,2012,Sevilla,La Liga,Tiberio Guarente,ITA,MF,25,1985.0,0.4,0.0,,1.0,,,2.57,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5b9b859/Tiberio-Guarente
+2011-2012,2012,Sevilla,La Liga,Álvaro Negredo,ESP,FW,25,1985.0,25.8,14.0,,41.0,,,1.59,,0.32,,1.0,3.0,,,,,,,https://fbref.com/en/players/63b0ca6b/Alvaro-Negredo
+2011-2012,2012,Sporting Gijón,La Liga,Adrián Colunga,ESP,"FW,MF",26,1984.0,12.0,3.0,,15.0,,,1.25,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/2212dd4e/Adrian-Colunga
+2011-2012,2012,Sporting Gijón,La Liga,Alberto Botía,ESP,DF,22,1989.0,32.9,1.0,,6.0,,,0.18,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f6bff1f/Alberto-Botia
+2011-2012,2012,Sporting Gijón,La Liga,Alberto Lora,ESP,"DF,MF",24,1987.0,24.9,3.0,,7.0,,,0.28,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/723cd8b7/Alberto-Lora
+2011-2012,2012,Sporting Gijón,La Liga,Alberto Rivera,ESP,MF,33,1978.0,20.9,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7002b605/Alberto-Rivera
+2011-2012,2012,Sporting Gijón,La Liga,André Castro,POR,MF,23,1988.0,23.7,2.0,,11.0,,,0.47,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/37d0048f/Andre-Castro
+2011-2012,2012,Sporting Gijón,La Liga,Ayoze García,ESP,"DF,MF",25,1985.0,7.7,0.0,,2.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e94dfdc6/Ayoze-Garcia
+2011-2012,2012,Sporting Gijón,La Liga,Carmelo González,ESP,MF,28,1983.0,6.6,1.0,,2.0,,,0.3,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/27f4e837/Carmelo-Gonzalez
+2011-2012,2012,Sporting Gijón,La Liga,Damián Suárez,URU,DF,23,1988.0,15.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba5004e1/Damian-Suarez
+2011-2012,2012,Sporting Gijón,La Liga,David Barral,ESP,FW,28,1983.0,24.9,9.0,,34.0,,,1.37,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/d99f9282/David-Barral
+2011-2012,2012,Sporting Gijón,La Liga,Formose Mendy,GNB,MF,22,1989.0,6.5,0.0,,6.0,,,0.92,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/eeee0542/Formose-Mendy
+2011-2012,2012,Sporting Gijón,La Liga,Gastón Sangoy,ARG,"FW,MF",26,1984.0,8.6,4.0,,15.0,,,1.75,,0.2,,1.0,1.0,,,,,,,https://fbref.com/en/players/e1f3d532/Gaston-Sangoy
+2011-2012,2012,Sporting Gijón,La Liga,Grégory Arnolin,MTQ,DF,30,1980.0,18.2,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e35dba25/Gregory-Arnolin
+2011-2012,2012,Sporting Gijón,La Liga,Iván Cuéllar,ESP,GK,27,1984.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/75751c99/Ivan-Cuellar
+2011-2012,2012,Sporting Gijón,La Liga,Iván Hernández,ESP,DF,31,1980.0,18.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/09a1ed52/Ivan-Hernandez
+2011-2012,2012,Sporting Gijón,La Liga,Juan Muñiz,ESP,MF,19,1992.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1533d658/Juan-Muniz
+2011-2012,2012,Sporting Gijón,La Liga,Juan Pablo Colinas,ESP,GK,32,1978.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2cab8f4/Juan-Pablo-Colinas
+2011-2012,2012,Sporting Gijón,La Liga,Luis Morán,ESP,MF,24,1987.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f175a6ba/Luis-Moran
+2011-2012,2012,Sporting Gijón,La Liga,Mate Bilić,CRO,FW,30,1980.0,5.3,4.0,,7.0,,,1.32,,0.57,,0.0,0.0,,,,,,,https://fbref.com/en/players/37e6a4eb/Mate-Bilic
+2011-2012,2012,Sporting Gijón,La Liga,Miguel de las Cuevas,ESP,MF,25,1986.0,32.2,3.0,,13.0,,,0.4,,0.08,,2.0,2.0,,,,,,,https://fbref.com/en/players/2e1cf3d2/Miguel-de-las-Cuevas
+2011-2012,2012,Sporting Gijón,La Liga,Moisés García,ESP,DF,21,1989.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a740593/Moises-Garcia
+2011-2012,2012,Sporting Gijón,La Liga,Nacho Cases,ESP,MF,23,1987.0,15.8,0.0,,5.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ef6f38d/Nacho-Cases
+2011-2012,2012,Sporting Gijón,La Liga,Nacho Novo,ESP,FW,32,1979.0,5.8,3.0,,7.0,,,1.2,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/8391cd3f/Nacho-Novo
+2011-2012,2012,Sporting Gijón,La Liga,Pedro Orfila,ESP,DF,23,1988.0,9.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a38c114e/Pedro-Orfila
+2011-2012,2012,Sporting Gijón,La Liga,Ricardo León Brito,ESP,MF,28,1983.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/186c0d18/Ricardo-Leon-Brito
+2011-2012,2012,Sporting Gijón,La Liga,Roberto Canella,ESP,DF,23,1988.0,29.1,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/18c74b8d/Roberto-Canella
+2011-2012,2012,Sporting Gijón,La Liga,Sebastián Eguren,URU,MF,30,1981.0,11.3,2.0,,4.0,,,0.35,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/de07ca1e/Sebastian-Eguren
+2011-2012,2012,Sporting Gijón,La Liga,Sergio Álvarez,ESP,MF,19,1992.0,3.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/88d91621/Sergio-Alvarez
+2011-2012,2012,Sporting Gijón,La Liga,Álex Gálvez,ESP,"DF,MF",22,1989.0,10.9,2.0,,4.0,,,0.37,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/960fb42d/Alex-Galvez
+2011-2012,2012,Sporting Gijón,La Liga,Álex Menéndez,ESP,DF,20,1991.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ddab8ee4/Alex-Menendez
+2011-2012,2012,Sporting Gijón,La Liga,Óscar Trejo,ARG,"FW,MF",23,1988.0,25.8,4.0,,15.0,,,0.58,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc647b34/Oscar-Trejo
+2011-2012,2012,Valencia,La Liga,Adil Rami,FRA,DF,25,1985.0,33.0,2.0,,6.0,,,0.18,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/8dbff17c/Adil-Rami
+2011-2012,2012,Valencia,La Liga,Antonio Barragán,ESP,"DF,MF",24,1987.0,15.7,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/487d9b09/Antonio-Barragan
+2011-2012,2012,Valencia,La Liga,Aritz Aduriz,ESP,FW,30,1981.0,14.5,7.0,,24.0,,,1.66,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/293211e1/Aritz-Aduriz
+2011-2012,2012,Valencia,La Liga,Bruno,ESP,DF,30,1980.0,9.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/78803d03/Bruno
+2011-2012,2012,Valencia,La Liga,Daniel Parejo,ESP,MF,22,1989.0,11.1,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7460ca0d/Daniel-Parejo
+2011-2012,2012,Valencia,La Liga,David Albelda,ESP,"DF,MF",33,1977.0,17.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/def14f68/David-Albelda
+2011-2012,2012,Valencia,La Liga,Diego Alves,BRA,GK,26,1985.0,12.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/12421a7c/Diego-Alves
+2011-2012,2012,Valencia,La Liga,Hedwiges Maduro,NED,"DF,MF",26,1985.0,4.4,0.0,,1.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5918cc84/Hedwiges-Maduro
+2011-2012,2012,Valencia,La Liga,Jonas,BRA,FW,27,1984.0,23.3,10.0,,35.0,,,1.5,,0.26,,1.0,1.0,,,,,,,https://fbref.com/en/players/9bcd6455/Jonas
+2011-2012,2012,Valencia,La Liga,Jordi Alba,ESP,"DF,MF",22,1989.0,28.3,2.0,,6.0,,,0.21,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/4601e194/Jordi-Alba
+2011-2012,2012,Valencia,La Liga,Juan Bernat,ESP,"DF,FW",18,1993.0,2.1,0.0,,1.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/433dc9a2/Juan-Bernat
+2011-2012,2012,Valencia,La Liga,Jérémy Mathieu,FRA,DF,27,1983.0,26.1,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b887c7a/Jeremy-Mathieu
+2011-2012,2012,Valencia,La Liga,Mehmet Topal,TUR,"DF,MF",25,1986.0,14.3,0.0,,2.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f93c876b/Mehmet-Topal
+2011-2012,2012,Valencia,La Liga,Miguel Monteiro,POR,DF,31,1980.0,10.3,1.0,,2.0,,,0.2,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/930ef69d/Miguel-Monteiro
+2011-2012,2012,Valencia,La Liga,Pablo Hernández,ESP,"FW,MF",26,1985.0,19.8,2.0,,18.0,,,0.91,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0398aca/Pablo-Hernandez
+2011-2012,2012,Valencia,La Liga,Pablo Piatti,ARG,"FW,MF",22,1989.0,13.7,2.0,,8.0,,,0.58,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/48e89655/Pablo-Piatti
+2011-2012,2012,Valencia,La Liga,Paco Alcácer,ESP,FW,17,1993.0,0.4,0.0,,1.0,,,2.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a7a9d95a/Paco-Alcacer
+2011-2012,2012,Valencia,La Liga,Ricardo Costa,POR,DF,30,1981.0,11.2,0.0,,2.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd7325e1/Ricardo-Costa
+2011-2012,2012,Valencia,La Liga,Roberto Soldado,ESP,FW,26,1985.0,27.1,17.0,,38.0,,,1.4,,0.42,,1.0,1.0,,,,,,,https://fbref.com/en/players/9d66fbe3/Roberto-Soldado
+2011-2012,2012,Valencia,La Liga,Sergio Canales,ESP,"FW,MF",20,1991.0,6.3,1.0,,6.0,,,0.95,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6de370d/Sergio-Canales
+2011-2012,2012,Valencia,La Liga,Sofiane Feghouli,ALG,"FW,MF",21,1989.0,23.1,6.0,,13.0,,,0.56,,0.46,,0.0,0.0,,,,,,,https://fbref.com/en/players/691f64f5/Sofiane-Feghouli
+2011-2012,2012,Valencia,La Liga,Tino Costa,ARG,MF,26,1985.0,22.5,5.0,,23.0,,,1.02,,0.17,,1.0,1.0,,,,,,,https://fbref.com/en/players/8f747a86/Tino-Costa
+2011-2012,2012,Valencia,La Liga,Vicente Guaita,ESP,GK,24,1987.0,26.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab13a5aa/Vicente-Guaita
+2011-2012,2012,Valencia,La Liga,Víctor Ruiz,ESP,"DF,MF",22,1989.0,21.8,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b3dc6eca/Victor-Ruiz
+2011-2012,2012,Valencia,La Liga,Ángel Dealbert,ESP,DF,28,1983.0,11.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8242a7ad/Angel-Dealbert
+2011-2012,2012,Valencia,La Liga,Éver Banega,ARG,MF,23,1988.0,11.7,0.0,,5.0,,,0.43,,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/fa937f7a/Ever-Banega
+2011-2012,2012,Villarreal,La Liga,Alejandro Martinuccio,ARG,"FW,MF",23,1987.0,5.6,1.0,,3.0,,,0.53,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/72b206f3/Alejandro-Martinuccio
+2011-2012,2012,Villarreal,La Liga,Borja Valero,ESP,MF,26,1985.0,34.8,5.0,,28.0,,,0.8,,0.18,,0.0,1.0,,,,,,,https://fbref.com/en/players/0e21fc3c/Borja-Valero
+2011-2012,2012,Villarreal,La Liga,Bruno Soriano,ESP,MF,27,1984.0,37.0,3.0,,13.0,,,0.35,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/09332647/Bruno-Soriano
+2011-2012,2012,Villarreal,La Liga,Cani,ESP,MF,29,1981.0,21.0,0.0,,12.0,,,0.57,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b493db11/Cani
+2011-2012,2012,Villarreal,La Liga,Carlos Marchena,ESP,"DF,MF",32,1979.0,8.6,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/48ddb821/Carlos-Marchena
+2011-2012,2012,Villarreal,La Liga,Cristián Zapata,COL,DF,24,1986.0,27.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b1deecf8/Cristian-Zapata
+2011-2012,2012,Villarreal,La Liga,César Sánchez,ESP,GK,39,1971.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6e6e5d6/Cesar-Sanchez
+2011-2012,2012,Villarreal,La Liga,Diego López,ESP,GK,29,1981.0,36.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/73683fa9/Diego-Lopez
+2011-2012,2012,Villarreal,La Liga,Florian Lejeune,FRA,"DF,MF",20,1991.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6eaed4eb/Florian-Lejeune
+2011-2012,2012,Villarreal,La Liga,Gerard Bordas,ESP,"FW,MF",29,1981.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/56ef2fd7/Gerard-Bordas
+2011-2012,2012,Villarreal,La Liga,Giuseppe Rossi,ITA,FW,24,1987.0,8.3,3.0,,15.0,,,1.81,,0.07,,2.0,3.0,,,,,,,https://fbref.com/en/players/fe48a073/Giuseppe-Rossi
+2011-2012,2012,Villarreal,La Liga,Gonzalo Castellani,ARG,MF,23,1987.0,3.0,0.0,,1.0,,,0.34,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a089163c/Gonzalo-Castellani
+2011-2012,2012,Villarreal,La Liga,Gonzalo Rodríguez,ARG,DF,27,1984.0,22.9,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/46e6fea3/Gonzalo-Rodriguez
+2011-2012,2012,Villarreal,La Liga,Hernán Pérez,PAR,"FW,MF",22,1989.0,12.3,4.0,,10.0,,,0.81,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1cea3f7/Hernan-Perez
+2011-2012,2012,Villarreal,La Liga,Jaume Costa,ESP,DF,23,1988.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/808d48f3/Jaume-Costa
+2011-2012,2012,Villarreal,La Liga,Javier Camuñas,ESP,"FW,MF",31,1980.0,13.2,1.0,,7.0,,,0.53,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/bbc1db07/Javier-Camunas
+2011-2012,2012,Villarreal,La Liga,Joan Oriol,ESP,DF,24,1986.0,20.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ccb2ef6/Joan-Oriol
+2011-2012,2012,Villarreal,La Liga,Jonathan de Guzmán,NED,MF,23,1987.0,11.0,0.0,,10.0,,,0.91,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1bcca8b8/Jonathan-de-Guzman
+2011-2012,2012,Villarreal,La Liga,Joselu,ESP,FW,20,1991.0,3.7,0.0,,3.0,,,0.81,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5e9c273/Joselu
+2011-2012,2012,Villarreal,La Liga,José Catalá,ESP,DF,26,1985.0,12.5,0.0,,2.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac0a9088/Jose-Catala
+2011-2012,2012,Villarreal,La Liga,Marco Ruben,ARG,FW,24,1986.0,25.2,9.0,,26.0,,,1.03,,0.31,,1.0,2.0,,,,,,,https://fbref.com/en/players/30795728/Marco-Ruben
+2011-2012,2012,Villarreal,La Liga,Marcos Senna,ESP,MF,35,1976.0,23.2,5.0,,17.0,,,0.73,,0.18,,2.0,3.0,,,,,,,https://fbref.com/en/players/ad6cbdbe/Marcos-Senna
+2011-2012,2012,Villarreal,La Liga,Mario Gaspar,ESP,DF,20,1990.0,20.8,1.0,,2.0,,,0.1,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/fb5d47b3/Mario-Gaspar
+2011-2012,2012,Villarreal,La Liga,Mateo Musacchio,ARG,DF,20,1990.0,29.4,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/91899ca8/Mateo-Musacchio
+2011-2012,2012,Villarreal,La Liga,Moi Gómez,ESP,"FW,MF",17,1994.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a626448/Moi-Gomez
+2011-2012,2012,Villarreal,La Liga,Nilmar,BRA,FW,27,1984.0,13.1,4.0,,19.0,,,1.45,,0.16,,1.0,1.0,,,,,,,https://fbref.com/en/players/90a5a4aa/Nilmar
+2011-2012,2012,Villarreal,La Liga,Wakaso,GHA,MF,21,1990.0,2.2,0.0,,2.0,,,0.91,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/999908af/Wakaso
+2011-2012,2012,Villarreal,La Liga,Ángel López,ESP,"DF,MF",30,1981.0,15.2,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/93cdc601/Angel-Lopez
+2011-2012,2012,Zaragoza,La Liga,Abraham Minero,ESP,"DF,MF",25,1986.0,15.8,1.0,,1.0,,,0.06,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce2c56fc/Abraham-Minero
+2011-2012,2012,Zaragoza,La Liga,Antonio Tomás,ESP,MF,26,1985.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/668d4e93/Antonio-Tomas
+2011-2012,2012,Zaragoza,La Liga,Apoño,ESP,MF,27,1984.0,15.3,5.0,,12.0,,,0.78,,0.17,,3.0,3.0,,,,,,,https://fbref.com/en/players/02503ca3/Apono
+2011-2012,2012,Zaragoza,La Liga,Braulio Nóbrega,ESP,FW,25,1985.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e02869d/Braulio-Nobrega
+2011-2012,2012,Zaragoza,La Liga,Carlos Aranda,ESP,FW,31,1980.0,8.4,3.0,,5.0,,,0.6,,0.6,,0.0,1.0,,,,,,,https://fbref.com/en/players/2b60c45d/Carlos-Aranda
+2011-2012,2012,Zaragoza,La Liga,David Mateos,ESP,DF,24,1987.0,12.1,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ddee7ba5/David-Mateos
+2011-2012,2012,Zaragoza,La Liga,Edu Oriol,ESP,"FW,MF",24,1986.0,10.2,2.0,,6.0,,,0.59,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/94c9f17a/Edu-Oriol
+2011-2012,2012,Zaragoza,La Liga,Efraín Juárez,MEX,"DF,MF",23,1988.0,14.5,1.0,,2.0,,,0.14,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c1b4056/Efrain-Juarez
+2011-2012,2012,Zaragoza,La Liga,Fernando Meira,POR,"DF,MF",33,1978.0,11.1,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/415bd344/Fernando-Meira
+2011-2012,2012,Zaragoza,La Liga,Franco Zuculini,ARG,MF,20,1990.0,11.2,0.0,,5.0,,,0.45,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c31bb89/Franco-Zuculini
+2011-2012,2012,Zaragoza,La Liga,Hélder Postiga,POR,FW,28,1982.0,29.3,9.0,,39.0,,,1.33,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/c8504093/Helder-Postiga
+2011-2012,2012,Zaragoza,La Liga,Ikechukwu Uche,NGA,FW,27,1984.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba7c6d25/Ikechukwu-Uche
+2011-2012,2012,Zaragoza,La Liga,Ivan Obradović,SRB,DF,23,1988.0,13.0,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6ddac8f/Ivan-Obradovic
+2011-2012,2012,Zaragoza,La Liga,Javier Paredes,ESP,DF,29,1982.0,30.8,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/488a9ade/Javier-Paredes
+2011-2012,2012,Zaragoza,La Liga,Joel Valencia,ECU,MF,16,1994.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/03904ca0/Joel-Valencia
+2011-2012,2012,Zaragoza,La Liga,Jorge Ortí,ESP,FW,18,1993.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d67b085/Jorge-Orti
+2011-2012,2012,Zaragoza,La Liga,Juankar,ESP,"DF,FW",21,1990.0,11.2,3.0,,8.0,,,0.72,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9a12436/Juankar
+2011-2012,2012,Zaragoza,La Liga,Leonardo Ponzio,ARG,MF,29,1982.0,15.4,1.0,,6.0,,,0.39,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/6f3a6343/Leonardo-Ponzio
+2011-2012,2012,Zaragoza,La Liga,Luis García,ESP,"FW,MF",30,1981.0,25.5,4.0,,19.0,,,0.75,,0.21,,0.0,1.0,,,,,,,https://fbref.com/en/players/70df8d7c/Luis-Garcia
+2011-2012,2012,Zaragoza,La Liga,Maurizio Lanzaro,ITA,DF,29,1982.0,20.4,1.0,,3.0,,,0.15,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/52eacf54/Maurizio-Lanzaro
+2011-2012,2012,Zaragoza,La Liga,Pablo Barrera,MEX,"FW,MF",24,1987.0,11.7,1.0,,3.0,,,0.26,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff70b131/Pablo-Barrera
+2011-2012,2012,Zaragoza,La Liga,Pablo Álvarez,ARG,DF,27,1984.0,14.2,0.0,,2.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1226cc4f/Pablo-Alvarez
+2011-2012,2012,Zaragoza,La Liga,Paulo da Silva,PAR,DF,31,1980.0,27.3,1.0,,4.0,,,0.15,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/47560da8/Paulo-da-Silva
+2011-2012,2012,Zaragoza,La Liga,Roberto,ESP,GK,25,1986.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba3ca78f/Roberto
+2011-2012,2012,Zaragoza,La Liga,Rúben Micael,POR,MF,24,1986.0,23.8,0.0,,5.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/107c6fbd/Ruben-Micael
+2011-2012,2012,Zaragoza,La Liga,Tomislav Dujmović,CRO,MF,30,1981.0,7.9,1.0,,4.0,,,0.5,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/1bd0a8fe/Tomislav-Dujmovic
+2011-2012,2012,Zaragoza,La Liga,Ádám Pintér,HUN,"DF,MF",23,1988.0,14.0,0.0,,4.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fdbcd938/Adam-Pinter
+2011-2012,2012,Zaragoza,La Liga,Ángel Lafita,ESP,"FW,MF",26,1984.0,30.0,2.0,,24.0,,,0.8,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b68c35a/Angel-Lafita

@@ -1,0 +1,585 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2015-2016,2016,Atalanta,Serie A,Alberto Grassi,ITA,MF,20,1995.0,10.8,0.0,,3.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cc97b6a/Alberto-Grassi
+2015-2016,2016,Atalanta,Serie A,Alessandro Diamanti,ITA,"FW,MF",32,1983.0,9.5,1.0,,5.0,,,0.53,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/cb5af1af/Alessandro-Diamanti
+2015-2016,2016,Atalanta,Serie A,Andrea Conti,ITA,"MF,DF",21,1994.0,9.0,2.0,,2.0,,,0.22,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8fef5412/Andrea-Conti
+2015-2016,2016,Atalanta,Serie A,Andrea Masiello,ITA,DF,29,1986.0,26.6,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0314d87/Andrea-Masiello
+2015-2016,2016,Atalanta,Serie A,Berat Djimsiti,ALB,DF,22,1993.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6eee05f1/Berat-Djimsiti
+2015-2016,2016,Atalanta,Serie A,Boris Radunović,SRB,GK,19,1996.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0dfce079/Boris-Radunovic
+2015-2016,2016,Atalanta,Serie A,Boukary Dramé,SEN,"DF,MF",30,1985.0,22.8,0.0,,5.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5cd894b/Boukary-Drame
+2015-2016,2016,Atalanta,Serie A,Carlos Carmona,CHI,MF,28,1987.0,5.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/12b9753e/Carlos-Carmona
+2015-2016,2016,Atalanta,Serie A,Cristian Raimondi,ITA,"DF,MF",34,1981.0,8.4,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6909989/Cristian-Raimondi
+2015-2016,2016,Atalanta,Serie A,Davide Bassi,ITA,GK,30,1985.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b260a8e3/Davide-Bassi
+2015-2016,2016,Atalanta,Serie A,Davide Brivio,ITA,"DF,MF",27,1988.0,11.2,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/32e0c69e/Davide-Brivio
+2015-2016,2016,Atalanta,Serie A,Gabriel Paletta,ITA,DF,29,1986.0,22.4,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc3477f4/Gabriel-Paletta
+2015-2016,2016,Atalanta,Serie A,Gaetano Monachello,ITA,FW,21,1994.0,4.0,0.0,,4.0,,,1.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/241ee811/Gaetano-Monachello
+2015-2016,2016,Atalanta,Serie A,Germán Denis,ARG,FW,33,1981.0,10.8,4.0,,10.0,,,0.92,,0.3,,1.0,2.0,,,,,,,https://fbref.com/en/players/3b64f69d/German-Denis
+2015-2016,2016,Atalanta,Serie A,Gianpaolo Bellini,ITA,DF,35,1980.0,10.5,1.0,,1.0,,,0.1,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/77b818ea/Gianpaolo-Bellini
+2015-2016,2016,Atalanta,Serie A,Giulio Migliaccio,ITA,MF,34,1981.0,6.0,0.0,,1.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0d0587c/Giulio-Migliaccio
+2015-2016,2016,Atalanta,Serie A,Guglielmo Stendardo,ITA,DF,34,1981.0,12.4,1.0,,1.0,,,0.08,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/333a9ae7/Guglielmo-Stendardo
+2015-2016,2016,Atalanta,Serie A,Jasmin Kurtić,SVN,MF,26,1989.0,26.7,2.0,,9.0,,,0.34,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/144607cc/Jasmin-Kurtic
+2015-2016,2016,Atalanta,Serie A,Luca Cigarini,ITA,MF,29,1986.0,20.2,2.0,,12.0,,,0.59,,0.08,,1.0,1.0,,,,,,,https://fbref.com/en/players/ae64d449/Luca-Cigarini
+2015-2016,2016,Atalanta,Serie A,Luigi Giorgi,ITA,MF,28,1987.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2aa89f5/Luigi-Giorgi
+2015-2016,2016,Atalanta,Serie A,Marcelo Estigarribia,PAR,"DF,MF",27,1987.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/188a2362/Marcelo-Estigarribia
+2015-2016,2016,Atalanta,Serie A,Marco Borriello,ITA,FW,33,1982.0,9.5,4.0,,11.0,,,1.16,,0.27,,1.0,1.0,,,,,,,https://fbref.com/en/players/a889ffc7/Marco-Borriello
+2015-2016,2016,Atalanta,Serie A,Marco D'Alessandro,ITA,"FW,MF",24,1991.0,12.8,3.0,,5.0,,,0.39,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/060606ec/Marco-DAlessandro
+2015-2016,2016,Atalanta,Serie A,Marco Sportiello,ITA,GK,23,1992.0,36.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac4003af/Marco-Sportiello
+2015-2016,2016,Atalanta,Serie A,Marten de Roon,NED,MF,24,1991.0,34.3,1.0,,6.0,,,0.17,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/2a1beb34/Marten-de-Roon
+2015-2016,2016,Atalanta,Serie A,Mauricio Pinilla,CHI,FW,31,1984.0,14.9,5.0,,14.0,,,0.94,,0.36,,0.0,1.0,,,,,,,https://fbref.com/en/players/33bd231e/Mauricio-Pinilla
+2015-2016,2016,Atalanta,Serie A,Maximiliano Moralez,ARG,FW,28,1987.0,15.1,1.0,,10.0,,,0.66,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/f99f37fc/Maximiliano-Moralez
+2015-2016,2016,Atalanta,Serie A,Nicolò Cherubin,ITA,DF,28,1986.0,11.5,1.0,,2.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/88189b42/Nicolo-Cherubin
+2015-2016,2016,Atalanta,Serie A,Papu Gómez,ARG,FW,27,1988.0,31.2,7.0,,25.0,,,0.8,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e4df551/Papu-Gomez
+2015-2016,2016,Atalanta,Serie A,Rafael Tolói,ITA,DF,24,1990.0,21.1,1.0,,3.0,,,0.14,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c56dc39e/Rafael-Toloi
+2015-2016,2016,Atalanta,Serie A,Remo Freuler,SUI,MF,23,1992.0,5.0,1.0,,1.0,,,0.2,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/98d2c2c4/Remo-Freuler
+2015-2016,2016,Atalanta,Serie A,Roberto Gagliardini,ITA,MF,21,1994.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce30bfc8/Roberto-Gagliardini
+2015-2016,2016,Atalanta,Serie A,Serge Gakpé,TOG,"FW,MF",28,1987.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf4053e2/Serge-Gakpe
+2015-2016,2016,Bologna,Serie A,Aaron Tabacchi,ITA,FW,17,1998.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/58eebf14/Aaron-Tabacchi
+2015-2016,2016,Bologna,Serie A,Adam Masina,MAR,DF,21,1994.0,29.1,2.0,,3.0,,,0.1,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/de0f152c/Adam-Masina
+2015-2016,2016,Bologna,Serie A,Alex Ferrari,ITA,DF,21,1994.0,14.0,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0dbca9f/Alex-Ferrari
+2015-2016,2016,Bologna,Serie A,Amadou Diawara,GUI,MF,18,1997.0,30.3,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bf309d24/Amadou-Diawara
+2015-2016,2016,Bologna,Serie A,Angelo da Costa Júnior,BRA,GK,31,1983.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/18736214/Angelo-da-Costa-Junior
+2015-2016,2016,Bologna,Serie A,Anthony Mounier,FRA,"FW,MF",27,1987.0,21.4,4.0,,8.0,,,0.37,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9255c9a/Anthony-Mounier
+2015-2016,2016,Bologna,Serie A,Antonio Mirante,ITA,GK,32,1983.0,33.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/30223b33/Antonio-Mirante
+2015-2016,2016,Bologna,Serie A,Archimede Morleo,ITA,DF,31,1983.0,4.4,0.0,,1.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2260bad9/Archimede-Morleo
+2015-2016,2016,Bologna,Serie A,Daniele Gastaldello,ITA,DF,32,1983.0,24.4,1.0,,2.0,,,0.08,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/13f89eaa/Daniele-Gastaldello
+2015-2016,2016,Bologna,Serie A,Domenico Maietta,ITA,DF,32,1982.0,17.3,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d936ba9/Domenico-Maietta
+2015-2016,2016,Bologna,Serie A,Emanuele Giaccherini,ITA,"FW,MF",30,1985.0,24.2,7.0,,12.0,,,0.5,,0.58,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c50f354/Emanuele-Giaccherini
+2015-2016,2016,Bologna,Serie A,Emil Krafth,SWE,DF,20,1994.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/77cf6852/Emil-Krafth
+2015-2016,2016,Bologna,Serie A,Erick Pulgar,CHI,MF,21,1994.0,7.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4611e028/Erick-Pulgar
+2015-2016,2016,Bologna,Serie A,Filippo Falco,ITA,FW,23,1992.0,2.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e23f56c1/Filippo-Falco
+2015-2016,2016,Bologna,Serie A,Franco Brienza,ITA,"MF,FW",36,1979.0,18.7,3.0,,12.0,,,0.64,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/aff058a4/Franco-Brienza
+2015-2016,2016,Bologna,Serie A,Franco Zuculini,ARG,MF,24,1990.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c31bb89/Franco-Zuculini
+2015-2016,2016,Bologna,Serie A,Godfred Donsah,GHA,MF,19,1996.0,14.9,2.0,,9.0,,,0.6,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/384dd218/Godfred-Donsah
+2015-2016,2016,Bologna,Serie A,Ibrahima Mbaye,SEN,DF,20,1994.0,10.9,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfbf9881/Ibrahima-Mbaye
+2015-2016,2016,Bologna,Serie A,Juan Zúñiga,COL,"MF,FW",29,1985.0,5.0,0.0,,2.0,,,0.4,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/06b34f37/Juan-Zuniga
+2015-2016,2016,Bologna,Serie A,Kévin Constant,GUI,DF,28,1987.0,3.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/062b01b9/Kevin-Constant
+2015-2016,2016,Bologna,Serie A,Lorenzo Crisetig,ITA,MF,22,1993.0,3.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f54dfca8/Lorenzo-Crisetig
+2015-2016,2016,Bologna,Serie A,Luca Rizzo,ITA,"FW,MF",23,1992.0,16.1,0.0,,4.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a3e4b724/Luca-Rizzo
+2015-2016,2016,Bologna,Serie A,Luca Rossettini,ITA,DF,30,1985.0,28.2,3.0,,4.0,,,0.14,,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/47a500ae/Luca-Rossettini
+2015-2016,2016,Bologna,Serie A,Marco Crimi,ITA,MF,25,1990.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3872a972/Marco-Crimi
+2015-2016,2016,Bologna,Serie A,Marios Oikonomou,GRE,DF,22,1992.0,18.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b9858f5/Marios-Oikonomou
+2015-2016,2016,Bologna,Serie A,Matteo Brighi,ITA,MF,34,1981.0,16.3,0.0,,3.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d417b306/Matteo-Brighi
+2015-2016,2016,Bologna,Serie A,Matteo Mancosu,ITA,FW,30,1984.0,3.7,1.0,,3.0,,,0.82,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/235fab68/Matteo-Mancosu
+2015-2016,2016,Bologna,Serie A,Mattia Destro,ITA,FW,24,1991.0,23.7,8.0,,27.0,,,1.14,,0.22,,2.0,3.0,,,,,,,https://fbref.com/en/players/d7d32194/Mattia-Destro
+2015-2016,2016,Bologna,Serie A,Robert Acquafresca,ITA,FW,27,1987.0,2.3,0.0,,1.0,,,0.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2b115ae/Robert-Acquafresca
+2015-2016,2016,Bologna,Serie A,Saphir Taïder,ALG,MF,23,1992.0,23.4,0.0,,8.0,,,0.34,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a12d0c05/Saphir-Taider
+2015-2016,2016,Bologna,Serie A,Sergio Floccari,ITA,FW,33,1981.0,12.4,2.0,,7.0,,,0.56,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/df301450/Sergio-Floccari
+2015-2016,2016,Carpi,Serie A,Andrea Lazzari,ITA,MF,30,1984.0,3.8,1.0,,4.0,,,1.04,,0.25,,0.0,1.0,,,,,,,https://fbref.com/en/players/2d6caaa7/Andrea-Lazzari
+2015-2016,2016,Carpi,Serie A,Antonio Di Gaudio,ITA,"MF,FW",25,1989.0,16.7,3.0,,10.0,,,0.6,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/434b8c73/Antonio-Di-Gaudio
+2015-2016,2016,Carpi,Serie A,Cristian Zaccardo,ITA,DF,33,1981.0,26.7,1.0,,9.0,,,0.34,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae2a7988/Cristian-Zaccardo
+2015-2016,2016,Carpi,Serie A,Emanuele Suagher,ITA,DF,22,1992.0,8.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/976a9181/Emanuele-Suagher
+2015-2016,2016,Carpi,Serie A,Fabio Daprelà,SUI,"DF,MF",24,1991.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6bff8a73/Fabio-Daprela
+2015-2016,2016,Carpi,Serie A,Fabrizio Poli,ITA,"DF,MF",26,1989.0,9.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b98abf4/Fabrizio-Poli
+2015-2016,2016,Carpi,Serie A,Filippo Porcari,ITA,MF,31,1984.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e9ad4a3/Filippo-Porcari
+2015-2016,2016,Carpi,Serie A,Francesco Benussi,ITA,GK,33,1981.0,3.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/42bcb825/Francesco-Benussi
+2015-2016,2016,Carpi,Serie A,Gabriel Silva,BRA,"MF,DF",24,1991.0,14.2,0.0,,2.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4914ed4a/Gabriel-Silva
+2015-2016,2016,Carpi,Serie A,Gaetano Letizia,ITA,"DF,MF",25,1990.0,32.1,1.0,,3.0,,,0.09,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/3dd45b70/Gaetano-Letizia
+2015-2016,2016,Carpi,Serie A,Igor Bubnjić,CRO,DF,23,1992.0,8.0,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/aea881d3/Igor-Bubnjic
+2015-2016,2016,Carpi,Serie A,Isaac Cofie,GHA,MF,23,1991.0,23.9,0.0,,4.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6dda86e/Isaac-Cofie
+2015-2016,2016,Carpi,Serie A,Jerry Mbakogu,NGA,FW,22,1992.0,18.8,2.0,,12.0,,,0.64,,0.08,,1.0,3.0,,,,,,,https://fbref.com/en/players/8196a263/Jerry-Mbakogu
+2015-2016,2016,Carpi,Serie A,Jonathan de Guzmán,NED,FW,27,1987.0,1.3,1.0,,1.0,,,0.78,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/1bcca8b8/Jonathan-de-Guzman
+2015-2016,2016,Carpi,Serie A,Kamil Wilczek,POL,FW,27,1988.0,1.3,0.0,,2.0,,,1.55,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8513b4e6/Kamil-Wilczek
+2015-2016,2016,Carpi,Serie A,Kevin Lasagna,ITA,"FW,MF",22,1992.0,16.7,5.0,,16.0,,,0.96,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/09538fdb/Kevin-Lasagna
+2015-2016,2016,Carpi,Serie A,Lorenzo Lollo,ITA,"MF,FW",24,1990.0,23.3,3.0,,11.0,,,0.47,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/1272d9f4/Lorenzo-Lollo
+2015-2016,2016,Carpi,Serie A,Lorenzo Pasciuti,ITA,MF,25,1989.0,17.2,2.0,,2.0,,,0.12,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef896c4b/Lorenzo-Pasciuti
+2015-2016,2016,Carpi,Serie A,Luca Marrone,ITA,"MF,DF",25,1990.0,8.0,1.0,,3.0,,,0.37,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea468ea8/Luca-Marrone
+2015-2016,2016,Carpi,Serie A,Marco Borriello,ITA,FW,33,1982.0,8.3,4.0,,12.0,,,1.45,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/a889ffc7/Marco-Borriello
+2015-2016,2016,Carpi,Serie A,Marco Crimi,ITA,"MF,FW",25,1990.0,10.8,0.0,,3.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3872a972/Marco-Crimi
+2015-2016,2016,Carpi,Serie A,Matteo Fedele,SUI,MF,23,1992.0,6.3,0.0,,3.0,,,0.48,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/80ab2ca2/Matteo-Fedele
+2015-2016,2016,Carpi,Serie A,Matteo Mancosu,ITA,FW,30,1984.0,6.4,1.0,,8.0,,,1.25,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/235fab68/Matteo-Mancosu
+2015-2016,2016,Carpi,Serie A,Nicolás Spolli,ARG,"DF,MF",32,1983.0,3.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a560ebe/Nicolas-Spolli
+2015-2016,2016,Carpi,Serie A,Raffaele Bianco,ITA,MF,27,1987.0,20.6,1.0,,2.0,,,0.1,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/147c0f9e/Raffaele-Bianco
+2015-2016,2016,Carpi,Serie A,Raphael Martinho,BRA,MF,27,1988.0,7.5,0.0,,2.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1124bc4f/Raphael-Martinho
+2015-2016,2016,Carpi,Serie A,Riccardo Gagliolo,SWE,DF,25,1990.0,29.3,1.0,,4.0,,,0.14,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/173061c0/Riccardo-Gagliolo
+2015-2016,2016,Carpi,Serie A,Ryder Matos,BRA,"FW,MF",22,1993.0,13.3,2.0,,4.0,,,0.3,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/7280b54f/Ryder-Matos
+2015-2016,2016,Carpi,Serie A,Simone Colombi,ITA,GK,24,1991.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/72be9309/Simone-Colombi
+2015-2016,2016,Carpi,Serie A,Simone Romagnoli,ITA,DF,25,1990.0,29.3,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/09899de8/Simone-Romagnoli
+2015-2016,2016,Carpi,Serie A,Simone Verdi,ITA,"FW,MF",23,1992.0,3.0,3.0,,5.0,,,1.65,,0.2,,2.0,2.0,,,,,,,https://fbref.com/en/players/0375723e/Simone-Verdi
+2015-2016,2016,Carpi,Serie A,Stefano Sabelli,ITA,"MF,DF",22,1993.0,6.2,1.0,,1.0,,,0.16,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ccac09c/Stefano-Sabelli
+2015-2016,2016,Carpi,Serie A,Vid Belec,SVN,GK,25,1990.0,30.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f8ce0e1/Vid-Belec
+2015-2016,2016,Carpi,Serie A,Wallace Oliveira,BRA,MF,21,1994.0,1.8,0.0,,1.0,,,0.56,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/adbd7009/Wallace-Oliveira
+2015-2016,2016,Carpi,Serie A,Željko Brkić,SRB,GK,29,1986.0,3.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b8e51a8/Zeljko-Brkic
+2015-2016,2016,Chievo,Serie A,Albano Bizzarri,ARG,GK,37,1977.0,35.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/32b9b5fa/Albano-Bizzarri
+2015-2016,2016,Chievo,Serie A,Alberto Paloschi,ITA,FW,25,1990.0,18.5,8.0,,19.0,,,1.03,,0.37,,1.0,3.0,,,,,,,https://fbref.com/en/players/b5cae4e6/Alberto-Paloschi
+2015-2016,2016,Chievo,Serie A,Alessandro Gamberini,ITA,DF,33,1981.0,20.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ec95452/Alessandro-Gamberini
+2015-2016,2016,Chievo,Serie A,Andrea Seculin,ITA,GK,25,1990.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4f573f4/Andrea-Seculin
+2015-2016,2016,Chievo,Serie A,Antonio Floro Flores,ITA,"FW,MF",32,1983.0,7.2,1.0,,9.0,,,1.24,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6846501/Antonio-Floro-Flores
+2015-2016,2016,Chievo,Serie A,Boštjan Cesar,SVN,DF,33,1982.0,30.2,1.0,,4.0,,,0.13,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1d18f10/Bostjan-Cesar
+2015-2016,2016,Chievo,Serie A,Dario Dainelli,ITA,DF,36,1979.0,15.3,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3858e611/Dario-Dainelli
+2015-2016,2016,Chievo,Serie A,Fabrizio Cacciatore,ITA,DF,28,1986.0,25.7,1.0,,3.0,,,0.12,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/00b0bb87/Fabrizio-Cacciatore
+2015-2016,2016,Chievo,Serie A,Federico Mattiello,ITA,DF,20,1995.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fba81826/Federico-Mattiello
+2015-2016,2016,Chievo,Serie A,Filippo Costa,ITA,"DF,MF",20,1995.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/00528660/Filippo-Costa
+2015-2016,2016,Chievo,Serie A,Gennaro Sardo,ITA,DF,36,1979.0,3.7,1.0,,1.0,,,0.27,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/efffc3d5/Gennaro-Sardo
+2015-2016,2016,Chievo,Serie A,Giampiero Pinzi,ITA,MF,34,1981.0,11.0,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8857991f/Giampiero-Pinzi
+2015-2016,2016,Chievo,Serie A,Ivan Radovanović,SRB,MF,26,1988.0,23.1,0.0,,5.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/023937a9/Ivan-Radovanovic
+2015-2016,2016,Chievo,Serie A,Lucas Castro,ARG,MF,26,1989.0,30.9,3.0,,11.0,,,0.36,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/56b2957b/Lucas-Castro
+2015-2016,2016,Chievo,Serie A,Massimo Gobbi,ITA,DF,34,1980.0,31.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/635b0bae/Massimo-Gobbi
+2015-2016,2016,Chievo,Serie A,Nicola Rigoni,ITA,MF,24,1990.0,22.1,3.0,,7.0,,,0.32,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/e327bd76/Nicola-Rigoni
+2015-2016,2016,Chievo,Serie A,Nicolas Frey,FRA,DF,31,1984.0,16.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6378443d/Nicolas-Frey
+2015-2016,2016,Chievo,Serie A,Nicolás Spolli,ARG,DF,32,1983.0,8.6,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a560ebe/Nicolas-Spolli
+2015-2016,2016,Chievo,Serie A,Nikola Ninković,SRB,"FW,MF",20,1994.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab1263d2/Nikola-Ninkovic
+2015-2016,2016,Chievo,Serie A,Paul-Jose M'Poku,COD,"FW,MF",23,1992.0,8.5,0.0,,5.0,,,0.59,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ec1ddf1/Paul-Jose-MPoku
+2015-2016,2016,Chievo,Serie A,Përparim Hetemaj,FIN,MF,28,1986.0,25.1,1.0,,5.0,,,0.2,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/90b70194/Perparim-Hetemaj
+2015-2016,2016,Chievo,Serie A,Riccardo Meggiorini,ITA,FW,29,1985.0,18.2,5.0,,13.0,,,0.71,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ec0f902/Riccardo-Meggiorini
+2015-2016,2016,Chievo,Serie A,Roberto Inglese,ITA,FW,23,1991.0,15.4,3.0,,12.0,,,0.78,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/6c1f7328/Roberto-Inglese
+2015-2016,2016,Chievo,Serie A,Sergio Pellissier,ITA,FW,36,1979.0,10.6,5.0,,9.0,,,0.85,,0.33,,2.0,2.0,,,,,,,https://fbref.com/en/players/878ee034/Sergio-Pellissier
+2015-2016,2016,Chievo,Serie A,Simone Pepe,ITA,"MF,FW",31,1983.0,8.9,3.0,,5.0,,,0.56,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f3674c2/Simone-Pepe
+2015-2016,2016,Chievo,Serie A,Valter Birsa,SVN,"MF,FW",28,1986.0,26.3,6.0,,19.0,,,0.72,,0.21,,2.0,3.0,,,,,,,https://fbref.com/en/players/455a2b79/Valter-Birsa
+2015-2016,2016,Empoli,Serie A,Alberto Pelagotti,ITA,GK,25,1989.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3101c3ce/Alberto-Pelagotti
+2015-2016,2016,Empoli,Serie A,Alessandro Piu,ITA,FW,19,1996.0,2.4,0.0,,2.0,,,0.82,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e3eec2a7/Alessandro-Piu
+2015-2016,2016,Empoli,Serie A,Andrea Costa,ITA,DF,29,1986.0,23.1,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5e9a8bd/Andrea-Costa
+2015-2016,2016,Empoli,Serie A,Assane Dioussé,SEN,MF,17,1997.0,9.6,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f622eef/Assane-Diousse
+2015-2016,2016,Empoli,Serie A,Daniele Croce,ITA,MF,32,1982.0,19.9,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e931f5da/Daniele-Croce
+2015-2016,2016,Empoli,Serie A,Federico Barba,ITA,DF,21,1993.0,9.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c010b898/Federico-Barba
+2015-2016,2016,Empoli,Serie A,Franco Signorelli,VEN,MF,24,1991.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f1f4ae9/Franco-Signorelli
+2015-2016,2016,Empoli,Serie A,Leandro Paredes,ARG,MF,21,1994.0,27.6,2.0,,13.0,,,0.47,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/dff153a4/Leandro-Paredes
+2015-2016,2016,Empoli,Serie A,Levan Mchedlidze,GEO,FW,25,1990.0,3.6,0.0,,2.0,,,0.56,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/54ab361e/Levan-Mchedlidze
+2015-2016,2016,Empoli,Serie A,Lorenzo Ariaudo,ITA,DF,26,1989.0,4.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/68b78c2a/Lorenzo-Ariaudo
+2015-2016,2016,Empoli,Serie A,Lorenzo Tonelli,ITA,DF,25,1990.0,25.4,2.0,,3.0,,,0.12,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cc29864/Lorenzo-Tonelli
+2015-2016,2016,Empoli,Serie A,Luca Bittante,ITA,DF,21,1993.0,5.8,0.0,,1.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2d3432e7/Luca-Bittante
+2015-2016,2016,Empoli,Serie A,Luca Martinelli,ITA,DF,26,1988.0,1.0,0.0,,1.0,,,1.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/583e55a5/Luca-Martinelli
+2015-2016,2016,Empoli,Serie A,Manuel Pucciarelli,ITA,FW,24,1991.0,33.7,6.0,,17.0,,,0.5,,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1c7b425/Manuel-Pucciarelli
+2015-2016,2016,Empoli,Serie A,Marcel Büchel,LIE,MF,24,1991.0,17.5,2.0,,9.0,,,0.51,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/2edeb221/Marcel-Buchel
+2015-2016,2016,Empoli,Serie A,Marco Zambelli,ITA,DF,29,1985.0,13.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c09136a3/Marco-Zambelli
+2015-2016,2016,Empoli,Serie A,Marko Livaja,CRO,FW,21,1993.0,6.8,1.0,,2.0,,,0.3,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e5497ca/Marko-Livaja
+2015-2016,2016,Empoli,Serie A,Massimo Maccarone,ITA,FW,35,1979.0,30.5,13.0,,36.0,,,1.18,,0.33,,1.0,1.0,,,,,,,https://fbref.com/en/players/1586379d/Massimo-Maccarone
+2015-2016,2016,Empoli,Serie A,Maurizio Pugliesi,ITA,GK,38,1976.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/09f1423a/Maurizio-Pugliesi
+2015-2016,2016,Empoli,Serie A,Michele Camporese,ITA,DF,23,1992.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/035c1d09/Michele-Camporese
+2015-2016,2016,Empoli,Serie A,Mário Rui,POR,DF,24,1991.0,36.0,0.0,,4.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b5a292a/Mario-Rui
+2015-2016,2016,Empoli,Serie A,Piotr Zieliński,POL,MF,21,1994.0,33.6,5.0,,22.0,,,0.65,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5296e55/Piotr-Zielinski
+2015-2016,2016,Empoli,Serie A,Rade Krunić,BIH,MF,21,1993.0,5.5,1.0,,3.0,,,0.54,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/817c6964/Rade-Krunic
+2015-2016,2016,Empoli,Serie A,Raffaele Maiello,ITA,MF,24,1991.0,5.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/02febfdc/Raffaele-Maiello
+2015-2016,2016,Empoli,Serie A,Riccardo Saponara,ITA,"MF,FW",23,1991.0,29.2,5.0,,24.0,,,0.82,,0.21,,0.0,1.0,,,,,,,https://fbref.com/en/players/3bb7af3b/Riccardo-Saponara
+2015-2016,2016,Empoli,Serie A,Ronaldo Pompeu,BRA,MF,25,1990.0,1.2,0.0,,1.0,,,0.84,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/86c9bfe8/Ronaldo-Pompeu
+2015-2016,2016,Empoli,Serie A,Uroš Ćosić,SRB,DF,22,1992.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/69960ac3/Uros-Cosic
+2015-2016,2016,Empoli,Serie A,Vincent Laurini,FRA,DF,26,1989.0,21.7,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/3535098b/Vincent-Laurini
+2015-2016,2016,Empoli,Serie A,Łukasz Skorupski,POL,GK,24,1991.0,31.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab4449d6/Lukasz-Skorupski
+2015-2016,2016,Fiorentina,Serie A,Ante Rebić,CRO,"FW,MF",21,1993.0,2.5,1.0,,2.0,,,0.79,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/536cebe5/Ante-Rebic
+2015-2016,2016,Fiorentina,Serie A,Borja Valero,ESP,MF,30,1985.0,34.4,4.0,,14.0,,,0.41,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e21fc3c/Borja-Valero
+2015-2016,2016,Fiorentina,Serie A,Ciprian Tătărușanu,ROU,GK,29,1986.0,36.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b056e3da/Ciprian-Tatarusanu
+2015-2016,2016,Fiorentina,Serie A,Cristian Tello,ESP,MF,23,1991.0,11.9,2.0,,6.0,,,0.5,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/72a99e38/Cristian-Tello
+2015-2016,2016,Fiorentina,Serie A,Davide Astori,ITA,DF,28,1987.0,32.2,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1522dab2/Davide-Astori
+2015-2016,2016,Fiorentina,Serie A,Facundo Roncaglia,ARG,DF,28,1987.0,27.1,1.0,,1.0,,,0.04,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/51e3954c/Facundo-Roncaglia
+2015-2016,2016,Fiorentina,Serie A,Federico Bernardeschi,ITA,MF,21,1994.0,25.2,2.0,,12.0,,,0.48,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee93c1a9/Federico-Bernardeschi
+2015-2016,2016,Fiorentina,Serie A,Gilberto,BRA,MF,22,1993.0,3.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1338e42b/Gilberto
+2015-2016,2016,Fiorentina,Serie A,Giuseppe Rossi,ITA,"FW,MF",28,1987.0,4.1,0.0,,3.0,,,0.72,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe48a073/Giuseppe-Rossi
+2015-2016,2016,Fiorentina,Serie A,Gonzalo Rodríguez,ARG,DF,31,1984.0,34.9,4.0,,5.0,,,0.14,,0.8,,0.0,0.0,,,,,,,https://fbref.com/en/players/46e6fea3/Gonzalo-Rodriguez
+2015-2016,2016,Fiorentina,Serie A,Jakub Błaszczykowski,POL,"MF,FW",29,1985.0,8.5,2.0,,4.0,,,0.47,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b350e6b/Jakub-Blaszczykowski
+2015-2016,2016,Fiorentina,Serie A,Joan Verdú,ESP,MF,32,1983.0,2.1,1.0,,1.0,,,0.49,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/61508522/Joan-Verdu
+2015-2016,2016,Fiorentina,Serie A,Josip Iličić,SVN,MF,27,1988.0,21.2,13.0,,30.0,,,1.42,,0.2,,7.0,7.0,,,,,,,https://fbref.com/en/players/68252d6d/Josip-Ilicic
+2015-2016,2016,Fiorentina,Serie A,Khouma Babacar,SEN,FW,22,1993.0,8.9,5.0,,11.0,,,1.23,,0.36,,1.0,1.0,,,,,,,https://fbref.com/en/players/422ec08a/Khouma-Babacar
+2015-2016,2016,Fiorentina,Serie A,Luca Lezzerini,ITA,GK,20,1995.0,1.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c9c32262/Luca-Lezzerini
+2015-2016,2016,Fiorentina,Serie A,Manuel Pasqual,ITA,"MF,DF",33,1982.0,11.5,0.0,,2.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/548902cc/Manuel-Pasqual
+2015-2016,2016,Fiorentina,Serie A,Marcos Alonso,ESP,"MF,DF",24,1990.0,26.1,3.0,,12.0,,,0.46,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4290206/Marcos-Alonso
+2015-2016,2016,Fiorentina,Serie A,Mario Suárez,ESP,MF,28,1987.0,5.1,1.0,,4.0,,,0.79,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/7106f0a0/Mario-Suarez
+2015-2016,2016,Fiorentina,Serie A,Matías Fernández,CHI,MF,29,1986.0,12.0,1.0,,4.0,,,0.33,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a250399/Matias-Fernandez
+2015-2016,2016,Fiorentina,Serie A,Matías Vecino,URU,MF,23,1991.0,26.6,2.0,,13.0,,,0.49,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/44ac04e9/Matias-Vecino
+2015-2016,2016,Fiorentina,Serie A,Mauro Zárate,ARG,"MF,FW",28,1987.0,7.8,3.0,,15.0,,,1.92,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc18ff4c/Mauro-Zarate
+2015-2016,2016,Fiorentina,Serie A,Milan Badelj,CRO,MF,26,1989.0,23.7,1.0,,4.0,,,0.17,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/e8c930bb/Milan-Badelj
+2015-2016,2016,Fiorentina,Serie A,Nenad Tomović,SRB,DF,27,1987.0,18.6,0.0,,3.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6aafdc27/Nenad-Tomovic
+2015-2016,2016,Fiorentina,Serie A,Nikola Kalinić,CRO,FW,27,1988.0,28.6,12.0,,30.0,,,1.05,,0.4,,0.0,1.0,,,,,,,https://fbref.com/en/players/d4931a5a/Nikola-Kalinic
+2015-2016,2016,Fiorentina,Serie A,Panagiotis Kone,GRE,MF,28,1987.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/27d34558/Panagiotis-Kone
+2015-2016,2016,Fiorentina,Serie A,Tino Costa,ARG,MF,30,1985.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f747a86/Tino-Costa
+2015-2016,2016,Frosinone,Serie A,Adriano Russo,ITA,DF,28,1987.0,9.8,1.0,,1.0,,,0.1,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ace4299/Adriano-Russo
+2015-2016,2016,Frosinone,Serie A,Aleandro Rosi,ITA,DF,28,1987.0,24.2,0.0,,4.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b729ba2/Aleandro-Rosi
+2015-2016,2016,Frosinone,Serie A,Aleksandar Tonev,BUL,"MF,FW",25,1990.0,12.1,0.0,,8.0,,,0.66,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c15d1af9/Aleksandar-Tonev
+2015-2016,2016,Frosinone,Serie A,Alessandro Frara,ITA,MF,32,1982.0,12.9,2.0,,3.0,,,0.23,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/9ad115ba/Alessandro-Frara
+2015-2016,2016,Frosinone,Serie A,Arlind Ajeti,ALB,DF,21,1993.0,13.5,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9714604/Arlind-Ajeti
+2015-2016,2016,Frosinone,Serie A,Daniel Ciofani,ITA,FW,30,1985.0,32.3,9.0,,26.0,,,0.8,,0.27,,2.0,2.0,,,,,,,https://fbref.com/en/players/b09a3ecc/Daniel-Ciofani
+2015-2016,2016,Frosinone,Serie A,Daniel Pavlović,BIH,DF,27,1988.0,21.4,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/47146acb/Daniel-Pavlovic
+2015-2016,2016,Frosinone,Serie A,Daniele Verde,ITA,FW,19,1996.0,1.5,0.0,,2.0,,,1.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3298c99/Daniele-Verde
+2015-2016,2016,Frosinone,Serie A,Danilo Soddimo,ITA,"MF,FW",27,1987.0,19.9,1.0,,11.0,,,0.55,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/098139eb/Danilo-Soddimo
+2015-2016,2016,Frosinone,Serie A,Davide Bertoncini,ITA,DF,24,1991.0,4.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cab28bbe/Davide-Bertoncini
+2015-2016,2016,Frosinone,Serie A,Federico Dionisi,ITA,FW,28,1987.0,27.1,9.0,,25.0,,,0.92,,0.32,,1.0,1.0,,,,,,,https://fbref.com/en/players/a74d2999/Federico-Dionisi
+2015-2016,2016,Frosinone,Serie A,Francesco Bardi,ITA,GK,23,1992.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0acda699/Francesco-Bardi
+2015-2016,2016,Frosinone,Serie A,Leonardo Blanchard,ITA,DF,27,1988.0,27.2,3.0,,5.0,,,0.18,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/7359f559/Leonardo-Blanchard
+2015-2016,2016,Frosinone,Serie A,Luca Paganini,ITA,"MF,FW",22,1993.0,20.4,2.0,,5.0,,,0.24,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/e5b98a70/Luca-Paganini
+2015-2016,2016,Frosinone,Serie A,Massimiliano Carlini,ITA,"MF,FW",28,1986.0,4.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc478db0/Massimiliano-Carlini
+2015-2016,2016,Frosinone,Serie A,Massimo Zappino,BRA,GK,34,1981.0,3.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/03d5e282/Massimo-Zappino
+2015-2016,2016,Frosinone,Serie A,Matteo Ciofani,ITA,DF,27,1988.0,14.2,0.0,,2.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9448e6b/Matteo-Ciofani
+2015-2016,2016,Frosinone,Serie A,Mirko Gori,ITA,MF,22,1993.0,24.0,0.0,,6.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7d86864c/Mirko-Gori
+2015-2016,2016,Frosinone,Serie A,Modibo Diakité,FRA,DF,28,1987.0,18.0,1.0,,3.0,,,0.17,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/e5eb4ab4/Modibo-Diakite
+2015-2016,2016,Frosinone,Serie A,Nicola Leali,ITA,GK,22,1993.0,33.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f9970a0/Nicola-Leali
+2015-2016,2016,Frosinone,Serie A,Nicolás Castillo,CHI,FW,22,1993.0,3.4,0.0,,2.0,,,0.58,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/58a160e1/Nicolas-Castillo
+2015-2016,2016,Frosinone,Serie A,Oliver Kragl,GER,"FW,MF",25,1990.0,10.3,1.0,,6.0,,,0.58,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c17dfe0/Oliver-Kragl
+2015-2016,2016,Frosinone,Serie A,Paolo Sammarco,ITA,MF,32,1983.0,25.8,4.0,,8.0,,,0.31,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c1e4e84/Paolo-Sammarco
+2015-2016,2016,Frosinone,Serie A,Raman Chibsah,GHA,MF,22,1993.0,12.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa5a409a/Raman-Chibsah
+2015-2016,2016,Frosinone,Serie A,Robert Gucher,AUT,MF,24,1991.0,15.2,0.0,,5.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ef612ab/Robert-Gucher
+2015-2016,2016,Frosinone,Serie A,Roberto Crivello,ITA,DF,23,1991.0,16.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e092d9c/Roberto-Crivello
+2015-2016,2016,Frosinone,Serie A,Samuele Longo,ITA,FW,23,1992.0,3.7,0.0,,3.0,,,0.81,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1163de29/Samuele-Longo
+2015-2016,2016,Frosinone,Serie A,Vasyl Pryima,UKR,DF,24,1991.0,3.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0c8a672/Vasyl-Pryima
+2015-2016,2016,Genoa,Serie A,Alessio Cerci,ITA,FW,28,1987.0,6.1,4.0,,11.0,,,1.81,,0.09,,3.0,3.0,,,,,,,https://fbref.com/en/players/5370cba7/Alessio-Cerci
+2015-2016,2016,Genoa,Serie A,Armando Izzo,ITA,DF,23,1992.0,30.1,0.0,,4.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/89976232/Armando-Izzo
+2015-2016,2016,Genoa,Serie A,Blerim Džemaili,SUI,MF,29,1986.0,19.8,3.0,,7.0,,,0.35,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/756959aa/Blerim-Dzemaili
+2015-2016,2016,Genoa,Serie A,Cristian Ansaldi,ARG,"MF,DF",28,1986.0,22.3,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bbafc0c4/Cristian-Ansaldi
+2015-2016,2016,Genoa,Serie A,Darko Lazović,SRB,FW,24,1990.0,7.2,0.0,,3.0,,,0.42,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5128bde4/Darko-Lazovic
+2015-2016,2016,Genoa,Serie A,Diego Capel,ESP,"FW,MF",27,1988.0,8.0,0.0,,4.0,,,0.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4933a2f2/Diego-Capel
+2015-2016,2016,Genoa,Serie A,Diego Laxalt,URU,"MF,FW",22,1993.0,34.1,3.0,,10.0,,,0.29,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/f26e3c59/Diego-Laxalt
+2015-2016,2016,Genoa,Serie A,Diego Perotti,ARG,FW,27,1988.0,12.0,1.0,,3.0,,,0.25,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/a40d5a0c/Diego-Perotti
+2015-2016,2016,Genoa,Serie A,Diogo Figueiras,POR,"MF,DF",24,1991.0,6.1,1.0,,3.0,,,0.49,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e587547/Diogo-Figueiras
+2015-2016,2016,Genoa,Serie A,Eugenio Lamanna,ITA,GK,25,1989.0,13.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/349601c3/Eugenio-Lamanna
+2015-2016,2016,Genoa,Serie A,Ezequiel Muñoz,ARG,DF,24,1990.0,15.6,0.0,,3.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4b8c5b6/Ezequiel-Munoz
+2015-2016,2016,Genoa,Serie A,Gabriel Silva,BRA,MF,24,1991.0,8.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4914ed4a/Gabriel-Silva
+2015-2016,2016,Genoa,Serie A,Giovanni Marchese,ITA,DF,30,1984.0,7.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/55142846/Giovanni-Marchese
+2015-2016,2016,Genoa,Serie A,Giuseppe Panico,ITA,FW,18,1997.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb30083b/Giuseppe-Panico
+2015-2016,2016,Genoa,Serie A,Goran Pandev,MKD,FW,32,1983.0,9.2,0.0,,7.0,,,0.76,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d711d04f/Goran-Pandev
+2015-2016,2016,Genoa,Serie A,Issa Cissokho,SEN,MF,30,1985.0,7.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1017967/Issa-Cissokho
+2015-2016,2016,Genoa,Serie A,Juraj Kucka,SVK,MF,28,1987.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5aaef9ef/Juraj-Kucka
+2015-2016,2016,Genoa,Serie A,Leonardo Pavoletti,ITA,FW,26,1988.0,21.3,14.0,,29.0,,,1.36,,0.48,,0.0,0.0,,,,,,,https://fbref.com/en/players/d37b0350/Leonardo-Pavoletti
+2015-2016,2016,Genoa,Serie A,Luca Rigoni,ITA,MF,30,1984.0,13.3,3.0,,8.0,,,0.6,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/4dba2a97/Luca-Rigoni
+2015-2016,2016,Genoa,Serie A,Mattia Perin,ITA,GK,22,1992.0,25.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c62d0c8/Mattia-Perin
+2015-2016,2016,Genoa,Serie A,Nicolás Burdisso,ARG,DF,34,1981.0,27.2,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9417f322/Nicolas-Burdisso
+2015-2016,2016,Genoa,Serie A,Olivier Ntcham,CMR,"MF,FW",19,1996.0,11.1,0.0,,3.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6554bb97/Olivier-Ntcham
+2015-2016,2016,Genoa,Serie A,Panagiotis Tachtsidis,GRE,MF,24,1991.0,9.3,2.0,,7.0,,,0.75,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/e26bd2f4/Panagiotis-Tachtsidis
+2015-2016,2016,Genoa,Serie A,Riccardo Fiamozzi,ITA,MF,22,1993.0,5.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f9b9269/Riccardo-Fiamozzi
+2015-2016,2016,Genoa,Serie A,Sebastien De Maio,FRA,DF,28,1987.0,24.8,1.0,,4.0,,,0.16,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/952a03fe/Sebastien-De-Maio
+2015-2016,2016,Genoa,Serie A,Serge Gakpé,TOG,FW,28,1987.0,8.6,3.0,,11.0,,,1.28,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf4053e2/Serge-Gakpe
+2015-2016,2016,Genoa,Serie A,Suso,ESP,FW,21,1993.0,13.0,6.0,,16.0,,,1.23,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e219ad2/Suso
+2015-2016,2016,Genoa,Serie A,Tim Matavž,SVN,FW,26,1989.0,5.2,0.0,,2.0,,,0.39,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ebc29a56/Tim-Matavz
+2015-2016,2016,Genoa,Serie A,Tino Costa,ARG,MF,30,1985.0,10.3,0.0,,4.0,,,0.39,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f747a86/Tino-Costa
+2015-2016,2016,Genoa,Serie A,Tomás Rincón,VEN,MF,27,1988.0,32.5,3.0,,6.0,,,0.18,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1cfc209/Tomas-Rincon
+2015-2016,2016,Hellas Verona,Serie A,Ante Rebić,CRO,"MF,FW",21,1993.0,6.3,0.0,,2.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/536cebe5/Ante-Rebic
+2015-2016,2016,Hellas Verona,Serie A,Artur Ioniță,MDA,"MF,FW",24,1990.0,26.4,4.0,,15.0,,,0.57,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/cedb3e36/Artur-Ionita
+2015-2016,2016,Hellas Verona,Serie A,Boško Janković,SRB,"FW,MF",31,1984.0,9.9,1.0,,3.0,,,0.3,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b17d906/Bosko-Jankovic
+2015-2016,2016,Hellas Verona,Serie A,Dominik Furman,POL,MF,23,1992.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd39528d/Dominik-Furman
+2015-2016,2016,Hellas Verona,Serie A,Emil Hallfreðsson,ISL,MF,31,1984.0,13.4,0.0,,2.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/86015b20/Emil-Hallfredsson
+2015-2016,2016,Hellas Verona,Serie A,Eros Pisano,ITA,DF,28,1987.0,32.3,5.0,,7.0,,,0.22,,0.71,,0.0,0.0,,,,,,,https://fbref.com/en/players/81515841/Eros-Pisano
+2015-2016,2016,Hellas Verona,Serie A,Federico Viviani,ITA,MF,23,1992.0,17.7,3.0,,9.0,,,0.51,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/2258c078/Federico-Viviani
+2015-2016,2016,Hellas Verona,Serie A,Ferdinando Coppola,ITA,GK,37,1978.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7feaf90b/Ferdinando-Coppola
+2015-2016,2016,Hellas Verona,Serie A,Filip Helander,SWE,DF,22,1993.0,20.7,2.0,,2.0,,,0.1,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/27f0ddef/Filip-Helander
+2015-2016,2016,Hellas Verona,Serie A,Giampaolo Pazzini,ITA,FW,30,1984.0,21.3,6.0,,27.0,,,1.27,,0.11,,3.0,4.0,,,,,,,https://fbref.com/en/players/6ca663b4/Giampaolo-Pazzini
+2015-2016,2016,Hellas Verona,Serie A,Gilberto,BRA,"DF,MF",22,1993.0,2.0,0.0,,1.0,,,0.49,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1338e42b/Gilberto
+2015-2016,2016,Hellas Verona,Serie A,Jacopo Sala,ITA,"MF,DF",23,1991.0,16.4,0.0,,3.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/da5a981b/Jacopo-Sala
+2015-2016,2016,Hellas Verona,Serie A,Juanito,ARG,FW,30,1985.0,20.5,1.0,,12.0,,,0.59,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/07df1b90/Juanito
+2015-2016,2016,Hellas Verona,Serie A,Leandro Greco,ITA,MF,29,1986.0,21.0,1.0,,4.0,,,0.19,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d9b99a4/Leandro-Greco
+2015-2016,2016,Hellas Verona,Serie A,Luca Checchin,ITA,MF,18,1997.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2d6dc11c/Luca-Checchin
+2015-2016,2016,Hellas Verona,Serie A,Luca Marrone,ITA,MF,25,1990.0,9.7,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea468ea8/Luca-Marrone
+2015-2016,2016,Hellas Verona,Serie A,Luca Siligardi,ITA,"MF,FW",27,1988.0,15.6,2.0,,6.0,,,0.38,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1cac99dc/Luca-Siligardi
+2015-2016,2016,Hellas Verona,Serie A,Luca Toni,ITA,FW,38,1977.0,19.7,6.0,,26.0,,,1.32,,0.12,,3.0,3.0,,,,,,,https://fbref.com/en/players/dd74033b/Luca-Toni
+2015-2016,2016,Hellas Verona,Serie A,Matteo Bianchetti,ITA,DF,22,1993.0,17.6,1.0,,4.0,,,0.23,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/b3a20f18/Matteo-Bianchetti
+2015-2016,2016,Hellas Verona,Serie A,Mattia Zaccagni,ITA,"FW,MF",20,1995.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d85c238b/Mattia-Zaccagni
+2015-2016,2016,Hellas Verona,Serie A,Matuzalém,BRA,MF,35,1980.0,2.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ba2fc63/Matuzalem
+2015-2016,2016,Hellas Verona,Serie A,Michelangelo Albertazzi,ITA,DF,24,1991.0,7.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/330e4b00/Michelangelo-Albertazzi
+2015-2016,2016,Hellas Verona,Serie A,Mohamed Fares,ALG,"DF,MF",19,1996.0,6.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7a5bc86/Mohamed-Fares
+2015-2016,2016,Hellas Verona,Serie A,Paweł Wszołek,POL,MF,23,1992.0,20.0,0.0,,5.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/21b03d15/Pawel-Wszolek
+2015-2016,2016,Hellas Verona,Serie A,Pierluigi Gollini,ITA,GK,20,1995.0,25.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0f7f62f/Pierluigi-Gollini
+2015-2016,2016,Hellas Verona,Serie A,Rafael,BRA,GK,33,1982.0,11.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dd06d56c/Rafael
+2015-2016,2016,Hellas Verona,Serie A,Rafael Márquez,MEX,DF,36,1979.0,8.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce067ffe/Rafael-Marquez
+2015-2016,2016,Hellas Verona,Serie A,Rômulo,ITA,"DF,MF",28,1987.0,3.0,0.0,,3.0,,,1.02,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/07abb358/Romulo
+2015-2016,2016,Hellas Verona,Serie A,Samir Santos,BRA,DF,20,1994.0,3.0,1.0,,1.0,,,0.33,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/92b4758e/Samir-Santos
+2015-2016,2016,Hellas Verona,Serie A,Samuel Souprayen,FRA,DF,26,1989.0,17.6,0.0,,3.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7c9fcd6/Samuel-Souprayen
+2015-2016,2016,Hellas Verona,Serie A,Urby Emanuelson,NED,"MF,DF",29,1986.0,6.9,0.0,,2.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/66e83563/Urby-Emanuelson
+2015-2016,2016,Hellas Verona,Serie A,Vangelis Moras,GRE,DF,33,1981.0,30.6,1.0,,2.0,,,0.07,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/bffec2a8/Vangelis-Moras
+2015-2016,2016,Inter,Serie A,Adem Ljajić,SRB,"MF,FW",23,1991.0,16.0,3.0,,12.0,,,0.75,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/2648e18f/Adem-Ljajic
+2015-2016,2016,Inter,Serie A,Alex Telles,BRA,DF,22,1992.0,17.5,0.0,,3.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e73c9bb2/Alex-Telles
+2015-2016,2016,Inter,Serie A,Andrea Ranocchia,ITA,DF,27,1988.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/539230cf/Andrea-Ranocchia
+2015-2016,2016,Inter,Serie A,Assane Gnoukouri,CIV,MF,18,1996.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e2e72d5/Assane-Gnoukouri
+2015-2016,2016,Inter,Serie A,Danilo D'Ambrosio,ITA,"DF,MF",26,1988.0,18.0,2.0,,2.0,,,0.11,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/44eb9093/Danilo-DAmbrosio
+2015-2016,2016,Inter,Serie A,Davide Santon,ITA,DF,24,1991.0,10.8,0.0,,2.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/88c89891/Davide-Santon
+2015-2016,2016,Inter,Serie A,Fabio Della Giovanna,ITA,DF,18,1997.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/40872399/Fabio-Della-Giovanna
+2015-2016,2016,Inter,Serie A,Felipe Melo,BRA,MF,32,1983.0,19.7,1.0,,6.0,,,0.3,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/b14d84d3/Felipe-Melo
+2015-2016,2016,Inter,Serie A,Fredy Guarín,COL,MF,29,1986.0,10.8,1.0,,8.0,,,0.74,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/c36ef7e9/Fredy-Guarin
+2015-2016,2016,Inter,Serie A,Gary Medel,CHI,"MF,DF",27,1987.0,26.8,1.0,,2.0,,,0.07,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/563a68ad/Gary-Medel
+2015-2016,2016,Inter,Serie A,Geoffrey Kondogbia,CTA,MF,22,1993.0,22.1,1.0,,10.0,,,0.45,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/cce181df/Geoffrey-Kondogbia
+2015-2016,2016,Inter,Serie A,Hernanes,BRA,MF,30,1985.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfc2ee72/Hernanes
+2015-2016,2016,Inter,Serie A,Ionuț Andrei Radu,ROU,GK,,,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/29d80748/Ionut-Andrei-Radu
+2015-2016,2016,Inter,Serie A,Ivan Perišić,CRO,"MF,FW",26,1989.0,26.8,7.0,,21.0,,,0.78,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6fe90922/Ivan-Perisic
+2015-2016,2016,Inter,Serie A,Jeison Murillo,COL,DF,23,1992.0,31.6,2.0,,5.0,,,0.16,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/b233e8e4/Jeison-Murillo
+2015-2016,2016,Inter,Serie A,Jonathan Biabiany,FRA,"MF,FW",27,1988.0,9.7,1.0,,8.0,,,0.83,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b99d135/Jonathan-Biabiany
+2015-2016,2016,Inter,Serie A,Juan Jesus,BRA,DF,24,1991.0,15.7,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/79083382/Juan-Jesus
+2015-2016,2016,Inter,Serie A,Juan Pablo Carrizo,ARG,GK,31,1984.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/04e6e152/Juan-Pablo-Carrizo
+2015-2016,2016,Inter,Serie A,Marcelo Brozović,CRO,MF,22,1992.0,26.6,4.0,,12.0,,,0.45,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/33b8d077/Marcelo-Brozovic
+2015-2016,2016,Inter,Serie A,Martín Montoya,ESP,DF,24,1991.0,2.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5cec2487/Martin-Montoya
+2015-2016,2016,Inter,Serie A,Mauro Icardi,ARG,FW,22,1993.0,28.7,16.0,,26.0,,,0.91,,0.58,,1.0,2.0,,,,,,,https://fbref.com/en/players/43b78598/Mauro-Icardi
+2015-2016,2016,Inter,Serie A,Miranda,BRA,DF,30,1984.0,31.0,1.0,,5.0,,,0.16,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/314f2124/Miranda
+2015-2016,2016,Inter,Serie A,Rey Manaj,ALB,FW,18,1997.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7703afb6/Rey-Manaj
+2015-2016,2016,Inter,Serie A,Rodrigo Palacio,ARG,"FW,MF",33,1982.0,15.6,2.0,,10.0,,,0.64,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d8178ac/Rodrigo-Palacio
+2015-2016,2016,Inter,Serie A,Samir Handanović,SVN,GK,31,1984.0,36.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/74419746/Samir-Handanovic
+2015-2016,2016,Inter,Serie A,Stevan Jovetić,MNE,"FW,MF",25,1989.0,16.8,6.0,,29.0,,,1.72,,0.17,,1.0,1.0,,,,,,,https://fbref.com/en/players/f36c432f/Stevan-Jovetic
+2015-2016,2016,Inter,Serie A,Yuto Nagatomo,JPN,DF,28,1986.0,18.3,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b6960d2/Yuto-Nagatomo
+2015-2016,2016,Inter,Serie A,Éder,ITA,"FW,MF",28,1986.0,8.3,1.0,,7.0,,,0.84,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a325298/Eder
+2015-2016,2016,Juventus,Serie A,Alex Sandro,BRA,"MF,DF",24,1991.0,16.7,2.0,,3.0,,,0.18,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d82903c/Alex-Sandro
+2015-2016,2016,Juventus,Serie A,Andrea Barzagli,ITA,DF,34,1981.0,30.4,1.0,,1.0,,,0.03,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c0000fd/Andrea-Barzagli
+2015-2016,2016,Juventus,Serie A,Andrea Favilli,ITA,FW,18,1997.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/44510fde/Andrea-Favilli
+2015-2016,2016,Juventus,Serie A,Claudio Marchisio,ITA,MF,29,1986.0,21.4,0.0,,6.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e304acd5/Claudio-Marchisio
+2015-2016,2016,Juventus,Serie A,Daniele Rugani,ITA,DF,21,1994.0,13.0,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/14b8fcdf/Daniele-Rugani
+2015-2016,2016,Juventus,Serie A,Fernando Llorente,ESP,FW,30,1985.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/82dbf623/Fernando-Llorente
+2015-2016,2016,Juventus,Serie A,Gianluigi Buffon,ITA,GK,37,1978.0,35.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e40d028b/Gianluigi-Buffon
+2015-2016,2016,Juventus,Serie A,Giorgio Chiellini,ITA,DF,30,1984.0,19.9,1.0,,2.0,,,0.1,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e85fb9b8/Giorgio-Chiellini
+2015-2016,2016,Juventus,Serie A,Hernanes,BRA,"MF,FW",30,1985.0,9.6,1.0,,13.0,,,1.36,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfc2ee72/Hernanes
+2015-2016,2016,Juventus,Serie A,Juan Cuadrado,COL,"MF,FW",27,1988.0,19.2,4.0,,11.0,,,0.57,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ab1f153/Juan-Cuadrado
+2015-2016,2016,Juventus,Serie A,Kingsley Coman,FRA,FW,19,1996.0,0.7,0.0,,1.0,,,1.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/042e8a49/Kingsley-Coman
+2015-2016,2016,Juventus,Serie A,Kwadwo Asamoah,GHA,MF,26,1988.0,6.3,0.0,,3.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/089550f5/Kwadwo-Asamoah
+2015-2016,2016,Juventus,Serie A,Leonardo Bonucci,ITA,DF,28,1987.0,35.1,3.0,,8.0,,,0.23,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/52ec54d0/Leonardo-Bonucci
+2015-2016,2016,Juventus,Serie A,Mario Lemina,GAB,MF,21,1993.0,8.1,2.0,,4.0,,,0.49,,0.25,,1.0,0.0,,,,,,,https://fbref.com/en/players/2b471f99/Mario-Lemina
+2015-2016,2016,Juventus,Serie A,Mario Mandžukić,CRO,FW,29,1986.0,22.7,10.0,,16.0,,,0.71,,0.63,,0.0,0.0,,,,,,,https://fbref.com/en/players/afa0d4e0/Mario-Mandzukic
+2015-2016,2016,Juventus,Serie A,Martín Cáceres,URU,DF,28,1987.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e94d79e3/Martin-Caceres
+2015-2016,2016,Juventus,Serie A,Mauricio Isla,CHI,"DF,MF",27,1988.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/de4517dd/Mauricio-Isla
+2015-2016,2016,Juventus,Serie A,Neto,BRA,GK,26,1989.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a9dc785c/Neto
+2015-2016,2016,Juventus,Serie A,Patrice Evra,FRA,"MF,DF",34,1981.0,22.7,2.0,,6.0,,,0.26,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/51a3caf1/Patrice-Evra
+2015-2016,2016,Juventus,Serie A,Paul Pogba,FRA,MF,22,1993.0,33.5,8.0,,39.0,,,1.16,,0.18,,1.0,2.0,,,,,,,https://fbref.com/en/players/867239d3/Paul-Pogba
+2015-2016,2016,Juventus,Serie A,Paulo Dybala,ARG,FW,21,1993.0,27.1,19.0,,43.0,,,1.58,,0.3,,6.0,6.0,,,,,,,https://fbref.com/en/players/e0921a4f/Paulo-Dybala
+2015-2016,2016,Juventus,Serie A,Roberto Pereyra,ARG,"MF,FW",24,1991.0,8.9,0.0,,2.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/75f2c59f/Roberto-Pereyra
+2015-2016,2016,Juventus,Serie A,Sami Khedira,GER,MF,28,1987.0,17.0,5.0,,10.0,,,0.59,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/38ac43d3/Sami-Khedira
+2015-2016,2016,Juventus,Serie A,Simone Padoin,ITA,"MF,DF",31,1984.0,6.4,1.0,,2.0,,,0.31,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/5eb72339/Simone-Padoin
+2015-2016,2016,Juventus,Serie A,Simone Zaza,ITA,FW,24,1991.0,7.5,5.0,,13.0,,,1.74,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/9592289a/Simone-Zaza
+2015-2016,2016,Juventus,Serie A,Stefano Sturaro,ITA,MF,22,1993.0,11.4,1.0,,3.0,,,0.26,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/2334478a/Stefano-Sturaro
+2015-2016,2016,Juventus,Serie A,Stephan Lichtsteiner,SUI,"MF,DF",31,1984.0,20.2,0.0,,6.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/99b1d0e6/Stephan-Lichtsteiner
+2015-2016,2016,Juventus,Serie A,Álvaro Morata,ESP,FW,22,1992.0,16.0,7.0,,20.0,,,1.25,,0.3,,1.0,1.0,,,,,,,https://fbref.com/en/players/129af0db/Alvaro-Morata
+2015-2016,2016,Lazio,Serie A,Abdoulay Konko,FRA,DF,31,1984.0,17.0,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/43857861/Abdoulay-Konko
+2015-2016,2016,Lazio,Serie A,Alessandro Matri,ITA,"FW,MF",30,1984.0,9.1,4.0,,6.0,,,0.66,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/58d97e77/Alessandro-Matri
+2015-2016,2016,Lazio,Serie A,Antonio Candreva,ITA,"FW,MF",28,1987.0,24.3,10.0,,24.0,,,0.99,,0.17,,6.0,8.0,,,,,,,https://fbref.com/en/players/356c9002/Antonio-Candreva
+2015-2016,2016,Lazio,Serie A,Danilo Cataldi,ITA,MF,20,1994.0,15.0,1.0,,6.0,,,0.4,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba3d3bea/Danilo-Cataldi
+2015-2016,2016,Lazio,Serie A,Dušan Basta,SRB,DF,30,1984.0,20.2,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b57f7f8/Dusan-Basta
+2015-2016,2016,Lazio,Serie A,Edson Braafheid,NED,DF,32,1983.0,3.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f8e3660d/Edson-Braafheid
+2015-2016,2016,Lazio,Serie A,Etrit Berisha,ALB,GK,26,1989.0,9.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee833569/Etrit-Berisha
+2015-2016,2016,Lazio,Serie A,Federico Marchetti,ITA,GK,32,1983.0,28.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f794b426/Federico-Marchetti
+2015-2016,2016,Lazio,Serie A,Felipe Anderson,BRA,"FW,MF",22,1993.0,23.0,7.0,,14.0,,,0.61,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f1893b9/Felipe-Anderson
+2015-2016,2016,Lazio,Serie A,Filip Đorđević,SRB,FW,27,1987.0,14.4,3.0,,9.0,,,0.63,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/dfb933e0/Filip-Djordjevic
+2015-2016,2016,Lazio,Serie A,Keita Baldé,SEN,FW,20,1995.0,19.7,4.0,,27.0,,,1.37,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/509a4ccb/Keita-Balde
+2015-2016,2016,Lazio,Serie A,Lucas Biglia,ARG,MF,29,1986.0,25.5,4.0,,7.0,,,0.27,,0.29,,2.0,2.0,,,,,,,https://fbref.com/en/players/5710a281/Lucas-Biglia
+2015-2016,2016,Lazio,Serie A,Marco Parolo,ITA,MF,30,1985.0,28.5,3.0,,15.0,,,0.53,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed5886d2/Marco-Parolo
+2015-2016,2016,Lazio,Serie A,Maurício,BRA,DF,26,1988.0,21.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d5bd1abc/Mauricio
+2015-2016,2016,Lazio,Serie A,Milan Biševac,SRB,DF,31,1983.0,10.1,1.0,,1.0,,,0.1,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a51728e3/Milan-Bisevac
+2015-2016,2016,Lazio,Serie A,Miroslav Klose,GER,FW,37,1978.0,15.1,7.0,,11.0,,,0.73,,0.55,,1.0,1.0,,,,,,,https://fbref.com/en/players/5e36a0dd/Miroslav-Klose
+2015-2016,2016,Lazio,Serie A,Ogenyi Onazi,NGA,MF,22,1992.0,13.1,1.0,,2.0,,,0.15,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/17310a6c/Ogenyi-Onazi
+2015-2016,2016,Lazio,Serie A,Patric,ESP,DF,22,1993.0,6.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7223718/Patric
+2015-2016,2016,Lazio,Serie A,Ravel Morrison,JAM,MF,22,1993.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bf59c794/Ravel-Morrison
+2015-2016,2016,Lazio,Serie A,Ricardo Kishna,NED,"MF,FW",20,1995.0,6.2,2.0,,2.0,,,0.32,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/84e947d6/Ricardo-Kishna
+2015-2016,2016,Lazio,Serie A,Santiago Gentiletti,ARG,DF,30,1985.0,19.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ac07e1b/Santiago-Gentiletti
+2015-2016,2016,Lazio,Serie A,Senad Lulić,BIH,"DF,MF",29,1986.0,26.1,3.0,,10.0,,,0.38,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/7fd58fe3/Senad-Lulic
+2015-2016,2016,Lazio,Serie A,Sergej Milinković-Savić,SRB,MF,20,1995.0,18.2,1.0,,12.0,,,0.66,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e6dbac4/Sergej-Milinkovic-Savic
+2015-2016,2016,Lazio,Serie A,Stefan de Vrij,NED,DF,23,1992.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0d8dd44/Stefan-de-Vrij
+2015-2016,2016,Lazio,Serie A,Stefano Mauri,ITA,"MF,FW",35,1980.0,5.6,1.0,,1.0,,,0.18,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e3bb6738/Stefano-Mauri
+2015-2016,2016,Lazio,Serie A,Wesley Hoedt,NED,DF,21,1994.0,22.8,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/875898c7/Wesley-Hoedt
+2015-2016,2016,Lazio,Serie A,Ștefan Radu,ROU,DF,28,1986.0,12.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/53de807a/Stefan-Radu
+2015-2016,2016,Milan,Serie A,Alessio Cerci,ITA,"FW,MF",28,1987.0,8.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5370cba7/Alessio-Cerci
+2015-2016,2016,Milan,Serie A,Alessio Romagnoli,ITA,DF,20,1995.0,32.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ead85f9/Alessio-Romagnoli
+2015-2016,2016,Milan,Serie A,Alex,BRA,DF,33,1982.0,23.2,3.0,,8.0,,,0.34,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/58721835/Alex
+2015-2016,2016,Milan,Serie A,Andrea Bertolacci,ITA,MF,24,1991.0,20.1,1.0,,4.0,,,0.2,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c75b6a02/Andrea-Bertolacci
+2015-2016,2016,Milan,Serie A,Andrea Poli,ITA,MF,25,1989.0,6.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b3fd7075/Andrea-Poli
+2015-2016,2016,Milan,Serie A,Antonio Nocerino,ITA,MF,30,1985.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/07cf67f3/Antonio-Nocerino
+2015-2016,2016,Milan,Serie A,Carlos Bacca,COL,FW,28,1986.0,35.1,18.0,,37.0,,,1.06,,0.43,,2.0,2.0,,,,,,,https://fbref.com/en/players/09a9e921/Carlos-Bacca
+2015-2016,2016,Milan,Serie A,Christian Abbiati,ITA,GK,38,1977.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/322421c2/Christian-Abbiati
+2015-2016,2016,Milan,Serie A,Cristián Zapata,COL,DF,28,1986.0,14.8,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b1deecf8/Cristian-Zapata
+2015-2016,2016,Milan,Serie A,Davide Calabria,ITA,DF,18,1996.0,4.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2146785a/Davide-Calabria
+2015-2016,2016,Milan,Serie A,Diego López,ESP,GK,33,1981.0,8.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/73683fa9/Diego-Lopez
+2015-2016,2016,Milan,Serie A,Giacomo Bonaventura,ITA,"MF,FW",25,1989.0,31.6,6.0,,33.0,,,1.05,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/d995ed27/Giacomo-Bonaventura
+2015-2016,2016,Milan,Serie A,Gianluigi Donnarumma,ITA,GK,16,1999.0,29.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/08f5afaa/Gianluigi-Donnarumma
+2015-2016,2016,Milan,Serie A,Ignazio Abate,ITA,DF,28,1986.0,25.0,1.0,,2.0,,,0.08,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c529186/Ignazio-Abate
+2015-2016,2016,Milan,Serie A,José Mauri,ITA,MF,19,1996.0,2.7,0.0,,1.0,,,0.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/644faf10/Jose-Mauri
+2015-2016,2016,Milan,Serie A,Juraj Kucka,SVK,MF,28,1987.0,23.1,1.0,,8.0,,,0.35,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/5aaef9ef/Juraj-Kucka
+2015-2016,2016,Milan,Serie A,Jérémy Ménez,FRA,FW,28,1987.0,3.3,2.0,,5.0,,,1.52,,0.2,,1.0,1.0,,,,,,,https://fbref.com/en/players/41976af1/Jeremy-Menez
+2015-2016,2016,Milan,Serie A,Keisuke Honda,JPN,MF,29,1986.0,21.4,1.0,,15.0,,,0.7,,0.07,,0.0,0.0,,,,,,,https://fbref.com/en/players/5cfc82a1/Keisuke-Honda
+2015-2016,2016,Milan,Serie A,Kevin-Prince Boateng,GHA,MF,28,1987.0,2.2,1.0,,2.0,,,0.9,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4ec4fd0/Kevin-Prince-Boateng
+2015-2016,2016,Milan,Serie A,Luca Antonelli,ITA,DF,28,1987.0,26.0,3.0,,5.0,,,0.19,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/40f0ed6c/Luca-Antonelli
+2015-2016,2016,Milan,Serie A,Luiz Adriano,BRA,FW,28,1987.0,13.3,4.0,,5.0,,,0.38,,0.6,,1.0,1.0,,,,,,,https://fbref.com/en/players/2557c196/Luiz-Adriano
+2015-2016,2016,Milan,Serie A,M'Baye Niang,SEN,FW,20,1994.0,12.7,5.0,,15.0,,,1.18,,0.2,,2.0,2.0,,,,,,,https://fbref.com/en/players/2054d037/MBaye-Niang
+2015-2016,2016,Milan,Serie A,Manuel Locatelli,ITA,MF,17,1998.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a8a874f1/Manuel-Locatelli
+2015-2016,2016,Milan,Serie A,Mario Balotelli,ITA,FW,24,1990.0,9.3,1.0,,12.0,,,1.29,,0.08,,0.0,1.0,,,,,,,https://fbref.com/en/players/8ff07990/Mario-Balotelli
+2015-2016,2016,Milan,Serie A,Mattia De Sciglio,ITA,DF,22,1992.0,20.4,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae4e2852/Mattia-De-Sciglio
+2015-2016,2016,Milan,Serie A,Nigel de Jong,NED,MF,30,1984.0,4.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0e209bc/Nigel-de-Jong
+2015-2016,2016,Milan,Serie A,Philippe Mexès,FRA,DF,33,1982.0,4.5,1.0,,4.0,,,0.9,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5eb25eb/Philippe-Mexes
+2015-2016,2016,Milan,Serie A,Riccardo Montolivo,ITA,MF,30,1985.0,29.8,0.0,,5.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b746d309/Riccardo-Montolivo
+2015-2016,2016,Milan,Serie A,Rodrigo Ely,BRA,DF,21,1993.0,1.9,0.0,,1.0,,,0.52,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd47b4f2/Rodrigo-Ely
+2015-2016,2016,Milan,Serie A,Suso,ESP,MF,21,1993.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e219ad2/Suso
+2015-2016,2016,Napoli,Serie A,Allan,BRA,MF,24,1991.0,31.3,3.0,,7.0,,,0.22,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc700722/Allan
+2015-2016,2016,Napoli,Serie A,Christian Maggio,ITA,DF,33,1982.0,4.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/31d7f557/Christian-Maggio
+2015-2016,2016,Napoli,Serie A,David López,ESP,MF,25,1989.0,8.3,1.0,,3.0,,,0.36,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f03f284b/David-Lopez
+2015-2016,2016,Napoli,Serie A,Dries Mertens,BEL,FW,28,1987.0,12.3,5.0,,18.0,,,1.46,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/89b2c8a9/Dries-Mertens
+2015-2016,2016,Napoli,Serie A,Elseid Hysaj,ALB,DF,21,1994.0,36.5,0.0,,4.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f3452eb/Elseid-Hysaj
+2015-2016,2016,Napoli,Serie A,Faouzi Ghoulam,ALG,DF,24,1991.0,32.4,0.0,,8.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5adc293/Faouzi-Ghoulam
+2015-2016,2016,Napoli,Serie A,Gabriel,BRA,GK,22,1992.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f93ed0df/Gabriel
+2015-2016,2016,Napoli,Serie A,Gonzalo Higuaín,ARG,FW,27,1987.0,32.9,36.0,,83.0,,,2.53,,0.4,,3.0,3.0,,,,,,,https://fbref.com/en/players/8a08491a/Gonzalo-Higuain
+2015-2016,2016,Napoli,Serie A,Ivan Strinić,CRO,DF,28,1987.0,2.8,0.0,,1.0,,,0.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/52e2ef8f/Ivan-Strinic
+2015-2016,2016,Napoli,Serie A,Jorginho,ITA,MF,23,1991.0,32.4,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/45db685d/Jorginho
+2015-2016,2016,Napoli,Serie A,José Callejón,ESP,FW,28,1987.0,31.3,7.0,,24.0,,,0.77,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/78841da9/Jose-Callejon
+2015-2016,2016,Napoli,Serie A,Kalidou Koulibaly,SEN,DF,24,1991.0,32.1,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/da974c7b/Kalidou-Koulibaly
+2015-2016,2016,Napoli,Serie A,Lorenzo Insigne,ITA,"FW,MF",24,1991.0,28.9,12.0,,41.0,,,1.42,,0.24,,2.0,2.0,,,,,,,https://fbref.com/en/players/2f557579/Lorenzo-Insigne
+2015-2016,2016,Napoli,Serie A,Manolo Gabbiadini,ITA,FW,23,1991.0,6.2,5.0,,10.0,,,1.6,,0.4,,1.0,1.0,,,,,,,https://fbref.com/en/players/8f866fe8/Manolo-Gabbiadini
+2015-2016,2016,Napoli,Serie A,Marek Hamšík,SVK,MF,28,1987.0,35.8,6.0,,29.0,,,0.81,,0.17,,1.0,2.0,,,,,,,https://fbref.com/en/players/e6ad16b2/Marek-Hamsik
+2015-2016,2016,Napoli,Serie A,Mirko Valdifiori,ITA,MF,29,1986.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c710f7d5/Mirko-Valdifiori
+2015-2016,2016,Napoli,Serie A,Nathaniel Chalobah,ENG,"DF,MF",20,1994.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/422862ea/Nathaniel-Chalobah
+2015-2016,2016,Napoli,Serie A,Omar El Kaddouri,MAR,MF,24,1990.0,2.8,1.0,,5.0,,,1.79,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/92b17b2a/Omar-El-Kaddouri
+2015-2016,2016,Napoli,Serie A,Pepe Reina,ESP,GK,32,1982.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e358587b/Pepe-Reina
+2015-2016,2016,Napoli,Serie A,Raúl Albiol,ESP,DF,29,1985.0,36.0,1.0,,4.0,,,0.11,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/4bd414c1/Raul-Albiol
+2015-2016,2016,Napoli,Serie A,Vasco Regini,ITA,DF,24,1990.0,0.2,0.0,,1.0,,,6.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/339c6ed4/Vasco-Regini
+2015-2016,2016,Napoli,Serie A,Vlad Chiricheș,ROU,DF,25,1989.0,7.7,1.0,,2.0,,,0.26,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/c316607a/Vlad-Chiriches
+2015-2016,2016,Palermo,Serie A,Abdelhamid El Kaoutari,MAR,DF,25,1990.0,7.0,1.0,,1.0,,,0.14,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/494a3a41/Abdelhamid-El-Kaoutari
+2015-2016,2016,Palermo,Serie A,Accursio Bentivegna,ITA,FW,19,1996.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2130bea6/Accursio-Bentivegna
+2015-2016,2016,Palermo,Serie A,Achraf Lazaar,MAR,"MF,DF",23,1992.0,25.5,1.0,,8.0,,,0.31,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/957d41d2/Achraf-Lazaar
+2015-2016,2016,Palermo,Serie A,Alberto Gilardino,ITA,FW,33,1982.0,26.1,10.0,,19.0,,,0.73,,0.53,,0.0,0.0,,,,,,,https://fbref.com/en/players/45aa5d13/Alberto-Gilardino
+2015-2016,2016,Palermo,Serie A,Aleksandar Trajkovski,MKD,"FW,MF",22,1992.0,18.4,3.0,,16.0,,,0.87,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/84bba8b6/Aleksandar-Trajkovski
+2015-2016,2016,Palermo,Serie A,Aljaž Struna,SVN,DF,24,1990.0,20.4,1.0,,2.0,,,0.1,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/b82c2982/Aljaz-Struna
+2015-2016,2016,Palermo,Serie A,Andrea Rispoli,ITA,MF,26,1988.0,15.8,0.0,,2.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/39ee6cb6/Andrea-Rispoli
+2015-2016,2016,Palermo,Serie A,Antonino La Gumina,ITA,FW,19,1996.0,0.7,0.0,,1.0,,,1.34,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/822a7761/Antonino-La-Gumina
+2015-2016,2016,Palermo,Serie A,Bryan Cristante,ITA,MF,20,1995.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/16657b95/Bryan-Cristante
+2015-2016,2016,Palermo,Serie A,Edoardo Goldaniga,ITA,DF,21,1993.0,13.5,2.0,,3.0,,,0.22,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b029b31/Edoardo-Goldaniga
+2015-2016,2016,Palermo,Serie A,Enzo Maresca,ITA,MF,35,1980.0,11.0,1.0,,3.0,,,0.27,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a899d99/Enzo-Maresca
+2015-2016,2016,Palermo,Serie A,Fabio Daprelà,SUI,MF,24,1991.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6bff8a73/Fabio-Daprela
+2015-2016,2016,Palermo,Serie A,Fabrizio Alastra,ITA,GK,17,1997.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfed4243/Fabrizio-Alastra
+2015-2016,2016,Palermo,Serie A,Franco Vázquez,ARG,"FW,MF",26,1989.0,35.3,8.0,,24.0,,,0.68,,0.29,,1.0,1.0,,,,,,,https://fbref.com/en/players/467bae22/Franco-Vazquez
+2015-2016,2016,Palermo,Serie A,Gastón Brugman,URU,"MF,FW",22,1992.0,10.8,0.0,,2.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e947ee4a/Gaston-Brugman
+2015-2016,2016,Palermo,Serie A,Giancarlo González,CRC,DF,27,1988.0,34.9,2.0,,2.0,,,0.06,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/117beb8f/Giancarlo-Gonzalez
+2015-2016,2016,Palermo,Serie A,Giuseppe Pezzella,ITA,"DF,MF",17,1997.0,6.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/149c5f5d/Giuseppe-Pezzella
+2015-2016,2016,Palermo,Serie A,Ivaylo Chochev,BUL,MF,22,1993.0,19.4,0.0,,9.0,,,0.46,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/39c53a23/Ivaylo-Chochev
+2015-2016,2016,Palermo,Serie A,Josip Posavec,CRO,GK,19,1996.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/72624a76/Josip-Posavec
+2015-2016,2016,Palermo,Serie A,Luca Rigoni,ITA,MF,30,1984.0,7.7,1.0,,15.0,,,1.94,,0.07,,0.0,0.0,,,,,,,https://fbref.com/en/players/4dba2a97/Luca-Rigoni
+2015-2016,2016,Palermo,Serie A,Mato Jajalo,BIH,MF,27,1988.0,22.6,0.0,,3.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c65eb5f/Mato-Jajalo
+2015-2016,2016,Palermo,Serie A,Michel Morganella,SUI,"MF,DF",26,1989.0,11.4,0.0,,3.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/02728546/Michel-Morganella
+2015-2016,2016,Palermo,Serie A,Norbert Balogh,HUN,FW,19,1996.0,0.6,0.0,,1.0,,,1.64,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/24190824/Norbert-Balogh
+2015-2016,2016,Palermo,Serie A,Oscar Hiljemark,SWE,MF,23,1992.0,32.1,4.0,,8.0,,,0.25,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/98e958af/Oscar-Hiljemark
+2015-2016,2016,Palermo,Serie A,Roberto Vitiello,ITA,DF,32,1983.0,7.8,0.0,,2.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f918e2fb/Roberto-Vitiello
+2015-2016,2016,Palermo,Serie A,Robin Quaison,SWE,"FW,MF",21,1993.0,16.8,1.0,,6.0,,,0.36,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/74c7c2db/Robin-Quaison
+2015-2016,2016,Palermo,Serie A,Simone Colombi,ITA,GK,24,1991.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/72be9309/Simone-Colombi
+2015-2016,2016,Palermo,Serie A,Siniša Anđelković,SVN,DF,29,1986.0,21.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f978a28b/Sinisa-Andjelkovic
+2015-2016,2016,Palermo,Serie A,Stefano Sorrentino,ITA,GK,36,1979.0,34.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/048877f5/Stefano-Sorrentino
+2015-2016,2016,Palermo,Serie A,Thiago Cionek,POL,DF,29,1986.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/46f5c54d/Thiago-Cionek
+2015-2016,2016,Palermo,Serie A,Uroš Đurđević,MNE,FW,21,1994.0,5.3,2.0,,4.0,,,0.75,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d49b243a/Uros-Djurdjevic
+2015-2016,2016,Roma,Serie A,Adem Ljajić,SRB,"FW,MF",23,1991.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2648e18f/Adem-Ljajic
+2015-2016,2016,Roma,Serie A,Alessandro Florenzi,ITA,"DF,MF",24,1991.0,30.2,7.0,,14.0,,,0.46,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e288d4b3/Alessandro-Florenzi
+2015-2016,2016,Roma,Serie A,Antonio Rüdiger,GER,DF,22,1993.0,29.3,2.0,,6.0,,,0.2,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/18b896d6/Antonio-Rudiger
+2015-2016,2016,Roma,Serie A,Daniele De Rossi,ITA,"MF,DF",32,1983.0,21.2,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/532d2690/Daniele-De-Rossi
+2015-2016,2016,Roma,Serie A,Diego Perotti,ARG,"FW,MF",27,1988.0,13.4,3.0,,9.0,,,0.67,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/a40d5a0c/Diego-Perotti
+2015-2016,2016,Roma,Serie A,Edin Džeko,BIH,FW,29,1986.0,21.8,8.0,,33.0,,,1.52,,0.18,,2.0,2.0,,,,,,,https://fbref.com/en/players/3bb7f478/Edin-Dzeko
+2015-2016,2016,Roma,Serie A,Emerson Palmieri,ITA,DF,20,1994.0,2.1,1.0,,2.0,,,0.96,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0bc6fdc/Emerson-Palmieri
+2015-2016,2016,Roma,Serie A,Ervin Zukanović,BIH,DF,28,1987.0,5.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1253a12e/Ervin-Zukanovic
+2015-2016,2016,Roma,Serie A,Francesco Totti,ITA,"MF,FW",38,1976.0,4.4,5.0,,10.0,,,2.28,,0.4,,1.0,1.0,,,,,,,https://fbref.com/en/players/ed75b6c7/Francesco-Totti
+2015-2016,2016,Roma,Serie A,Gervinho,CIV,"FW,MF",28,1987.0,12.1,6.0,,11.0,,,0.91,,0.55,,0.0,0.0,,,,,,,https://fbref.com/en/players/e468c053/Gervinho
+2015-2016,2016,Roma,Serie A,Iago Falque,ESP,"FW,MF",25,1990.0,13.0,2.0,,9.0,,,0.69,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/440c84ed/Iago-Falque
+2015-2016,2016,Roma,Serie A,Juan Iturbe,PAR,FW,22,1993.0,4.5,1.0,,2.0,,,0.44,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c0fbaf5/Juan-Iturbe
+2015-2016,2016,Roma,Serie A,Kevin Strootman,NED,MF,25,1990.0,2.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef2e5e1a/Kevin-Strootman
+2015-2016,2016,Roma,Serie A,Kostas Manolas,GRE,DF,24,1991.0,34.7,2.0,,3.0,,,0.09,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/c707411f/Kostas-Manolas
+2015-2016,2016,Roma,Serie A,Leandro Castán,BRA,DF,28,1986.0,4.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/019f4d0d/Leandro-Castan
+2015-2016,2016,Roma,Serie A,Lorenzo Di Livio,ITA,MF,18,1997.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fa28e7d3/Lorenzo-Di-Livio
+2015-2016,2016,Roma,Serie A,Lucas Digne,FRA,DF,22,1993.0,31.7,3.0,,7.0,,,0.22,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b84dbe1/Lucas-Digne
+2015-2016,2016,Roma,Serie A,Maicon Sisenando,BRA,DF,34,1981.0,11.2,1.0,,6.0,,,0.54,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbc5d136/Maicon-Sisenando
+2015-2016,2016,Roma,Serie A,Marco Tumminello,ITA,FW,16,1998.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5bdd44d8/Marco-Tumminello
+2015-2016,2016,Roma,Serie A,Miralem Pjanić,BIH,MF,25,1990.0,29.4,10.0,,28.0,,,0.95,,0.32,,1.0,1.0,,,,,,,https://fbref.com/en/players/ad6df2d5/Miralem-Pjanic
+2015-2016,2016,Roma,Serie A,Mohamed Salah,EGY,"FW,MF",23,1992.0,30.3,14.0,,32.0,,,1.06,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/e342ad68/Mohamed-Salah
+2015-2016,2016,Roma,Serie A,Morgan De Sanctis,ITA,GK,38,1977.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/83228343/Morgan-De-Sanctis
+2015-2016,2016,Roma,Serie A,Norbert Gyömbér,SVK,"DF,MF",23,1992.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0be276c6/Norbert-Gyomber
+2015-2016,2016,Roma,Serie A,Radja Nainggolan,BEL,MF,27,1988.0,32.6,6.0,,19.0,,,0.58,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f9328da/Radja-Nainggolan
+2015-2016,2016,Roma,Serie A,Salih Uçan,TUR,MF,21,1994.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe154b26/Salih-Ucan
+2015-2016,2016,Roma,Serie A,Seydou Keita,MLI,MF,35,1980.0,15.2,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/500c4e9b/Seydou-Keita
+2015-2016,2016,Roma,Serie A,Stephan El Shaarawy,ITA,"FW,MF",22,1992.0,13.2,8.0,,21.0,,,1.59,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3aaad90/Stephan-El-Shaarawy
+2015-2016,2016,Roma,Serie A,Umar Sadiq,NGA,"MF,FW",18,1997.0,2.1,2.0,,3.0,,,1.43,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/686cbe7d/Umar-Sadiq
+2015-2016,2016,Roma,Serie A,Vasilis Torosidis,GRE,DF,30,1985.0,6.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ea2c099/Vasilis-Torosidis
+2015-2016,2016,Roma,Serie A,Víctor Ibarbo,COL,"FW,MF",25,1990.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/552d1e41/Victor-Ibarbo
+2015-2016,2016,Roma,Serie A,William Vainqueur,FRA,MF,26,1988.0,6.7,0.0,,2.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/92cd4bef/William-Vainqueur
+2015-2016,2016,Roma,Serie A,Wojciech Szczęsny,POL,GK,25,1990.0,34.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/01b8a2b2/Wojciech-Szczesny
+2015-2016,2016,Sampdoria,Serie A,Alberto Brignoli,ITA,GK,23,1991.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6989550f/Alberto-Brignoli
+2015-2016,2016,Sampdoria,Serie A,Alejandro Rodríguez,ESP,FW,24,1991.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7602ddf6/Alejandro-Rodriguez
+2015-2016,2016,Sampdoria,Serie A,Andrea Coda,ITA,DF,30,1985.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e110b50/Andrea-Coda
+2015-2016,2016,Sampdoria,Serie A,Andrea Ranocchia,ITA,DF,27,1988.0,12.7,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/539230cf/Andrea-Ranocchia
+2015-2016,2016,Sampdoria,Serie A,Andrés Ponce,VEN,FW,18,1996.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9600938/Andres-Ponce
+2015-2016,2016,Sampdoria,Serie A,Angelo Palombo,ITA,MF,33,1981.0,4.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0bd8589/Angelo-Palombo
+2015-2016,2016,Sampdoria,Serie A,Antonio Cassano,ITA,"FW,MF",33,1982.0,13.5,2.0,,6.0,,,0.45,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0ed4d32/Antonio-Cassano
+2015-2016,2016,Sampdoria,Serie A,Carlos Carbonero,COL,"FW,MF",25,1990.0,11.5,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/11af1c57/Carlos-Carbonero
+2015-2016,2016,Sampdoria,Serie A,Djamel Mesbah,ALG,DF,30,1984.0,6.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/72158162/Djamel-Mesbah
+2015-2016,2016,Sampdoria,Serie A,Dodô,BRA,"MF,DF",23,1992.0,15.8,0.0,,2.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/99931185/Dodo
+2015-2016,2016,Sampdoria,Serie A,Dávid Ivan,SVK,MF,20,1995.0,12.2,1.0,,1.0,,,0.08,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2e3ce45/David-Ivan
+2015-2016,2016,Sampdoria,Serie A,Emiliano Viviano,ITA,GK,29,1985.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/03760df0/Emiliano-Viviano
+2015-2016,2016,Sampdoria,Serie A,Ervin Zukanović,BIH,DF,28,1987.0,14.8,3.0,,4.0,,,0.27,,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/1253a12e/Ervin-Zukanovic
+2015-2016,2016,Sampdoria,Serie A,Fabio Quagliarella,ITA,FW,32,1983.0,13.6,3.0,,20.0,,,1.47,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee4f2f3b/Fabio-Quagliarella
+2015-2016,2016,Sampdoria,Serie A,Federico Bonazzoli,ITA,FW,18,1997.0,0.8,0.0,,1.0,,,1.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bf57eaab/Federico-Bonazzoli
+2015-2016,2016,Sampdoria,Serie A,Fernando,BRA,MF,23,1992.0,33.1,4.0,,14.0,,,0.42,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/34c3ec17/Fernando
+2015-2016,2016,Sampdoria,Serie A,Jacopo Sala,ITA,"MF,DF",23,1991.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/da5a981b/Jacopo-Sala
+2015-2016,2016,Sampdoria,Serie A,Joaquín Correa,ARG,"MF,FW",20,1994.0,14.6,3.0,,15.0,,,1.03,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/45b9b619/Joaquin-Correa
+2015-2016,2016,Sampdoria,Serie A,Lazaros Christodoulopoulos,GRE,"MF,FW",28,1986.0,3.9,1.0,,2.0,,,0.51,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f73abe54/Lazaros-Christodoulopoulos
+2015-2016,2016,Sampdoria,Serie A,Lorenzo De Silvestri,ITA,"MF,DF",27,1988.0,15.5,1.0,,5.0,,,0.32,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/e74f0e59/Lorenzo-De-Silvestri
+2015-2016,2016,Sampdoria,Serie A,Luis Muriel,COL,FW,24,1991.0,18.8,6.0,,20.0,,,1.06,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb2fe5b6/Luis-Muriel
+2015-2016,2016,Sampdoria,Serie A,Mattia Cassani,ITA,DF,31,1983.0,22.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3d0d85e/Mattia-Cassani
+2015-2016,2016,Sampdoria,Serie A,Matías Silvestre,ARG,DF,30,1984.0,21.9,0.0,,3.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6ca47a2/Matias-Silvestre
+2015-2016,2016,Sampdoria,Serie A,Michele Rocca,ITA,MF,19,1996.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/93a5f02f/Michele-Rocca
+2015-2016,2016,Sampdoria,Serie A,Milan Škriniar,SVK,DF,20,1995.0,1.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/30f5ffa9/Milan-Skriniar
+2015-2016,2016,Sampdoria,Serie A,Modibo Diakité,FRA,DF,28,1987.0,7.2,0.0,,1.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e5eb4ab4/Modibo-Diakite
+2015-2016,2016,Sampdoria,Serie A,Nenad Krstičić,SRB,MF,25,1990.0,6.0,0.0,,1.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5631b735/Nenad-Krsticic
+2015-2016,2016,Sampdoria,Serie A,Niklas Moisander,FIN,DF,29,1985.0,19.8,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/00844823/Niklas-Moisander
+2015-2016,2016,Sampdoria,Serie A,Paweł Wszołek,POL,MF,23,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/21b03d15/Pawel-Wszolek
+2015-2016,2016,Sampdoria,Serie A,Pedro Pereira,POR,FW,31,1984.0,7.1,0.0,,1.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f66a3871/Pedro-Pereira
+2015-2016,2016,Sampdoria,Serie A,Ricky Álvarez,ARG,"MF,FW",27,1988.0,9.0,1.0,,6.0,,,0.67,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/92a5ac34/Ricky-Alvarez
+2015-2016,2016,Sampdoria,Serie A,Roberto Soriano,ITA,MF,24,1991.0,31.3,8.0,,23.0,,,0.74,,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d4c45d6/Roberto-Soriano
+2015-2016,2016,Sampdoria,Serie A,Vasco Regini,ITA,DF,24,1990.0,13.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/339c6ed4/Vasco-Regini
+2015-2016,2016,Sampdoria,Serie A,Éder,ITA,FW,28,1986.0,18.2,12.0,,20.0,,,1.1,,0.45,,3.0,3.0,,,,,,,https://fbref.com/en/players/5a325298/Eder
+2015-2016,2016,Sampdoria,Serie A,Édgar Barreto,PAR,MF,31,1984.0,24.0,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/43a1bea5/Edgar-Barreto
+2015-2016,2016,Sassuolo,Serie A,Alessandro Longhi,ITA,DF,26,1989.0,3.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1544319d/Alessandro-Longhi
+2015-2016,2016,Sassuolo,Serie A,Alfred Duncan,GHA,MF,22,1993.0,27.6,1.0,,6.0,,,0.22,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/528492ea/Alfred-Duncan
+2015-2016,2016,Sassuolo,Serie A,Andrea Consigli,ITA,GK,28,1987.0,36.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cabdc1e/Andrea-Consigli
+2015-2016,2016,Sassuolo,Serie A,Antonio Floro Flores,ITA,FW,32,1983.0,7.1,3.0,,22.0,,,3.1,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6846501/Antonio-Floro-Flores
+2015-2016,2016,Sassuolo,Serie A,Claud Adjapong,ITA,"DF,MF",17,1998.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce5b170a/Claud-Adjapong
+2015-2016,2016,Sassuolo,Serie A,Davide Biondini,ITA,MF,32,1983.0,12.3,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b4c3070a/Davide-Biondini
+2015-2016,2016,Sassuolo,Serie A,Diego Falcinelli,ITA,FW,24,1991.0,12.4,2.0,,7.0,,,0.56,,0.14,,1.0,1.0,,,,,,,https://fbref.com/en/players/a39b9ef6/Diego-Falcinelli
+2015-2016,2016,Sassuolo,Serie A,Domenico Berardi,ITA,FW,20,1994.0,24.1,7.0,,31.0,,,1.29,,0.13,,3.0,4.0,,,,,,,https://fbref.com/en/players/53a0e358/Domenico-Berardi
+2015-2016,2016,Sassuolo,Serie A,Emanuele Terranova,ITA,DF,28,1987.0,3.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d408687/Emanuele-Terranova
+2015-2016,2016,Sassuolo,Serie A,Federico Peluso,ITA,DF,31,1984.0,33.7,1.0,,4.0,,,0.12,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f2908e5/Federico-Peluso
+2015-2016,2016,Sassuolo,Serie A,Francesco Acerbi,ITA,DF,27,1988.0,36.0,4.0,,8.0,,,0.22,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/b96b595c/Francesco-Acerbi
+2015-2016,2016,Sassuolo,Serie A,Francesco Magnanelli,ITA,MF,30,1984.0,34.0,1.0,,4.0,,,0.12,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/07767f42/Francesco-Magnanelli
+2015-2016,2016,Sassuolo,Serie A,Gianluca Pegolo,ITA,GK,34,1981.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f058ed1f/Gianluca-Pegolo
+2015-2016,2016,Sassuolo,Serie A,Grégoire Defrel,MTQ,FW,24,1991.0,22.8,7.0,,15.0,,,0.66,,0.47,,0.0,0.0,,,,,,,https://fbref.com/en/players/854ee61a/Gregoire-Defrel
+2015-2016,2016,Sassuolo,Serie A,Karim Laribi,TUN,MF,24,1991.0,5.4,0.0,,3.0,,,0.56,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d1437a4c/Karim-Laribi
+2015-2016,2016,Sassuolo,Serie A,Lorenzo Ariaudo,ITA,DF,26,1989.0,2.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/68b78c2a/Lorenzo-Ariaudo
+2015-2016,2016,Sassuolo,Serie A,Lorenzo Pellegrini,ITA,MF,19,1996.0,12.8,3.0,,10.0,,,0.78,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a5a45c7/Lorenzo-Pellegrini
+2015-2016,2016,Sassuolo,Serie A,Luca Antei,ITA,DF,23,1992.0,3.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/97c9bce3/Luca-Antei
+2015-2016,2016,Sassuolo,Serie A,Marcello Gazzola,ITA,DF,30,1985.0,5.3,0.0,,1.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/93390969/Marcello-Gazzola
+2015-2016,2016,Sassuolo,Serie A,Marcello Trotta,ITA,FW,22,1992.0,2.2,1.0,,4.0,,,1.8,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/acdad0aa/Marcello-Trotta
+2015-2016,2016,Sassuolo,Serie A,Matteo Politano,ITA,FW,21,1993.0,11.6,5.0,,12.0,,,1.03,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e861944/Matteo-Politano
+2015-2016,2016,Sassuolo,Serie A,Nicola Sansone,ITA,FW,23,1991.0,28.2,7.0,,23.0,,,0.81,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/7eb97a8e/Nicola-Sansone
+2015-2016,2016,Sassuolo,Serie A,Paolo Cannavaro,ITA,DF,34,1981.0,29.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/46ed55b6/Paolo-Cannavaro
+2015-2016,2016,Sassuolo,Serie A,Sergio Floccari,ITA,FW,33,1981.0,4.8,4.0,,10.0,,,2.06,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/df301450/Sergio-Floccari
+2015-2016,2016,Sassuolo,Serie A,Simone Missiroli,ITA,MF,29,1986.0,20.4,2.0,,4.0,,,0.2,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/331c0a43/Simone-Missiroli
+2015-2016,2016,Sassuolo,Serie A,Šime Vrsaljko,CRO,DF,23,1992.0,34.0,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/46a8347f/Sime-Vrsaljko
+2015-2016,2016,Torino,Serie A,Afriyie Acquah,GHA,MF,23,1992.0,21.0,2.0,,7.0,,,0.33,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7403bd5/Afriyie-Acquah
+2015-2016,2016,Torino,Serie A,Alessandro Gazzi,ITA,MF,32,1983.0,10.7,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/63d2a792/Alessandro-Gazzi
+2015-2016,2016,Torino,Serie A,Alexander Farnerud,SWE,MF,31,1984.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/93b21179/Alexander-Farnerud
+2015-2016,2016,Torino,Serie A,Amauri,ITA,FW,35,1980.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6d4bf9d/Amauri
+2015-2016,2016,Torino,Serie A,Andrea Belotti,ITA,FW,21,1993.0,28.8,12.0,,29.0,,,1.01,,0.28,,4.0,4.0,,,,,,,https://fbref.com/en/players/d705ba44/Andrea-Belotti
+2015-2016,2016,Torino,Serie A,Bruno Peres,BRA,MF,25,1990.0,28.8,3.0,,18.0,,,0.62,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/852351df/Bruno-Peres
+2015-2016,2016,Torino,Serie A,Cesare Bovo,ITA,DF,32,1983.0,19.9,2.0,,3.0,,,0.15,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d584b34/Cesare-Bovo
+2015-2016,2016,Torino,Serie A,Ciro Immobile,ITA,FW,25,1990.0,11.0,5.0,,12.0,,,1.09,,0.25,,2.0,3.0,,,,,,,https://fbref.com/en/players/4431aed2/Ciro-Immobile
+2015-2016,2016,Torino,Serie A,Cristian Molinaro,ITA,MF,32,1983.0,21.8,1.0,,1.0,,,0.05,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c8c5aed/Cristian-Molinaro
+2015-2016,2016,Torino,Serie A,Daniele Baselli,ITA,MF,23,1992.0,25.2,4.0,,14.0,,,0.56,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea06dd97/Daniele-Baselli
+2015-2016,2016,Torino,Serie A,Daniele Padelli,ITA,GK,29,1985.0,35.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf1c23d8/Daniele-Padelli
+2015-2016,2016,Torino,Serie A,Danilo Avelar,BRA,MF,26,1989.0,3.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/eacb45fd/Danilo-Avelar
+2015-2016,2016,Torino,Serie A,Davide Zappacosta,ITA,MF,23,1992.0,14.1,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7fe90ccd/Davide-Zappacosta
+2015-2016,2016,Torino,Serie A,Emiliano Moretti,ITA,DF,34,1981.0,35.0,1.0,,6.0,,,0.17,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/55667895/Emiliano-Moretti
+2015-2016,2016,Torino,Serie A,Fabio Quagliarella,ITA,FW,32,1983.0,15.0,5.0,,19.0,,,1.27,,0.21,,1.0,1.0,,,,,,,https://fbref.com/en/players/ee4f2f3b/Fabio-Quagliarella
+2015-2016,2016,Torino,Serie A,Gastón Silva,URU,"MF,DF",21,1994.0,9.9,0.0,,2.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/47d493c3/Gaston-Silva
+2015-2016,2016,Torino,Serie A,Giuseppe Vives,ITA,MF,35,1980.0,28.3,1.0,,8.0,,,0.28,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/095867aa/Giuseppe-Vives
+2015-2016,2016,Torino,Serie A,Joel Obi,NGA,MF,24,1991.0,5.4,1.0,,2.0,,,0.37,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/614c38fb/Joel-Obi
+2015-2016,2016,Torino,Serie A,Josef Martínez,VEN,FW,22,1993.0,10.3,3.0,,11.0,,,1.07,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/e73f0aa1/Josef-Martinez
+2015-2016,2016,Torino,Serie A,Kamil Glik,POL,DF,27,1988.0,33.0,0.0,,8.0,,,0.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6056d58/Kamil-Glik
+2015-2016,2016,Torino,Serie A,Marco Benassi,ITA,MF,20,1994.0,21.2,3.0,,16.0,,,0.75,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/0000acda/Marco-Benassi
+2015-2016,2016,Torino,Serie A,Maxi López,ARG,FW,31,1984.0,12.1,4.0,,11.0,,,0.91,,0.18,,2.0,3.0,,,,,,,https://fbref.com/en/players/ad469944/Maxi-Lopez
+2015-2016,2016,Torino,Serie A,Nikola Maksimović,SRB,DF,23,1991.0,16.0,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/16b9d5cf/Nikola-Maksimovic
+2015-2016,2016,Torino,Serie A,Pontus Jansson,SWE,DF,24,1991.0,6.8,1.0,,3.0,,,0.44,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/172e52d8/Pontus-Jansson
+2015-2016,2016,Torino,Serie A,Salvador Ichazo,URU,GK,23,1992.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/514f0896/Salvador-Ichazo
+2015-2016,2016,Torino,Serie A,Sanjin Prcić,BIH,MF,21,1993.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/51c30111/Sanjin-Prcic
+2015-2016,2016,Torino,Serie A,Simone Edera,ITA,MF,18,1997.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8697c095/Simone-Edera
+2015-2016,2016,Udinese,Serie A,Alexander Merkel,KAZ,MF,23,1992.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5181e2cb/Alexander-Merkel
+2015-2016,2016,Udinese,Serie A,Ali Adnan Kadhim,IRQ,"MF,DF",21,1993.0,21.2,1.0,,3.0,,,0.14,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/06050480/Ali-Adnan-Kadhim
+2015-2016,2016,Udinese,Serie A,Antonio Di Natale,ITA,FW,37,1977.0,12.8,2.0,,13.0,,,1.02,,0.08,,1.0,1.0,,,,,,,https://fbref.com/en/players/45f26945/Antonio-Di-Natale
+2015-2016,2016,Udinese,Serie A,Bruno Fernandes,POR,"MF,FW",20,1994.0,23.4,3.0,,16.0,,,0.68,,0.13,,1.0,1.0,,,,,,,https://fbref.com/en/players/507c7bdf/Bruno-Fernandes
+2015-2016,2016,Udinese,Serie A,Cyril Théréau,FRA,FW,32,1983.0,32.2,11.0,,35.0,,,1.09,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d3ab428/Cyril-Thereau
+2015-2016,2016,Udinese,Serie A,Danilo Larangeira,BRA,DF,31,1984.0,32.7,0.0,,5.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fed5f993/Danilo-Larangeira
+2015-2016,2016,Udinese,Serie A,Duván Zapata,COL,FW,24,1991.0,16.9,8.0,,15.0,,,0.89,,0.53,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3de9af0/Duvan-Zapata
+2015-2016,2016,Udinese,Serie A,Edenílson,BRA,MF,25,1989.0,24.5,0.0,,4.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e50f20e/Edenilson
+2015-2016,2016,Udinese,Serie A,Emil Hallfreðsson,ISL,MF,31,1984.0,7.4,0.0,,2.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/86015b20/Emil-Hallfredsson
+2015-2016,2016,Udinese,Serie A,Emmanuel Agyemang-Badu,GHA,MF,24,1990.0,29.6,4.0,,10.0,,,0.34,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe0b8f0e/Emmanuel-Agyemang-Badu
+2015-2016,2016,Udinese,Serie A,Felipe dal Belo,BRA,DF,31,1984.0,23.8,1.0,,5.0,,,0.21,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cea6319/Felipe-dal-Belo
+2015-2016,2016,Udinese,Serie A,Francesco Lodi,ITA,MF,31,1984.0,20.8,1.0,,7.0,,,0.34,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ddc8b87/Francesco-Lodi
+2015-2016,2016,Udinese,Serie A,Giovanni Pasquale,ITA,MF,33,1982.0,2.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9366f242/Giovanni-Pasquale
+2015-2016,2016,Udinese,Serie A,Guilherme,BRA,MF,24,1991.0,3.8,0.0,,1.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8754c7ca/Guilherme
+2015-2016,2016,Udinese,Serie A,Iván Piris,PAR,DF,26,1989.0,20.8,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/95ced740/Ivan-Piris
+2015-2016,2016,Udinese,Serie A,Manuel Iturra,CHI,MF,31,1984.0,11.4,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/000b3da6/Manuel-Iturra
+2015-2016,2016,Udinese,Serie A,Marquinho,BRA,MF,29,1986.0,5.0,0.0,,2.0,,,0.4,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/949bdc36/Marquinho
+2015-2016,2016,Udinese,Serie A,Maurizio Domizzi,ITA,DF,35,1980.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/822aad0c/Maurizio-Domizzi
+2015-2016,2016,Udinese,Serie A,Molla Wagué,MLI,DF,24,1991.0,18.8,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a440d8ca/Molla-Wague
+2015-2016,2016,Udinese,Serie A,Orestis Karnezis,GRE,GK,30,1985.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/85b011bb/Orestis-Karnezis
+2015-2016,2016,Udinese,Serie A,Pablo Armero,COL,MF,28,1986.0,4.6,1.0,,1.0,,,0.22,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/afabf74e/Pablo-Armero
+2015-2016,2016,Udinese,Serie A,Panagiotis Kone,GRE,MF,28,1987.0,2.6,0.0,,5.0,,,1.94,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/27d34558/Panagiotis-Kone
+2015-2016,2016,Udinese,Serie A,Rodrigo Aguirre,URU,FW,20,1994.0,3.8,0.0,,1.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b5691f5d/Rodrigo-Aguirre
+2015-2016,2016,Udinese,Serie A,Ryder Matos,BRA,FW,22,1993.0,4.6,0.0,,1.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7280b54f/Ryder-Matos
+2015-2016,2016,Udinese,Serie A,Silvan Widmer,SUI,MF,22,1993.0,21.2,0.0,,8.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f68b64fc/Silvan-Widmer
+2015-2016,2016,Udinese,Serie A,Stipe Perica,CRO,FW,20,1995.0,5.2,2.0,,7.0,,,1.35,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/269b4638/Stipe-Perica
+2015-2016,2016,Udinese,Serie A,Thomas Heurtaux,FRA,DF,27,1988.0,11.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/32d1c24f/Thomas-Heurtaux
+2015-2016,2016,Udinese,Serie A,Zdravko Kuzmanović,SRB,MF,27,1987.0,12.6,0.0,,2.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6df0dc74/Zdravko-Kuzmanovic

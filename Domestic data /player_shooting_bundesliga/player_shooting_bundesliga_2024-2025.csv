@@ -1,0 +1,493 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2024-2025,2025,Augsburg,Bundesliga,Alexis Claude-Maurice,FRA,"MF,FW",26,1998.0,23.4,9.0,59.0,22.0,37.3,2.52,0.94,0.15,0.41,20.5,0.0,0.0,1.0,4.7,4.7,0.08,4.3,4.3,https://fbref.com/en/players/741418c3/Alexis-Claude-Maurice
+2024-2025,2025,Augsburg,Bundesliga,Arne Engels,BEL,"MF,FW",20,2003.0,0.9,0.0,3.0,1.0,33.3,3.42,1.14,0.0,0.0,13.1,0.0,0.0,0.0,0.4,0.4,0.14,-0.4,-0.4,https://fbref.com/en/players/554bcc91/Arne-Engels
+2024-2025,2025,Augsburg,Bundesliga,Arne Maier,GER,MF,25,1999.0,10.4,0.0,18.0,6.0,33.3,1.73,0.58,0.0,0.0,24.3,0.0,0.0,3.0,1.5,1.5,0.08,-1.5,-1.5,https://fbref.com/en/players/ab700320/Arne-Maier
+2024-2025,2025,Augsburg,Bundesliga,Cedric Zesiger,SUI,DF,26,1998.0,13.6,0.0,10.0,2.0,20.0,0.74,0.15,0.0,0.0,14.7,0.0,0.0,0.0,1.2,1.2,0.12,-1.2,-1.2,https://fbref.com/en/players/2bab583c/Cedric-Zesiger
+2024-2025,2025,Augsburg,Bundesliga,Chrislain Matsima,FRA,DF,22,2002.0,28.3,1.0,14.0,2.0,14.3,0.49,0.07,0.07,0.5,10.2,0.0,0.0,0.0,1.8,1.8,0.13,-0.8,-0.8,https://fbref.com/en/players/cf1ef7ec/Chrislain-Matsima
+2024-2025,2025,Augsburg,Bundesliga,Dimitris Giannoulis,GRE,DF,28,1995.0,29.4,1.0,13.0,4.0,30.8,0.44,0.14,0.08,0.25,16.4,0.0,0.0,0.0,1.1,1.1,0.09,-0.1,-0.1,https://fbref.com/en/players/112c495e/Dimitris-Giannoulis
+2024-2025,2025,Augsburg,Bundesliga,Elvis Rexhbeçaj,KVX,MF,26,1997.0,19.8,1.0,29.0,5.0,17.2,1.46,0.25,0.03,0.2,20.2,0.0,0.0,1.0,1.4,1.4,0.05,-0.4,-0.4,https://fbref.com/en/players/1ae836b1/Elvis-Rexhbecaj
+2024-2025,2025,Augsburg,Bundesliga,Finn Dahmen,GER,GK,26,1998.0,19.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dee3013b/Finn-Dahmen
+2024-2025,2025,Augsburg,Bundesliga,Frank Onyeka,NGA,MF,26,1998.0,28.7,0.0,24.0,6.0,25.0,0.84,0.21,0.0,0.0,20.3,0.0,0.0,0.0,1.4,1.4,0.06,-1.4,-1.4,https://fbref.com/en/players/2944f86f/Frank-Onyeka
+2024-2025,2025,Augsburg,Bundesliga,Fredrik Jensen,FIN,MF,26,1997.0,8.5,0.0,11.0,0.0,0.0,1.3,0.0,0.0,,18.4,0.0,0.0,0.0,0.7,0.7,0.06,-0.7,-0.7,https://fbref.com/en/players/3eeb80e0/Fredrik-Jensen
+2024-2025,2025,Augsburg,Bundesliga,Henri Koudossou,GER,DF,24,1999.0,8.3,0.0,2.0,0.0,0.0,0.24,0.0,0.0,,19.5,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/2b9745cb/Henri-Koudossou
+2024-2025,2025,Augsburg,Bundesliga,Jeffrey Gouweleeuw,NED,DF,33,1991.0,32.7,1.0,17.0,4.0,23.5,0.52,0.12,0.06,0.25,19.8,0.0,1.0,0.0,1.7,0.9,0.05,-0.7,0.1,https://fbref.com/en/players/1025db8e/Jeffrey-Gouweleeuw
+2024-2025,2025,Augsburg,Bundesliga,Keven Schlotterbeck,GER,DF,27,1997.0,14.4,3.0,12.0,4.0,33.3,0.83,0.28,0.25,0.75,12.7,0.0,0.0,0.0,0.8,0.8,0.06,2.2,2.2,https://fbref.com/en/players/f6bdc830/Keven-Schlotterbeck
+2024-2025,2025,Augsburg,Bundesliga,Kristijan Jakić,CRO,MF,27,1997.0,25.6,0.0,18.0,4.0,22.2,0.7,0.16,0.0,0.0,20.7,0.0,0.0,0.0,0.8,0.8,0.04,-0.8,-0.8,https://fbref.com/en/players/a8ee54ad/Kristijan-Jakic
+2024-2025,2025,Augsburg,Bundesliga,Mads Pedersen,DEN,DF,27,1996.0,2.6,0.0,2.0,0.0,0.0,0.77,0.0,0.0,,17.1,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/582a5247/Mads-Pedersen
+2024-2025,2025,Augsburg,Bundesliga,Marius Wolf,GER,DF,29,1995.0,23.8,1.0,12.0,2.0,16.7,0.5,0.08,0.08,0.5,18.4,0.0,0.0,1.0,0.7,0.7,0.06,0.3,0.3,https://fbref.com/en/players/fa661778/Marius-Wolf
+2024-2025,2025,Augsburg,Bundesliga,Maximilian Bauer,GER,DF,24,2000.0,7.3,0.0,1.0,1.0,100.0,0.14,0.14,0.0,0.0,7.2,0.0,0.0,0.0,0.2,0.2,0.18,-0.2,-0.2,https://fbref.com/en/players/44a20f0c/Maximilian-Bauer
+2024-2025,2025,Augsburg,Bundesliga,Mergim Berisha,GER,FW,26,1998.0,0.4,0.0,3.0,1.0,33.3,6.75,2.25,0.0,0.0,15.9,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/eb6e14be/Mergim-Berisha
+2024-2025,2025,Augsburg,Bundesliga,Mert Kömür,GER,MF,19,2005.0,7.3,2.0,13.0,7.0,53.8,1.79,0.96,0.15,0.29,21.5,0.0,0.0,1.0,1.1,1.1,0.09,0.9,0.9,https://fbref.com/en/players/ec68a918/Mert-Komur
+2024-2025,2025,Augsburg,Bundesliga,Nediljko Labrović,CRO,GK,24,1999.0,15.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/208fc867/Nediljko-Labrovic
+2024-2025,2025,Augsburg,Bundesliga,Niklas Dorsch,GER,MF,26,1998.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7f73bdf4/Niklas-Dorsch
+2024-2025,2025,Augsburg,Bundesliga,Noahkai Banks,USA,DF,17,2006.0,3.1,0.0,1.0,0.0,0.0,0.32,0.0,0.0,,10.2,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/118e3ac3/Noahkai-Banks
+2024-2025,2025,Augsburg,Bundesliga,Phillip Tietz,GER,FW,27,1997.0,18.7,7.0,51.0,19.0,37.3,2.72,1.01,0.12,0.32,16.3,1.0,1.0,3.0,6.1,5.3,0.1,0.9,0.7,https://fbref.com/en/players/3397e7b5/Phillip-Tietz
+2024-2025,2025,Augsburg,Bundesliga,Robert Gumny,POL,DF,26,1998.0,3.0,0.0,4.0,2.0,50.0,1.33,0.66,0.0,0.0,11.9,0.0,0.0,0.0,0.3,0.3,0.08,-0.3,-0.3,https://fbref.com/en/players/1df0c0b9/Robert-Gumny
+2024-2025,2025,Augsburg,Bundesliga,Ruben Vargas,SUI,"MF,FW",25,1998.0,3.4,0.0,9.0,1.0,11.1,2.66,0.3,0.0,0.0,16.7,0.0,0.0,0.0,0.7,0.7,0.08,-0.7,-0.7,https://fbref.com/en/players/6ecbddf6/Ruben-Vargas
+2024-2025,2025,Augsburg,Bundesliga,Samuel Essende,COD,FW,26,1998.0,18.2,7.0,44.0,13.0,29.5,2.42,0.72,0.16,0.54,13.9,0.0,0.0,0.0,4.2,4.2,0.1,2.8,2.8,https://fbref.com/en/players/821550ce/Samuel-Essende
+2024-2025,2025,Augsburg,Bundesliga,Steve Mounié,BEN,"FW,MF",29,1994.0,3.9,1.0,22.0,7.0,31.8,5.71,1.82,0.05,0.14,10.5,0.0,0.0,0.0,3.2,3.2,0.15,-2.2,-2.2,https://fbref.com/en/players/19ba6c6d/Steve-Mounie
+2024-2025,2025,Augsburg,Bundesliga,Tim Breithaupt,GER,MF,22,2002.0,1.3,0.0,1.0,0.0,0.0,0.75,0.0,0.0,,7.9,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/ed98c321/Tim-Breithaupt
+2024-2025,2025,Augsburg,Bundesliga,Yusuf Kabadayı,GER,"FW,MF",20,2004.0,0.8,1.0,4.0,1.0,25.0,5.07,1.27,0.25,1.0,19.7,0.0,0.0,0.0,0.6,0.6,0.16,0.4,0.4,https://fbref.com/en/players/a4a94bb2/Yusuf-Kabadayi
+2024-2025,2025,Bayern Munich,Bundesliga,Adam Aznou,MAR,DF,18,2006.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e678d983/Adam-Aznou
+2024-2025,2025,Bayern Munich,Bundesliga,Aleksandar Pavlovic,GER,MF,20,2004.0,16.1,1.0,9.0,4.0,44.4,0.56,0.25,0.11,0.25,20.4,0.0,0.0,0.0,0.6,0.6,0.06,0.4,0.4,https://fbref.com/en/players/2658c82f/Aleksandar-Pavlovic
+2024-2025,2025,Bayern Munich,Bundesliga,Alphonso Davies,CAN,DF,23,2000.0,17.3,1.0,17.0,3.0,17.6,0.98,0.17,0.06,0.33,18.3,0.0,0.0,0.0,1.2,1.2,0.07,-0.2,-0.2,https://fbref.com/en/players/d781d855/Alphonso-Davies
+2024-2025,2025,Bayern Munich,Bundesliga,Arijon Ibrahimović,GER,FW,18,2005.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f5c4fd91/Arijon-Ibrahimovic
+2024-2025,2025,Bayern Munich,Bundesliga,Daniel Peretz,ISR,GK,24,2000.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3f29b3ba/Daniel-Peretz
+2024-2025,2025,Bayern Munich,Bundesliga,Dayot Upamecano,FRA,DF,25,1998.0,19.5,2.0,13.0,6.0,46.2,0.67,0.31,0.15,0.33,11.1,0.0,0.0,0.0,1.2,1.2,0.09,0.8,0.8,https://fbref.com/en/players/d248cd8f/Dayot-Upamecano
+2024-2025,2025,Bayern Munich,Bundesliga,Eric Dier,ENG,DF,30,1994.0,16.3,2.0,9.0,5.0,55.6,0.55,0.31,0.22,0.4,6.3,0.0,0.0,0.0,1.1,1.1,0.12,0.9,0.9,https://fbref.com/en/players/ac861941/Eric-Dier
+2024-2025,2025,Bayern Munich,Bundesliga,Gabriel Vidovic,CRO,MF,20,2003.0,0.3,0.0,1.0,0.0,0.0,3.75,0.0,0.0,,13.4,0.0,0.0,0.0,0.1,0.1,0.11,-0.1,-0.1,https://fbref.com/en/players/5360a956/Gabriel-Vidovic
+2024-2025,2025,Bayern Munich,Bundesliga,Harry Kane,ENG,FW,31,1993.0,26.5,26.0,105.0,45.0,42.9,3.97,1.7,0.16,0.38,16.3,9.0,9.0,6.0,20.3,13.3,0.13,5.7,3.7,https://fbref.com/en/players/21a66f6a/Harry-Kane
+2024-2025,2025,Bayern Munich,Bundesliga,Hiroki Ito,JPN,DF,25,1999.0,2.8,1.0,1.0,1.0,100.0,0.36,0.36,1.0,1.0,5.2,0.0,0.0,0.0,0.4,0.4,0.36,0.6,0.6,https://fbref.com/en/players/204dded0/Hiroki-Ito
+2024-2025,2025,Bayern Munich,Bundesliga,Jamal Musiala,GER,MF,21,2003.0,20.0,12.0,68.0,31.0,45.6,3.4,1.55,0.18,0.39,15.1,0.0,0.0,0.0,9.3,9.3,0.14,2.7,2.7,https://fbref.com/en/players/2c0558b8/Jamal-Musiala
+2024-2025,2025,Bayern Munich,Bundesliga,Jonah Kusi-Asare,SWE,FW,17,2007.0,0.0,0.0,1.0,0.0,0.0,30.0,0.0,0.0,,14.8,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/c7c26e61/Jonah-Kusi-Asare
+2024-2025,2025,Bayern Munich,Bundesliga,Jonas Urbig,GER,GK,20,2003.0,8.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/925bbcdc/Jonas-Urbig
+2024-2025,2025,Bayern Munich,Bundesliga,Joshua Kimmich,GER,MF,29,1995.0,31.6,3.0,34.0,10.0,29.4,1.07,0.32,0.09,0.3,23.9,0.0,0.0,4.0,1.8,1.8,0.05,1.2,1.2,https://fbref.com/en/players/49296448/Joshua-Kimmich
+2024-2025,2025,Bayern Munich,Bundesliga,Josip Stanišić,CRO,DF,24,2000.0,9.7,0.0,2.0,0.0,0.0,0.21,0.0,0.0,,9.4,0.0,0.0,0.0,0.3,0.3,0.13,-0.3,-0.3,https://fbref.com/en/players/7ed08d5c/Josip-Stanisic
+2024-2025,2025,Bayern Munich,Bundesliga,João Palhinha,POR,MF,29,1995.0,7.5,0.0,10.0,3.0,30.0,1.34,0.4,0.0,0.0,15.2,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/a78ff07f/Joao-Palhinha
+2024-2025,2025,Bayern Munich,Bundesliga,Kim Min-jae,KOR,DF,27,1996.0,25.4,2.0,7.0,5.0,71.4,0.28,0.2,0.29,0.4,6.0,0.0,0.0,0.0,1.6,1.6,0.23,0.4,0.4,https://fbref.com/en/players/e0f8151c/Kim-Min-jae
+2024-2025,2025,Bayern Munich,Bundesliga,Kingsley Coman,FRA,FW,28,1996.0,14.2,5.0,44.0,17.0,38.6,3.09,1.19,0.11,0.29,16.7,0.0,0.0,0.0,4.3,4.3,0.1,0.7,0.7,https://fbref.com/en/players/042e8a49/Kingsley-Coman
+2024-2025,2025,Bayern Munich,Bundesliga,Konrad Laimer,AUT,DF,27,1997.0,18.9,2.0,18.0,6.0,33.3,0.95,0.32,0.11,0.33,17.1,0.0,0.0,0.0,2.1,2.1,0.12,-0.1,-0.1,https://fbref.com/en/players/c1b7847c/Konrad-Laimer
+2024-2025,2025,Bayern Munich,Bundesliga,Leon Goretzka,GER,"MF,DF",29,1995.0,14.7,4.0,32.0,11.0,34.4,2.17,0.75,0.13,0.36,20.2,0.0,0.0,0.0,2.8,2.8,0.09,1.2,1.2,https://fbref.com/en/players/cc86b9a3/Leon-Goretzka
+2024-2025,2025,Bayern Munich,Bundesliga,Leroy Sané,GER,FW,28,1996.0,18.2,11.0,67.0,29.0,43.3,3.68,1.59,0.16,0.38,16.6,0.0,0.0,2.0,10.2,10.2,0.15,0.8,0.8,https://fbref.com/en/players/2b114be3/Leroy-Sane
+2024-2025,2025,Bayern Munich,Bundesliga,Manuel Neuer,GER,GK,38,1986.0,22.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8778c910/Manuel-Neuer
+2024-2025,2025,Bayern Munich,Bundesliga,Mathys Tel,FRA,"FW,MF",19,2005.0,2.8,0.0,10.0,3.0,30.0,3.52,1.05,0.0,0.0,18.1,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/829aa60c/Mathys-Tel
+2024-2025,2025,Bayern Munich,Bundesliga,Michael Olise,FRA,"FW,MF",22,2001.0,25.9,12.0,86.0,36.0,41.9,3.32,1.39,0.14,0.33,17.6,0.0,0.0,7.0,9.7,9.7,0.11,2.3,2.3,https://fbref.com/en/players/c4486bac/Michael-Olise
+2024-2025,2025,Bayern Munich,Bundesliga,Raphaël Guerreiro,POR,"DF,MF",30,1993.0,17.5,4.0,21.0,11.0,52.4,1.2,0.63,0.19,0.36,16.2,0.0,0.0,0.0,2.9,2.9,0.14,1.1,1.1,https://fbref.com/en/players/048a1cbc/Raphael-Guerreiro
+2024-2025,2025,Bayern Munich,Bundesliga,Sacha Boey,FRA,DF,23,2000.0,6.6,0.0,3.0,1.0,33.3,0.46,0.15,0.0,0.0,18.5,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/6c8ddd52/Sacha-Boey
+2024-2025,2025,Bayern Munich,Bundesliga,Serge Gnabry,GER,"FW,MF",29,1995.0,13.8,7.0,48.0,17.0,35.4,3.48,1.23,0.15,0.41,15.7,0.0,1.0,0.0,7.5,6.8,0.14,-0.5,0.2,https://fbref.com/en/players/88e357ef/Serge-Gnabry
+2024-2025,2025,Bayern Munich,Bundesliga,Sven Ulreich,GER,GK,35,1988.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7d3e7da6/Sven-Ulreich
+2024-2025,2025,Bayern Munich,Bundesliga,Thomas Müller,GER,"MF,FW",34,1989.0,13.6,1.0,30.0,11.0,36.7,2.2,0.81,0.03,0.09,15.9,0.0,0.0,0.0,3.8,3.8,0.13,-2.8,-2.8,https://fbref.com/en/players/3c6089ab/Thomas-Muller
+2024-2025,2025,Bochum,Bundesliga,Aliou Badara Baldé,GUI,"MF,FW",21,2002.0,1.0,0.0,4.0,1.0,25.0,3.96,0.99,0.0,0.0,26.5,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/7362a6f2/Aliou-Badara-Balde
+2024-2025,2025,Bochum,Bundesliga,Anthony Losilla,FRA,MF,38,1986.0,12.6,0.0,5.0,0.0,0.0,0.4,0.0,0.0,,26.3,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/07c7eb0c/Anthony-Losilla
+2024-2025,2025,Bochum,Bundesliga,Bernardo,BRA,DF,29,1995.0,19.8,0.0,8.0,2.0,25.0,0.4,0.1,0.0,0.0,8.6,0.0,0.0,0.0,0.7,0.7,0.09,-0.7,-0.7,https://fbref.com/en/players/17370b95/Bernardo
+2024-2025,2025,Bochum,Bundesliga,Cristian Gamboa,CRC,DF,34,1989.0,2.5,1.0,4.0,1.0,25.0,1.59,0.4,0.25,1.0,21.7,0.0,0.0,0.0,0.2,0.2,0.04,0.8,0.8,https://fbref.com/en/players/f27680d9/Cristian-Gamboa
+2024-2025,2025,Bochum,Bundesliga,Dani de Wit,NED,"MF,FW",26,1998.0,12.8,2.0,20.0,7.0,35.0,1.56,0.55,0.1,0.29,11.7,0.0,0.0,0.0,2.1,2.1,0.11,-0.1,-0.1,https://fbref.com/en/players/48a2b92a/Dani-de-Wit
+2024-2025,2025,Bochum,Bundesliga,Erhan Mašović,SRB,DF,25,1998.0,10.1,1.0,7.0,4.0,57.1,0.69,0.4,0.14,0.25,11.0,0.0,0.0,0.0,0.6,0.6,0.09,0.4,0.4,https://fbref.com/en/players/a396fb61/Erhan-Masovic
+2024-2025,2025,Bochum,Bundesliga,Felix Passlack,GER,"DF,MF",26,1998.0,25.9,1.0,26.0,6.0,23.1,1.0,0.23,0.04,0.17,19.7,0.0,0.0,1.0,1.3,1.3,0.05,-0.3,-0.3,https://fbref.com/en/players/5c899683/Felix-Passlack
+2024-2025,2025,Bochum,Bundesliga,Gerrit Holtmann,PHI,"DF,FW",29,1995.0,12.6,2.0,31.0,8.0,25.8,2.46,0.63,0.06,0.25,21.4,0.0,0.0,0.0,2.0,2.0,0.07,0.0,0.0,https://fbref.com/en/players/2979c05a/Gerrit-Holtmann
+2024-2025,2025,Bochum,Bundesliga,Giorgos Masouras,GRE,"FW,MF",30,1994.0,11.7,2.0,30.0,15.0,50.0,2.56,1.28,0.07,0.13,14.5,0.0,0.0,1.0,3.9,3.9,0.13,-1.9,-1.9,https://fbref.com/en/players/9d689a5b/Giorgos-Masouras
+2024-2025,2025,Bochum,Bundesliga,Ibrahima Sissoko,MLI,MF,26,1997.0,29.0,2.0,25.0,8.0,32.0,0.86,0.28,0.08,0.25,17.9,0.0,0.0,0.0,1.7,1.7,0.07,0.3,0.3,https://fbref.com/en/players/0f8418aa/Ibrahima-Sissoko
+2024-2025,2025,Bochum,Bundesliga,Ivan Ordets,UKR,DF,32,1992.0,20.7,0.0,11.0,0.0,0.0,0.53,0.0,0.0,,10.0,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/86c75897/Ivan-Ordets
+2024-2025,2025,Bochum,Bundesliga,Jakov Medić,CRO,DF,25,1998.0,17.8,1.0,14.0,3.0,21.4,0.79,0.17,0.07,0.33,14.6,0.0,0.0,0.0,0.9,0.9,0.06,0.1,0.1,https://fbref.com/en/players/5f5ebdae/Jakov-Medic
+2024-2025,2025,Bochum,Bundesliga,Kacper Koscierski,GER,DF,17,2007.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/68dca6f9/Kacper-Koscierski
+2024-2025,2025,Bochum,Bundesliga,Koji Miyoshi,JPN,"FW,MF",27,1997.0,5.2,1.0,12.0,5.0,41.7,2.33,0.97,0.08,0.2,21.1,0.0,0.0,0.0,1.1,1.1,0.09,-0.1,-0.1,https://fbref.com/en/players/77bf714c/Koji-Miyoshi
+2024-2025,2025,Bochum,Bundesliga,Lukas Daschner,GER,"MF,FW",25,1998.0,4.6,1.0,8.0,4.0,50.0,1.75,0.87,0.13,0.25,15.8,0.0,1.0,0.0,2.7,1.9,0.24,-1.7,-0.9,https://fbref.com/en/players/93a8c4f9/Lukas-Daschner
+2024-2025,2025,Bochum,Bundesliga,Mats Pannewig,GER,MF,19,2004.0,3.0,0.0,9.0,3.0,33.3,3.03,1.01,0.0,0.0,14.9,0.0,0.0,0.0,0.8,0.8,0.09,-0.8,-0.8,https://fbref.com/en/players/2420dbac/Mats-Pannewig
+2024-2025,2025,Bochum,Bundesliga,Matúš Bero,SVK,MF,28,1995.0,28.5,5.0,31.0,12.0,38.7,1.09,0.42,0.16,0.42,17.0,0.0,1.0,1.0,4.0,3.0,0.1,1.0,2.0,https://fbref.com/en/players/b5e0af76/Matus-Bero
+2024-2025,2025,Bochum,Bundesliga,Maximilian Wittek,GER,DF,28,1995.0,30.1,0.0,41.0,7.0,17.1,1.36,0.23,0.0,0.0,26.4,0.0,0.0,7.0,1.4,1.4,0.03,-1.4,-1.4,https://fbref.com/en/players/edb2712b/Maximilian-Wittek
+2024-2025,2025,Bochum,Bundesliga,Moritz Broschinski,GER,"FW,MF",23,2000.0,15.4,1.0,38.0,11.0,28.9,2.46,0.71,0.03,0.09,17.1,0.0,0.0,0.0,4.2,4.2,0.11,-3.2,-3.2,https://fbref.com/en/players/bbd79358/Moritz-Broschinski
+2024-2025,2025,Bochum,Bundesliga,Moritz-Broni Kwarteng,GHA,"MF,FW",26,1998.0,1.9,0.0,6.0,1.0,16.7,3.14,0.52,0.0,0.0,25.5,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/1e2057aa/Moritz-Broni-Kwarteng
+2024-2025,2025,Bochum,Bundesliga,Myron Boadu,NED,FW,23,2001.0,11.6,9.0,27.0,13.0,48.1,2.33,1.12,0.3,0.62,11.7,1.0,1.0,0.0,7.7,6.9,0.26,1.3,1.1,https://fbref.com/en/players/5b479568/Myron-Boadu
+2024-2025,2025,Bochum,Bundesliga,Patrick Drewes,GER,GK,31,1993.0,21.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a8403737/Patrick-Drewes
+2024-2025,2025,Bochum,Bundesliga,Philipp Hofmann,GER,FW,31,1993.0,25.3,3.0,54.0,19.0,35.2,2.13,0.75,0.06,0.16,14.0,0.0,0.0,0.0,5.5,5.5,0.1,-2.5,-2.5,https://fbref.com/en/players/877bc844/Philipp-Hofmann
+2024-2025,2025,Bochum,Bundesliga,Samuel Bamba,GER,"FW,MF",20,2004.0,0.3,0.0,2.0,1.0,50.0,6.67,3.33,0.0,0.0,22.0,0.0,0.0,1.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/489d4867/Samuel-Bamba
+2024-2025,2025,Bochum,Bundesliga,Tim Oermann,GER,DF,20,2003.0,24.6,0.0,9.0,0.0,0.0,0.37,0.0,0.0,,28.8,0.0,0.0,0.0,0.2,0.2,0.02,-0.2,-0.2,https://fbref.com/en/players/57ec75bf/Tim-Oermann
+2024-2025,2025,Bochum,Bundesliga,Timo Horn,GER,GK,31,1993.0,13.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3cd9e95a/Timo-Horn
+2024-2025,2025,Bochum,Bundesliga,Tom Krauß,GER,MF,23,2001.0,12.0,0.0,11.0,2.0,18.2,0.92,0.17,0.0,0.0,24.1,0.0,0.0,0.0,0.4,0.4,0.03,-0.4,-0.4,https://fbref.com/en/players/9f77012e/Tom-Krauss
+2024-2025,2025,Dortmund,Bundesliga,Alexander Meyer,GER,GK,33,1991.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b56dd813/Alexander-Meyer
+2024-2025,2025,Dortmund,Bundesliga,Almugera Kabar,GER,DF,18,2006.0,1.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/02a10dc0/Almugera-Kabar
+2024-2025,2025,Dortmund,Bundesliga,Ayman Azhil,MAR,MF,23,2001.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ce81d82d/Ayman-Azhil
+2024-2025,2025,Dortmund,Bundesliga,Carney Chukwuemeka,ENG,MF,20,2003.0,2.8,1.0,8.0,2.0,25.0,2.85,0.71,0.13,0.5,17.2,0.0,0.0,0.0,0.6,0.6,0.08,0.4,0.4,https://fbref.com/en/players/b2f9c73e/Carney-Chukwuemeka
+2024-2025,2025,Dortmund,Bundesliga,Cole Campbell,USA,"MF,FW",18,2006.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fbb270b2/Cole-Campbell
+2024-2025,2025,Dortmund,Bundesliga,Daniel Svensson,SWE,"DF,FW",22,2002.0,8.7,1.0,6.0,2.0,33.3,0.69,0.23,0.17,0.5,13.1,0.0,0.0,0.0,0.8,0.8,0.13,0.2,0.2,https://fbref.com/en/players/124c9382/Daniel-Svensson
+2024-2025,2025,Dortmund,Bundesliga,Donyell Malen,NED,"FW,MF",25,1999.0,6.8,3.0,19.0,6.0,31.6,2.79,0.88,0.16,0.5,14.2,0.0,0.0,0.0,2.9,2.9,0.15,0.1,0.1,https://fbref.com/en/players/116c35df/Donyell-Malen
+2024-2025,2025,Dortmund,Bundesliga,Emre Can,GER,"DF,MF",30,1994.0,23.4,3.0,7.0,1.0,14.3,0.3,0.04,0.14,1.0,23.1,2.0,2.0,0.0,2.0,0.4,0.06,1.0,0.6,https://fbref.com/en/players/a65ce836/Emre-Can
+2024-2025,2025,Dortmund,Bundesliga,Felix Nmecha,GER,MF,23,2000.0,16.8,4.0,18.0,6.0,33.3,1.07,0.36,0.22,0.67,20.5,0.0,0.0,0.0,1.3,1.3,0.07,2.7,2.7,https://fbref.com/en/players/091c86e2/Felix-Nmecha
+2024-2025,2025,Dortmund,Bundesliga,Gio Reyna,USA,MF,21,2002.0,3.9,2.0,3.0,2.0,66.7,0.77,0.51,0.67,1.0,18.3,0.0,0.0,0.0,0.2,0.2,0.06,1.8,1.8,https://fbref.com/en/players/7fa4e703/Gio-Reyna
+2024-2025,2025,Dortmund,Bundesliga,Gregor Kobel,SUI,GK,26,1997.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cd59b9df/Gregor-Kobel
+2024-2025,2025,Dortmund,Bundesliga,Jamie Gittens,ENG,"FW,MF",19,2004.0,19.7,8.0,52.0,24.0,46.2,2.64,1.22,0.15,0.33,17.1,0.0,0.0,0.0,3.6,3.6,0.07,4.4,4.4,https://fbref.com/en/players/10745192/Jamie-Gittens
+2024-2025,2025,Dortmund,Bundesliga,Julian Brandt,GER,MF,28,1996.0,25.6,5.0,45.0,15.0,33.3,1.76,0.59,0.11,0.33,18.5,0.0,0.0,6.0,4.8,4.8,0.11,0.2,0.2,https://fbref.com/en/players/a167537f/Julian-Brandt
+2024-2025,2025,Dortmund,Bundesliga,Julian Ryerson,NOR,DF,26,1997.0,25.1,2.0,18.0,5.0,27.8,0.72,0.2,0.11,0.4,20.4,0.0,0.0,0.0,0.7,0.7,0.04,1.3,1.3,https://fbref.com/en/players/009a4f60/Julian-Ryerson
+2024-2025,2025,Dortmund,Bundesliga,Julien Duranville,BEL,"FW,MF",18,2006.0,3.1,0.0,5.0,2.0,40.0,1.59,0.64,0.0,0.0,17.7,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/b06a7ae9/Julien-Duranville
+2024-2025,2025,Dortmund,Bundesliga,Karim Adeyemi,GER,"FW,MF",22,2002.0,15.9,7.0,46.0,18.0,39.1,2.89,1.13,0.15,0.39,17.6,0.0,0.0,0.0,5.5,5.5,0.12,1.5,1.5,https://fbref.com/en/players/501055d8/Karim-Adeyemi
+2024-2025,2025,Dortmund,Bundesliga,Kjell-Arik Wätjen,GER,MF,18,2006.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0e006cae/Kjell-Arik-Watjen
+2024-2025,2025,Dortmund,Bundesliga,Marcel Sabitzer,AUT,MF,30,1994.0,18.0,1.0,21.0,8.0,38.1,1.17,0.45,0.05,0.13,20.8,0.0,0.0,0.0,1.8,1.8,0.08,-0.8,-0.8,https://fbref.com/en/players/e280527c/Marcel-Sabitzer
+2024-2025,2025,Dortmund,Bundesliga,Maximilian Beier,GER,"FW,MF",21,2002.0,17.7,8.0,42.0,13.0,31.0,2.38,0.74,0.19,0.62,12.6,0.0,0.0,0.0,7.7,7.7,0.18,0.3,0.3,https://fbref.com/en/players/5db45ee5/Maximilian-Beier
+2024-2025,2025,Dortmund,Bundesliga,Nico Schlotterbeck,GER,DF,24,1999.0,22.0,0.0,17.0,4.0,23.5,0.77,0.18,0.0,0.0,17.2,0.0,0.0,1.0,1.3,1.3,0.08,-1.3,-1.3,https://fbref.com/en/players/34e12499/Nico-Schlotterbeck
+2024-2025,2025,Dortmund,Bundesliga,Niklas Süle,GER,DF,28,1995.0,11.7,0.0,9.0,2.0,22.2,0.77,0.17,0.0,0.0,16.2,0.0,0.0,0.0,0.6,0.6,0.07,-0.6,-0.6,https://fbref.com/en/players/e33c06cf/Niklas-Sule
+2024-2025,2025,Dortmund,Bundesliga,Pascal Groß,GER,"MF,DF",33,1991.0,25.9,0.0,27.0,7.0,25.9,1.04,0.27,0.0,0.0,17.5,0.0,0.0,1.0,2.4,2.4,0.09,-2.4,-2.4,https://fbref.com/en/players/8aec0537/Pascal-Gross
+2024-2025,2025,Dortmund,Bundesliga,Ramy Bensebaini,ALG,DF,29,1995.0,22.5,1.0,20.0,2.0,10.0,0.89,0.09,0.05,0.5,13.7,0.0,0.0,0.0,1.3,1.3,0.06,-0.3,-0.3,https://fbref.com/en/players/378825c7/Ramy-Bensebaini
+2024-2025,2025,Dortmund,Bundesliga,Salih Özcan,TUR,MF,26,1998.0,4.3,0.0,4.0,0.0,0.0,0.92,0.0,0.0,,13.2,0.0,0.0,0.0,0.3,0.3,0.08,-0.3,-0.3,https://fbref.com/en/players/15413fa5/Salih-Ozcan
+2024-2025,2025,Dortmund,Bundesliga,Serhou Guirassy,GUI,FW,28,1996.0,28.9,21.0,86.0,33.0,38.4,2.98,1.14,0.21,0.55,12.1,3.0,4.0,1.0,22.7,19.6,0.23,-1.7,-1.6,https://fbref.com/en/players/923f4dda/Serhou-Guirassy
+2024-2025,2025,Dortmund,Bundesliga,Waldemar Anton,GER,DF,28,1996.0,21.7,2.0,19.0,3.0,15.8,0.88,0.14,0.11,0.67,13.5,0.0,0.0,0.0,1.7,1.7,0.09,0.3,0.3,https://fbref.com/en/players/5e66fa06/Waldemar-Anton
+2024-2025,2025,Dortmund,Bundesliga,Yan Couto,BRA,"DF,FW",22,2002.0,9.9,0.0,6.0,2.0,33.3,0.6,0.2,0.0,0.0,21.3,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/1944818c/Yan-Couto
+2024-2025,2025,Dortmund,Bundesliga,Yannik Lührs,GER,DF,20,2003.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/10e5f256/Yannik-Luhrs
+2024-2025,2025,Eint Frankfurt,Bundesliga,Ansgar Knauff,GER,"MF,DF",22,2002.0,17.7,4.0,30.0,9.0,30.0,1.69,0.51,0.13,0.44,15.1,0.0,0.0,0.0,4.9,4.9,0.16,-0.9,-0.9,https://fbref.com/en/players/19a967ab/Ansgar-Knauff
+2024-2025,2025,Eint Frankfurt,Bundesliga,Arthur Theate,BEL,DF,24,2000.0,30.0,0.0,36.0,9.0,25.0,1.2,0.3,0.0,0.0,19.2,0.0,0.0,1.0,2.4,2.4,0.07,-2.4,-2.4,https://fbref.com/en/players/df8d6029/Arthur-Theate
+2024-2025,2025,Eint Frankfurt,Bundesliga,Aurele Amenda,SUI,DF,21,2003.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1227a22d/Aurele-Amenda
+2024-2025,2025,Eint Frankfurt,Bundesliga,Can Uzun,TUR,"MF,FW",18,2005.0,7.5,4.0,27.0,11.0,40.7,3.6,1.47,0.15,0.36,16.3,0.0,0.0,0.0,3.0,3.0,0.11,1.0,1.0,https://fbref.com/en/players/1d0b134a/Can-Uzun
+2024-2025,2025,Eint Frankfurt,Bundesliga,Ellyes Skhiri,TUN,MF,29,1995.0,24.8,1.0,13.0,2.0,15.4,0.52,0.08,0.08,0.5,16.8,0.0,0.0,0.0,1.4,1.4,0.11,-0.4,-0.4,https://fbref.com/en/players/c2211709/Ellyes-Skhiri
+2024-2025,2025,Eint Frankfurt,Bundesliga,Elye Wahi,FRA,"FW,MF",21,2003.0,2.2,0.0,9.0,2.0,22.2,4.13,0.92,0.0,0.0,17.8,0.0,0.0,0.0,1.3,1.3,0.14,-1.3,-1.3,https://fbref.com/en/players/0d7b6576/Elye-Wahi
+2024-2025,2025,Eint Frankfurt,Bundesliga,Fares Chaïbi,ALG,"MF,FW",21,2002.0,11.3,1.0,25.0,6.0,24.0,2.22,0.53,0.04,0.17,18.4,0.0,0.0,2.0,2.6,2.6,0.1,-1.6,-1.6,https://fbref.com/en/players/357103bd/Fares-Chaibi
+2024-2025,2025,Eint Frankfurt,Bundesliga,Hugo Ekitike,FRA,FW,22,2002.0,28.5,15.0,114.0,44.0,38.6,4.0,1.55,0.12,0.32,15.3,1.0,3.0,1.0,21.6,19.3,0.17,-6.6,-5.3,https://fbref.com/en/players/5b92d896/Hugo-Ekitike
+2024-2025,2025,Eint Frankfurt,Bundesliga,Hugo Larsson,SWE,MF,20,2004.0,26.6,3.0,21.0,10.0,47.6,0.79,0.38,0.14,0.3,16.4,0.0,0.0,0.0,3.1,3.1,0.15,-0.1,-0.1,https://fbref.com/en/players/00c9a283/Hugo-Larsson
+2024-2025,2025,Eint Frankfurt,Bundesliga,Igor Matanovic,CRO,FW,21,2003.0,3.5,1.0,12.0,4.0,33.3,3.46,1.15,0.08,0.25,14.1,0.0,0.0,0.0,1.1,1.1,0.1,-0.1,-0.1,https://fbref.com/en/players/948e1292/Igor-Matanovic
+2024-2025,2025,Eint Frankfurt,Bundesliga,Jean Mattéo Bahoya,FRA,"MF,FW",19,2005.0,10.2,2.0,10.0,3.0,30.0,0.98,0.29,0.2,0.67,17.1,0.0,0.0,0.0,1.9,1.9,0.19,0.1,0.1,https://fbref.com/en/players/70d4c949/Jean-Matteo-Bahoya
+2024-2025,2025,Eint Frankfurt,Bundesliga,Junior Dina Ebimbe,FRA,"MF,FW",23,2000.0,3.3,0.0,8.0,0.0,0.0,2.46,0.0,0.0,,16.5,0.0,0.0,0.0,0.9,0.9,0.11,-0.9,-0.9,https://fbref.com/en/players/95bb6ddc/Junior-Dina-Ebimbe
+2024-2025,2025,Eint Frankfurt,Bundesliga,Kauã Santos,BRA,GK,21,2003.0,8.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c7c50cb5/Kaua-Santos
+2024-2025,2025,Eint Frankfurt,Bundesliga,Kevin Trapp,GER,GK,34,1990.0,25.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ce17b5eb/Kevin-Trapp
+2024-2025,2025,Eint Frankfurt,Bundesliga,Mahmoud Dahoud,GER,MF,28,1996.0,4.0,1.0,7.0,2.0,28.6,1.73,0.49,0.14,0.5,22.6,0.0,0.0,1.0,0.5,0.5,0.08,0.5,0.5,https://fbref.com/en/players/db4ed67b/Mahmoud-Dahoud
+2024-2025,2025,Eint Frankfurt,Bundesliga,Mario Götze,GER,"MF,FW",32,1992.0,17.1,3.0,8.0,5.0,62.5,0.47,0.29,0.38,0.6,10.1,0.0,0.0,0.0,2.9,2.9,0.37,0.1,0.1,https://fbref.com/en/players/9efa1d25/Mario-Gotze
+2024-2025,2025,Eint Frankfurt,Bundesliga,Michy Batshuayi,BEL,FW,30,1993.0,3.3,3.0,5.0,3.0,60.0,1.5,0.9,0.6,1.0,11.3,0.0,0.0,0.0,1.2,1.2,0.24,1.8,1.8,https://fbref.com/en/players/2973d8ff/Michy-Batshuayi
+2024-2025,2025,Eint Frankfurt,Bundesliga,Nathaniel Brown,GER,"DF,MF",21,2003.0,21.6,3.0,13.0,5.0,38.5,0.6,0.23,0.23,0.6,15.4,0.0,0.0,0.0,2.2,2.2,0.17,0.8,0.8,https://fbref.com/en/players/abc79c47/Nathaniel-Brown
+2024-2025,2025,Eint Frankfurt,Bundesliga,Niels Nkounkou,FRA,"DF,MF",23,2000.0,4.2,0.0,4.0,0.0,0.0,0.94,0.0,0.0,,22.7,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/f5b281e7/Niels-Nkounkou
+2024-2025,2025,Eint Frankfurt,Bundesliga,Nnamdi Collins,GER,DF,20,2004.0,16.5,1.0,5.0,2.0,40.0,0.3,0.12,0.2,0.5,15.1,0.0,0.0,0.0,0.8,0.8,0.16,0.2,0.2,https://fbref.com/en/players/8eb5c94c/Nnamdi-Collins
+2024-2025,2025,Eint Frankfurt,Bundesliga,Omar Marmoush,EGY,FW,25,1999.0,16.1,15.0,75.0,34.0,45.3,4.66,2.11,0.17,0.38,18.1,2.0,2.0,6.0,8.8,7.3,0.1,6.2,5.7,https://fbref.com/en/players/0e0102eb/Omar-Marmoush
+2024-2025,2025,Eint Frankfurt,Bundesliga,Oscar Højlund,DEN,MF,19,2005.0,8.0,1.0,6.0,2.0,33.3,0.75,0.25,0.17,0.5,17.5,0.0,0.0,0.0,1.0,1.0,0.16,0.0,0.0,https://fbref.com/en/players/3e2bbae6/Oscar-Hojlund
+2024-2025,2025,Eint Frankfurt,Bundesliga,Rasmus Kristensen,DEN,DF,27,1997.0,27.9,5.0,24.0,8.0,33.3,0.86,0.29,0.21,0.63,13.7,0.0,0.0,0.0,2.5,2.5,0.1,2.5,2.5,https://fbref.com/en/players/39769cff/Rasmus-Kristensen
+2024-2025,2025,Eint Frankfurt,Bundesliga,Robin Koch,GER,DF,28,1996.0,28.7,3.0,15.0,6.0,40.0,0.52,0.21,0.2,0.5,17.6,0.0,0.0,2.0,1.7,1.7,0.12,1.3,1.3,https://fbref.com/en/players/ea6bc03a/Robin-Koch
+2024-2025,2025,Eint Frankfurt,Bundesliga,Timothy Chandler,USA,DF,34,1990.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b3b7f5a6/Timothy-Chandler
+2024-2025,2025,Eint Frankfurt,Bundesliga,Tuta,BRA,"DF,MF",25,1999.0,25.3,2.0,13.0,5.0,38.5,0.51,0.2,0.15,0.4,12.1,0.0,0.0,0.0,1.1,1.1,0.08,0.9,0.9,https://fbref.com/en/players/35d64857/Tuta
+2024-2025,2025,Freiburg,Bundesliga,Christian Günter,GER,DF,31,1993.0,25.7,2.0,21.0,6.0,28.6,0.82,0.23,0.1,0.33,22.4,0.0,0.0,1.0,0.8,0.6,0.03,1.2,1.4,https://fbref.com/en/players/8593f88c/Christian-Gunter
+2024-2025,2025,Freiburg,Bundesliga,Eren Dinkçi,GER,"MF,FW",22,2001.0,13.3,0.0,14.0,3.0,21.4,1.05,0.23,0.0,0.0,19.0,0.0,0.0,0.0,1.1,1.1,0.08,-1.1,-1.1,https://fbref.com/en/players/4ccd8957/Eren-Dinkci
+2024-2025,2025,Freiburg,Bundesliga,Florent Muslija,KVX,"FW,MF",26,1998.0,1.9,0.0,3.0,2.0,66.7,1.61,1.07,0.0,0.0,20.9,0.0,0.0,1.0,0.3,0.3,0.09,-0.3,-0.3,https://fbref.com/en/players/ae961785/Florent-Muslija
+2024-2025,2025,Freiburg,Bundesliga,Florian Müller,GER,GK,26,1997.0,8.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cbac6ec9/Florian-Muller
+2024-2025,2025,Freiburg,Bundesliga,Ifechukwu Ogbus,SUI,DF,18,2005.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d41472b7/Ifechukwu-Ogbus
+2024-2025,2025,Freiburg,Bundesliga,Jan-Niklas Beste,GER,"FW,MF",25,1999.0,2.4,0.0,6.0,2.0,33.3,2.55,0.85,0.0,0.0,17.6,0.0,0.0,1.0,0.9,0.9,0.15,-0.9,-0.9,https://fbref.com/en/players/57382429/Jan-Niklas-Beste
+2024-2025,2025,Freiburg,Bundesliga,Johan Manzambi,SUI,"FW,MF",18,2005.0,3.7,2.0,11.0,3.0,27.3,2.96,0.81,0.18,0.67,16.4,0.0,0.0,0.0,1.3,1.3,0.12,0.7,0.7,https://fbref.com/en/players/8fcf0e12/Johan-Manzambi
+2024-2025,2025,Freiburg,Bundesliga,Jordy Makengo,FRA,DF,22,2001.0,8.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/14b09c41/Jordy-Makengo
+2024-2025,2025,Freiburg,Bundesliga,Junior Adamu,AUT,FW,23,2001.0,17.2,2.0,36.0,11.0,30.6,2.1,0.64,0.06,0.18,12.4,0.0,0.0,0.0,5.5,5.5,0.16,-3.5,-3.5,https://fbref.com/en/players/82e12fe7/Junior-Adamu
+2024-2025,2025,Freiburg,Bundesliga,Kiliann Sildillia,FRA,DF,22,2002.0,8.9,2.0,7.0,2.0,28.6,0.79,0.22,0.29,1.0,20.2,0.0,0.0,0.0,0.5,0.5,0.07,1.5,1.5,https://fbref.com/en/players/313254a3/Kiliann-Sildillia
+2024-2025,2025,Freiburg,Bundesliga,Lucas Höler,GER,"FW,MF",30,1994.0,20.7,6.0,34.0,17.0,50.0,1.64,0.82,0.18,0.35,10.8,0.0,1.0,0.0,7.7,6.9,0.21,-1.7,-0.9,https://fbref.com/en/players/ca618d23/Lucas-Holer
+2024-2025,2025,Freiburg,Bundesliga,Lukas Kübler,GER,DF,31,1992.0,20.5,5.0,18.0,10.0,55.6,0.88,0.49,0.28,0.5,15.9,0.0,0.0,0.0,2.7,2.7,0.15,2.3,2.3,https://fbref.com/en/players/2a29eb9b/Lukas-Kubler
+2024-2025,2025,Freiburg,Bundesliga,Matthias Ginter,GER,DF,30,1994.0,28.5,2.0,24.0,4.0,16.7,0.84,0.14,0.08,0.5,11.1,0.0,0.0,0.0,2.8,2.8,0.12,-0.8,-0.8,https://fbref.com/en/players/f521b80a/Matthias-Ginter
+2024-2025,2025,Freiburg,Bundesliga,Max Rosenfelder,GER,DF,21,2003.0,13.9,1.0,5.0,1.0,20.0,0.36,0.07,0.2,1.0,12.3,0.0,0.0,0.0,0.4,0.4,0.08,0.6,0.6,https://fbref.com/en/players/b6ceba6b/Max-Rosenfelder
+2024-2025,2025,Freiburg,Bundesliga,Maximilian Eggestein,GER,MF,27,1996.0,31.6,2.0,36.0,10.0,27.8,1.14,0.32,0.06,0.2,19.4,0.0,0.0,0.0,2.0,2.0,0.05,0.0,0.0,https://fbref.com/en/players/beb882a8/Maximilian-Eggestein
+2024-2025,2025,Freiburg,Bundesliga,Maximilian Philipp,GER,"MF,FW",30,1994.0,0.2,0.0,1.0,0.0,0.0,5.29,0.0,0.0,,21.5,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/061e8e23/Maximilian-Philipp
+2024-2025,2025,Freiburg,Bundesliga,Merlin Röhl,GER,"MF,FW",22,2002.0,10.7,0.0,12.0,3.0,25.0,1.12,0.28,0.0,0.0,18.2,0.0,0.0,0.0,0.8,0.8,0.06,-0.8,-0.8,https://fbref.com/en/players/1f2c7b55/Merlin-Rohl
+2024-2025,2025,Freiburg,Bundesliga,Michael Gregoritsch,AUT,FW,30,1994.0,7.1,2.0,16.0,6.0,37.5,2.25,0.85,0.13,0.33,13.9,0.0,0.0,2.0,1.8,1.8,0.11,0.2,0.2,https://fbref.com/en/players/8e235926/Michael-Gregoritsch
+2024-2025,2025,Freiburg,Bundesliga,Nicolas Höfler,GER,MF,34,1990.0,8.8,0.0,4.0,0.0,0.0,0.45,0.0,0.0,,18.5,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/5d8e331f/Nicolas-Hofler
+2024-2025,2025,Freiburg,Bundesliga,Noah Atubolu,GER,GK,22,2002.0,25.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dbd1b101/Noah-Atubolu
+2024-2025,2025,Freiburg,Bundesliga,Noah Weißhaupt,GER,FW,22,2001.0,0.9,0.0,1.0,0.0,0.0,1.13,0.0,0.0,,8.1,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/dd676a97/Noah-Weisshaupt
+2024-2025,2025,Freiburg,Bundesliga,Patrick Osterhage,GER,MF,24,2000.0,25.2,1.0,21.0,3.0,14.3,0.83,0.12,0.05,0.33,20.0,0.0,0.0,0.0,1.7,1.7,0.08,-0.7,-0.7,https://fbref.com/en/players/9662c9ec/Patrick-Osterhage
+2024-2025,2025,Freiburg,Bundesliga,Philipp Lienhart,AUT,DF,28,1996.0,30.8,1.0,8.0,1.0,12.5,0.26,0.03,0.13,1.0,13.8,0.0,0.0,0.0,0.5,0.5,0.06,0.5,0.5,https://fbref.com/en/players/302527b2/Philipp-Lienhart
+2024-2025,2025,Freiburg,Bundesliga,Ritsu Doan,JPN,"FW,MF",26,1998.0,31.8,10.0,61.0,21.0,34.4,1.92,0.66,0.16,0.48,16.7,0.0,0.0,1.0,6.6,6.6,0.12,3.4,3.4,https://fbref.com/en/players/d01bbb6f/Ritsu-Doan
+2024-2025,2025,Freiburg,Bundesliga,Roland Sallai,HUN,"FW,MF",27,1997.0,0.5,0.0,3.0,1.0,33.3,5.87,1.96,0.0,0.0,22.1,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/bf075f6b/Roland-Sallai
+2024-2025,2025,Freiburg,Bundesliga,Vincenzo Grifo,ITA,"FW,MF",31,1993.0,27.0,8.0,63.0,26.0,41.3,2.33,0.96,0.13,0.31,20.8,0.0,3.0,10.0,7.9,5.6,0.09,0.1,2.4,https://fbref.com/en/players/54e4866f/Vincenzo-Grifo
+2024-2025,2025,Gladbach,Bundesliga,Alassane Pléa,FRA,"MF,FW",31,1993.0,21.1,11.0,41.0,12.0,29.3,1.94,0.57,0.24,0.83,15.2,1.0,1.0,1.0,7.4,6.6,0.16,3.6,3.4,https://fbref.com/en/players/bc6bd723/Alassane-Plea
+2024-2025,2025,Gladbach,Bundesliga,Fabio Chiarodia,ITA,DF,19,2005.0,4.2,1.0,4.0,1.0,25.0,0.95,0.24,0.25,1.0,8.6,0.0,0.0,0.0,0.3,0.3,0.07,0.7,0.7,https://fbref.com/en/players/48780156/Fabio-Chiarodia
+2024-2025,2025,Gladbach,Bundesliga,Florian Neuhaus,GER,MF,27,1997.0,4.2,0.0,9.0,3.0,33.3,2.12,0.71,0.0,0.0,20.9,0.0,0.0,0.0,0.6,0.6,0.07,-0.6,-0.6,https://fbref.com/en/players/36a59ba4/Florian-Neuhaus
+2024-2025,2025,Gladbach,Bundesliga,Franck Honorat,FRA,FW,27,1996.0,16.0,4.0,31.0,9.0,29.0,1.94,0.56,0.13,0.44,15.2,0.0,0.0,0.0,4.5,4.5,0.15,-0.5,-0.5,https://fbref.com/en/players/db7849ca/Franck-Honorat
+2024-2025,2025,Gladbach,Bundesliga,Grant Ranos,ARM,FW,21,2003.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0ee6ea6a/Grant-Ranos
+2024-2025,2025,Gladbach,Bundesliga,Joe Scally,USA,DF,21,2002.0,28.6,0.0,6.0,1.0,16.7,0.21,0.03,0.0,0.0,19.7,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/236f02cd/Joe-Scally
+2024-2025,2025,Gladbach,Bundesliga,Jonas Omlin,SUI,GK,30,1994.0,10.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c631f952/Jonas-Omlin
+2024-2025,2025,Gladbach,Bundesliga,Julian Weigl,GER,MF,28,1995.0,32.0,0.0,19.0,6.0,31.6,0.59,0.19,0.0,0.0,24.0,0.0,0.0,0.0,0.7,0.7,0.04,-0.7,-0.7,https://fbref.com/en/players/346d51d9/Julian-Weigl
+2024-2025,2025,Gladbach,Bundesliga,Kevin Stöger,AUT,MF,30,1993.0,17.2,3.0,24.0,9.0,37.5,1.39,0.52,0.04,0.11,24.2,2.0,2.0,4.0,3.9,2.3,0.1,-0.9,-1.3,https://fbref.com/en/players/e5649a78/Kevin-Stoger
+2024-2025,2025,Gladbach,Bundesliga,Ko Itakura,JPN,DF,27,1997.0,31.0,3.0,21.0,7.0,33.3,0.68,0.23,0.14,0.43,13.4,0.0,0.0,0.0,1.6,1.6,0.08,1.4,1.4,https://fbref.com/en/players/97d545ae/Ko-Itakura
+2024-2025,2025,Gladbach,Bundesliga,Luca Netz,GER,DF,21,2003.0,10.8,0.0,3.0,0.0,0.0,0.28,0.0,0.0,,15.2,0.0,0.0,0.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/e79269bd/Luca-Netz
+2024-2025,2025,Gladbach,Bundesliga,Lukas Ullrich,GER,DF,20,2004.0,21.1,1.0,8.0,2.0,25.0,0.38,0.09,0.13,0.5,13.2,0.0,0.0,0.0,0.9,0.9,0.11,0.1,0.1,https://fbref.com/en/players/d646c218/Lukas-Ullrich
+2024-2025,2025,Gladbach,Bundesliga,Marvin Friedrich,GER,DF,28,1995.0,11.0,0.0,7.0,2.0,28.6,0.64,0.18,0.0,0.0,9.9,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/b77f44a4/Marvin-Friedrich
+2024-2025,2025,Gladbach,Bundesliga,Moritz Nicolas,GER,GK,26,1997.0,18.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/226ddf9d/Moritz-Nicolas
+2024-2025,2025,Gladbach,Bundesliga,Nathan N'Goumou,CMR,FW,24,2000.0,9.2,2.0,24.0,13.0,54.2,2.61,1.41,0.08,0.15,15.4,0.0,0.0,0.0,1.9,1.9,0.08,0.1,0.1,https://fbref.com/en/players/e110ea4b/Nathan-NGoumou
+2024-2025,2025,Gladbach,Bundesliga,Nico Elvedi,SUI,DF,27,1996.0,23.7,1.0,12.0,3.0,25.0,0.51,0.13,0.08,0.33,8.3,0.0,0.0,0.0,2.0,2.0,0.18,-1.0,-1.0,https://fbref.com/en/players/48035304/Nico-Elvedi
+2024-2025,2025,Gladbach,Bundesliga,Noah Pesch,CRO,FW,19,2005.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/19704b7c/Noah-Pesch
+2024-2025,2025,Gladbach,Bundesliga,Philipp Sander,GER,MF,26,1998.0,15.6,1.0,18.0,7.0,38.9,1.16,0.45,0.06,0.14,21.1,0.0,0.0,0.0,1.2,1.2,0.07,-0.2,-0.2,https://fbref.com/en/players/5c90bad8/Philipp-Sander
+2024-2025,2025,Gladbach,Bundesliga,Robin Hack,GER,"FW,MF",25,1998.0,24.1,4.0,59.0,24.0,40.7,2.44,0.99,0.07,0.17,19.9,0.0,0.0,0.0,5.4,5.4,0.09,-1.4,-1.4,https://fbref.com/en/players/0174ba21/Robin-Hack
+2024-2025,2025,Gladbach,Bundesliga,Rocco Reitz,GER,MF,22,2002.0,20.3,2.0,23.0,7.0,30.4,1.13,0.34,0.09,0.29,16.8,0.0,0.0,0.0,1.7,1.7,0.07,0.3,0.3,https://fbref.com/en/players/cc971106/Rocco-Reitz
+2024-2025,2025,Gladbach,Bundesliga,Shiō Fukuda,JPN,FW,20,2004.0,0.7,1.0,3.0,1.0,33.3,4.5,1.5,0.33,1.0,14.1,0.0,0.0,0.0,0.4,0.4,0.14,0.6,0.6,https://fbref.com/en/players/056a8552/Shio-Fukuda
+2024-2025,2025,Gladbach,Bundesliga,Stefan Lainer,AUT,DF,31,1992.0,8.4,1.0,4.0,1.0,25.0,0.48,0.12,0.25,1.0,14.9,0.0,0.0,0.0,0.3,0.3,0.08,0.7,0.7,https://fbref.com/en/players/4aea5077/Stefan-Lainer
+2024-2025,2025,Gladbach,Bundesliga,Tiago Cardoso,LUX,GK,18,2006.0,4.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/79268b9c/Tiago-Cardoso
+2024-2025,2025,Gladbach,Bundesliga,Tim Kleindienst,GER,FW,28,1995.0,30.4,16.0,73.0,36.0,49.3,2.4,1.18,0.21,0.42,12.9,1.0,2.0,0.0,13.6,11.9,0.16,2.4,3.1,https://fbref.com/en/players/258a6f4d/Tim-Kleindienst
+2024-2025,2025,Gladbach,Bundesliga,Tobias Sippel,GER,GK,36,1988.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0d8a37c2/Tobias-Sippel
+2024-2025,2025,Gladbach,Bundesliga,Tomáš Čvančara,CZE,FW,23,2000.0,9.2,2.0,24.0,9.0,37.5,2.6,0.97,0.08,0.22,13.9,0.0,0.0,0.0,3.8,3.8,0.16,-1.8,-1.8,https://fbref.com/en/players/298c8aa1/Tomas-Cvancara
+2024-2025,2025,Heidenheim,Bundesliga,Adrian Beck,GER,"MF,FW",27,1997.0,17.8,4.0,39.0,13.0,33.3,2.2,0.73,0.1,0.31,17.8,0.0,0.0,0.0,3.3,3.3,0.08,0.7,0.7,https://fbref.com/en/players/616c09f5/Adrian-Beck
+2024-2025,2025,Heidenheim,Bundesliga,Benedikt Gimber,GER,DF,27,1997.0,29.7,0.0,14.0,1.0,7.1,0.47,0.03,0.0,0.0,15.1,0.0,0.0,0.0,0.7,0.7,0.05,-0.7,-0.7,https://fbref.com/en/players/e5f76710/Benedikt-Gimber
+2024-2025,2025,Heidenheim,Bundesliga,Budu Zivzivadze,GEO,FW,30,1994.0,10.6,2.0,22.0,9.0,40.9,2.07,0.85,0.09,0.22,14.3,0.0,0.0,0.0,1.7,1.7,0.08,0.3,0.3,https://fbref.com/en/players/e3a72b89/Budu-Zivzivadze
+2024-2025,2025,Heidenheim,Bundesliga,Denis Thomalla,GER,MF,31,1992.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b9ac6e0e/Denis-Thomalla
+2024-2025,2025,Heidenheim,Bundesliga,Frank Feller,GER,GK,20,2004.0,1.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ccd0981f/Frank-Feller
+2024-2025,2025,Heidenheim,Bundesliga,Frans Krätzig,GER,"DF,MF",21,2003.0,13.5,1.0,9.0,3.0,33.3,0.67,0.22,0.11,0.33,17.4,0.0,0.0,0.0,0.6,0.6,0.07,0.4,0.4,https://fbref.com/en/players/1fc08838/Frans-Kratzig
+2024-2025,2025,Heidenheim,Bundesliga,Jan Schöppner,GER,MF,25,1999.0,29.8,4.0,41.0,13.0,31.7,1.38,0.44,0.1,0.31,15.9,0.0,0.0,0.0,3.9,3.9,0.09,0.1,0.1,https://fbref.com/en/players/932bfcac/Jan-Schoppner
+2024-2025,2025,Heidenheim,Bundesliga,Jonas Föhrenbach,GER,DF,28,1996.0,20.4,0.0,8.0,1.0,12.5,0.39,0.05,0.0,0.0,21.8,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/1b4be8eb/Jonas-Fohrenbach
+2024-2025,2025,Heidenheim,Bundesliga,Julian Niehues,GER,MF,23,2001.0,1.7,0.0,2.0,1.0,50.0,1.17,0.58,0.0,0.0,13.4,0.0,0.0,0.0,0.2,0.2,0.12,-0.2,-0.2,https://fbref.com/en/players/5bc27912/Julian-Niehues
+2024-2025,2025,Heidenheim,Bundesliga,Kevin Müller,GER,GK,33,1991.0,32.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f256f213/Kevin-Muller
+2024-2025,2025,Heidenheim,Bundesliga,Lennard Maloney,USA,MF,24,1999.0,8.4,0.0,3.0,0.0,0.0,0.36,0.0,0.0,,10.6,0.0,0.0,0.0,0.3,0.3,0.11,-0.3,-0.3,https://fbref.com/en/players/75402e99/Lennard-Maloney
+2024-2025,2025,Heidenheim,Bundesliga,Luca Kerber,GER,"MF,DF",22,2002.0,8.7,2.0,7.0,5.0,71.4,0.8,0.57,0.29,0.4,12.0,0.0,0.0,0.0,0.6,0.6,0.09,1.4,1.4,https://fbref.com/en/players/c107935c/Luca-Kerber
+2024-2025,2025,Heidenheim,Bundesliga,Léo Scienza,BRA,"FW,MF",25,1998.0,12.8,3.0,38.0,15.0,39.5,2.97,1.17,0.08,0.2,21.7,0.0,0.0,4.0,2.0,2.0,0.05,1.0,1.0,https://fbref.com/en/players/79064bc9/Leo-Scienza
+2024-2025,2025,Heidenheim,Bundesliga,Marnon Busch,GER,"DF,MF",29,1994.0,15.5,0.0,13.0,3.0,23.1,0.84,0.19,0.0,0.0,26.8,0.0,0.0,1.0,0.4,0.4,0.03,-0.4,-0.4,https://fbref.com/en/players/c38767ab/Marnon-Busch
+2024-2025,2025,Heidenheim,Bundesliga,Marvin Pieringer,GER,"FW,MF",24,1999.0,24.5,7.0,57.0,17.0,29.8,2.33,0.69,0.07,0.24,15.1,3.0,3.0,1.0,8.9,6.6,0.12,-1.9,-2.6,https://fbref.com/en/players/11407d95/Marvin-Pieringer
+2024-2025,2025,Heidenheim,Bundesliga,Mathias Honsak,AUT,"FW,DF",27,1996.0,13.1,5.0,29.0,10.0,34.5,2.21,0.76,0.17,0.5,17.1,0.0,0.0,1.0,3.3,3.3,0.12,1.7,1.7,https://fbref.com/en/players/3dbdbb6a/Mathias-Honsak
+2024-2025,2025,Heidenheim,Bundesliga,Maximilian Breunig,GER,"FW,MF",23,2000.0,3.9,2.0,10.0,2.0,20.0,2.57,0.51,0.1,0.5,15.2,1.0,1.0,0.0,3.4,2.7,0.27,-1.4,-1.7,https://fbref.com/en/players/1e37c986/Maximilian-Breunig
+2024-2025,2025,Heidenheim,Bundesliga,Mikkel Kaufmann,DEN,FW,23,2001.0,4.1,0.0,3.0,3.0,100.0,0.73,0.73,0.0,0.0,14.6,0.0,0.0,0.0,0.5,0.5,0.18,-0.5,-0.5,https://fbref.com/en/players/6e269dd3/Mikkel-Kaufmann
+2024-2025,2025,Heidenheim,Bundesliga,Niklas Dorsch,GER,MF,26,1998.0,14.8,2.0,9.0,3.0,33.3,0.61,0.2,0.22,0.67,23.0,0.0,0.0,2.0,1.0,1.0,0.11,1.0,1.0,https://fbref.com/en/players/7f73bdf4/Niklas-Dorsch
+2024-2025,2025,Heidenheim,Bundesliga,Norman Theuerkauf,GER,MF,37,1987.0,0.2,0.0,1.0,0.0,0.0,4.09,0.0,0.0,,9.1,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/0cbf4c54/Norman-Theuerkauf
+2024-2025,2025,Heidenheim,Bundesliga,Omar Traoré,GER,DF,26,1998.0,29.1,0.0,16.0,3.0,18.8,0.55,0.1,0.0,0.0,24.8,0.0,0.0,0.0,0.5,0.5,0.03,-0.5,-0.5,https://fbref.com/en/players/f44e8a73/Omar-Traore
+2024-2025,2025,Heidenheim,Bundesliga,Patrick Mainka,GER,DF,29,1994.0,34.0,1.0,25.0,8.0,32.0,0.74,0.24,0.04,0.13,14.1,0.0,0.0,0.0,1.9,1.9,0.08,-0.9,-0.9,https://fbref.com/en/players/dd9caa07/Patrick-Mainka
+2024-2025,2025,Heidenheim,Bundesliga,Paul Wanner,GER,"MF,FW",18,2005.0,19.7,3.0,24.0,5.0,20.8,1.22,0.25,0.08,0.4,18.2,1.0,1.0,3.0,3.7,2.9,0.12,-0.7,-0.9,https://fbref.com/en/players/cb64672e/Paul-Wanner
+2024-2025,2025,Heidenheim,Bundesliga,Sirlord Conteh,GER,"FW,MF",28,1996.0,9.9,1.0,13.0,5.0,38.5,1.31,0.5,0.08,0.2,15.0,0.0,0.0,0.0,2.1,2.1,0.16,-1.1,-1.1,https://fbref.com/en/players/34e09d5f/Sirlord-Conteh
+2024-2025,2025,Heidenheim,Bundesliga,Stefan Schimmer,GER,"FW,MF",30,1994.0,2.7,0.0,10.0,2.0,20.0,3.64,0.73,0.0,0.0,14.4,0.0,0.0,0.0,1.1,1.1,0.11,-1.1,-1.1,https://fbref.com/en/players/395bbb60/Stefan-Schimmer
+2024-2025,2025,Heidenheim,Bundesliga,Thomas Keller,GER,"DF,MF",24,1999.0,1.6,0.0,1.0,0.0,0.0,0.61,0.0,0.0,,31.8,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/285c7011/Thomas-Keller
+2024-2025,2025,Heidenheim,Bundesliga,Tim Siersleben,GER,DF,24,2000.0,13.1,0.0,4.0,2.0,50.0,0.3,0.15,0.0,0.0,8.6,0.0,0.0,0.0,0.6,0.6,0.15,-0.6,-0.6,https://fbref.com/en/players/f761c901/Tim-Siersleben
+2024-2025,2025,Hoffenheim,Bundesliga,Adam Hložek,CZE,"FW,MF",22,2002.0,20.8,8.0,59.0,24.0,40.7,2.84,1.15,0.14,0.33,17.3,0.0,0.0,1.0,5.6,5.6,0.1,2.4,2.4,https://fbref.com/en/players/5521f419/Adam-Hlozek
+2024-2025,2025,Hoffenheim,Bundesliga,Alexander Prass,AUT,DF,23,2001.0,17.4,0.0,12.0,1.0,8.3,0.69,0.06,0.0,0.0,18.6,0.0,0.0,1.0,0.9,0.9,0.07,-0.9,-0.9,https://fbref.com/en/players/6637e6a7/Alexander-Prass
+2024-2025,2025,Hoffenheim,Bundesliga,Andrej Kramarić,CRO,"MF,FW",33,1991.0,30.7,11.0,66.0,23.0,34.8,2.15,0.75,0.12,0.35,15.8,3.0,3.0,2.0,11.8,9.5,0.15,-0.8,-1.5,https://fbref.com/en/players/603cb947/Andrej-Kramaric
+2024-2025,2025,Hoffenheim,Bundesliga,Anton Stach,GER,"MF,DF",25,1998.0,28.7,1.0,35.0,10.0,28.6,1.22,0.35,0.03,0.1,21.3,0.0,0.0,0.0,2.0,2.0,0.06,-1.0,-1.0,https://fbref.com/en/players/0f59a7bf/Anton-Stach
+2024-2025,2025,Hoffenheim,Bundesliga,Arthur Chaves,BRA,DF,23,2001.0,24.3,1.0,10.0,2.0,20.0,0.41,0.08,0.1,0.5,12.6,0.0,0.0,0.0,0.8,0.8,0.08,0.2,0.2,https://fbref.com/en/players/913e4711/Arthur-Chaves
+2024-2025,2025,Hoffenheim,Bundesliga,Bazoumana Touré,CIV,"FW,MF",18,2006.0,6.8,0.0,19.0,5.0,26.3,2.81,0.74,0.0,0.0,17.6,0.0,0.0,0.0,1.4,1.4,0.07,-1.4,-1.4,https://fbref.com/en/players/93945a50/Bazoumana-Toure
+2024-2025,2025,Hoffenheim,Bundesliga,David Jurásek,CZE,DF,23,2000.0,6.9,0.0,5.0,2.0,40.0,0.73,0.29,0.0,0.0,27.0,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/d7a03bf3/David-Jurasek
+2024-2025,2025,Hoffenheim,Bundesliga,David Mokwa,FRA,"DF,FW",20,2004.0,0.2,0.0,2.0,2.0,100.0,8.18,8.18,0.0,0.0,5.4,0.0,0.0,0.0,0.3,0.3,0.15,-0.3,-0.3,https://fbref.com/en/players/f8bd4ad4/David-Mokwa
+2024-2025,2025,Hoffenheim,Bundesliga,Dennis Geiger,GER,"MF,FW",26,1998.0,8.2,0.0,5.0,1.0,20.0,0.61,0.12,0.0,0.0,24.2,0.0,0.0,1.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/37f606f0/Dennis-Geiger
+2024-2025,2025,Hoffenheim,Bundesliga,Diadie Samassékou,MLI,MF,28,1996.0,3.2,0.0,3.0,1.0,33.3,0.93,0.31,0.0,0.0,25.7,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/08593525/Diadie-Samassekou
+2024-2025,2025,Hoffenheim,Bundesliga,Erencan Yardimci,TUR,"FW,MF",22,2002.0,3.5,0.0,6.0,1.0,16.7,1.73,0.29,0.0,0.0,9.3,0.0,0.0,0.0,1.0,1.0,0.17,-1.0,-1.0,https://fbref.com/en/players/b7481dc0/Erencan-Yardimci
+2024-2025,2025,Hoffenheim,Bundesliga,Finn Ole Becker,GER,MF,24,2000.0,7.4,0.0,4.0,2.0,50.0,0.54,0.27,0.0,0.0,28.4,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/dd2e62da/Finn-Ole-Becker
+2024-2025,2025,Hoffenheim,Bundesliga,Florian Grillitsch,AUT,MF,28,1995.0,6.7,0.0,6.0,1.0,16.7,0.9,0.15,0.0,0.0,24.1,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/ffbbc83b/Florian-Grillitsch
+2024-2025,2025,Hoffenheim,Bundesliga,Florian Micheler,AUT,MF,19,2005.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0024cb81/Florian-Micheler
+2024-2025,2025,Hoffenheim,Bundesliga,Gift Orban,NGA,FW,22,2002.0,7.6,4.0,11.0,4.0,36.4,1.44,0.52,0.36,1.0,17.4,0.0,0.0,0.0,3.4,3.4,0.31,0.6,0.6,https://fbref.com/en/players/de17db90/Gift-Orban
+2024-2025,2025,Hoffenheim,Bundesliga,Grischa Prömel,GER,MF,29,1995.0,1.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/924f9191/Grischa-Promel
+2024-2025,2025,Hoffenheim,Bundesliga,Hannes Behrens,GER,DF,,,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ca788298/Hannes-Behrens
+2024-2025,2025,Hoffenheim,Bundesliga,Haris Tabakovic,BIH,FW,30,1994.0,9.1,3.0,30.0,10.0,33.3,3.29,1.1,0.1,0.3,11.2,0.0,0.0,0.0,3.3,3.3,0.11,-0.3,-0.3,https://fbref.com/en/players/723b19c7/Haris-Tabakovic
+2024-2025,2025,Hoffenheim,Bundesliga,Ihlas Bebou,TOG,MF,30,1994.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a53b661f/Ihlas-Bebou
+2024-2025,2025,Hoffenheim,Bundesliga,Jacob Bruun Larsen,DEN,"FW,MF",25,1998.0,4.4,2.0,14.0,6.0,42.9,3.15,1.35,0.14,0.33,15.2,0.0,0.0,0.0,2.3,2.3,0.16,-0.3,-0.3,https://fbref.com/en/players/4e204552/Jacob-Bruun-Larsen
+2024-2025,2025,Hoffenheim,Bundesliga,Kevin Akpoguma,NGA,DF,29,1995.0,24.7,0.0,5.0,1.0,20.0,0.2,0.04,0.0,0.0,31.0,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/6ec6fde0/Kevin-Akpoguma
+2024-2025,2025,Hoffenheim,Bundesliga,Leo Skiri Østigård,NOR,DF,24,1999.0,10.3,0.0,5.0,0.0,0.0,0.49,0.0,0.0,,9.4,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/b35a7399/Leo-Skiri-Ostigard
+2024-2025,2025,Hoffenheim,Bundesliga,Luca Philipp,GER,GK,23,2000.0,6.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/eb3e717e/Luca-Philipp
+2024-2025,2025,Hoffenheim,Bundesliga,Marius Bülter,GER,"FW,DF",31,1993.0,19.2,7.0,37.0,15.0,40.5,1.93,0.78,0.19,0.47,16.2,0.0,0.0,0.0,3.7,3.7,0.1,3.3,3.3,https://fbref.com/en/players/ab5b7dc1/Marius-Bulter
+2024-2025,2025,Hoffenheim,Bundesliga,Max Moerstedt,GER,FW,,,5.0,0.0,12.0,4.0,33.3,2.39,0.8,0.0,0.0,12.2,0.0,0.0,0.0,0.8,0.8,0.06,-0.8,-0.8,https://fbref.com/en/players/710045fb/Max-Moerstedt
+2024-2025,2025,Hoffenheim,Bundesliga,Mergim Berisha,GER,"FW,MF",26,1998.0,3.7,1.0,11.0,3.0,27.3,2.97,0.81,0.09,0.33,16.0,0.0,0.0,1.0,1.0,1.0,0.09,0.0,0.0,https://fbref.com/en/players/eb6e14be/Mergim-Berisha
+2024-2025,2025,Hoffenheim,Bundesliga,Oliver Baumann,GER,GK,34,1990.0,28.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/47064058/Oliver-Baumann
+2024-2025,2025,Hoffenheim,Bundesliga,Paul Hennrich,GER,MF,19,2005.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ffaf1c99/Paul-Hennrich
+2024-2025,2025,Hoffenheim,Bundesliga,Pavel Kadeřábek,CZE,DF,32,1992.0,17.5,2.0,14.0,3.0,21.4,0.8,0.17,0.14,0.67,14.8,0.0,0.0,0.0,0.8,0.8,0.05,1.2,1.2,https://fbref.com/en/players/79c90e45/Pavel-Kaderabek
+2024-2025,2025,Hoffenheim,Bundesliga,Robin Hranáč,CZE,DF,24,2000.0,2.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/95d5aea2/Robin-Hranac
+2024-2025,2025,Hoffenheim,Bundesliga,Stanley N'Soki,FRA,DF,25,1999.0,14.5,0.0,3.0,1.0,33.3,0.21,0.07,0.0,0.0,18.5,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/61590953/Stanley-NSoki
+2024-2025,2025,Hoffenheim,Bundesliga,Tim Drexler,GER,DF,19,2005.0,4.0,0.0,2.0,2.0,100.0,0.5,0.5,0.0,0.0,27.5,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/0911b4fc/Tim-Drexler
+2024-2025,2025,Hoffenheim,Bundesliga,Tom Bischof,GER,"MF,FW",19,2005.0,28.4,5.0,51.0,18.0,35.3,1.79,0.63,0.1,0.28,23.1,0.0,0.0,5.0,2.2,2.2,0.04,2.8,2.8,https://fbref.com/en/players/07d3bfec/Tom-Bischof
+2024-2025,2025,Hoffenheim,Bundesliga,Umut Tohumcu,GER,"MF,FW",19,2004.0,4.2,0.0,3.0,1.0,33.3,0.72,0.24,0.0,0.0,26.3,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/e547d3cf/Umut-Tohumcu
+2024-2025,2025,Hoffenheim,Bundesliga,Valentin Gendrey,FRA,DF,24,2000.0,15.7,1.0,10.0,5.0,50.0,0.64,0.32,0.1,0.2,19.1,0.0,0.0,0.0,1.1,1.1,0.11,-0.1,-0.1,https://fbref.com/en/players/822ed0ec/Valentin-Gendrey
+2024-2025,2025,Holstein Kiel,Bundesliga,Alexander Bernhardsson,SWE,"FW,MF",25,1998.0,14.0,7.0,27.0,14.0,51.9,1.92,1.0,0.26,0.5,17.5,0.0,0.0,0.0,4.1,4.1,0.15,2.9,2.9,https://fbref.com/en/players/dea1d183/Alexander-Bernhardsson
+2024-2025,2025,Holstein Kiel,Bundesliga,Andu Kelati,GER,"MF,DF",21,2002.0,3.2,1.0,6.0,3.0,50.0,1.87,0.94,0.17,0.33,13.3,0.0,0.0,0.0,0.9,0.9,0.14,0.1,0.1,https://fbref.com/en/players/58391f96/Andu-Kelati
+2024-2025,2025,Holstein Kiel,Bundesliga,Armin Gigovic,BIH,MF,22,2002.0,21.1,5.0,26.0,10.0,38.5,1.23,0.47,0.19,0.5,19.0,0.0,0.0,1.0,1.9,1.9,0.07,3.1,3.1,https://fbref.com/en/players/d0a0858e/Armin-Gigovic
+2024-2025,2025,Holstein Kiel,Bundesliga,Benedikt Pichler,AUT,FW,27,1997.0,8.7,1.0,20.0,9.0,45.0,2.29,1.03,0.05,0.11,13.8,0.0,0.0,0.0,2.3,2.3,0.11,-1.3,-1.3,https://fbref.com/en/players/c184c8c8/Benedikt-Pichler
+2024-2025,2025,Holstein Kiel,Bundesliga,Carl Johansson,SWE,DF,30,1994.0,6.3,0.0,1.0,1.0,100.0,0.16,0.16,0.0,0.0,10.8,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/02f7a79a/Carl-Johansson
+2024-2025,2025,Holstein Kiel,Bundesliga,David Zec,SVN,DF,24,2000.0,17.1,2.0,11.0,5.0,45.5,0.64,0.29,0.18,0.4,14.3,0.0,0.0,0.0,1.2,1.2,0.11,0.8,0.8,https://fbref.com/en/players/050cd03c/David-Zec
+2024-2025,2025,Holstein Kiel,Bundesliga,Dominik Javorček,SVK,"DF,MF",21,2002.0,4.3,0.0,1.0,0.0,0.0,0.23,0.0,0.0,,22.5,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/3a2cf67d/Dominik-Javorcek
+2024-2025,2025,Holstein Kiel,Bundesliga,Finn Porath,GER,"DF,MF",27,1997.0,21.9,2.0,29.0,12.0,41.4,1.32,0.55,0.07,0.17,21.4,0.0,0.0,0.0,1.9,1.8,0.09,0.1,0.2,https://fbref.com/en/players/b020d807/Finn-Porath
+2024-2025,2025,Holstein Kiel,Bundesliga,Ivan Nekić,CRO,DF,23,2000.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d5656169/Ivan-Nekic
+2024-2025,2025,Holstein Kiel,Bundesliga,Jann-Fiete Arp,GER,"FW,MF",24,2000.0,7.9,2.0,20.0,9.0,45.0,2.52,1.14,0.05,0.11,21.3,1.0,2.0,3.0,3.8,2.2,0.11,-1.8,-1.2,https://fbref.com/en/players/c21fb312/Jann-Fiete-Arp
+2024-2025,2025,Holstein Kiel,Bundesliga,John Tolkin,USA,"DF,MF",22,2002.0,8.2,0.0,3.0,0.0,0.0,0.37,0.0,0.0,,37.9,0.0,0.0,1.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/5e88c524/John-Tolkin
+2024-2025,2025,Holstein Kiel,Bundesliga,Lasse Rosenboom,GER,DF,22,2002.0,19.3,2.0,12.0,5.0,41.7,0.62,0.26,0.17,0.4,12.7,0.0,0.0,0.0,1.9,1.9,0.16,0.1,0.1,https://fbref.com/en/players/1df23153/Lasse-Rosenboom
+2024-2025,2025,Holstein Kiel,Bundesliga,Lewis Holtby,GER,MF,33,1990.0,13.8,0.0,7.0,0.0,0.0,0.51,0.0,0.0,,25.3,0.0,0.0,2.0,0.5,0.5,0.08,-0.5,-0.5,https://fbref.com/en/players/410ab123/Lewis-Holtby
+2024-2025,2025,Holstein Kiel,Bundesliga,Magnus Knudsen,NOR,MF,23,2001.0,20.6,0.0,12.0,4.0,33.3,0.58,0.19,0.0,0.0,26.1,0.0,0.0,0.0,0.7,0.7,0.06,-0.7,-0.7,https://fbref.com/en/players/a48fb0c7/Magnus-Knudsen
+2024-2025,2025,Holstein Kiel,Bundesliga,Marco Komenda,CRO,DF,27,1996.0,14.5,0.0,3.0,0.0,0.0,0.21,0.0,0.0,,20.4,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/e7efcdb8/Marco-Komenda
+2024-2025,2025,Holstein Kiel,Bundesliga,Marko Ivezić,SRB,DF,22,2001.0,18.4,0.0,7.0,0.0,0.0,0.38,0.0,0.0,,13.4,0.0,0.0,0.0,0.6,0.6,0.08,-0.6,-0.6,https://fbref.com/en/players/964f4f30/Marko-Ivezic
+2024-2025,2025,Holstein Kiel,Bundesliga,Marvin Schulz,GER,"MF,DF",29,1995.0,3.4,0.0,3.0,1.0,33.3,0.88,0.29,0.0,0.0,28.1,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/651167c8/Marvin-Schulz
+2024-2025,2025,Holstein Kiel,Bundesliga,Max Geschwill,GER,DF,23,2001.0,14.2,1.0,9.0,2.0,22.2,0.63,0.14,0.11,0.5,12.8,0.0,0.0,0.0,0.9,0.9,0.1,0.1,0.1,https://fbref.com/en/players/0ffda76d/Max-Geschwill
+2024-2025,2025,Holstein Kiel,Bundesliga,Nicolai Remberg,GER,MF,24,2000.0,26.9,0.0,24.0,2.0,8.3,0.89,0.07,0.0,0.0,17.9,0.0,0.0,0.0,1.5,1.5,0.06,-1.5,-1.5,https://fbref.com/en/players/625fd441/Nicolai-Remberg
+2024-2025,2025,Holstein Kiel,Bundesliga,Patrick Erras,GER,DF,29,1995.0,9.2,1.0,8.0,1.0,12.5,0.87,0.11,0.13,1.0,10.0,0.0,0.0,0.0,0.9,0.9,0.11,0.1,0.1,https://fbref.com/en/players/e3f6253d/Patrick-Erras
+2024-2025,2025,Holstein Kiel,Bundesliga,Phil Harres,GER,FW,22,2002.0,17.2,8.0,37.0,17.0,45.9,2.16,0.99,0.22,0.47,12.7,0.0,0.0,0.0,5.9,5.9,0.16,2.1,2.1,https://fbref.com/en/players/07db670d/Phil-Harres
+2024-2025,2025,Holstein Kiel,Bundesliga,Shuto Machino,JPN,"FW,MF",24,1999.0,21.7,11.0,49.0,21.0,42.9,2.26,0.97,0.18,0.43,17.2,2.0,2.0,4.0,6.5,4.9,0.1,4.5,4.1,https://fbref.com/en/players/964dde35/Shuto-Machino
+2024-2025,2025,Holstein Kiel,Bundesliga,Steven Skrzybski,GER,"MF,FW",31,1992.0,14.7,6.0,32.0,12.0,37.5,2.18,0.82,0.16,0.42,20.2,1.0,1.0,0.0,3.5,2.7,0.09,2.5,2.3,https://fbref.com/en/players/58ce23e5/Steven-Skrzybski
+2024-2025,2025,Holstein Kiel,Bundesliga,Thomas Dähne,GER,GK,30,1994.0,9.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f194035d/Thomas-Dahne
+2024-2025,2025,Holstein Kiel,Bundesliga,Timo Becker,GER,DF,27,1997.0,27.2,0.0,17.0,4.0,23.5,0.63,0.15,0.0,0.0,18.4,0.0,0.0,1.0,1.4,1.4,0.09,-1.4,-1.4,https://fbref.com/en/players/543ddcaf/Timo-Becker
+2024-2025,2025,Holstein Kiel,Bundesliga,Timon Weiner,GER,GK,25,1999.0,25.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1fb2d1b0/Timon-Weiner
+2024-2025,2025,Holstein Kiel,Bundesliga,Tymoteusz Puchacz,POL,DF,25,1999.0,4.4,0.0,4.0,1.0,25.0,0.91,0.23,0.0,0.0,21.6,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/c68b1b13/Tymoteusz-Puchacz
+2024-2025,2025,Leverkusen,Bundesliga,Aleix García,ESP,MF,27,1997.0,16.2,3.0,15.0,5.0,33.3,0.93,0.31,0.2,0.6,22.5,0.0,0.0,2.0,1.0,1.0,0.06,2.0,2.0,https://fbref.com/en/players/a10361d2/Aleix-Garcia
+2024-2025,2025,Leverkusen,Bundesliga,Amine Adli,MAR,"MF,FW",24,2000.0,8.5,2.0,20.0,7.0,35.0,2.35,0.82,0.1,0.29,13.1,0.0,0.0,0.0,2.7,2.7,0.14,-0.7,-0.7,https://fbref.com/en/players/dcfb17f4/Amine-Adli
+2024-2025,2025,Leverkusen,Bundesliga,Arthur,BRA,DF,21,2003.0,8.4,0.0,1.0,0.0,0.0,0.12,0.0,0.0,,15.8,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/8a958856/Arthur
+2024-2025,2025,Leverkusen,Bundesliga,Edmond Tapsoba,BFA,DF,25,1999.0,27.9,0.0,21.0,2.0,9.5,0.75,0.07,0.0,0.0,19.4,0.0,0.0,0.0,1.1,1.1,0.05,-1.1,-1.1,https://fbref.com/en/players/a73c8f95/Edmond-Tapsoba
+2024-2025,2025,Leverkusen,Bundesliga,Emi Buendía,ARG,MF,27,1996.0,2.9,2.0,7.0,4.0,57.1,2.45,1.4,0.29,0.5,16.0,0.0,0.0,0.0,0.9,0.9,0.13,1.1,1.1,https://fbref.com/en/players/66b76d44/Emi-Buendia
+2024-2025,2025,Leverkusen,Bundesliga,Exequiel Palacios,ARG,MF,25,1998.0,12.8,1.0,13.0,8.0,61.5,1.01,0.62,0.08,0.13,18.6,0.0,0.0,0.0,1.5,1.5,0.12,-0.5,-0.5,https://fbref.com/en/players/e82adcab/Exequiel-Palacios
+2024-2025,2025,Leverkusen,Bundesliga,Florian Wirtz,GER,"MF,FW",21,2003.0,26.1,10.0,74.0,35.0,47.3,2.83,1.34,0.11,0.23,19.7,2.0,4.0,1.0,9.4,6.1,0.08,0.6,1.9,https://fbref.com/en/players/e7fcf289/Florian-Wirtz
+2024-2025,2025,Leverkusen,Bundesliga,Granit Xhaka,SUI,MF,31,1992.0,32.1,2.0,21.0,3.0,14.3,0.65,0.09,0.1,0.67,24.6,0.0,0.0,1.0,0.9,0.9,0.04,1.1,1.1,https://fbref.com/en/players/e61b8aee/Granit-Xhaka
+2024-2025,2025,Leverkusen,Bundesliga,Jeanuël Belocian,FRA,"DF,MF",19,2005.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c678ddd7/Jeanuel-Belocian
+2024-2025,2025,Leverkusen,Bundesliga,Jeremie Frimpong,NED,"DF,MF",23,2000.0,25.7,5.0,34.0,16.0,47.1,1.32,0.62,0.15,0.31,14.6,0.0,0.0,0.0,4.1,4.1,0.12,0.9,0.9,https://fbref.com/en/players/74f2e748/Jeremie-Frimpong
+2024-2025,2025,Leverkusen,Bundesliga,Jonas Hofmann,GER,"MF,DF",32,1992.0,4.0,2.0,9.0,5.0,55.6,2.28,1.26,0.22,0.4,18.0,0.0,0.0,0.0,1.0,1.0,0.11,1.0,1.0,https://fbref.com/en/players/2903a856/Jonas-Hofmann
+2024-2025,2025,Leverkusen,Bundesliga,Jonathan Tah,GER,DF,28,1996.0,33.0,3.0,24.0,7.0,29.2,0.73,0.21,0.13,0.43,14.0,0.0,0.0,0.0,1.1,1.1,0.05,1.9,1.9,https://fbref.com/en/players/bd142efb/Jonathan-Tah
+2024-2025,2025,Leverkusen,Bundesliga,Lukáš Hrádecký,FIN,GK,34,1989.0,29.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ad3389d5/Lukas-Hradecky
+2024-2025,2025,Leverkusen,Bundesliga,Mario Hermoso,ESP,DF,29,1995.0,3.3,0.0,4.0,0.0,0.0,1.23,0.0,0.0,,9.8,0.0,0.0,0.0,0.4,0.4,0.09,-0.4,-0.4,https://fbref.com/en/players/555f3a0b/Mario-Hermoso
+2024-2025,2025,Leverkusen,Bundesliga,Martin Terrier,FRA,"MF,FW",27,1997.0,6.5,2.0,16.0,6.0,37.5,2.47,0.92,0.13,0.33,13.6,0.0,0.0,0.0,2.4,2.4,0.15,-0.4,-0.4,https://fbref.com/en/players/5148dcc5/Martin-Terrier
+2024-2025,2025,Leverkusen,Bundesliga,Matej Kovar,CZE,GK,24,2000.0,5.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bc67a0e1/Matej-Kovar
+2024-2025,2025,Leverkusen,Bundesliga,Nathan Tella,NGA,"MF,FW",25,1999.0,15.1,2.0,28.0,10.0,35.7,1.85,0.66,0.07,0.2,15.5,0.0,0.0,0.0,3.1,3.1,0.11,-1.1,-1.1,https://fbref.com/en/players/f1e94cd6/Nathan-Tella
+2024-2025,2025,Leverkusen,Bundesliga,Nordi Mukiele,FRA,DF,26,1997.0,10.0,1.0,7.0,3.0,42.9,0.7,0.3,0.14,0.33,15.8,0.0,0.0,0.0,1.4,1.4,0.2,-0.4,-0.4,https://fbref.com/en/players/ac73ec79/Nordi-Mukiele
+2024-2025,2025,Leverkusen,Bundesliga,Patrik Schick,CZE,FW,28,1996.0,18.7,21.0,68.0,32.0,47.1,3.63,1.71,0.29,0.63,11.8,1.0,1.0,0.0,12.7,11.9,0.17,8.3,8.1,https://fbref.com/en/players/5d4f7d61/Patrik-Schick
+2024-2025,2025,Leverkusen,Bundesliga,Piero Hincapié,ECU,DF,22,2002.0,29.7,2.0,22.0,3.0,13.6,0.74,0.1,0.09,0.67,13.4,0.0,0.0,0.0,2.9,2.9,0.13,-0.9,-0.9,https://fbref.com/en/players/0c7a48f8/Piero-Hincapie
+2024-2025,2025,Leverkusen,Bundesliga,Robert Andrich,GER,"MF,DF",29,1994.0,17.8,2.0,21.0,5.0,23.8,1.18,0.28,0.1,0.4,21.9,0.0,0.0,0.0,1.3,1.3,0.06,0.7,0.7,https://fbref.com/en/players/e0b113a7/Robert-Andrich
+2024-2025,2025,Leverkusen,Bundesliga,Victor Boniface,NGA,FW,23,2000.0,11.2,8.0,50.0,17.0,34.0,4.46,1.52,0.16,0.47,14.5,0.0,1.0,0.0,7.8,7.1,0.14,0.2,0.9,https://fbref.com/en/players/b146275b/Victor-Boniface
+2024-2025,2025,Leverkusen,Bundesliga,Álex Grimaldo,ESP,DF,28,1995.0,29.3,2.0,44.0,13.0,29.5,1.5,0.44,0.05,0.15,21.8,0.0,0.0,8.0,2.5,2.5,0.06,-0.5,-0.5,https://fbref.com/en/players/b1f4086c/Alex-Grimaldo
+2024-2025,2025,Mainz 05,Bundesliga,Andreas Hanche-Olsen,NOR,DF,27,1997.0,14.3,1.0,12.0,2.0,16.7,0.84,0.14,0.08,0.5,11.8,0.0,0.0,0.0,0.8,0.8,0.07,0.2,0.2,https://fbref.com/en/players/2e77d607/Andreas-Hanche-Olsen
+2024-2025,2025,Mainz 05,Bundesliga,Anthony Caci,FRA,DF,27,1997.0,29.8,1.0,32.0,12.0,37.5,1.07,0.4,0.03,0.08,16.3,0.0,0.0,1.0,3.1,3.1,0.1,-2.1,-2.1,https://fbref.com/en/players/0118c54c/Anthony-Caci
+2024-2025,2025,Mainz 05,Bundesliga,Armindo Sieb,GER,"FW,MF",21,2003.0,8.5,2.0,29.0,7.0,24.1,3.43,0.83,0.07,0.29,16.3,0.0,0.0,0.0,2.8,2.8,0.1,-0.8,-0.8,https://fbref.com/en/players/228c1d94/Armindo-Sieb
+2024-2025,2025,Mainz 05,Bundesliga,Arnaud Nordin,FRA,"DF,MF",26,1998.0,0.9,0.0,1.0,0.0,0.0,1.13,0.0,0.0,,25.1,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/7b9a9e25/Arnaud-Nordin
+2024-2025,2025,Mainz 05,Bundesliga,Aymen Barkok,MAR,MF,26,1998.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a2a85828/Aymen-Barkok
+2024-2025,2025,Mainz 05,Bundesliga,Danny da Costa,GER,DF,31,1993.0,22.3,0.0,5.0,1.0,20.0,0.22,0.04,0.0,0.0,31.3,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/5ddb8f9f/Danny-da-Costa
+2024-2025,2025,Mainz 05,Bundesliga,Dominik Kohr,GER,"DF,MF",30,1994.0,25.5,2.0,13.0,5.0,38.5,0.51,0.2,0.15,0.4,19.6,0.0,0.0,0.0,1.6,1.6,0.14,0.4,0.4,https://fbref.com/en/players/0fbecd11/Dominik-Kohr
+2024-2025,2025,Mainz 05,Bundesliga,Gabriel Vidovic,CRO,MF,20,2003.0,0.0,0.0,1.0,0.0,0.0,22.5,0.0,0.0,,13.4,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/5360a956/Gabriel-Vidovic
+2024-2025,2025,Mainz 05,Bundesliga,Hong Hyunseok,KOR,MF,25,1999.0,5.9,0.0,5.0,2.0,40.0,0.85,0.34,0.0,0.0,10.5,0.0,0.0,0.0,0.5,0.5,0.1,-0.5,-0.5,https://fbref.com/en/players/9a234cc9/Hong-Hyunseok
+2024-2025,2025,Mainz 05,Bundesliga,Jonathan Burkardt,GER,FW,24,2000.0,23.4,18.0,70.0,28.0,40.0,2.99,1.19,0.23,0.57,13.6,2.0,2.0,0.0,14.8,13.2,0.19,3.2,2.8,https://fbref.com/en/players/05f99a4a/Jonathan-Burkardt
+2024-2025,2025,Mainz 05,Bundesliga,Kaishu Sano,JPN,MF,23,2000.0,33.8,0.0,20.0,2.0,10.0,0.59,0.06,0.0,0.0,20.2,0.0,0.0,0.0,0.9,0.9,0.04,-0.9,-0.9,https://fbref.com/en/players/7a7a6361/Kaishu-Sano
+2024-2025,2025,Mainz 05,Bundesliga,Karim Onisiwo,AUT,"MF,FW",32,1992.0,1.2,0.0,3.0,0.0,0.0,2.45,0.0,0.0,,13.5,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/f26834c7/Karim-Onisiwo
+2024-2025,2025,Mainz 05,Bundesliga,Lasse Rieß,GER,GK,23,2001.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/25877714/Lasse-Riess
+2024-2025,2025,Mainz 05,Bundesliga,Lee Jae-sung,KOR,MF,31,1992.0,29.4,7.0,40.0,15.0,37.5,1.36,0.51,0.18,0.47,10.8,0.0,0.0,0.0,5.3,5.3,0.13,1.7,1.7,https://fbref.com/en/players/34b0387f/Lee-Jae-sung
+2024-2025,2025,Mainz 05,Bundesliga,Lennard Maloney,USA,MF,24,1999.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/75402e99/Lennard-Maloney
+2024-2025,2025,Mainz 05,Bundesliga,Maxim Leitsch,GER,DF,26,1998.0,7.5,1.0,6.0,1.0,16.7,0.8,0.13,0.17,1.0,12.4,0.0,0.0,0.0,1.2,1.2,0.2,-0.2,-0.2,https://fbref.com/en/players/7e12a98d/Maxim-Leitsch
+2024-2025,2025,Mainz 05,Bundesliga,Moritz Jenz,GER,DF,25,1999.0,17.8,0.0,10.0,4.0,40.0,0.56,0.23,0.0,0.0,9.0,0.0,0.0,0.0,1.6,1.6,0.16,-1.6,-1.6,https://fbref.com/en/players/ee644761/Moritz-Jenz
+2024-2025,2025,Mainz 05,Bundesliga,Nadiem Amiri,GER,MF,27,1996.0,27.5,7.0,60.0,24.0,40.0,2.18,0.87,0.08,0.21,24.7,2.0,2.0,10.0,5.5,3.9,0.07,1.5,1.1,https://fbref.com/en/players/555d5edd/Nadiem-Amiri
+2024-2025,2025,Mainz 05,Bundesliga,Nelson Weiper,GER,"FW,MF",19,2005.0,7.8,3.0,22.0,12.0,54.5,2.81,1.53,0.14,0.25,12.8,0.0,0.0,0.0,4.1,4.1,0.19,-1.1,-1.1,https://fbref.com/en/players/231c67ff/Nelson-Weiper
+2024-2025,2025,Mainz 05,Bundesliga,Nikolas Veratschnig,AUT,"DF,MF",21,2003.0,4.0,0.0,7.0,1.0,14.3,1.73,0.25,0.0,0.0,19.5,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/13496b77/Nikolas-Veratschnig
+2024-2025,2025,Mainz 05,Bundesliga,Paul Nebel,GER,MF,21,2002.0,26.1,10.0,44.0,18.0,40.9,1.69,0.69,0.23,0.56,17.1,0.0,0.0,0.0,5.8,5.8,0.13,4.2,4.2,https://fbref.com/en/players/1b6d8083/Paul-Nebel
+2024-2025,2025,Mainz 05,Bundesliga,Phillipp Mwene,AUT,DF,30,1994.0,29.0,1.0,21.0,4.0,19.0,0.72,0.14,0.05,0.25,16.4,0.0,0.0,0.0,1.5,1.5,0.07,-0.5,-0.5,https://fbref.com/en/players/2ff76adc/Phillipp-Mwene
+2024-2025,2025,Mainz 05,Bundesliga,Robin Zentner,GER,GK,29,1994.0,32.0,0.0,1.0,0.0,0.0,0.03,0.0,0.0,,13.4,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/5c4bf6ba/Robin-Zentner
+2024-2025,2025,Mainz 05,Bundesliga,Silvan Widmer,SUI,DF,31,1993.0,5.6,0.0,3.0,1.0,33.3,0.54,0.18,0.0,0.0,12.9,0.0,0.0,0.0,0.3,0.3,0.11,-0.3,-0.3,https://fbref.com/en/players/f68b64fc/Silvan-Widmer
+2024-2025,2025,Mainz 05,Bundesliga,Stefan Bell,GER,DF,32,1991.0,16.0,0.0,12.0,3.0,25.0,0.75,0.19,0.0,0.0,11.3,0.0,0.0,0.0,0.8,0.8,0.06,-0.8,-0.8,https://fbref.com/en/players/857a5abe/Stefan-Bell
+2024-2025,2025,RB Leipzig,Bundesliga,Amadou Haidara,MLI,MF,26,1998.0,14.7,0.0,18.0,1.0,5.6,1.23,0.07,0.0,0.0,18.6,0.0,0.0,0.0,1.4,1.4,0.08,-1.4,-1.4,https://fbref.com/en/players/92432bc6/Amadou-Haidara
+2024-2025,2025,RB Leipzig,Bundesliga,André Silva,POR,"FW,MF",28,1995.0,1.5,1.0,7.0,2.0,28.6,4.77,1.36,0.0,0.0,21.1,1.0,1.0,1.0,1.3,0.5,0.07,-0.3,-0.5,https://fbref.com/en/players/3effaa34/Andre-Silva
+2024-2025,2025,RB Leipzig,Bundesliga,Antonio Nusa,NOR,"MF,DF",19,2005.0,17.3,3.0,24.0,7.0,29.2,1.39,0.4,0.13,0.43,19.0,0.0,0.0,0.0,1.6,1.6,0.07,1.4,1.4,https://fbref.com/en/players/4ab12002/Antonio-Nusa
+2024-2025,2025,RB Leipzig,Bundesliga,Arthur Vermeeren,BEL,MF,19,2005.0,17.5,0.0,4.0,1.0,25.0,0.23,0.06,0.0,0.0,17.9,0.0,0.0,0.0,0.4,0.4,0.09,-0.4,-0.4,https://fbref.com/en/players/722494dc/Arthur-Vermeeren
+2024-2025,2025,RB Leipzig,Bundesliga,Assan Ouedraogo,GER,MF,18,2006.0,0.6,0.0,1.0,0.0,0.0,1.8,0.0,0.0,,22.8,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/75e6fc2f/Assan-Ouedraogo
+2024-2025,2025,RB Leipzig,Bundesliga,Benjamin Henrichs,GER,DF,27,1997.0,10.4,0.0,11.0,1.0,9.1,1.06,0.1,0.0,0.0,22.1,0.0,0.0,1.0,0.5,0.4,0.04,-0.5,-0.4,https://fbref.com/en/players/0a89e877/Benjamin-Henrichs
+2024-2025,2025,RB Leipzig,Bundesliga,Benjamin Šeško,SVN,"FW,MF",21,2003.0,26.4,13.0,66.0,29.0,43.9,2.5,1.1,0.17,0.38,17.5,2.0,2.0,0.0,10.0,8.4,0.13,3.0,2.6,https://fbref.com/en/players/3260690c/Benjamin-Sesko
+2024-2025,2025,RB Leipzig,Bundesliga,Castello Lukeba,FRA,DF,21,2002.0,17.5,0.0,4.0,1.0,25.0,0.23,0.06,0.0,0.0,15.6,0.0,0.0,0.0,0.4,0.4,0.1,-0.4,-0.4,https://fbref.com/en/players/5b9512c5/Castello-Lukeba
+2024-2025,2025,RB Leipzig,Bundesliga,Christoph Baumgartner,AUT,MF,24,1999.0,17.9,2.0,39.0,15.0,38.5,2.18,0.84,0.05,0.13,14.2,0.0,0.0,0.0,4.5,4.5,0.12,-2.5,-2.5,https://fbref.com/en/players/437f2b00/Christoph-Baumgartner
+2024-2025,2025,RB Leipzig,Bundesliga,David Raum,GER,DF,26,1998.0,19.8,1.0,9.0,4.0,44.4,0.45,0.2,0.11,0.25,17.9,0.0,0.0,3.0,0.5,0.5,0.05,0.5,0.5,https://fbref.com/en/players/7d450ed3/David-Raum
+2024-2025,2025,RB Leipzig,Bundesliga,El Chadaille Bitshiabu,FRA,DF,19,2005.0,12.6,0.0,5.0,3.0,60.0,0.4,0.24,0.0,0.0,10.9,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/2180c761/El-Chadaille-Bitshiabu
+2024-2025,2025,RB Leipzig,Bundesliga,Elif Elmas,MKD,MF,24,1999.0,0.5,0.0,2.0,0.0,0.0,4.09,0.0,0.0,,10.9,0.0,0.0,0.0,0.3,0.3,0.17,-0.3,-0.3,https://fbref.com/en/players/cf007308/Elif-Elmas
+2024-2025,2025,RB Leipzig,Bundesliga,Faik Sakar,GER,MF,16,2008.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/85c3052c/Faik-Sakar
+2024-2025,2025,RB Leipzig,Bundesliga,Kevin Kampl,SVN,MF,33,1990.0,17.7,1.0,7.0,2.0,28.6,0.4,0.11,0.14,0.5,18.0,0.0,0.0,0.0,0.8,0.8,0.12,0.2,0.2,https://fbref.com/en/players/b825a650/Kevin-Kampl
+2024-2025,2025,RB Leipzig,Bundesliga,Kosta Nedeljković,SRB,DF,18,2005.0,5.3,0.0,4.0,0.0,0.0,0.75,0.0,0.0,,16.1,0.0,0.0,0.0,0.5,0.5,0.13,-0.5,-0.5,https://fbref.com/en/players/c70be9cf/Kosta-Nedeljkovic
+2024-2025,2025,RB Leipzig,Bundesliga,Loïs Openda,BEL,"FW,MF",24,2000.0,27.3,9.0,77.0,31.0,40.3,2.83,1.14,0.12,0.29,16.8,0.0,1.0,2.0,9.0,8.2,0.11,0.0,0.8,https://fbref.com/en/players/8652a85c/Lois-Openda
+2024-2025,2025,RB Leipzig,Bundesliga,Lukas Klostermann,GER,DF,28,1996.0,20.4,1.0,4.0,2.0,50.0,0.2,0.1,0.25,0.5,14.5,0.0,0.0,0.0,0.3,0.3,0.08,0.7,0.7,https://fbref.com/en/players/ca8033cb/Lukas-Klostermann
+2024-2025,2025,RB Leipzig,Bundesliga,Lutsharel Geertruida,NED,DF,24,2000.0,17.3,1.0,8.0,1.0,12.5,0.46,0.06,0.13,1.0,15.2,0.0,0.0,0.0,1.1,1.1,0.14,-0.1,-0.1,https://fbref.com/en/players/242e1043/Lutsharel-Geertruida
+2024-2025,2025,RB Leipzig,Bundesliga,Maarten Vandevoordt,BEL,GK,22,2002.0,4.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f9e0c603/Maarten-Vandevoordt
+2024-2025,2025,RB Leipzig,Bundesliga,Mohamed Simakan,FRA,DF,24,2000.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fcb27134/Mohamed-Simakan
+2024-2025,2025,RB Leipzig,Bundesliga,Nicolas Seiwald,AUT,"MF,DF",23,2001.0,23.2,0.0,5.0,0.0,0.0,0.22,0.0,0.0,,26.6,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/28c6e925/Nicolas-Seiwald
+2024-2025,2025,RB Leipzig,Bundesliga,Péter Gulácsi,HUN,GK,34,1990.0,29.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bcb2ccd8/Peter-Gulacsi
+2024-2025,2025,RB Leipzig,Bundesliga,Ridle Baku,GER,"DF,MF",26,1998.0,14.2,2.0,17.0,5.0,29.4,1.2,0.35,0.12,0.4,16.7,0.0,0.0,0.0,1.4,1.4,0.08,0.6,0.6,https://fbref.com/en/players/442b56fa/Ridle-Baku
+2024-2025,2025,RB Leipzig,Bundesliga,Tidiam Gomis,FRA,"MF,FW",17,2006.0,1.7,0.0,5.0,1.0,20.0,2.96,0.59,0.0,0.0,16.9,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/64c705d7/Tidiam-Gomis
+2024-2025,2025,RB Leipzig,Bundesliga,Viggo Gebel,GER,MF,16,2007.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/92ed2acc/Viggo-Gebel
+2024-2025,2025,RB Leipzig,Bundesliga,Willi Orban,HUN,DF,31,1992.0,24.7,5.0,22.0,7.0,31.8,0.89,0.28,0.23,0.71,8.3,0.0,0.0,0.0,4.0,4.0,0.18,1.0,1.0,https://fbref.com/en/players/20030c06/Willi-Orban
+2024-2025,2025,RB Leipzig,Bundesliga,Xaver Schlager,AUT,MF,26,1997.0,2.0,0.0,1.0,0.0,0.0,0.5,0.0,0.0,,22.0,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/8f056768/Xaver-Schlager
+2024-2025,2025,RB Leipzig,Bundesliga,Xavi Simons,NED,MF,21,2003.0,23.9,10.0,50.0,23.0,46.0,2.09,0.96,0.2,0.43,19.4,0.0,0.0,4.0,5.1,5.1,0.1,4.9,4.9,https://fbref.com/en/players/da4d670f/Xavi-Simons
+2024-2025,2025,RB Leipzig,Bundesliga,Yussuf Poulsen,DEN,"FW,MF",30,1994.0,4.2,2.0,15.0,8.0,53.3,3.57,1.9,0.13,0.25,9.4,0.0,0.0,0.0,3.3,3.3,0.23,-1.3,-1.3,https://fbref.com/en/players/d2416c2e/Yussuf-Poulsen
+2024-2025,2025,St. Pauli,Bundesliga,Abdoulie Ceesay,GAM,FW,20,2004.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/72ae8652/Abdoulie-Ceesay
+2024-2025,2025,St. Pauli,Bundesliga,Adam Dźwigała,POL,"DF,MF",28,1995.0,4.1,0.0,6.0,0.0,0.0,1.45,0.0,0.0,,14.6,0.0,0.0,0.0,0.4,0.4,0.07,-0.4,-0.4,https://fbref.com/en/players/75edc8ce/Adam-Dzwigala
+2024-2025,2025,St. Pauli,Bundesliga,Andreas Albers,DEN,FW,34,1990.0,0.7,1.0,3.0,1.0,33.3,4.35,1.45,0.33,1.0,11.9,0.0,0.0,0.0,0.6,0.6,0.2,0.4,0.4,https://fbref.com/en/players/94471fb7/Andreas-Albers
+2024-2025,2025,St. Pauli,Bundesliga,Ben Alexander Voll,GER,GK,23,2000.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ee8ad906/Ben-Alexander-Voll
+2024-2025,2025,St. Pauli,Bundesliga,Carlo Boukhalfa,MAR,MF,25,1999.0,18.3,2.0,21.0,4.0,19.0,1.15,0.22,0.1,0.5,16.6,0.0,0.0,0.0,1.5,1.5,0.07,0.5,0.5,https://fbref.com/en/players/1a86f4a9/Carlo-Boukhalfa
+2024-2025,2025,St. Pauli,Bundesliga,Connor Metcalfe,AUS,"MF,FW",24,1999.0,4.0,0.0,6.0,3.0,50.0,1.51,0.75,0.0,0.0,22.2,0.0,0.0,0.0,0.7,0.7,0.12,-0.7,-0.7,https://fbref.com/en/players/73ce4d7d/Connor-Metcalfe
+2024-2025,2025,St. Pauli,Bundesliga,Danel Sinani,LUX,"FW,MF",27,1997.0,13.9,2.0,35.0,12.0,34.3,2.52,0.86,0.06,0.17,21.5,0.0,0.0,3.0,1.7,1.7,0.05,0.3,0.3,https://fbref.com/en/players/96ddfa79/Danel-Sinani
+2024-2025,2025,St. Pauli,Bundesliga,David Nemeth,AUT,DF,23,2001.0,23.7,0.0,5.0,1.0,20.0,0.21,0.04,0.0,0.0,18.4,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/da76715c/David-Nemeth
+2024-2025,2025,St. Pauli,Bundesliga,Elias Saad,TUN,"FW,MF",24,1999.0,10.0,3.0,26.0,8.0,30.8,2.6,0.8,0.12,0.38,17.6,0.0,0.0,0.0,2.8,2.8,0.11,0.2,0.2,https://fbref.com/en/players/78a2284f/Elias-Saad
+2024-2025,2025,St. Pauli,Bundesliga,Eric Smith,SWE,"DF,MF",27,1997.0,31.4,1.0,24.0,9.0,37.5,0.76,0.29,0.04,0.11,25.0,0.0,0.0,11.0,1.4,1.4,0.06,-0.4,-0.4,https://fbref.com/en/players/8817312f/Eric-Smith
+2024-2025,2025,St. Pauli,Bundesliga,Erik Ahlstrand,SWE,"FW,MF",22,2001.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f6b692c0/Erik-Ahlstrand
+2024-2025,2025,St. Pauli,Bundesliga,Finley Stevens,WAL,DF,21,2003.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7e003182/Finley-Stevens
+2024-2025,2025,St. Pauli,Bundesliga,Hauke Wahl,GER,DF,30,1994.0,33.0,0.0,11.0,4.0,36.4,0.33,0.12,0.0,0.0,11.4,0.0,0.0,0.0,0.9,0.9,0.08,-0.9,-0.9,https://fbref.com/en/players/f3db5b34/Hauke-Wahl
+2024-2025,2025,St. Pauli,Bundesliga,Jackson Irvine,AUS,MF,31,1993.0,29.0,0.0,41.0,12.0,29.3,1.41,0.41,0.0,0.0,11.6,0.0,0.0,0.0,3.2,3.0,0.07,-3.2,-3.0,https://fbref.com/en/players/4637747c/Jackson-Irvine
+2024-2025,2025,St. Pauli,Bundesliga,James Sands,USA,"MF,DF",24,2000.0,5.0,0.0,1.0,0.0,0.0,0.2,0.0,0.0,,9.5,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/dccd127f/James-Sands
+2024-2025,2025,St. Pauli,Bundesliga,Johannes Eggestein,GER,FW,26,1998.0,20.6,3.0,34.0,10.0,29.4,1.65,0.49,0.06,0.2,15.7,1.0,2.0,0.0,4.7,3.1,0.09,-1.7,-1.1,https://fbref.com/en/players/d571df78/Johannes-Eggestein
+2024-2025,2025,St. Pauli,Bundesliga,Karol Mets,EST,DF,31,1993.0,10.0,0.0,3.0,0.0,0.0,0.3,0.0,0.0,,14.8,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/ef2ad14e/Karol-Mets
+2024-2025,2025,St. Pauli,Bundesliga,Lars Ritzka,GER,"DF,MF",26,1998.0,10.2,1.0,8.0,1.0,12.5,0.78,0.1,0.13,1.0,25.0,0.0,0.0,0.0,0.4,0.4,0.06,0.6,0.6,https://fbref.com/en/players/35d23b15/Lars-Ritzka
+2024-2025,2025,St. Pauli,Bundesliga,Manolis Saliakas,GRE,"MF,DF",27,1996.0,25.7,2.0,29.0,6.0,20.7,1.13,0.23,0.07,0.33,22.3,0.0,0.0,0.0,1.5,1.5,0.05,0.5,0.5,https://fbref.com/en/players/18fe6d90/Manolis-Saliakas
+2024-2025,2025,St. Pauli,Bundesliga,Maurides,BRA,FW,30,1994.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b0e50531/Maurides
+2024-2025,2025,St. Pauli,Bundesliga,Morgan Guilavogui,GUI,"FW,MF",26,1998.0,20.1,6.0,41.0,15.0,36.6,2.04,0.75,0.15,0.4,13.6,0.0,0.0,0.0,7.1,7.1,0.18,-1.1,-1.1,https://fbref.com/en/players/79b51257/Morgan-Guilavogui
+2024-2025,2025,St. Pauli,Bundesliga,Nikola Vasilj,BIH,GK,28,1995.0,33.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f038585f/Nikola-Vasilj
+2024-2025,2025,St. Pauli,Bundesliga,Noah Weißhaupt,GER,"FW,MF",22,2001.0,12.9,1.0,18.0,4.0,22.2,1.4,0.31,0.06,0.25,15.9,0.0,0.0,0.0,2.1,2.1,0.12,-1.1,-1.1,https://fbref.com/en/players/dd676a97/Noah-Weisshaupt
+2024-2025,2025,St. Pauli,Bundesliga,Oladapo Afolayan,ENG,"FW,MF",26,1998.0,18.2,3.0,38.0,13.0,34.2,2.09,0.71,0.08,0.23,20.4,0.0,0.0,0.0,3.1,3.1,0.08,-0.1,-0.1,https://fbref.com/en/players/5054c359/Oladapo-Afolayan
+2024-2025,2025,St. Pauli,Bundesliga,Philipp Treu,GER,"MF,DF",23,2000.0,32.0,0.0,19.0,4.0,21.1,0.59,0.12,0.0,0.0,16.5,0.0,0.0,0.0,1.2,1.2,0.07,-1.2,-1.2,https://fbref.com/en/players/047822ad/Philipp-Treu
+2024-2025,2025,St. Pauli,Bundesliga,Robert Wagner,GER,MF,21,2003.0,4.5,0.0,2.0,0.0,0.0,0.44,0.0,0.0,,15.3,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/e3d3fbeb/Robert-Wagner
+2024-2025,2025,St. Pauli,Bundesliga,Scott Banks,SCO,"FW,MF",22,2001.0,1.3,0.0,3.0,0.0,0.0,2.33,0.0,0.0,,11.5,0.0,0.0,0.0,0.3,0.3,0.09,-0.3,-0.3,https://fbref.com/en/players/d01f8942/Scott-Banks
+2024-2025,2025,St. Pauli,Bundesliga,Siebe Van Der Heyden,BEL,"DF,MF",26,1998.0,9.7,1.0,3.0,2.0,66.7,0.31,0.21,0.33,0.5,2.8,0.0,0.0,0.0,1.7,1.7,0.58,-0.7,-0.7,https://fbref.com/en/players/cf9bdd43/Siebe-Van-Der-Heyden
+2024-2025,2025,Stuttgart,Bundesliga,Alexander Nübel,GER,GK,27,1996.0,34.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/afb0c500/Alexander-Nubel
+2024-2025,2025,Stuttgart,Bundesliga,Ameen Al-Dakhil,BEL,DF,22,2002.0,4.8,0.0,1.0,0.0,0.0,0.21,0.0,0.0,,19.7,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/93e08bce/Ameen-Al-Dakhil
+2024-2025,2025,Stuttgart,Bundesliga,Angelo Stiller,GER,MF,23,2001.0,30.5,1.0,21.0,4.0,19.0,0.69,0.13,0.05,0.25,20.6,0.0,0.0,1.0,1.8,1.8,0.08,-0.8,-0.8,https://fbref.com/en/players/3b1ed320/Angelo-Stiller
+2024-2025,2025,Stuttgart,Bundesliga,Anrie Chase,JPN,DF,20,2004.0,8.2,0.0,5.0,0.0,0.0,0.61,0.0,0.0,,17.6,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/ee2cf168/Anrie-Chase
+2024-2025,2025,Stuttgart,Bundesliga,Anthony Rouault,FRA,DF,23,2001.0,13.5,1.0,5.0,1.0,20.0,0.37,0.07,0.2,1.0,6.5,0.0,0.0,0.0,0.5,0.5,0.1,0.5,0.5,https://fbref.com/en/players/9b545925/Anthony-Rouault
+2024-2025,2025,Stuttgart,Bundesliga,Atakan Karazor,,MF,27,1996.0,29.1,2.0,14.0,7.0,50.0,0.48,0.24,0.14,0.29,15.1,0.0,0.0,0.0,2.3,2.0,0.15,-0.3,0.0,https://fbref.com/en/players/5762be5c/Atakan-Karazor
+2024-2025,2025,Stuttgart,Bundesliga,Chris Führich,GER,"MF,FW",26,1998.0,22.0,2.0,36.0,12.0,33.3,1.64,0.55,0.06,0.17,17.3,0.0,0.0,2.0,2.9,2.9,0.08,-0.9,-0.9,https://fbref.com/en/players/0cf778df/Chris-Fuhrich
+2024-2025,2025,Stuttgart,Bundesliga,Dan-Axel Zagadou,FRA,"DF,MF",25,1999.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a4effc55/Dan-Axel-Zagadou
+2024-2025,2025,Stuttgart,Bundesliga,Deniz Undav,GER,"FW,MF",28,1996.0,19.2,9.0,75.0,31.0,41.3,3.91,1.62,0.12,0.29,13.9,0.0,0.0,0.0,11.7,11.7,0.16,-2.7,-2.7,https://fbref.com/en/players/dd549382/Deniz-Undav
+2024-2025,2025,Stuttgart,Bundesliga,El Bilal Touré,MLI,"FW,MF",22,2001.0,4.0,2.0,14.0,4.0,28.6,3.54,1.01,0.14,0.5,15.2,0.0,0.0,0.0,1.6,1.6,0.12,0.4,0.4,https://fbref.com/en/players/47c609d5/El-Bilal-Toure
+2024-2025,2025,Stuttgart,Bundesliga,Enzo Millot,FRA,"MF,FW",22,2002.0,20.5,6.0,43.0,17.0,39.5,2.1,0.83,0.14,0.35,16.6,0.0,1.0,0.0,7.6,6.7,0.16,-1.6,-0.7,https://fbref.com/en/players/f76022e7/Enzo-Millot
+2024-2025,2025,Stuttgart,Bundesliga,Ermedin Demirović,BIH,FW,26,1998.0,20.6,15.0,64.0,27.0,42.2,3.11,1.31,0.23,0.56,11.3,0.0,2.0,0.0,14.1,12.4,0.19,0.9,2.6,https://fbref.com/en/players/ed79b7d3/Ermedin-Demirovic
+2024-2025,2025,Stuttgart,Bundesliga,Fabian Rieder,SUI,"MF,FW",22,2002.0,9.6,1.0,20.0,7.0,35.0,2.08,0.73,0.05,0.14,22.1,0.0,0.0,6.0,1.4,1.4,0.07,-0.4,-0.4,https://fbref.com/en/players/c2bd8585/Fabian-Rieder
+2024-2025,2025,Stuttgart,Bundesliga,Finn Jeltsch,GER,DF,18,2006.0,8.7,0.0,2.0,0.0,0.0,0.23,0.0,0.0,,25.2,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/227c9f36/Finn-Jeltsch
+2024-2025,2025,Stuttgart,Bundesliga,Frans Krätzig,GER,DF,21,2003.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1fc08838/Frans-Kratzig
+2024-2025,2025,Stuttgart,Bundesliga,Jacob Bruun Larsen,DEN,"MF,FW",25,1998.0,4.6,1.0,6.0,3.0,50.0,1.3,0.65,0.17,0.33,16.2,0.0,0.0,0.0,0.6,0.6,0.1,0.4,0.4,https://fbref.com/en/players/4e204552/Jacob-Bruun-Larsen
+2024-2025,2025,Stuttgart,Bundesliga,Jamie Leweling,GER,"MF,FW",23,2001.0,18.5,2.0,29.0,16.0,55.2,1.57,0.87,0.07,0.13,19.4,0.0,0.0,0.0,1.6,1.6,0.05,0.4,0.4,https://fbref.com/en/players/13fe7b69/Jamie-Leweling
+2024-2025,2025,Stuttgart,Bundesliga,Jarzinho Malanga,GER,DF,18,2006.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d17b4d71/Jarzinho-Malanga
+2024-2025,2025,Stuttgart,Bundesliga,Josha Vagnoman,GER,"DF,MF",23,2000.0,20.4,1.0,15.0,6.0,40.0,0.74,0.29,0.07,0.17,16.2,0.0,0.0,0.0,1.5,1.5,0.1,-0.5,-0.5,https://fbref.com/en/players/fb377d11/Josha-Vagnoman
+2024-2025,2025,Stuttgart,Bundesliga,Julian Chabot,GER,DF,26,1998.0,25.2,3.0,19.0,3.0,15.8,0.75,0.12,0.16,1.0,12.0,0.0,0.0,0.0,2.0,1.8,0.1,1.0,1.2,https://fbref.com/en/players/ae7058f9/Julian-Chabot
+2024-2025,2025,Stuttgart,Bundesliga,Justin Diehl,GER,"FW,DF",19,2004.0,1.2,1.0,7.0,1.0,14.3,6.06,0.87,0.14,1.0,15.8,0.0,0.0,0.0,1.0,1.0,0.14,0.0,0.0,https://fbref.com/en/players/d82a310a/Justin-Diehl
+2024-2025,2025,Stuttgart,Bundesliga,Leonidas Stergiou,SUI,DF,22,2002.0,9.5,1.0,3.0,1.0,33.3,0.32,0.11,0.33,1.0,17.3,0.0,0.0,0.0,1.1,1.1,0.35,-0.1,-0.1,https://fbref.com/en/players/08391d76/Leonidas-Stergiou
+2024-2025,2025,Stuttgart,Bundesliga,Luca Jaquez,SUI,DF,21,2003.0,2.8,0.0,1.0,0.0,0.0,0.36,0.0,0.0,,5.9,0.0,0.0,0.0,0.2,0.2,0.21,-0.2,-0.2,https://fbref.com/en/players/a400da8e/Luca-Jaquez
+2024-2025,2025,Stuttgart,Bundesliga,Maximilian Mittelstädt,GER,DF,27,1997.0,27.4,1.0,21.0,4.0,19.0,0.77,0.15,0.05,0.25,23.6,0.0,0.0,0.0,0.9,0.9,0.04,0.1,0.1,https://fbref.com/en/players/88d4144a/Maximilian-Mittelstadt
+2024-2025,2025,Stuttgart,Bundesliga,Nick Woltemade,GER,"FW,MF",22,2002.0,18.0,12.0,46.0,23.0,50.0,2.55,1.28,0.22,0.43,12.3,2.0,3.0,0.0,10.2,8.0,0.17,1.8,2.0,https://fbref.com/en/players/7ca196eb/Nick-Woltemade
+2024-2025,2025,Stuttgart,Bundesliga,Nikolas Nartey,DEN,MF,24,2000.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/30261ba1/Nikolas-Nartey
+2024-2025,2025,Stuttgart,Bundesliga,Pascal Stenzel,GER,DF,28,1996.0,3.2,0.0,8.0,2.0,25.0,2.48,0.62,0.0,0.0,21.5,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/99f7e9aa/Pascal-Stenzel
+2024-2025,2025,Stuttgart,Bundesliga,Ramon Hendriks,NED,DF,23,2001.0,12.8,0.0,5.0,1.0,20.0,0.39,0.08,0.0,0.0,11.1,0.0,0.0,0.0,0.6,0.6,0.11,-0.6,-0.6,https://fbref.com/en/players/5a28ad23/Ramon-Hendriks
+2024-2025,2025,Stuttgart,Bundesliga,Yannik Keitel,GER,MF,24,2000.0,3.0,0.0,5.0,2.0,40.0,1.67,0.67,0.0,0.0,20.3,0.0,0.0,0.0,0.5,0.5,0.11,-0.5,-0.5,https://fbref.com/en/players/d2c580ce/Yannik-Keitel
+2024-2025,2025,Union Berlin,Bundesliga,Alexander Schwolow,GER,GK,32,1992.0,6.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0d55d942/Alexander-Schwolow
+2024-2025,2025,Union Berlin,Bundesliga,Aljoscha Kemlein,GER,MF,19,2004.0,10.2,1.0,11.0,3.0,27.3,1.07,0.29,0.09,0.33,17.4,0.0,0.0,1.0,0.9,0.9,0.09,0.1,0.1,https://fbref.com/en/players/4658e309/Aljoscha-Kemlein
+2024-2025,2025,Union Berlin,Bundesliga,Andrej Ilic,SRB,FW,24,2000.0,10.4,7.0,27.0,11.0,40.7,2.59,1.06,0.22,0.55,12.1,1.0,1.0,0.0,4.9,4.1,0.15,2.1,1.9,https://fbref.com/en/players/cd2cb5bb/Andrej-Ilic
+2024-2025,2025,Union Berlin,Bundesliga,András Schäfer,HUN,MF,25,1999.0,17.0,1.0,12.0,1.0,8.3,0.7,0.06,0.08,1.0,21.8,0.0,0.0,0.0,0.6,0.6,0.05,0.4,0.4,https://fbref.com/en/players/049751d7/Andras-Schafer
+2024-2025,2025,Union Berlin,Bundesliga,Benedict Hollerbach,GER,"FW,MF",23,2001.0,28.2,9.0,76.0,24.0,31.6,2.69,0.85,0.12,0.38,16.1,0.0,0.0,0.0,7.0,7.0,0.09,2.0,2.0,https://fbref.com/en/players/2a158218/Benedict-Hollerbach
+2024-2025,2025,Union Berlin,Bundesliga,Christopher Trimmel,AUT,"DF,MF",37,1987.0,19.3,0.0,9.0,3.0,33.3,0.47,0.16,0.0,0.0,22.0,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/056d2d95/Christopher-Trimmel
+2024-2025,2025,Union Berlin,Bundesliga,Danilho Doekhi,NED,DF,26,1998.0,34.0,1.0,32.0,4.0,12.5,0.94,0.12,0.03,0.25,10.5,0.0,0.0,0.0,2.6,2.6,0.08,-1.6,-1.6,https://fbref.com/en/players/f67c9d29/Danilho-Doekhi
+2024-2025,2025,Union Berlin,Bundesliga,David Preu,GER,"MF,DF",19,2004.0,1.3,0.0,2.0,0.0,0.0,1.49,0.0,0.0,,16.3,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/6dcc8d89/David-Preu
+2024-2025,2025,Union Berlin,Bundesliga,Diogo Leite,POR,DF,25,1999.0,28.3,1.0,18.0,8.0,44.4,0.64,0.28,0.06,0.13,13.8,0.0,0.0,0.0,1.4,1.4,0.08,-0.4,-0.4,https://fbref.com/en/players/c4987edc/Diogo-Leite
+2024-2025,2025,Union Berlin,Bundesliga,Frederik Rønnow,DEN,GK,31,1992.0,28.0,0.0,1.0,0.0,0.0,0.04,0.0,0.0,,7.7,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/a70b8345/Frederik-Ronnow
+2024-2025,2025,Union Berlin,Bundesliga,Ivan Prtajin,CRO,FW,28,1996.0,1.8,0.0,8.0,2.0,25.0,4.47,1.12,0.0,0.0,15.7,0.0,0.0,0.0,0.5,0.5,0.07,-0.5,-0.5,https://fbref.com/en/players/f297a3f1/Ivan-Prtajin
+2024-2025,2025,Union Berlin,Bundesliga,Janik Haberer,GER,"MF,DF",30,1994.0,18.8,0.0,15.0,3.0,20.0,0.8,0.16,0.0,0.0,20.4,0.0,0.0,0.0,0.7,0.7,0.05,-0.7,-0.7,https://fbref.com/en/players/70dcf94d/Janik-Haberer
+2024-2025,2025,Union Berlin,Bundesliga,Jeong Woo-yeong,KOR,"MF,FW",24,1999.0,14.0,3.0,25.0,6.0,24.0,1.78,0.43,0.12,0.5,18.5,0.0,0.0,1.0,2.8,2.8,0.11,0.2,0.2,https://fbref.com/en/players/6190474d/Jeong-Woo-yeong
+2024-2025,2025,Union Berlin,Bundesliga,Jordan Pefok,USA,FW,28,1996.0,10.1,0.0,23.0,7.0,30.4,2.28,0.69,0.0,0.0,12.2,0.0,0.0,0.0,3.2,3.2,0.14,-3.2,-3.2,https://fbref.com/en/players/b684a484/Jordan-Pefok
+2024-2025,2025,Union Berlin,Bundesliga,Josip Juranović,CRO,"DF,MF",28,1995.0,12.9,0.0,6.0,2.0,33.3,0.47,0.16,0.0,0.0,24.8,0.0,0.0,1.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/0a084b35/Josip-Juranovic
+2024-2025,2025,Union Berlin,Bundesliga,Jérôme Roussillon,FRA,"DF,MF",31,1993.0,1.5,0.0,2.0,0.0,0.0,1.32,0.0,0.0,,20.3,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/13203c45/Jerome-Roussillon
+2024-2025,2025,Union Berlin,Bundesliga,Kevin Vogt,GER,DF,32,1991.0,15.2,1.0,0.0,0.0,,0.0,0.0,,,,1.0,1.0,0.0,0.8,0.0,,0.2,0.0,https://fbref.com/en/players/1d8e9add/Kevin-Vogt
+2024-2025,2025,Union Berlin,Bundesliga,Kevin Volland,GER,"FW,MF",32,1992.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/64f69877/Kevin-Volland
+2024-2025,2025,Union Berlin,Bundesliga,Leopold Querfeld,AUT,DF,20,2003.0,19.4,2.0,16.0,4.0,25.0,0.82,0.21,0.13,0.5,14.1,0.0,0.0,0.0,1.1,1.1,0.07,0.9,0.9,https://fbref.com/en/players/9fd158d6/Leopold-Querfeld
+2024-2025,2025,Union Berlin,Bundesliga,Lucas Tousart,FRA,MF,27,1997.0,6.2,0.0,9.0,5.0,55.6,1.44,0.8,0.0,0.0,19.2,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/71ec39ef/Lucas-Tousart
+2024-2025,2025,Union Berlin,Bundesliga,László Bénes,SVK,"MF,FW",26,1997.0,6.5,2.0,19.0,7.0,36.8,2.9,1.07,0.11,0.29,22.1,0.0,0.0,2.0,0.9,0.9,0.05,1.1,1.1,https://fbref.com/en/players/fe888e39/Laszlo-Benes
+2024-2025,2025,Union Berlin,Bundesliga,Marin Ljubicic,CRO,"FW,MF",22,2002.0,3.1,1.0,2.0,1.0,50.0,0.64,0.32,0.5,1.0,17.7,0.0,0.0,0.0,0.4,0.4,0.22,0.6,0.6,https://fbref.com/en/players/774b7f08/Marin-Ljubicic
+2024-2025,2025,Union Berlin,Bundesliga,Rani Khedira,GER,MF,30,1994.0,30.3,1.0,14.0,1.0,7.1,0.46,0.03,0.07,1.0,18.7,0.0,0.0,0.0,1.4,1.4,0.1,-0.4,-0.4,https://fbref.com/en/players/59e4b92e/Rani-Khedira
+2024-2025,2025,Union Berlin,Bundesliga,Robert Skov,DEN,"DF,MF",28,1996.0,9.5,2.0,16.0,5.0,31.3,1.69,0.53,0.06,0.2,22.4,1.0,1.0,2.0,1.7,0.9,0.06,0.3,0.1,https://fbref.com/en/players/ff98492b/Robert-Skov
+2024-2025,2025,Union Berlin,Bundesliga,Robin Gosens,GER,DF,30,1994.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,23.6,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/2d970560/Robin-Gosens
+2024-2025,2025,Union Berlin,Bundesliga,Tim Skarke,GER,"FW,MF",27,1996.0,12.9,0.0,20.0,9.0,45.0,1.55,0.7,0.0,0.0,18.5,0.0,0.0,0.0,2.1,2.1,0.1,-2.1,-2.1,https://fbref.com/en/players/65857fdf/Tim-Skarke
+2024-2025,2025,Union Berlin,Bundesliga,Tom Rothe,GER,"DF,MF",19,2004.0,18.6,3.0,23.0,9.0,39.1,1.24,0.49,0.13,0.33,11.7,0.0,0.0,0.0,1.8,1.8,0.08,1.2,1.2,https://fbref.com/en/players/90c1f9a4/Tom-Rothe
+2024-2025,2025,Union Berlin,Bundesliga,Yorbe Vertessen,BEL,"MF,FW",23,2001.0,8.0,1.0,27.0,5.0,18.5,3.38,0.63,0.04,0.2,20.5,0.0,0.0,0.0,1.3,1.3,0.05,-0.3,-0.3,https://fbref.com/en/players/e8ef59da/Yorbe-Vertessen
+2024-2025,2025,Werder Bremen,Bundesliga,Amos Pieper,GER,DF,26,1998.0,16.6,0.0,7.0,1.0,14.3,0.42,0.06,0.0,0.0,13.9,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/526ea7cc/Amos-Pieper
+2024-2025,2025,Werder Bremen,Bundesliga,André Silva,POR,FW,28,1995.0,4.2,1.0,12.0,5.0,41.7,2.88,1.2,0.0,0.0,16.6,1.0,2.0,0.0,2.6,1.0,0.08,-1.6,-1.0,https://fbref.com/en/players/3effaa34/Andre-Silva
+2024-2025,2025,Werder Bremen,Bundesliga,Anthony Jung,GER,DF,32,1991.0,21.1,0.0,1.0,0.0,0.0,0.05,0.0,0.0,,29.2,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/de838f86/Anthony-Jung
+2024-2025,2025,Werder Bremen,Bundesliga,Derrick Köhn,GER,"DF,FW",25,1999.0,14.9,2.0,13.0,4.0,30.8,0.87,0.27,0.15,0.5,15.7,0.0,0.0,0.0,0.7,0.7,0.06,1.3,1.3,https://fbref.com/en/players/b735b590/Derrick-Kohn
+2024-2025,2025,Werder Bremen,Bundesliga,Felix Agu,NGA,DF,24,1999.0,19.5,3.0,9.0,4.0,44.4,0.46,0.21,0.33,0.75,13.3,0.0,0.0,0.0,1.4,1.4,0.15,1.6,1.6,https://fbref.com/en/players/cb6d81b3/Felix-Agu
+2024-2025,2025,Werder Bremen,Bundesliga,Issa Kaboré,BFA,"DF,FW",23,2001.0,3.4,0.0,7.0,0.0,0.0,2.05,0.0,0.0,,13.4,0.0,0.0,0.0,0.7,0.7,0.1,-0.7,-0.7,https://fbref.com/en/players/c066d1a5/Issa-Kabore
+2024-2025,2025,Werder Bremen,Bundesliga,Jens Stage,DEN,MF,27,1996.0,24.5,10.0,44.0,15.0,34.1,1.8,0.61,0.23,0.67,12.7,0.0,0.0,0.0,7.2,7.2,0.16,2.8,2.8,https://fbref.com/en/players/1fffae99/Jens-Stage
+2024-2025,2025,Werder Bremen,Bundesliga,Julián Malatini,ARG,DF,23,2001.0,5.0,1.0,3.0,1.0,33.3,0.59,0.2,0.33,1.0,7.3,0.0,0.0,0.0,0.2,0.2,0.08,0.8,0.8,https://fbref.com/en/players/8b84b707/Julian-Malatini
+2024-2025,2025,Werder Bremen,Bundesliga,Justin Njinmah,GER,"FW,MF",23,2000.0,10.6,3.0,31.0,8.0,25.8,2.93,0.76,0.1,0.38,14.6,0.0,0.0,0.0,3.7,3.7,0.12,-0.7,-0.7,https://fbref.com/en/players/a45241d5/Justin-Njinmah
+2024-2025,2025,Werder Bremen,Bundesliga,Keke Maximilian Topp,GER,"FW,MF",20,2004.0,2.8,2.0,7.0,4.0,57.1,2.5,1.43,0.29,0.5,12.9,0.0,0.0,0.0,1.0,1.0,0.14,1.0,1.0,https://fbref.com/en/players/ebb32f3a/Keke-Maximilian-Topp
+2024-2025,2025,Werder Bremen,Bundesliga,Leonardo Bittencourt,GER,MF,30,1993.0,10.9,2.0,27.0,9.0,33.3,2.47,0.82,0.07,0.22,21.6,0.0,0.0,1.0,1.6,1.6,0.06,0.4,0.4,https://fbref.com/en/players/dc62fbee/Leonardo-Bittencourt
+2024-2025,2025,Werder Bremen,Bundesliga,Marco Friedl,AUT,DF,26,1998.0,24.0,0.0,4.0,3.0,75.0,0.17,0.12,0.0,0.0,14.1,0.0,0.0,0.0,0.5,0.5,0.11,-0.5,-0.5,https://fbref.com/en/players/f86ad3f5/Marco-Friedl
+2024-2025,2025,Werder Bremen,Bundesliga,Marco Grüll,AUT,"FW,MF",26,1998.0,13.1,6.0,25.0,10.0,40.0,1.91,0.76,0.24,0.6,15.9,0.0,0.0,1.0,4.0,4.0,0.16,2.0,2.0,https://fbref.com/en/players/8babb812/Marco-Grull
+2024-2025,2025,Werder Bremen,Bundesliga,Marvin Ducksch,GER,FW,30,1994.0,26.9,8.0,70.0,27.0,38.6,2.61,1.0,0.1,0.26,17.3,1.0,2.0,8.0,10.1,8.5,0.12,-2.1,-1.5,https://fbref.com/en/players/638a4d71/Marvin-Ducksch
+2024-2025,2025,Werder Bremen,Bundesliga,Michael Zetterer,GER,GK,29,1995.0,34.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9b688ae1/Michael-Zetterer
+2024-2025,2025,Werder Bremen,Bundesliga,Miloš Veljković,SRB,DF,28,1995.0,11.4,0.0,2.0,1.0,50.0,0.17,0.09,0.0,0.0,2.1,0.0,0.0,0.0,0.6,0.6,0.28,-0.6,-0.6,https://fbref.com/en/players/a5ae8f8e/Milos-Veljkovic
+2024-2025,2025,Werder Bremen,Bundesliga,Mitchell Weiser,GER,"DF,MF",30,1994.0,31.9,5.0,43.0,15.0,34.9,1.35,0.47,0.12,0.33,14.3,0.0,0.0,0.0,5.4,5.4,0.13,-0.4,-0.4,https://fbref.com/en/players/30c220c3/Mitchell-Weiser
+2024-2025,2025,Werder Bremen,Bundesliga,Niklas Stark,GER,DF,29,1995.0,23.4,0.0,12.0,3.0,25.0,0.51,0.13,0.0,0.0,15.9,0.0,0.0,0.0,1.1,1.1,0.09,-1.1,-1.1,https://fbref.com/en/players/aad48be9/Niklas-Stark
+2024-2025,2025,Werder Bremen,Bundesliga,Oliver Burke,SCO,FW,27,1997.0,10.1,5.0,35.0,12.0,34.3,3.47,1.19,0.14,0.42,13.4,0.0,0.0,0.0,4.1,4.1,0.12,0.9,0.9,https://fbref.com/en/players/f631c17f/Oliver-Burke
+2024-2025,2025,Werder Bremen,Bundesliga,Olivier Deman,BEL,DF,24,2000.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/13210854/Olivier-Deman
+2024-2025,2025,Werder Bremen,Bundesliga,Romano Schmid,AUT,MF,24,2000.0,31.5,5.0,47.0,13.0,27.7,1.49,0.41,0.09,0.31,18.1,1.0,1.0,2.0,4.3,3.5,0.07,0.7,0.5,https://fbref.com/en/players/220ace7e/Romano-Schmid
+2024-2025,2025,Werder Bremen,Bundesliga,Senne Lynen,BEL,MF,25,1999.0,30.4,0.0,24.0,3.0,12.5,0.79,0.1,0.0,0.0,22.0,0.0,0.0,0.0,1.1,1.1,0.05,-1.1,-1.1,https://fbref.com/en/players/0ed60738/Senne-Lynen
+2024-2025,2025,Werder Bremen,Bundesliga,Skelly Alvero,FRA,MF,22,2002.0,2.6,0.0,1.0,0.0,0.0,0.38,0.0,0.0,,14.8,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/add37c13/Skelly-Alvero
+2024-2025,2025,Wolfsburg,Bundesliga,Andreas Skov Olsen,DEN,"FW,MF",24,1999.0,5.9,1.0,7.0,1.0,14.3,1.18,0.17,0.14,1.0,14.2,0.0,0.0,0.0,0.8,0.8,0.12,0.2,0.2,https://fbref.com/en/players/c50cee19/Andreas-Skov-Olsen
+2024-2025,2025,Wolfsburg,Bundesliga,Aster Vranckx,BEL,MF,21,2002.0,6.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f86cd5df/Aster-Vranckx
+2024-2025,2025,Wolfsburg,Bundesliga,Bence Dárdai,HUN,MF,18,2006.0,14.5,1.0,11.0,1.0,9.1,0.76,0.07,0.09,1.0,14.8,0.0,0.0,0.0,1.0,1.0,0.1,0.0,0.0,https://fbref.com/en/players/dcb6f03c/Bence-Dardai
+2024-2025,2025,Wolfsburg,Bundesliga,Cedric Zesiger,SUI,DF,26,1998.0,5.8,0.0,2.0,1.0,50.0,0.34,0.17,0.0,0.0,25.0,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/2bab583c/Cedric-Zesiger
+2024-2025,2025,Wolfsburg,Bundesliga,David Odogu,GER,DF,18,2006.0,2.2,0.0,2.0,0.0,0.0,0.92,0.0,0.0,,8.8,0.0,0.0,0.0,0.2,0.2,0.11,-0.2,-0.2,https://fbref.com/en/players/6a58d68c/David-Odogu
+2024-2025,2025,Wolfsburg,Bundesliga,Denis Vavro,SVK,DF,28,1996.0,27.3,2.0,25.0,6.0,24.0,0.91,0.22,0.08,0.33,21.7,0.0,0.0,3.0,1.4,1.4,0.05,0.6,0.6,https://fbref.com/en/players/08990838/Denis-Vavro
+2024-2025,2025,Wolfsburg,Bundesliga,Jakub Kamiński,POL,"DF,MF",22,2002.0,12.6,0.0,15.0,3.0,20.0,1.19,0.24,0.0,0.0,17.2,0.0,0.0,0.0,0.9,0.9,0.06,-0.9,-0.9,https://fbref.com/en/players/202b3b68/Jakub-Kaminski
+2024-2025,2025,Wolfsburg,Bundesliga,Joakim Mæhle,DEN,DF,27,1997.0,24.3,3.0,18.0,7.0,38.9,0.74,0.29,0.17,0.43,17.6,0.0,0.0,0.0,2.0,2.0,0.11,1.0,1.0,https://fbref.com/en/players/c459a650/Joakim-Maehle
+2024-2025,2025,Wolfsburg,Bundesliga,Jonas Wind,DEN,"FW,MF",25,1999.0,21.8,9.0,38.0,11.0,28.9,1.74,0.5,0.21,0.73,13.4,1.0,2.0,0.0,5.7,4.0,0.1,3.3,4.0,https://fbref.com/en/players/2077ae86/Jonas-Wind
+2024-2025,2025,Wolfsburg,Bundesliga,Kamil Grabara,POL,GK,25,1999.0,28.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/62182b1d/Kamil-Grabara
+2024-2025,2025,Wolfsburg,Bundesliga,Kevin Behrens,GER,FW,33,1991.0,1.9,1.0,9.0,3.0,33.3,4.76,1.59,0.11,0.33,11.0,0.0,0.0,0.0,2.3,2.3,0.26,-1.3,-1.3,https://fbref.com/en/players/30ae134d/Kevin-Behrens
+2024-2025,2025,Wolfsburg,Bundesliga,Kevin Paredes,USA,DF,21,2003.0,1.4,0.0,4.0,0.0,0.0,2.93,0.0,0.0,,20.6,0.0,0.0,0.0,0.4,0.4,0.09,-0.4,-0.4,https://fbref.com/en/players/5c50fdbc/Kevin-Paredes
+2024-2025,2025,Wolfsburg,Bundesliga,Kilian Fischer,GER,DF,23,2000.0,25.5,1.0,6.0,1.0,16.7,0.24,0.04,0.17,1.0,20.5,0.0,0.0,0.0,0.3,0.3,0.05,0.7,0.7,https://fbref.com/en/players/79f7302a/Kilian-Fischer
+2024-2025,2025,Wolfsburg,Bundesliga,Konstantinos Koulierakis,GRE,DF,20,2003.0,27.4,0.0,22.0,3.0,13.6,0.8,0.11,0.0,0.0,16.4,0.0,0.0,0.0,1.0,1.0,0.04,-1.0,-1.0,https://fbref.com/en/players/cba21b0d/Konstantinos-Koulierakis
+2024-2025,2025,Wolfsburg,Bundesliga,Lovro Majer,CRO,MF,26,1998.0,3.4,2.0,6.0,4.0,66.7,1.78,1.18,0.17,0.25,21.7,1.0,1.0,0.0,1.4,0.6,0.1,0.6,0.4,https://fbref.com/en/players/fc46aab1/Lovro-Majer
+2024-2025,2025,Wolfsburg,Bundesliga,Lukas Nmecha,GER,"FW,MF",25,1998.0,5.2,3.0,20.0,9.0,45.0,3.85,1.73,0.15,0.33,14.2,0.0,0.0,0.0,4.5,4.5,0.23,-1.5,-1.5,https://fbref.com/en/players/0cc5f4a5/Lukas-Nmecha
+2024-2025,2025,Wolfsburg,Bundesliga,Mads Roerslev,DEN,DF,25,1999.0,3.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/57c94db2/Mads-Roerslev
+2024-2025,2025,Wolfsburg,Bundesliga,Marius Müller,GER,GK,31,1993.0,5.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/04ac779b/Marius-Muller
+2024-2025,2025,Wolfsburg,Bundesliga,Mattias Svanberg,SWE,MF,25,1999.0,13.5,3.0,21.0,7.0,33.3,1.55,0.52,0.14,0.43,16.4,0.0,0.0,0.0,3.6,3.6,0.17,-0.6,-0.6,https://fbref.com/en/players/92d83c27/Mattias-Svanberg
+2024-2025,2025,Wolfsburg,Bundesliga,Maximilian Arnold,GER,MF,30,1994.0,26.2,3.0,27.0,12.0,44.4,1.03,0.46,0.11,0.25,28.9,0.0,0.0,9.0,0.9,0.9,0.03,2.1,2.1,https://fbref.com/en/players/86e119e0/Maximilian-Arnold
+2024-2025,2025,Wolfsburg,Bundesliga,Mohamed Amoura,ALG,FW,24,2000.0,27.4,10.0,73.0,25.0,34.2,2.66,0.91,0.11,0.32,16.8,2.0,2.0,0.0,8.7,7.2,0.1,1.3,0.8,https://fbref.com/en/players/6597f8b6/Mohamed-Amoura
+2024-2025,2025,Wolfsburg,Bundesliga,Patrick Wimmer,AUT,"MF,FW",23,2001.0,19.7,3.0,41.0,10.0,24.4,2.08,0.51,0.07,0.3,17.7,0.0,0.0,1.0,3.7,3.7,0.09,-0.7,-0.7,https://fbref.com/en/players/cb11b429/Patrick-Wimmer
+2024-2025,2025,Wolfsburg,Bundesliga,Ridle Baku,GER,"FW,MF",26,1998.0,13.0,2.0,18.0,6.0,33.3,1.38,0.46,0.11,0.33,19.9,0.0,0.0,0.0,1.5,1.5,0.08,0.5,0.5,https://fbref.com/en/players/442b56fa/Ridle-Baku
+2024-2025,2025,Wolfsburg,Bundesliga,Salih Özcan,TUR,MF,26,1998.0,3.9,0.0,2.0,0.0,0.0,0.51,0.0,0.0,,24.6,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/15413fa5/Salih-Ozcan
+2024-2025,2025,Wolfsburg,Bundesliga,Sebastiaan Bornauw,BEL,DF,25,1999.0,8.8,2.0,8.0,3.0,37.5,0.91,0.34,0.25,0.67,7.6,0.0,0.0,0.0,1.2,1.2,0.15,0.8,0.8,https://fbref.com/en/players/01834aa0/Sebastiaan-Bornauw
+2024-2025,2025,Wolfsburg,Bundesliga,Tiago Tomás,POR,"FW,MF",22,2002.0,20.9,6.0,42.0,20.0,47.6,2.01,0.96,0.14,0.3,16.0,0.0,0.0,0.0,5.4,5.4,0.13,0.6,0.6,https://fbref.com/en/players/b492126a/Tiago-Tomas
+2024-2025,2025,Wolfsburg,Bundesliga,Yannick Gerhardt,GER,"MF,DF",30,1994.0,16.9,1.0,15.0,4.0,26.7,0.89,0.24,0.07,0.25,15.0,0.0,0.0,0.0,1.2,1.2,0.08,-0.2,-0.2,https://fbref.com/en/players/62ab9184/Yannick-Gerhardt

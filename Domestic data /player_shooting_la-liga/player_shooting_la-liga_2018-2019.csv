@@ -1,0 +1,545 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2018-2019,2019,Alavés,La Liga,Adrián Marín,ESP,"DF,MF",21,1997.0,3.2,0.0,2.0,0.0,0.0,0.62,0.0,0.0,,10.1,0.0,0.0,0.0,0.3,0.3,0.13,-0.3,-0.3,https://fbref.com/en/players/b7f2edff/Adrian-Marin
+2018-2019,2019,Alavés,La Liga,Alejandro Blanco,ESP,"FW,MF",19,1998.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c4dce677/Alejandro-Blanco
+2018-2019,2019,Alavés,La Liga,Antonio Sivera,ESP,GK,21,1996.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9970da54/Antonio-Sivera
+2018-2019,2019,Alavés,La Liga,Borja Bastón,ESP,FW,25,1992.0,16.0,5.0,33.0,9.0,27.3,2.06,0.56,0.15,0.56,11.3,0.0,0.0,0.0,6.2,6.2,0.19,-1.2,-1.2,https://fbref.com/en/players/8c44e37b/Borja-Baston
+2018-2019,2019,Alavés,La Liga,Burgui,ESP,"MF,FW",24,1993.0,6.2,1.0,8.0,2.0,25.0,1.3,0.32,0.13,0.5,24.0,0.0,0.0,0.0,0.8,0.8,0.1,0.2,0.2,https://fbref.com/en/players/45e304c8/Burgui
+2018-2019,2019,Alavés,La Liga,Carlos Vigaray,ESP,DF,23,1994.0,7.2,0.0,1.0,0.0,0.0,0.14,0.0,0.0,,27.7,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/f69d934e/Carlos-Vigaray
+2018-2019,2019,Alavés,La Liga,Daniel Torres,COL,MF,28,1989.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/87882adc/Daniel-Torres
+2018-2019,2019,Alavés,La Liga,Darko Brašanac,SRB,MF,26,1992.0,17.6,0.0,9.0,1.0,11.1,0.51,0.06,0.0,0.0,16.6,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/4accb7e0/Darko-Brasanac
+2018-2019,2019,Alavés,La Liga,Diego Rolán,URU,"MF,FW",25,1993.0,3.3,0.0,8.0,2.0,25.0,2.42,0.6,0.0,0.0,11.2,0.0,0.0,0.0,0.9,0.9,0.12,-0.9,-0.9,https://fbref.com/en/players/d1491e00/Diego-Rolan
+2018-2019,2019,Alavés,La Liga,Fernando Pacheco,ESP,GK,26,1992.0,35.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/97852360/Fernando-Pacheco
+2018-2019,2019,Alavés,La Liga,Guillermo Maripán,CHI,DF,24,1994.0,22.3,2.0,15.0,4.0,26.7,0.67,0.18,0.13,0.5,9.7,0.0,0.0,0.0,2.5,2.5,0.17,-0.5,-0.5,https://fbref.com/en/players/d9764034/Guillermo-Maripan
+2018-2019,2019,Alavés,La Liga,Ibai Gómez,ESP,"MF,FW",28,1989.0,16.1,3.0,41.0,10.0,24.4,2.55,0.62,0.07,0.3,22.4,0.0,1.0,4.0,3.3,2.5,0.06,-0.3,0.5,https://fbref.com/en/players/9d2a3d5f/Ibai-Gomez
+2018-2019,2019,Alavés,La Liga,John Guidetti,SWE,FW,26,1992.0,7.0,2.0,10.0,5.0,50.0,1.43,0.71,0.2,0.4,13.4,0.0,0.0,0.0,1.4,1.4,0.14,0.6,0.6,https://fbref.com/en/players/99bebd12/John-Guidetti
+2018-2019,2019,Alavés,La Liga,Jonathan Calleri,ARG,FW,24,1993.0,31.9,9.0,78.0,18.0,23.1,2.45,0.56,0.09,0.39,15.1,2.0,2.0,0.0,8.5,6.9,0.09,0.5,0.1,https://fbref.com/en/players/6922f806/Jonathan-Calleri
+2018-2019,2019,Alavés,La Liga,Jony,ESP,"MF,FW",27,1991.0,33.0,5.0,55.0,23.0,41.8,1.67,0.7,0.09,0.22,21.9,0.0,0.0,10.0,4.6,4.6,0.08,0.4,0.4,https://fbref.com/en/players/244f57b9/Jony
+2018-2019,2019,Alavés,La Liga,Manu García,ESP,MF,32,1986.0,25.9,1.0,28.0,5.0,17.9,1.08,0.19,0.04,0.2,17.1,0.0,0.0,0.0,2.9,2.9,0.1,-1.9,-1.9,https://fbref.com/en/players/05a4465d/Manu-Garcia
+2018-2019,2019,Alavés,La Liga,Martin Agirregabiria,ESP,DF,22,1996.0,22.6,0.0,1.0,0.0,0.0,0.04,0.0,0.0,,23.8,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/355c883a/Martin-Agirregabiria
+2018-2019,2019,Alavés,La Liga,Patrick Twumasi,GHA,"MF,FW",24,1994.0,1.9,0.0,3.0,2.0,66.7,1.59,1.06,0.0,0.0,17.4,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/e3993b65/Patrick-Twumasi
+2018-2019,2019,Alavés,La Liga,Rodrigo Ely,BRA,DF,24,1993.0,4.8,0.0,2.0,1.0,50.0,0.42,0.21,0.0,0.0,13.2,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/fd47b4f2/Rodrigo-Ely
+2018-2019,2019,Alavés,La Liga,Rubén Duarte,ESP,DF,22,1995.0,30.8,0.0,23.0,8.0,34.8,0.75,0.26,0.0,0.0,26.8,0.0,0.0,0.0,0.7,0.7,0.03,-0.7,-0.7,https://fbref.com/en/players/1fe0492d/Ruben-Duarte
+2018-2019,2019,Alavés,La Liga,Rubén Sobrino,ESP,"FW,MF",26,1992.0,10.7,3.0,20.0,6.0,30.0,1.87,0.56,0.15,0.5,16.0,0.0,0.0,0.0,1.9,1.9,0.09,1.1,1.1,https://fbref.com/en/players/19b776e9/Ruben-Sobrino
+2018-2019,2019,Alavés,La Liga,Takashi Inui,JPN,"MF,FW",30,1988.0,9.2,2.0,16.0,5.0,31.3,1.74,0.54,0.13,0.4,19.9,0.0,0.0,0.0,2.2,2.2,0.14,-0.2,-0.2,https://fbref.com/en/players/61bd33d0/Takashi-Inui
+2018-2019,2019,Alavés,La Liga,Tomás Pina Isla,ESP,MF,30,1987.0,26.0,2.0,12.0,2.0,16.7,0.46,0.08,0.17,1.0,17.1,0.0,0.0,0.0,1.4,1.4,0.12,0.6,0.6,https://fbref.com/en/players/e54bd0a2/Tomas-Pina-Isla
+2018-2019,2019,Alavés,La Liga,Víctor Laguardia,ESP,DF,28,1989.0,36.0,1.0,17.0,4.0,23.5,0.47,0.11,0.06,0.25,13.0,0.0,0.0,1.0,1.7,1.7,0.1,-0.7,-0.7,https://fbref.com/en/players/b7c99b9b/Victor-Laguardia
+2018-2019,2019,Alavés,La Liga,Wakaso,GHA,MF,28,1990.0,18.5,1.0,31.0,6.0,19.4,1.67,0.32,0.03,0.17,26.9,0.0,0.0,1.0,1.2,1.2,0.04,-0.2,-0.2,https://fbref.com/en/players/999908af/Wakaso
+2018-2019,2019,Alavés,La Liga,Ximo Navarro,ESP,DF,28,1990.0,28.1,2.0,13.0,3.0,23.1,0.46,0.11,0.15,0.67,19.8,0.0,0.0,0.0,0.7,0.7,0.05,1.3,1.3,https://fbref.com/en/players/8db394aa/Ximo-Navarro
+2018-2019,2019,Athletic Club,La Liga,Ander Capa,ESP,"DF,FW",26,1992.0,18.2,0.0,9.0,2.0,22.2,0.49,0.11,0.0,0.0,16.3,0.0,0.0,0.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/37f1cf47/Ander-Capa
+2018-2019,2019,Athletic Club,La Liga,Ander Iturraspe,ESP,MF,29,1989.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6dce77a5/Ander-Iturraspe
+2018-2019,2019,Athletic Club,La Liga,Aritz Aduriz,ESP,FW,37,1981.0,10.5,2.0,17.0,9.0,52.9,1.62,0.86,0.0,0.0,15.0,2.0,2.0,0.0,3.3,1.8,0.1,-1.3,-1.8,https://fbref.com/en/players/293211e1/Aritz-Aduriz
+2018-2019,2019,Athletic Club,La Liga,Beñat Etxebarria,ESP,MF,31,1987.0,22.6,1.0,15.0,3.0,20.0,0.66,0.13,0.07,0.33,27.5,0.0,0.0,3.0,0.5,0.5,0.03,0.5,0.5,https://fbref.com/en/players/b037bd4f/Benat-Etxebarria
+2018-2019,2019,Athletic Club,La Liga,Cristian Ganea,ROU,DF,26,1992.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/baf5665c/Cristian-Ganea
+2018-2019,2019,Athletic Club,La Liga,Dani García,ESP,MF,28,1990.0,27.5,0.0,2.0,0.0,0.0,0.07,0.0,0.0,,30.7,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/240d3a0b/Dani-Garcia
+2018-2019,2019,Athletic Club,La Liga,Gorka Guruzeta,ESP,"MF,FW",21,1996.0,0.6,0.0,1.0,0.0,0.0,1.8,0.0,0.0,,8.6,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/6b5ea2f4/Gorka-Guruzeta
+2018-2019,2019,Athletic Club,La Liga,Iago Herrerín,ESP,GK,30,1988.0,31.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9109185e/Iago-Herrerin
+2018-2019,2019,Athletic Club,La Liga,Ibai Gómez,ESP,FW,28,1989.0,6.4,0.0,9.0,3.0,33.3,1.4,0.47,0.0,0.0,22.5,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/9d2a3d5f/Ibai-Gomez
+2018-2019,2019,Athletic Club,La Liga,Iker Muniain,ESP,"MF,FW",25,1992.0,26.5,7.0,24.0,11.0,45.8,0.91,0.42,0.25,0.55,15.6,1.0,1.0,0.0,7.1,6.3,0.26,-0.1,-0.3,https://fbref.com/en/players/c05dfb74/Iker-Muniain
+2018-2019,2019,Athletic Club,La Liga,Iñaki Williams,GHA,FW,24,1994.0,33.6,13.0,75.0,33.0,44.0,2.23,0.98,0.17,0.39,13.6,0.0,0.0,0.0,13.1,13.1,0.17,-0.1,-0.1,https://fbref.com/en/players/6a99e0b1/Inaki-Williams
+2018-2019,2019,Athletic Club,La Liga,Iñigo Córdoba,ESP,"FW,MF",21,1997.0,14.7,0.0,22.0,7.0,31.8,1.5,0.48,0.0,0.0,20.5,0.0,0.0,0.0,1.3,1.3,0.06,-1.3,-1.3,https://fbref.com/en/players/49ea92be/Inigo-Cordoba
+2018-2019,2019,Athletic Club,La Liga,Iñigo Lekue,ESP,DF,25,1993.0,2.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/59b7d823/Inigo-Lekue
+2018-2019,2019,Athletic Club,La Liga,Iñigo Martínez,ESP,DF,27,1991.0,32.2,0.0,25.0,4.0,16.0,0.78,0.12,0.0,0.0,18.1,0.0,0.0,2.0,2.1,2.1,0.08,-2.1,-2.1,https://fbref.com/en/players/3fc45c73/Inigo-Martinez
+2018-2019,2019,Athletic Club,La Liga,Kenan Kodro,BIH,"FW,MF",24,1993.0,1.8,1.0,4.0,1.0,25.0,2.24,0.56,0.25,1.0,17.9,0.0,0.0,0.0,0.2,0.2,0.05,0.8,0.8,https://fbref.com/en/players/e82d2807/Kenan-Kodro
+2018-2019,2019,Athletic Club,La Liga,Markel Susaeta,ESP,"FW,MF",30,1987.0,15.3,1.0,15.0,6.0,40.0,0.98,0.39,0.07,0.17,19.6,0.0,0.0,1.0,0.7,0.7,0.05,0.3,0.3,https://fbref.com/en/players/6fd1ba62/Markel-Susaeta
+2018-2019,2019,Athletic Club,La Liga,Mikel Balenziaga,ESP,DF,30,1988.0,5.8,0.0,1.0,0.0,0.0,0.17,0.0,0.0,,29.6,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/1fe67e86/Mikel-Balenziaga
+2018-2019,2019,Athletic Club,La Liga,Mikel Rico,ESP,MF,33,1984.0,2.7,0.0,3.0,1.0,33.3,1.12,0.37,0.0,0.0,12.6,0.0,0.0,0.0,0.3,0.3,0.09,-0.3,-0.3,https://fbref.com/en/players/def69cd0/Mikel-Rico
+2018-2019,2019,Athletic Club,La Liga,Mikel San José,ESP,MF,29,1989.0,19.3,0.0,12.0,3.0,25.0,0.62,0.16,0.0,0.0,18.3,0.0,0.0,0.0,1.0,1.0,0.08,-1.0,-1.0,https://fbref.com/en/players/003a5c72/Mikel-San-Jose
+2018-2019,2019,Athletic Club,La Liga,Peru Nolaskoain,ESP,DF,19,1998.0,5.2,2.0,4.0,3.0,75.0,0.78,0.58,0.5,0.67,13.9,0.0,0.0,0.0,0.4,0.4,0.11,1.6,1.6,https://fbref.com/en/players/857cb4f3/Peru-Nolaskoain
+2018-2019,2019,Athletic Club,La Liga,Raúl García,ESP,"MF,FW",32,1986.0,26.3,9.0,77.0,31.0,40.3,2.93,1.18,0.09,0.23,17.6,2.0,4.0,0.0,8.7,5.4,0.07,0.3,1.6,https://fbref.com/en/players/b418dbd4/Raul-Garcia
+2018-2019,2019,Athletic Club,La Liga,Unai López,ESP,MF,22,1995.0,3.6,0.0,4.0,1.0,25.0,1.1,0.27,0.0,0.0,22.5,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/88050721/Unai-Lopez
+2018-2019,2019,Athletic Club,La Liga,Unai Núñez,ESP,DF,21,1997.0,11.8,0.0,12.0,3.0,25.0,1.02,0.25,0.0,0.0,11.6,0.0,0.0,0.0,1.1,1.1,0.09,-1.1,-1.1,https://fbref.com/en/players/be170419/Unai-Nunez
+2018-2019,2019,Athletic Club,La Liga,Unai Simón,ESP,GK,21,1997.0,7.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5dcf3e90/Unai-Simon
+2018-2019,2019,Athletic Club,La Liga,Yeray Álvarez,ESP,DF,23,1995.0,29.0,0.0,11.0,3.0,27.3,0.38,0.1,0.0,0.0,10.0,0.0,0.0,0.0,1.3,1.0,0.09,-1.3,-1.0,https://fbref.com/en/players/3ecc11d8/Yeray-Alvarez
+2018-2019,2019,Athletic Club,La Liga,Yuri Berchiche,ESP,"DF,FW",28,1990.0,34.7,2.0,29.0,6.0,20.7,0.84,0.17,0.07,0.33,21.2,0.0,0.0,0.0,1.2,1.2,0.04,0.8,0.8,https://fbref.com/en/players/b6e50615/Yuri-Berchiche
+2018-2019,2019,Athletic Club,La Liga,Óscar de Marcos,ESP,"DF,FW",29,1989.0,26.9,1.0,9.0,2.0,22.2,0.33,0.07,0.11,0.5,11.8,0.0,0.0,0.0,1.3,1.3,0.14,-0.3,-0.3,https://fbref.com/en/players/9f323c71/Oscar-de-Marcos
+2018-2019,2019,Atlético Madrid,La Liga,Andrés Solano,COL,DF,20,1998.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c8764028/Andres-Solano
+2018-2019,2019,Atlético Madrid,La Liga,Antoine Griezmann,FRA,"FW,MF",27,1991.0,35.5,15.0,110.0,42.0,38.2,3.1,1.18,0.11,0.29,19.8,3.0,3.0,16.0,13.9,11.6,0.11,1.1,0.4,https://fbref.com/en/players/df69b544/Antoine-Griezmann
+2018-2019,2019,Atlético Madrid,La Liga,Antonio Adán,ESP,GK,31,1987.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/65d62814/Antonio-Adan
+2018-2019,2019,Atlético Madrid,La Liga,Borja Garcés,ESP,FW,18,1999.0,0.2,1.0,3.0,1.0,33.3,13.5,4.5,0.33,1.0,18.3,0.0,0.0,0.0,0.5,0.5,0.15,0.5,0.5,https://fbref.com/en/players/bc39454c/Borja-Garces
+2018-2019,2019,Atlético Madrid,La Liga,Carlos Isaac,ESP,DF,20,1998.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,10.7,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/3e5a168c/Carlos-Isaac
+2018-2019,2019,Atlético Madrid,La Liga,Diego Costa,ESP,FW,29,1988.0,12.4,2.0,16.0,10.0,62.5,1.29,0.81,0.13,0.2,14.6,0.0,0.0,0.0,1.7,1.7,0.11,0.3,0.3,https://fbref.com/en/players/a190d597/Diego-Costa
+2018-2019,2019,Atlético Madrid,La Liga,Diego Godín,URU,DF,32,1986.0,27.9,3.0,14.0,8.0,57.1,0.5,0.29,0.21,0.38,7.8,0.0,0.0,0.0,2.6,2.6,0.18,0.4,0.4,https://fbref.com/en/players/fc4f85b1/Diego-Godin
+2018-2019,2019,Atlético Madrid,La Liga,Filipe Luís,BRA,DF,32,1985.0,22.6,2.0,10.0,6.0,60.0,0.44,0.27,0.2,0.33,20.6,0.0,0.0,0.0,0.8,0.8,0.08,1.2,1.2,https://fbref.com/en/players/e4ed2628/Filipe-Luis
+2018-2019,2019,Atlético Madrid,La Liga,Francisco Montero,ESP,DF,19,1999.0,4.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3e96f3e7/Francisco-Montero
+2018-2019,2019,Atlético Madrid,La Liga,Gelson Martins,POR,"FW,MF",23,1995.0,2.5,0.0,5.0,1.0,20.0,1.97,0.39,0.0,0.0,16.2,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/3ef0fa48/Gelson-Martins
+2018-2019,2019,Atlético Madrid,La Liga,Jan Oblak,SVN,GK,25,1993.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ee8508c0/Jan-Oblak
+2018-2019,2019,Atlético Madrid,La Liga,Joaquín Muñoz,ESP,FW,19,1999.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e9fbcc21/Joaquin-Munoz
+2018-2019,2019,Atlético Madrid,La Liga,José María Giménez,URU,DF,23,1995.0,19.7,0.0,15.0,3.0,20.0,0.76,0.15,0.0,0.0,13.0,0.0,0.0,0.0,1.2,1.2,0.08,-1.2,-1.2,https://fbref.com/en/players/f0da930c/Jose-Maria-Gimenez
+2018-2019,2019,Atlético Madrid,La Liga,Juanfran,ESP,DF,33,1985.0,17.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cfd8d664/Juanfran
+2018-2019,2019,Atlético Madrid,La Liga,Koke,ESP,MF,26,1992.0,28.7,3.0,21.0,6.0,28.6,0.73,0.21,0.14,0.5,20.9,0.0,0.0,1.0,1.5,1.5,0.07,1.5,1.5,https://fbref.com/en/players/55126f3b/Koke
+2018-2019,2019,Atlético Madrid,La Liga,Lucas Hernández,FRA,DF,22,1996.0,12.4,1.0,5.0,1.0,20.0,0.4,0.08,0.2,1.0,14.1,0.0,0.0,0.0,0.8,0.8,0.16,0.2,0.2,https://fbref.com/en/players/c3ee18ef/Lucas-Hernandez
+2018-2019,2019,Atlético Madrid,La Liga,Nikola Kalinić,CRO,FW,30,1988.0,7.1,2.0,9.0,5.0,55.6,1.26,0.7,0.22,0.4,11.8,0.0,0.0,0.0,1.8,1.8,0.2,0.2,0.2,https://fbref.com/en/players/d4931a5a/Nikola-Kalinic
+2018-2019,2019,Atlético Madrid,La Liga,Rodri,ESP,MF,22,1996.0,30.4,3.0,27.0,7.0,25.9,0.89,0.23,0.11,0.43,17.2,0.0,0.0,0.0,2.7,2.7,0.1,0.3,0.3,https://fbref.com/en/players/6434f10d/Rodri
+2018-2019,2019,Atlético Madrid,La Liga,Santiago Arias,COL,DF,26,1992.0,19.7,1.0,9.0,1.0,11.1,0.46,0.05,0.11,1.0,17.3,0.0,0.0,0.0,0.4,0.4,0.05,0.6,0.6,https://fbref.com/en/players/fdd60087/Santiago-Arias
+2018-2019,2019,Atlético Madrid,La Liga,Saúl Ñíguez,ESP,"MF,DF",23,1994.0,32.5,4.0,51.0,19.0,37.3,1.57,0.58,0.08,0.21,19.9,0.0,1.0,1.0,5.0,4.1,0.08,-1.0,-0.1,https://fbref.com/en/players/c14bc029/Saul-Niguez
+2018-2019,2019,Atlético Madrid,La Liga,Sergio Camello,ESP,FW,17,2001.0,0.5,1.0,3.0,1.0,33.3,6.0,2.0,0.33,1.0,10.7,0.0,0.0,0.0,0.8,0.8,0.26,0.2,0.2,https://fbref.com/en/players/873619c6/Sergio-Camello
+2018-2019,2019,Atlético Madrid,La Liga,Stefan Savić,MNE,DF,27,1991.0,15.5,0.0,7.0,0.0,0.0,0.45,0.0,0.0,,9.0,0.0,0.0,0.0,0.7,0.7,0.1,-0.7,-0.7,https://fbref.com/en/players/f6ac68c1/Stefan-Savic
+2018-2019,2019,Atlético Madrid,La Liga,Thomas Lemar,FRA,MF,22,1995.0,20.2,3.0,26.0,12.0,46.2,1.29,0.59,0.12,0.25,20.9,0.0,0.0,1.0,3.0,3.0,0.12,0.0,0.0,https://fbref.com/en/players/4dbd0916/Thomas-Lemar
+2018-2019,2019,Atlético Madrid,La Liga,Thomas Partey,GHA,MF,25,1993.0,23.0,3.0,36.0,7.0,19.4,1.57,0.3,0.08,0.43,25.3,0.0,0.0,2.0,1.5,1.5,0.04,1.5,1.5,https://fbref.com/en/players/529f49ab/Thomas-Partey
+2018-2019,2019,Atlético Madrid,La Liga,Toni Moya,ESP,DF,20,1998.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9e098912/Toni-Moya
+2018-2019,2019,Atlético Madrid,La Liga,Victor Mollejo,ESP,"FW,DF",17,2001.0,0.7,0.0,2.0,0.0,0.0,2.77,0.0,0.0,,19.8,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/23fffc06/Victor-Mollejo
+2018-2019,2019,Atlético Madrid,La Liga,Vitolo,ESP,"MF,FW",28,1989.0,8.4,0.0,8.0,1.0,12.5,0.96,0.12,0.0,0.0,17.4,0.0,0.0,0.0,0.9,0.9,0.12,-0.9,-0.9,https://fbref.com/en/players/db750822/Vitolo
+2018-2019,2019,Atlético Madrid,La Liga,Álvaro Morata,ESP,FW,25,1992.0,12.0,6.0,30.0,13.0,43.3,2.49,1.08,0.2,0.46,11.2,0.0,0.0,0.0,6.3,6.3,0.22,-0.3,-0.3,https://fbref.com/en/players/129af0db/Alvaro-Morata
+2018-2019,2019,Atlético Madrid,La Liga,Ángel Correa,ARG,"MF,FW",23,1995.0,21.3,3.0,32.0,11.0,34.4,1.5,0.52,0.09,0.27,21.4,0.0,0.0,0.0,2.2,2.2,0.07,0.8,0.8,https://fbref.com/en/players/01eb744d/Angel-Correa
+2018-2019,2019,Barcelona,La Liga,Abel Ruiz,ESP,FW,18,2000.0,0.2,0.0,1.0,1.0,100.0,4.09,4.09,0.0,0.0,13.4,0.0,0.0,0.0,0.4,0.4,0.36,-0.4,-0.4,https://fbref.com/en/players/6cbf8d0d/Abel-Ruiz
+2018-2019,2019,Barcelona,La Liga,Arthur Melo,BRA,MF,21,1996.0,15.9,0.0,6.0,4.0,66.7,0.38,0.25,0.0,0.0,21.9,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/48b3dd60/Arthur-Melo
+2018-2019,2019,Barcelona,La Liga,Arturo Vidal,CHI,MF,31,1987.0,21.4,3.0,24.0,9.0,37.5,1.12,0.42,0.13,0.33,15.1,0.0,0.0,0.0,3.4,3.4,0.14,-0.4,-0.4,https://fbref.com/en/players/67cdbc0e/Arturo-Vidal
+2018-2019,2019,Barcelona,La Liga,Carles Aleñá,ESP,MF,20,1998.0,7.1,2.0,14.0,3.0,21.4,1.98,0.42,0.14,0.67,22.9,0.0,0.0,0.0,1.3,1.3,0.09,0.7,0.7,https://fbref.com/en/players/6c811eb7/Carles-Alena
+2018-2019,2019,Barcelona,La Liga,Carles Pérez,ESP,FW,20,1998.0,0.2,0.0,1.0,0.0,0.0,5.0,0.0,0.0,,7.3,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/a8f21b9f/Carles-Perez
+2018-2019,2019,Barcelona,La Liga,Clément Lenglet,FRA,DF,23,1995.0,21.5,1.0,6.0,2.0,33.3,0.28,0.09,0.17,0.5,8.5,0.0,0.0,0.0,0.9,0.9,0.16,0.1,0.1,https://fbref.com/en/players/4f28a6ff/Clement-Lenglet
+2018-2019,2019,Barcelona,La Liga,Denis Suárez,ESP,"MF,DF",24,1994.0,0.2,0.0,1.0,1.0,100.0,4.74,4.74,0.0,0.0,10.9,0.0,0.0,0.0,0.4,0.4,0.38,-0.4,-0.4,https://fbref.com/en/players/12c50af5/Denis-Suarez
+2018-2019,2019,Barcelona,La Liga,Gerard Piqué,ESP,DF,31,1987.0,35.0,4.0,18.0,10.0,55.6,0.51,0.29,0.22,0.4,8.0,0.0,0.0,0.0,3.3,3.3,0.19,0.7,0.7,https://fbref.com/en/players/adfc9123/Gerard-Pique
+2018-2019,2019,Barcelona,La Liga,Ivan Rakitić,CRO,MF,30,1988.0,29.4,3.0,36.0,11.0,30.6,1.23,0.37,0.08,0.27,22.8,0.0,0.0,0.0,2.6,2.6,0.07,0.4,0.4,https://fbref.com/en/players/89f951b5/Ivan-Rakitic
+2018-2019,2019,Barcelona,La Liga,Jasper Cillessen,NED,GK,29,1989.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/04ac8285/Jasper-Cillessen
+2018-2019,2019,Barcelona,La Liga,Jean-Clair Todibo,FRA,DF,18,1999.0,1.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/88f130ed/Jean-Clair-Todibo
+2018-2019,2019,Barcelona,La Liga,Jeison Murillo,COL,DF,26,1992.0,1.3,0.0,1.0,1.0,100.0,0.8,0.8,0.0,0.0,13.3,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/b233e8e4/Jeison-Murillo
+2018-2019,2019,Barcelona,La Liga,Jordi Alba,ESP,DF,29,1989.0,33.2,2.0,13.0,4.0,30.8,0.39,0.12,0.15,0.5,14.7,0.0,0.0,0.0,1.8,1.8,0.14,0.2,0.2,https://fbref.com/en/players/4601e194/Jordi-Alba
+2018-2019,2019,Barcelona,La Liga,Kevin-Prince Boateng,GHA,FW,31,1987.0,2.7,0.0,3.0,1.0,33.3,1.13,0.38,0.0,0.0,20.0,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/f4ec4fd0/Kevin-Prince-Boateng
+2018-2019,2019,Barcelona,La Liga,Lionel Messi,ARG,FW,31,1987.0,30.1,36.0,165.0,82.0,49.7,5.47,2.72,0.19,0.39,20.2,4.0,5.0,41.0,23.8,19.9,0.12,12.2,12.1,https://fbref.com/en/players/d70ce98e/Lionel-Messi
+2018-2019,2019,Barcelona,La Liga,Luis Suárez,URU,FW,31,1987.0,31.4,21.0,108.0,54.0,50.0,3.44,1.72,0.16,0.31,15.8,4.0,4.0,6.0,23.1,20.0,0.18,-2.1,-3.0,https://fbref.com/en/players/a6154613/Luis-Suarez
+2018-2019,2019,Barcelona,La Liga,Malcom,BRA,"FW,MF",21,1997.0,6.8,1.0,11.0,6.0,54.5,1.61,0.88,0.09,0.17,13.7,0.0,0.0,0.0,1.4,1.4,0.12,-0.4,-0.4,https://fbref.com/en/players/6853490f/Malcom
+2018-2019,2019,Barcelona,La Liga,Marc-André ter Stegen,GER,GK,26,1992.0,35.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6f51e382/Marc-Andre-ter-Stegen
+2018-2019,2019,Barcelona,La Liga,Moussa Wagué,SEN,"DF,FW",19,1998.0,2.5,0.0,1.0,1.0,100.0,0.4,0.4,0.0,0.0,13.3,0.0,0.0,0.0,0.1,0.1,0.12,-0.1,-0.1,https://fbref.com/en/players/808df563/Moussa-Wague
+2018-2019,2019,Barcelona,La Liga,Munir El Haddadi,MAR,FW,22,1995.0,1.7,1.0,4.0,1.0,25.0,2.37,0.59,0.25,1.0,11.4,0.0,0.0,0.0,0.9,0.9,0.22,0.1,0.1,https://fbref.com/en/players/8696bc90/Munir-El-Haddadi
+2018-2019,2019,Barcelona,La Liga,Nélson Semedo,POR,DF,24,1993.0,17.8,1.0,6.0,2.0,33.3,0.34,0.11,0.17,0.5,17.1,0.0,0.0,0.0,0.3,0.3,0.05,0.7,0.7,https://fbref.com/en/players/d04b94db/Nelson-Semedo
+2018-2019,2019,Barcelona,La Liga,Ousmane Dembélé,FRA,"FW,MF",21,1997.0,18.5,8.0,39.0,17.0,43.6,2.11,0.92,0.21,0.47,16.5,0.0,0.0,0.0,3.8,3.8,0.1,4.2,4.2,https://fbref.com/en/players/b19db005/Ousmane-Dembele
+2018-2019,2019,Barcelona,La Liga,Philippe Coutinho,BRA,"FW,MF",26,1992.0,22.4,5.0,68.0,31.0,45.6,3.03,1.38,0.07,0.16,20.0,0.0,0.0,3.0,7.4,7.4,0.11,-2.4,-2.4,https://fbref.com/en/players/0ef89a37/Philippe-Coutinho
+2018-2019,2019,Barcelona,La Liga,Rafinha,BRA,"FW,MF",25,1993.0,2.5,0.0,2.0,0.0,0.0,0.81,0.0,0.0,,17.8,0.0,0.0,0.0,0.4,0.4,0.2,-0.4,-0.4,https://fbref.com/en/players/0c2ac3cb/Rafinha
+2018-2019,2019,Barcelona,La Liga,Riqui Puig,ESP,MF,18,1999.0,1.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f090a37a/Riqui-Puig
+2018-2019,2019,Barcelona,La Liga,Samuel Umtiti,FRA,DF,24,1993.0,13.2,0.0,2.0,0.0,0.0,0.15,0.0,0.0,,11.4,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/3eed9821/Samuel-Umtiti
+2018-2019,2019,Barcelona,La Liga,Sergi Roberto,ESP,"DF,MF",26,1992.0,23.2,0.0,9.0,1.0,11.1,0.39,0.04,0.0,0.0,14.8,0.0,0.0,0.0,0.5,0.5,0.06,-0.5,-0.5,https://fbref.com/en/players/335fa267/Sergi-Roberto
+2018-2019,2019,Barcelona,La Liga,Sergio Busquets,ESP,MF,30,1988.0,30.2,0.0,8.0,0.0,0.0,0.27,0.0,0.0,,20.9,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/5ab0ea87/Sergio-Busquets
+2018-2019,2019,Barcelona,La Liga,Thomas Vermaelen,BEL,DF,32,1985.0,6.5,0.0,2.0,0.0,0.0,0.31,0.0,0.0,,13.3,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/d0d79694/Thomas-Vermaelen
+2018-2019,2019,Barcelona,La Liga,Álex Collado,ESP,FW,19,1999.0,0.9,0.0,2.0,0.0,0.0,2.12,0.0,0.0,,19.9,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/85dace26/Alex-Collado
+2018-2019,2019,Betis,La Liga,Andrés Guardado,MEX,"MF,DF",31,1986.0,25.9,0.0,26.0,5.0,19.2,1.0,0.19,0.0,0.0,23.5,0.0,0.0,2.0,1.4,1.4,0.06,-1.4,-1.4,https://fbref.com/en/players/ef322658/Andres-Guardado
+2018-2019,2019,Betis,La Liga,Antonio Barragán,ESP,"DF,FW",31,1987.0,10.4,0.0,2.0,0.0,0.0,0.19,0.0,0.0,,20.8,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/487d9b09/Antonio-Barragan
+2018-2019,2019,Betis,La Liga,Antonio Sanabria,PAR,FW,22,1996.0,9.0,2.0,16.0,1.0,6.3,1.78,0.11,0.06,1.0,12.1,1.0,1.0,1.0,3.3,2.5,0.16,-1.3,-1.5,https://fbref.com/en/players/0a447501/Antonio-Sanabria
+2018-2019,2019,Betis,La Liga,Aïssa Mandi,ALG,DF,26,1991.0,34.0,1.0,6.0,3.0,50.0,0.18,0.09,0.17,0.33,13.4,0.0,0.0,0.0,0.6,0.6,0.11,0.4,0.4,https://fbref.com/en/players/fbd6378b/Aissa-Mandi
+2018-2019,2019,Betis,La Liga,Cristian Tello,ESP,"DF,FW",26,1991.0,17.5,4.0,36.0,17.0,47.2,2.06,0.97,0.11,0.24,17.7,0.0,0.0,6.0,2.9,2.9,0.08,1.1,1.1,https://fbref.com/en/players/72a99e38/Cristian-Tello
+2018-2019,2019,Betis,La Liga,Diego Lainez,MEX,"FW,MF",18,2000.0,3.9,0.0,10.0,2.0,20.0,2.55,0.51,0.0,0.0,23.2,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/bf12926c/Diego-Lainez
+2018-2019,2019,Betis,La Liga,Emerson,BRA,"FW,DF",19,1999.0,3.5,0.0,3.0,1.0,33.3,0.85,0.28,0.0,0.0,18.2,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/df8b52a5/Emerson
+2018-2019,2019,Betis,La Liga,Francis Guerrero,ESP,"DF,FW",22,1996.0,19.8,0.0,10.0,3.0,30.0,0.51,0.15,0.0,0.0,18.0,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/59d53e8a/Francis-Guerrero
+2018-2019,2019,Betis,La Liga,Giovani Lo Celso,ARG,"MF,FW",22,1996.0,26.6,9.0,60.0,25.0,41.7,2.25,0.94,0.12,0.28,20.3,2.0,4.0,2.0,8.2,5.0,0.08,0.8,2.0,https://fbref.com/en/players/d7553721/Giovani-Lo-Celso
+2018-2019,2019,Betis,La Liga,Javi García,ESP,"DF,MF",31,1987.0,5.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/167c1bb0/Javi-Garcia
+2018-2019,2019,Betis,La Liga,Jesé,ESP,"FW,MF",25,1993.0,8.7,2.0,19.0,8.0,42.1,2.2,0.92,0.11,0.25,15.2,0.0,0.0,0.0,3.3,3.3,0.17,-1.3,-1.3,https://fbref.com/en/players/4a537185/Jese
+2018-2019,2019,Betis,La Liga,Joaquín,ESP,"FW,MF",37,1981.0,18.8,6.0,23.0,12.0,52.2,1.22,0.64,0.26,0.5,20.0,0.0,0.0,4.0,3.2,3.2,0.14,2.8,2.8,https://fbref.com/en/players/4c5b14d2/Joaquin
+2018-2019,2019,Betis,La Liga,Joel Robles,ESP,GK,28,1990.0,5.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cda0b317/Joel-Robles
+2018-2019,2019,Betis,La Liga,Junior Firpo,ESP,"DF,FW",21,1996.0,21.5,3.0,19.0,7.0,36.8,0.88,0.33,0.16,0.43,13.4,0.0,0.0,0.0,2.2,2.2,0.12,0.8,0.8,https://fbref.com/en/players/24f59bb2/Junior-Firpo
+2018-2019,2019,Betis,La Liga,Loren Morón,ESP,FW,24,1993.0,21.7,6.0,58.0,28.0,48.3,2.67,1.29,0.1,0.21,14.2,0.0,0.0,0.0,8.9,8.6,0.15,-2.9,-2.6,https://fbref.com/en/players/3aa4a3be/Loren-Moron
+2018-2019,2019,Betis,La Liga,Marc Bartra,ESP,DF,27,1991.0,32.5,1.0,10.0,4.0,40.0,0.31,0.12,0.1,0.25,24.9,0.0,0.0,1.0,0.7,0.7,0.07,0.3,0.3,https://fbref.com/en/players/b742cc0d/Marc-Bartra
+2018-2019,2019,Betis,La Liga,Pau López,ESP,GK,23,1994.0,33.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/20b9f052/Pau-Lopez
+2018-2019,2019,Betis,La Liga,Ryad Boudebouz,ALG,"MF,FW",28,1990.0,6.0,0.0,10.0,3.0,30.0,1.67,0.5,0.0,0.0,22.7,0.0,0.0,1.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/1001ae82/Ryad-Boudebouz
+2018-2019,2019,Betis,La Liga,Sergio Canales,ESP,MF,27,1991.0,29.5,7.0,64.0,23.0,35.9,2.17,0.78,0.08,0.22,23.2,2.0,2.0,14.0,7.0,5.4,0.08,0.0,-0.4,https://fbref.com/en/players/a6de370d/Sergio-Canales
+2018-2019,2019,Betis,La Liga,Sergio León,ESP,"FW,MF",29,1989.0,7.1,0.0,13.0,2.0,15.4,1.83,0.28,0.0,0.0,18.6,0.0,0.0,0.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/0a0cc13c/Sergio-Leon
+2018-2019,2019,Betis,La Liga,Sidnei,BRA,DF,28,1989.0,19.4,1.0,9.0,2.0,22.2,0.46,0.1,0.11,0.5,13.4,0.0,0.0,0.0,1.1,1.1,0.12,-0.1,-0.1,https://fbref.com/en/players/b14d0c5d/Sidnei
+2018-2019,2019,Betis,La Liga,Takashi Inui,JPN,MF,30,1988.0,4.2,0.0,13.0,3.0,23.1,3.1,0.72,0.0,0.0,20.0,0.0,0.0,0.0,1.0,1.0,0.07,-1.0,-1.0,https://fbref.com/en/players/61bd33d0/Takashi-Inui
+2018-2019,2019,Betis,La Liga,Wilfrid Kaptoum,CMR,MF,22,1996.0,8.6,0.0,3.0,1.0,33.3,0.35,0.12,0.0,0.0,17.7,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/d717630e/Wilfrid-Kaptoum
+2018-2019,2019,Betis,La Liga,William Carvalho,POR,MF,26,1992.0,26.5,0.0,10.0,2.0,20.0,0.38,0.08,0.0,0.0,18.8,0.0,0.0,0.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/dee86451/William-Carvalho
+2018-2019,2019,Betis,La Liga,Zouhair Feddal,MAR,DF,29,1989.0,18.9,1.0,16.0,4.0,25.0,0.85,0.21,0.06,0.25,11.9,0.0,0.0,0.0,1.6,1.6,0.1,-0.6,-0.6,https://fbref.com/en/players/89151b16/Zouhair-Feddal
+2018-2019,2019,Celta Vigo,La Liga,Andrew Hjulsager,DEN,"MF,FW",23,1995.0,4.0,0.0,2.0,0.0,0.0,0.5,0.0,0.0,,20.8,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/2ef16f06/Andrew-Hjulsager
+2018-2019,2019,Celta Vigo,La Liga,Brais Méndez,ESP,"MF,FW",21,1997.0,26.1,6.0,70.0,25.0,35.7,2.68,0.96,0.07,0.2,20.2,1.0,1.0,2.0,5.5,4.7,0.07,0.5,0.3,https://fbref.com/en/players/c9e39d91/Brais-Mendez
+2018-2019,2019,Celta Vigo,La Liga,David Costas,ESP,DF,23,1995.0,13.0,0.0,2.0,1.0,50.0,0.15,0.08,0.0,0.0,9.8,0.0,0.0,0.0,0.2,0.2,0.09,-0.2,-0.2,https://fbref.com/en/players/545e2f01/David-Costas
+2018-2019,2019,Celta Vigo,La Liga,David Juncà,ESP,DF,24,1993.0,19.5,0.0,6.0,1.0,16.7,0.31,0.05,0.0,0.0,14.3,0.0,0.0,0.0,0.5,0.5,0.08,-0.5,-0.5,https://fbref.com/en/players/de7d40d6/David-Junca
+2018-2019,2019,Celta Vigo,La Liga,Dennis Eckert,GER,FW,21,1997.0,2.4,0.0,8.0,3.0,37.5,3.33,1.25,0.0,0.0,14.6,0.0,0.0,0.0,0.7,0.7,0.09,-0.7,-0.7,https://fbref.com/en/players/7f8fb807/Dennis-Eckert
+2018-2019,2019,Celta Vigo,La Liga,Emmanuel Apeh,NGA,"FW,MF",21,1996.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a230ebcc/Emmanuel-Apeh
+2018-2019,2019,Celta Vigo,La Liga,Emre Mor,TUR,"FW,MF",21,1997.0,4.1,0.0,8.0,4.0,50.0,1.95,0.98,0.0,0.0,21.3,0.0,0.0,0.0,0.7,0.7,0.08,-0.7,-0.7,https://fbref.com/en/players/0c3f7197/Emre-Mor
+2018-2019,2019,Celta Vigo,La Liga,Facundo Roncaglia,ARG,DF,31,1987.0,11.9,0.0,1.0,0.0,0.0,0.08,0.0,0.0,,15.7,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/51e3954c/Facundo-Roncaglia
+2018-2019,2019,Celta Vigo,La Liga,Fran Beltrán,ESP,MF,19,1999.0,16.9,1.0,17.0,3.0,17.6,1.01,0.18,0.06,0.33,22.7,0.0,0.0,0.0,1.2,1.2,0.07,-0.2,-0.2,https://fbref.com/en/players/ed5c5fa3/Fran-Beltran
+2018-2019,2019,Celta Vigo,La Liga,Gustavo Cabral,ARG,DF,32,1985.0,21.1,0.0,17.0,2.0,11.8,0.81,0.09,0.0,0.0,10.9,0.0,0.0,0.0,1.6,1.6,0.1,-1.6,-1.6,https://fbref.com/en/players/92b4a127/Gustavo-Cabral
+2018-2019,2019,Celta Vigo,La Liga,Hugo Mallo,ESP,DF,27,1991.0,34.4,1.0,24.0,8.0,33.3,0.7,0.23,0.04,0.13,19.8,0.0,0.0,0.0,1.8,1.8,0.07,-0.8,-0.8,https://fbref.com/en/players/cb574619/Hugo-Mallo
+2018-2019,2019,Celta Vigo,La Liga,Iago Aspas,ESP,"FW,MF",30,1987.0,25.0,20.0,64.0,27.0,42.2,2.56,1.08,0.23,0.56,17.2,5.0,5.0,10.0,11.9,7.9,0.12,8.1,7.1,https://fbref.com/en/players/7dcf86f6/Iago-Aspas
+2018-2019,2019,Celta Vigo,La Liga,Jozabed,ESP,MF,27,1991.0,12.8,0.0,11.0,3.0,27.3,0.86,0.23,0.0,0.0,21.6,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/9b337c7c/Jozabed
+2018-2019,2019,Celta Vigo,La Liga,Júnior Alonso,PAR,"DF,MF",25,1993.0,6.0,0.0,4.0,2.0,50.0,0.67,0.34,0.0,0.0,15.4,0.0,0.0,0.0,0.4,0.4,0.09,-0.4,-0.4,https://fbref.com/en/players/b18a3023/Junior-Alonso
+2018-2019,2019,Celta Vigo,La Liga,Kevin Vázquez,ESP,DF,25,1993.0,2.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ee923664/Kevin-Vazquez
+2018-2019,2019,Celta Vigo,La Liga,Lucas Olaza,URU,DF,24,1994.0,10.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4cee5954/Lucas-Olaza
+2018-2019,2019,Celta Vigo,La Liga,Mathias Jensen,DEN,"MF,FW",22,1996.0,2.6,0.0,4.0,1.0,25.0,1.53,0.38,0.0,0.0,20.8,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/0f134faf/Mathias-Jensen
+2018-2019,2019,Celta Vigo,La Liga,Maxi Gómez,URU,FW,21,1996.0,32.9,13.0,81.0,27.0,33.3,2.46,0.82,0.15,0.44,16.1,1.0,1.0,7.0,12.5,11.7,0.14,0.5,0.3,https://fbref.com/en/players/4c2e9442/Maxi-Gomez
+2018-2019,2019,Celta Vigo,La Liga,Néstor Araujo,MEX,DF,26,1991.0,29.8,3.0,12.0,7.0,58.3,0.4,0.23,0.25,0.43,10.6,0.0,0.0,0.0,1.3,1.3,0.1,1.7,1.7,https://fbref.com/en/players/27a013f7/Nestor-Araujo
+2018-2019,2019,Celta Vigo,La Liga,Okay Yokuşlu,TUR,MF,24,1994.0,24.4,2.0,18.0,6.0,33.3,0.74,0.25,0.11,0.33,16.4,0.0,0.0,0.0,1.7,1.7,0.1,0.3,0.3,https://fbref.com/en/players/e49ce451/Okay-Yokuslu
+2018-2019,2019,Celta Vigo,La Liga,Pione Sisto,DEN,"FW,MF",23,1995.0,9.4,2.0,18.0,8.0,44.4,1.92,0.85,0.11,0.25,22.7,0.0,0.0,2.0,0.9,0.9,0.05,1.1,1.1,https://fbref.com/en/players/fd9c4805/Pione-Sisto
+2018-2019,2019,Celta Vigo,La Liga,Rubén Blanco,ESP,GK,23,1995.0,25.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/967f34d3/Ruben-Blanco
+2018-2019,2019,Celta Vigo,La Liga,Ryad Boudebouz,ALG,"MF,FW",28,1990.0,8.0,1.0,11.0,5.0,45.5,1.38,0.63,0.09,0.2,17.4,0.0,0.0,0.0,1.5,1.5,0.14,-0.5,-0.5,https://fbref.com/en/players/1001ae82/Ryad-Boudebouz
+2018-2019,2019,Celta Vigo,La Liga,Róbert Mazáň,SVK,DF,24,1994.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,26.0,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/30672832/Robert-Mazan
+2018-2019,2019,Celta Vigo,La Liga,Sergio Álvarez,ESP,GK,31,1986.0,13.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8875b8c9/Sergio-Alvarez
+2018-2019,2019,Celta Vigo,La Liga,Sofiane Boufal,MAR,"MF,FW",24,1993.0,23.2,3.0,51.0,16.0,31.4,2.2,0.69,0.06,0.19,18.6,0.0,0.0,1.0,3.4,3.4,0.07,-0.4,-0.4,https://fbref.com/en/players/b0c71810/Sofiane-Boufal
+2018-2019,2019,Celta Vigo,La Liga,Stanislav Lobotka,SVK,MF,23,1994.0,27.7,0.0,11.0,2.0,18.2,0.4,0.07,0.0,0.0,21.8,0.0,0.0,0.0,0.9,0.9,0.08,-0.9,-0.9,https://fbref.com/en/players/e1cbb531/Stanislav-Lobotka
+2018-2019,2019,Celta Vigo,La Liga,Wesley Hoedt,NED,DF,24,1994.0,9.9,0.0,4.0,1.0,25.0,0.4,0.1,0.0,0.0,15.8,0.0,0.0,0.0,0.3,0.3,0.08,-0.3,-0.3,https://fbref.com/en/players/875898c7/Wesley-Hoedt
+2018-2019,2019,Eibar,La Liga,Anaitz Arbilla,ESP,DF,31,1987.0,21.7,1.0,18.0,1.0,5.6,0.83,0.05,0.06,1.0,24.7,0.0,0.0,3.0,0.9,0.9,0.05,0.1,0.1,https://fbref.com/en/players/850c0a0d/Anaitz-Arbilla
+2018-2019,2019,Eibar,La Liga,Asier Riesgo,ESP,GK,34,1983.0,14.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/581c5276/Asier-Riesgo
+2018-2019,2019,Eibar,La Liga,Bebé,CPV,MF,28,1990.0,0.7,0.0,3.0,2.0,66.7,4.35,2.9,0.0,0.0,21.0,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/d8712bf9/Bebe
+2018-2019,2019,Eibar,La Liga,Charles,BRA,FW,34,1984.0,19.3,14.0,56.0,24.0,42.9,2.9,1.24,0.14,0.33,15.2,6.0,7.0,0.0,12.2,6.7,0.12,1.8,1.3,https://fbref.com/en/players/c4b8bcf4/Charles
+2018-2019,2019,Eibar,La Liga,Fabián Orellana,CHI,"MF,FW",32,1986.0,30.4,3.0,77.0,24.0,31.2,2.54,0.79,0.03,0.08,17.0,1.0,1.0,3.0,7.2,6.4,0.08,-4.2,-4.4,https://fbref.com/en/players/c90977db/Fabian-Orellana
+2018-2019,2019,Eibar,La Liga,Gonzalo Escalante,ARG,MF,25,1993.0,19.9,4.0,22.0,8.0,36.4,1.11,0.4,0.18,0.5,17.5,0.0,0.0,0.0,2.9,2.9,0.17,1.1,1.1,https://fbref.com/en/players/3f79a1c8/Gonzalo-Escalante
+2018-2019,2019,Eibar,La Liga,Iván Ramis,ESP,DF,33,1984.0,18.6,0.0,17.0,3.0,17.6,0.91,0.16,0.0,0.0,11.8,0.0,0.0,0.0,1.3,1.3,0.08,-1.3,-1.3,https://fbref.com/en/players/d2be40f2/Ivan-Ramis
+2018-2019,2019,Eibar,La Liga,Joan Jordán,ESP,MF,24,1994.0,31.9,4.0,58.0,17.0,29.3,1.82,0.53,0.07,0.24,24.4,0.0,0.0,9.0,2.6,2.6,0.05,1.4,1.4,https://fbref.com/en/players/2a0c8ba4/Joan-Jordan
+2018-2019,2019,Eibar,La Liga,Jordi Calavera,ESP,DF,22,1995.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bdef8cdb/Jordi-Calavera
+2018-2019,2019,Eibar,La Liga,José Ángel,ESP,DF,28,1989.0,33.6,1.0,24.0,4.0,16.7,0.71,0.12,0.04,0.25,27.7,0.0,0.0,5.0,0.7,0.7,0.03,0.3,0.3,https://fbref.com/en/players/3024e383/Jose-Angel
+2018-2019,2019,Eibar,La Liga,Kike,ESP,FW,28,1989.0,14.4,3.0,43.0,16.0,37.2,2.98,1.11,0.07,0.19,13.6,0.0,0.0,0.0,5.6,5.6,0.13,-2.6,-2.6,https://fbref.com/en/players/e897d8ba/Kike
+2018-2019,2019,Eibar,La Liga,Marc Cardona,ESP,"FW,MF",23,1995.0,6.7,3.0,17.0,8.0,47.1,2.53,1.19,0.18,0.38,11.4,0.0,0.0,0.0,3.4,3.4,0.2,-0.4,-0.4,https://fbref.com/en/players/b92b456a/Marc-Cardona
+2018-2019,2019,Eibar,La Liga,Marc Cucurella,ESP,"MF,FW",20,1998.0,26.2,1.0,22.0,2.0,9.1,0.84,0.08,0.05,0.5,15.9,0.0,0.0,0.0,2.0,2.0,0.09,-1.0,-1.0,https://fbref.com/en/players/1daec722/Marc-Cucurella
+2018-2019,2019,Eibar,La Liga,Marko Dmitrović,SRB,GK,26,1992.0,24.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ac295d9e/Marko-Dmitrovic
+2018-2019,2019,Eibar,La Liga,Miguel Marí,ESP,MF,21,1997.0,0.8,0.0,1.0,0.0,0.0,1.3,0.0,0.0,,28.5,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/d70a3661/Miguel-Mari
+2018-2019,2019,Eibar,La Liga,Pablo Hervías,ESP,MF,25,1993.0,2.0,0.0,4.0,1.0,25.0,2.0,0.5,0.0,0.0,30.1,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/ba5a9545/Pablo-Hervias
+2018-2019,2019,Eibar,La Liga,Pablo de Blasis,ARG,"DF,MF",30,1988.0,16.9,2.0,12.0,8.0,66.7,0.71,0.47,0.17,0.25,19.4,0.0,0.0,0.0,0.9,0.9,0.07,1.1,1.1,https://fbref.com/en/players/9ab48bde/Pablo-de-Blasis
+2018-2019,2019,Eibar,La Liga,Papakouli Diop,SEN,MF,32,1986.0,26.1,1.0,36.0,5.0,13.9,1.38,0.19,0.03,0.2,17.5,0.0,0.0,0.0,2.5,2.5,0.07,-1.5,-1.5,https://fbref.com/en/players/7329018e/Papakouli-Diop
+2018-2019,2019,Eibar,La Liga,Paulo Oliveira,POR,DF,26,1992.0,24.9,0.0,9.0,2.0,22.2,0.36,0.08,0.0,0.0,13.8,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/a8fbae1d/Paulo-Oliveira
+2018-2019,2019,Eibar,La Liga,Pedro Bigas,ESP,DF,27,1990.0,6.5,0.0,3.0,0.0,0.0,0.46,0.0,0.0,,10.2,0.0,0.0,0.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/697295b1/Pedro-Bigas
+2018-2019,2019,Eibar,La Liga,Pedro León,ESP,"MF,FW",31,1986.0,4.7,1.0,7.0,2.0,28.6,1.48,0.42,0.14,0.5,20.6,0.0,0.0,0.0,1.0,1.0,0.14,0.0,0.0,https://fbref.com/en/players/d66b9872/Pedro-Leon
+2018-2019,2019,Eibar,La Liga,Pere Milla,ESP,"MF,FW",25,1992.0,3.8,0.0,4.0,0.0,0.0,1.06,0.0,0.0,,19.2,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/335039a2/Pere-Milla
+2018-2019,2019,Eibar,La Liga,Rubén Peña,ESP,DF,27,1991.0,29.7,1.0,22.0,4.0,18.2,0.74,0.13,0.05,0.25,22.6,0.0,0.0,0.0,0.8,0.8,0.04,0.2,0.2,https://fbref.com/en/players/1f079188/Ruben-Pena
+2018-2019,2019,Eibar,La Liga,Sergi Enrich,ESP,FW,28,1990.0,28.7,7.0,67.0,16.0,23.9,2.34,0.56,0.1,0.44,11.2,0.0,0.0,0.0,10.9,10.9,0.16,-3.9,-3.9,https://fbref.com/en/players/bb4b1242/Sergi-Enrich
+2018-2019,2019,Eibar,La Liga,Sergio Álvarez,ESP,"DF,MF",26,1992.0,11.9,0.0,2.0,0.0,0.0,0.17,0.0,0.0,,10.2,0.0,0.0,0.0,0.2,0.2,0.12,-0.2,-0.2,https://fbref.com/en/players/88d91621/Sergio-Alvarez
+2018-2019,2019,Espanyol,La Liga,Alejandro López,ESP,MF,21,1997.0,1.2,0.0,1.0,0.0,0.0,0.8,0.0,0.0,,28.5,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/f1887f53/Alejandro-Lopez
+2018-2019,2019,Espanyol,La Liga,Alfa Semedo,GNB,MF,20,1997.0,0.5,0.0,2.0,0.0,0.0,4.0,0.0,0.0,,26.5,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/07750704/Alfa-Semedo
+2018-2019,2019,Espanyol,La Liga,Borja Iglesias,ESP,FW,25,1993.0,34.2,17.0,87.0,35.0,40.2,2.55,1.02,0.16,0.4,15.2,3.0,3.0,0.0,16.0,13.6,0.16,1.0,0.4,https://fbref.com/en/players/75645f0e/Borja-Iglesias
+2018-2019,2019,Espanyol,La Liga,David López,ESP,DF,28,1989.0,20.2,0.0,9.0,2.0,22.2,0.45,0.1,0.0,0.0,18.1,0.0,0.0,0.0,1.0,1.0,0.11,-1.0,-1.0,https://fbref.com/en/players/f03f284b/David-Lopez
+2018-2019,2019,Espanyol,La Liga,Diego López,ESP,GK,36,1981.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/73683fa9/Diego-Lopez
+2018-2019,2019,Espanyol,La Liga,Dídac Vilà,ESP,DF,29,1989.0,26.2,0.0,25.0,8.0,32.0,0.96,0.31,0.0,0.0,17.4,0.0,0.0,0.0,1.9,1.9,0.08,-1.9,-1.9,https://fbref.com/en/players/bad38a94/Didac-Vila
+2018-2019,2019,Espanyol,La Liga,Esteban Granero,ESP,MF,31,1987.0,22.4,3.0,30.0,7.0,23.3,1.34,0.31,0.1,0.43,24.3,0.0,0.0,13.0,1.8,1.8,0.06,1.2,1.2,https://fbref.com/en/players/1b17ed86/Esteban-Granero
+2018-2019,2019,Espanyol,La Liga,Facundo Ferreyra,ARG,FW,27,1991.0,2.3,1.0,3.0,1.0,33.3,1.28,0.43,0.33,1.0,16.7,0.0,0.0,0.0,0.5,0.5,0.17,0.5,0.5,https://fbref.com/en/players/b39a793e/Facundo-Ferreyra
+2018-2019,2019,Espanyol,La Liga,Hernán Pérez,PAR,"FW,MF",29,1989.0,8.8,1.0,15.0,6.0,40.0,1.7,0.68,0.07,0.17,15.5,0.0,0.0,0.0,1.2,1.2,0.08,-0.2,-0.2,https://fbref.com/en/players/e1cea3f7/Hernan-Perez
+2018-2019,2019,Espanyol,La Liga,Javi López,ESP,DF,32,1986.0,21.6,0.0,7.0,1.0,14.3,0.32,0.05,0.0,0.0,19.2,0.0,0.0,0.0,0.7,0.7,0.1,-0.7,-0.7,https://fbref.com/en/players/ffad706e/Javi-Lopez
+2018-2019,2019,Espanyol,La Liga,Javi Puado,ESP,"FW,MF",20,1998.0,4.0,0.0,8.0,2.0,25.0,2.01,0.5,0.0,0.0,15.4,0.0,0.0,0.0,0.9,0.9,0.11,-0.9,-0.9,https://fbref.com/en/players/2683eda7/Javi-Puado
+2018-2019,2019,Espanyol,La Liga,Lluis López,ESP,DF,21,1997.0,5.8,0.0,1.0,1.0,100.0,0.17,0.17,0.0,0.0,3.9,0.0,0.0,0.0,0.2,0.2,0.22,-0.2,-0.2,https://fbref.com/en/players/a685f013/Lluis-Lopez
+2018-2019,2019,Espanyol,La Liga,Léo Baptistão,BRA,"FW,MF",25,1992.0,13.7,2.0,41.0,15.0,36.6,2.99,1.09,0.02,0.07,18.6,1.0,1.0,0.0,5.0,4.3,0.1,-3.0,-3.3,https://fbref.com/en/players/35f6db55/Leo-Baptistao
+2018-2019,2019,Espanyol,La Liga,Marc Roca,ESP,MF,21,1996.0,34.6,1.0,23.0,9.0,39.1,0.67,0.26,0.04,0.11,25.9,0.0,0.0,0.0,1.7,1.7,0.07,-0.7,-0.7,https://fbref.com/en/players/da27e268/Marc-Roca
+2018-2019,2019,Espanyol,La Liga,Mario Hermoso,ESP,DF,23,1995.0,31.2,3.0,27.0,11.0,40.7,0.87,0.35,0.11,0.27,24.1,0.0,0.0,7.0,2.6,2.6,0.12,0.4,0.4,https://fbref.com/en/players/555f3a0b/Mario-Hermoso
+2018-2019,2019,Espanyol,La Liga,Naldo,BRA,DF,29,1988.0,15.1,1.0,7.0,1.0,14.3,0.46,0.07,0.14,1.0,8.2,0.0,0.0,0.0,1.1,1.1,0.15,-0.1,-0.1,https://fbref.com/en/players/a2609621/Naldo
+2018-2019,2019,Espanyol,La Liga,Pablo Piatti,ARG,"FW,MF",29,1989.0,8.3,1.0,15.0,6.0,40.0,1.82,0.73,0.07,0.17,18.5,0.0,0.0,1.0,1.4,1.4,0.09,-0.4,-0.4,https://fbref.com/en/players/48e89655/Pablo-Piatti
+2018-2019,2019,Espanyol,La Liga,Pedrosa,ESP,DF,20,1998.0,8.5,1.0,6.0,1.0,16.7,0.71,0.12,0.17,1.0,22.5,0.0,0.0,0.0,0.5,0.5,0.08,0.5,0.5,https://fbref.com/en/players/112521d1/Pedrosa
+2018-2019,2019,Espanyol,La Liga,Roberto Rosales,VEN,DF,29,1988.0,19.4,3.0,19.0,5.0,26.3,0.98,0.26,0.16,0.6,23.0,0.0,0.0,2.0,1.1,1.1,0.06,1.9,1.9,https://fbref.com/en/players/81069528/Roberto-Rosales
+2018-2019,2019,Espanyol,La Liga,Sergi Darder,ESP,MF,24,1993.0,30.1,4.0,55.0,16.0,29.1,1.83,0.53,0.07,0.25,23.5,0.0,0.0,1.0,2.9,2.9,0.05,1.1,1.1,https://fbref.com/en/players/070a3904/Sergi-Darder
+2018-2019,2019,Espanyol,La Liga,Sergio García,ESP,"FW,MF",35,1983.0,16.5,2.0,35.0,11.0,31.4,2.12,0.67,0.06,0.18,16.0,0.0,0.0,1.0,3.3,3.3,0.09,-1.3,-1.3,https://fbref.com/en/players/2bee98fd/Sergio-Garcia
+2018-2019,2019,Espanyol,La Liga,Víctor Sánchez,ESP,MF,30,1987.0,14.1,0.0,12.0,2.0,16.7,0.85,0.14,0.0,0.0,22.1,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/ad4d0985/Victor-Sanchez
+2018-2019,2019,Espanyol,La Liga,Wu Lei,CHN,"FW,MF",26,1991.0,11.8,3.0,31.0,8.0,25.8,2.63,0.68,0.1,0.38,13.0,0.0,0.0,0.0,5.1,5.1,0.16,-2.1,-2.1,https://fbref.com/en/players/e3fabb0a/Wu-Lei
+2018-2019,2019,Espanyol,La Liga,Óscar Duarte,CRC,"DF,MF",29,1989.0,7.3,0.0,2.0,1.0,50.0,0.27,0.14,0.0,0.0,20.3,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/aa0ac32d/Oscar-Duarte
+2018-2019,2019,Espanyol,La Liga,Óscar Melendo,ESP,"MF,FW",20,1997.0,22.2,0.0,9.0,5.0,55.6,0.41,0.23,0.0,0.0,21.0,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/379652be/Oscar-Melendo
+2018-2019,2019,Getafe,La Liga,Amath,SEN,MF,22,1996.0,11.1,1.0,15.0,6.0,40.0,1.35,0.54,0.07,0.17,17.3,0.0,0.0,0.0,1.2,1.2,0.08,-0.2,-0.2,https://fbref.com/en/players/f3b1d9a2/Amath
+2018-2019,2019,Getafe,La Liga,Bruno González,ESP,DF,28,1990.0,18.9,0.0,7.0,1.0,14.3,0.37,0.05,0.0,0.0,9.4,0.0,0.0,0.0,0.7,0.7,0.1,-0.7,-0.7,https://fbref.com/en/players/f11fe861/Bruno-Gonzalez
+2018-2019,2019,Getafe,La Liga,Damián Suárez,URU,DF,30,1988.0,36.0,0.0,15.0,1.0,6.7,0.42,0.03,0.0,0.0,29.3,0.0,0.0,4.0,0.5,0.5,0.03,-0.5,-0.5,https://fbref.com/en/players/ba5004e1/Damian-Suarez
+2018-2019,2019,Getafe,La Liga,David Soria,ESP,GK,25,1993.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8f8c6934/David-Soria
+2018-2019,2019,Getafe,La Liga,Dimitri Foulquier,FRA,"MF,DF",25,1993.0,20.0,3.0,13.0,4.0,30.8,0.65,0.2,0.23,0.75,15.2,0.0,0.0,0.0,1.1,1.1,0.08,1.9,1.9,https://fbref.com/en/players/45e17712/Dimitri-Foulquier
+2018-2019,2019,Getafe,La Liga,Djené,TOG,DF,26,1991.0,33.1,0.0,12.0,1.0,8.3,0.36,0.03,0.0,0.0,15.8,0.0,0.0,0.0,0.7,0.7,0.06,-0.7,-0.7,https://fbref.com/en/players/a4971d84/Djene
+2018-2019,2019,Getafe,La Liga,Francisco Portillo,ESP,MF,28,1990.0,22.2,1.0,9.0,5.0,55.6,0.41,0.23,0.11,0.2,14.0,0.0,0.0,0.0,1.9,1.9,0.21,-0.9,-0.9,https://fbref.com/en/players/8e010ff4/Francisco-Portillo
+2018-2019,2019,Getafe,La Liga,Gaku Shibasaki,JPN,"MF,FW",26,1992.0,4.3,0.0,6.0,1.0,16.7,1.39,0.23,0.0,0.0,24.4,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/d2ac648c/Gaku-Shibasaki
+2018-2019,2019,Getafe,La Liga,Hugo Duro,ESP,"MF,FW",18,1999.0,4.6,0.0,7.0,1.0,14.3,1.51,0.22,0.0,0.0,15.8,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/37e103f8/Hugo-Duro
+2018-2019,2019,Getafe,La Liga,Ignasi Miquel,ESP,DF,25,1992.0,3.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/174f09a6/Ignasi-Miquel
+2018-2019,2019,Getafe,La Liga,Iván Alejo,ESP,MF,23,1995.0,1.6,0.0,1.0,0.0,0.0,0.62,0.0,0.0,,22.8,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/3d7e48ce/Ivan-Alejo
+2018-2019,2019,Getafe,La Liga,Jaime Mata,ESP,"FW,MF",29,1988.0,27.0,14.0,55.0,21.0,38.2,2.04,0.78,0.18,0.48,12.9,4.0,4.0,0.0,12.4,9.3,0.17,1.6,0.7,https://fbref.com/en/players/02319ad7/Jaime-Mata
+2018-2019,2019,Getafe,La Liga,Jorge Molina,ESP,FW,36,1982.0,29.4,14.0,55.0,21.0,38.2,1.87,0.71,0.22,0.57,12.8,2.0,2.0,0.0,11.5,9.9,0.19,2.5,2.1,https://fbref.com/en/players/43f71e77/Jorge-Molina
+2018-2019,2019,Getafe,La Liga,Leandro Cabrera,URU,DF,27,1991.0,31.0,2.0,22.0,7.0,31.8,0.71,0.23,0.09,0.29,12.0,0.0,0.0,0.0,2.3,2.3,0.1,-0.3,-0.3,https://fbref.com/en/players/69cbc8b6/Leandro-Cabrera
+2018-2019,2019,Getafe,La Liga,Leandro Chichizola,ARG,GK,28,1990.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8d957256/Leandro-Chichizola
+2018-2019,2019,Getafe,La Liga,Markel Bergara,ESP,MF,32,1986.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/04a65a8f/Markel-Bergara
+2018-2019,2019,Getafe,La Liga,Mathieu Flamini,FRA,MF,34,1984.0,5.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/148d4105/Mathieu-Flamini
+2018-2019,2019,Getafe,La Liga,Mathías Olivera,URU,"DF,MF",20,1997.0,11.2,0.0,6.0,3.0,50.0,0.54,0.27,0.0,0.0,18.5,0.0,0.0,0.0,0.4,0.4,0.07,-0.4,-0.4,https://fbref.com/en/players/41c12f75/Mathias-Olivera
+2018-2019,2019,Getafe,La Liga,Mauro Arambarri,URU,MF,22,1995.0,29.7,1.0,29.0,9.0,31.0,0.98,0.3,0.03,0.11,24.7,0.0,0.0,3.0,1.3,1.3,0.05,-0.3,-0.3,https://fbref.com/en/players/58afe001/Mauro-Arambarri
+2018-2019,2019,Getafe,La Liga,Nemanja Maksimović,SRB,MF,23,1995.0,35.7,1.0,33.0,7.0,21.2,0.93,0.2,0.03,0.14,18.2,0.0,0.0,0.0,2.6,2.6,0.08,-1.6,-1.6,https://fbref.com/en/players/00b28772/Nemanja-Maksimovic
+2018-2019,2019,Getafe,La Liga,Robert Ibáñez,ESP,MF,25,1993.0,0.8,0.0,4.0,2.0,50.0,4.74,2.37,0.0,0.0,18.5,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/c7429db3/Robert-Ibanez
+2018-2019,2019,Getafe,La Liga,Samuel Sáiz,ESP,MF,27,1991.0,3.4,1.0,7.0,4.0,57.1,2.07,1.18,0.14,0.25,24.5,0.0,0.0,2.0,0.3,0.3,0.04,0.7,0.7,https://fbref.com/en/players/13e0eb29/Samuel-Saiz
+2018-2019,2019,Getafe,La Liga,Sebastián Cristóforo,URU,MF,24,1993.0,5.0,0.0,1.0,1.0,100.0,0.2,0.2,0.0,0.0,18.7,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/3c05c659/Sebastian-Cristoforo
+2018-2019,2019,Getafe,La Liga,Sergi Guardiola,ESP,"MF,FW",27,1991.0,0.3,0.0,2.0,0.0,0.0,6.0,0.0,0.0,,23.7,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/32974271/Sergi-Guardiola
+2018-2019,2019,Getafe,La Liga,Vitorino Antunes,POR,"DF,MF",31,1987.0,24.2,1.0,29.0,6.0,20.7,1.2,0.25,0.03,0.17,26.7,0.0,0.0,4.0,1.0,1.0,0.04,0.0,0.0,https://fbref.com/en/players/3e4f735d/Vitorino-Antunes
+2018-2019,2019,Getafe,La Liga,Ángel Rodríguez,ESP,FW,31,1987.0,20.2,8.0,67.0,21.0,31.3,3.32,1.04,0.12,0.38,14.8,0.0,0.0,0.0,8.1,8.1,0.12,-0.1,-0.1,https://fbref.com/en/players/8cfc2f69/Angel-Rodriguez
+2018-2019,2019,Girona,La Liga,Aday,ESP,"DF,MF",30,1987.0,7.2,0.0,9.0,3.0,33.3,1.26,0.42,0.0,0.0,27.1,0.0,0.0,2.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/5890cef1/Aday
+2018-2019,2019,Girona,La Liga,Aleix García,ESP,MF,21,1997.0,18.5,2.0,19.0,5.0,26.3,1.03,0.27,0.11,0.4,26.5,0.0,0.0,7.0,1.5,1.5,0.08,0.5,0.5,https://fbref.com/en/players/a10361d2/Aleix-Garcia
+2018-2019,2019,Girona,La Liga,Anthony Lozano,HON,"FW,MF",25,1993.0,8.1,0.0,23.0,11.0,47.8,2.84,1.36,0.0,0.0,14.2,0.0,0.0,0.0,2.3,2.3,0.1,-2.3,-2.3,https://fbref.com/en/players/38699c72/Anthony-Lozano
+2018-2019,2019,Girona,La Liga,Bernardo Espinosa,COL,DF,29,1989.0,30.3,1.0,15.0,6.0,40.0,0.5,0.2,0.07,0.17,9.1,0.0,0.0,0.0,2.1,2.1,0.14,-1.1,-1.1,https://fbref.com/en/players/4242011c/Bernardo-Espinosa
+2018-2019,2019,Girona,La Liga,Borja García,ESP,"MF,FW",27,1990.0,29.2,1.0,32.0,13.0,40.6,1.1,0.45,0.03,0.08,22.2,0.0,0.0,0.0,2.0,2.0,0.06,-1.0,-1.0,https://fbref.com/en/players/e7f4603c/Borja-Garcia
+2018-2019,2019,Girona,La Liga,Carles Planas,ESP,DF,27,1991.0,4.7,0.0,1.0,0.0,0.0,0.21,0.0,0.0,,17.9,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/72b92c4e/Carles-Planas
+2018-2019,2019,Girona,La Liga,Cristhian Stuani,URU,FW,31,1986.0,30.3,19.0,72.0,34.0,47.2,2.37,1.12,0.19,0.41,12.0,5.0,5.0,0.0,14.1,10.4,0.15,4.9,3.6,https://fbref.com/en/players/220c11f1/Cristhian-Stuani
+2018-2019,2019,Girona,La Liga,David Timor,ESP,MF,28,1989.0,1.8,0.0,2.0,0.0,0.0,1.1,0.0,0.0,,34.3,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/174651c8/David-Timor
+2018-2019,2019,Girona,La Liga,Douglas Luiz,BRA,MF,20,1998.0,16.6,0.0,16.0,0.0,0.0,0.97,0.0,0.0,,25.4,0.0,0.0,0.0,1.6,1.6,0.1,-1.6,-1.6,https://fbref.com/en/players/6f7d826d/Douglas-Luiz
+2018-2019,2019,Girona,La Liga,Gorka Iraizoz,ESP,GK,37,1981.0,6.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/26f2473f/Gorka-Iraizoz
+2018-2019,2019,Girona,La Liga,Johan Mojica,COL,"FW,MF",25,1992.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/608f2092/Johan-Mojica
+2018-2019,2019,Girona,La Liga,Jonás Ramalho,ESP,DF,25,1993.0,18.0,1.0,7.0,2.0,28.6,0.39,0.11,0.14,0.5,11.1,0.0,0.0,0.0,0.8,0.8,0.11,0.2,0.2,https://fbref.com/en/players/be3a0121/Jonas-Ramalho
+2018-2019,2019,Girona,La Liga,Juanpe,ESP,DF,27,1991.0,30.7,0.0,21.0,6.0,28.6,0.68,0.2,0.0,0.0,13.9,0.0,0.0,0.0,1.7,1.7,0.08,-1.7,-1.7,https://fbref.com/en/players/1633fc8a/Juanpe
+2018-2019,2019,Girona,La Liga,Kévin Soni,CMR,"FW,DF",20,1998.0,0.9,0.0,5.0,1.0,20.0,5.49,1.1,0.0,0.0,20.8,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/6435143e/Kevin-Soni
+2018-2019,2019,Girona,La Liga,Marc Muniesa,ESP,"DF,MF",26,1992.0,15.6,0.0,7.0,1.0,14.3,0.45,0.06,0.0,0.0,18.9,0.0,0.0,0.0,0.5,0.5,0.07,-0.5,-0.5,https://fbref.com/en/players/4db76f57/Marc-Muniesa
+2018-2019,2019,Girona,La Liga,Paik Seung-ho,KOR,"FW,MF",21,1997.0,0.7,0.0,1.0,0.0,0.0,1.5,0.0,0.0,,15.5,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/1e1bea09/Paik-Seung-ho
+2018-2019,2019,Girona,La Liga,Patrick Roberts,ENG,"MF,FW",21,1997.0,6.7,0.0,7.0,5.0,71.4,1.05,0.75,0.0,0.0,16.4,0.0,0.0,0.0,0.8,0.8,0.12,-0.8,-0.8,https://fbref.com/en/players/59d93937/Patrick-Roberts
+2018-2019,2019,Girona,La Liga,Pedro Alcalá,ESP,DF,29,1989.0,20.8,1.0,15.0,3.0,20.0,0.72,0.14,0.07,0.33,20.2,0.0,0.0,4.0,1.0,1.0,0.07,0.0,0.0,https://fbref.com/en/players/ba71d071/Pedro-Alcala
+2018-2019,2019,Girona,La Liga,Pedro Porro,ESP,DF,18,1999.0,24.6,0.0,23.0,6.0,26.1,0.94,0.24,0.0,0.0,22.9,0.0,0.0,0.0,1.6,1.6,0.07,-1.6,-1.6,https://fbref.com/en/players/27d0a506/Pedro-Porro
+2018-2019,2019,Girona,La Liga,Pere Pons,ESP,MF,25,1993.0,31.0,1.0,19.0,6.0,31.6,0.61,0.19,0.05,0.17,21.0,0.0,0.0,0.0,1.6,1.6,0.09,-0.6,-0.6,https://fbref.com/en/players/29b61deb/Pere-Pons
+2018-2019,2019,Girona,La Liga,Portu,ESP,"FW,MF",26,1992.0,31.3,9.0,36.0,17.0,47.2,1.15,0.54,0.22,0.47,13.7,1.0,1.0,0.0,7.9,7.1,0.2,1.1,0.9,https://fbref.com/en/players/1bda5842/Portu
+2018-2019,2019,Girona,La Liga,Raúl García,ESP,DF,29,1989.0,9.4,0.0,5.0,1.0,20.0,0.53,0.11,0.0,0.0,20.8,0.0,0.0,0.0,0.4,0.4,0.08,-0.4,-0.4,https://fbref.com/en/players/1a317a1b/Raul-Garcia
+2018-2019,2019,Girona,La Liga,Seydou Doumbia,CIV,FW,30,1987.0,6.0,2.0,15.0,9.0,60.0,2.5,1.5,0.13,0.22,11.4,0.0,0.0,0.0,2.7,2.7,0.18,-0.7,-0.7,https://fbref.com/en/players/c49afee6/Seydou-Doumbia
+2018-2019,2019,Girona,La Liga,Valery,ESP,"DF,FW",18,1999.0,9.9,0.0,2.0,1.0,50.0,0.2,0.1,0.0,0.0,17.2,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/4acd733a/Valery
+2018-2019,2019,Girona,La Liga,Yassine Bounou,MAR,GK,27,1991.0,31.8,0.0,1.0,0.0,0.0,0.03,0.0,0.0,,7.4,0.0,0.0,0.0,0.1,0.1,0.12,-0.1,-0.1,https://fbref.com/en/players/f6798fc3/Yassine-Bounou
+2018-2019,2019,Girona,La Liga,Álex Granell,ESP,"MF,DF",29,1988.0,26.6,0.0,39.0,7.0,17.9,1.47,0.26,0.0,0.0,29.2,0.0,0.0,8.0,1.2,1.2,0.03,-1.2,-1.2,https://fbref.com/en/players/a25250f8/Alex-Granell
+2018-2019,2019,Huesca,La Liga,Adrián Diéguez,ESP,DF,22,1996.0,8.3,0.0,1.0,1.0,100.0,0.12,0.12,0.0,0.0,5.4,0.0,0.0,0.0,0.1,0.1,0.13,-0.1,-0.1,https://fbref.com/en/players/70438d35/Adrian-Dieguez
+2018-2019,2019,Huesca,La Liga,Aleksandar Jovanović,SRB,GK,25,1992.0,12.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/129dd8e7/Aleksandar-Jovanovic
+2018-2019,2019,Huesca,La Liga,Axel Werner,ARG,GK,22,1996.0,6.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c0b1a6da/Axel-Werner
+2018-2019,2019,Huesca,La Liga,Carlos Akapo,EQG,DF,25,1993.0,11.4,0.0,7.0,1.0,14.3,0.62,0.09,0.0,0.0,24.2,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/f2a68b97/Carlos-Akapo
+2018-2019,2019,Huesca,La Liga,Cristian Rivera,ESP,MF,21,1997.0,18.8,2.0,14.0,6.0,42.9,0.74,0.32,0.14,0.33,18.9,0.0,0.0,0.0,1.7,1.7,0.12,0.3,0.3,https://fbref.com/en/players/8ef81d2d/Cristian-Rivera
+2018-2019,2019,Huesca,La Liga,Cucho,COL,FW,19,1999.0,23.9,4.0,78.0,22.0,28.2,3.27,0.92,0.03,0.09,17.0,2.0,2.0,4.0,10.8,9.2,0.12,-6.8,-7.2,https://fbref.com/en/players/71b47ab9/Cucho
+2018-2019,2019,Huesca,La Liga,Damián Musto,ARG,"MF,DF",31,1987.0,18.7,0.0,13.0,2.0,15.4,0.69,0.11,0.0,0.0,21.4,0.0,0.0,0.0,1.2,1.2,0.09,-1.2,-1.2,https://fbref.com/en/players/74e0a984/Damian-Musto
+2018-2019,2019,Huesca,La Liga,David Ferreiro,ESP,"MF,FW",30,1988.0,25.3,1.0,36.0,12.0,33.3,1.42,0.47,0.03,0.08,19.5,0.0,0.0,3.0,2.8,2.8,0.08,-1.8,-1.8,https://fbref.com/en/players/8970907e/David-Ferreiro
+2018-2019,2019,Huesca,La Liga,Enric Gallego,ESP,FW,31,1986.0,17.1,5.0,32.0,13.0,40.6,1.87,0.76,0.16,0.38,12.5,0.0,0.0,0.0,4.7,4.7,0.15,0.3,0.3,https://fbref.com/en/players/82e9b89d/Enric-Gallego
+2018-2019,2019,Huesca,La Liga,Ezequiel Ávila,ARG,"FW,MF",24,1994.0,22.2,10.0,87.0,23.0,26.4,3.92,1.04,0.1,0.39,19.8,1.0,1.0,2.0,6.8,6.1,0.07,3.2,2.9,https://fbref.com/en/players/253a06b9/Ezequiel-Avila
+2018-2019,2019,Huesca,La Liga,Gonzalo Melero,ESP,MF,24,1994.0,14.9,2.0,20.0,5.0,25.0,1.34,0.33,0.05,0.2,16.6,1.0,2.0,0.0,5.1,3.5,0.18,-3.1,-2.5,https://fbref.com/en/players/3902e91b/Gonzalo-Melero
+2018-2019,2019,Huesca,La Liga,Javi Galán,ESP,"DF,FW",23,1994.0,16.0,0.0,2.0,0.0,0.0,0.12,0.0,0.0,,24.5,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/a4b00319/Javi-Galan
+2018-2019,2019,Huesca,La Liga,Jorge Miramón,ESP,DF,29,1989.0,27.7,1.0,12.0,4.0,33.3,0.43,0.14,0.08,0.25,22.9,0.0,0.0,0.0,0.8,0.8,0.06,0.2,0.2,https://fbref.com/en/players/7f4c7c9f/Jorge-Miramon
+2018-2019,2019,Huesca,La Liga,Jorge Pulido,ESP,DF,27,1991.0,30.9,3.0,19.0,7.0,36.8,0.61,0.23,0.16,0.43,12.8,0.0,0.0,0.0,2.5,2.5,0.13,0.5,0.5,https://fbref.com/en/players/978cd030/Jorge-Pulido
+2018-2019,2019,Huesca,La Liga,Juan Aguilera,ESP,MF,32,1985.0,3.8,0.0,3.0,1.0,33.3,0.78,0.26,0.0,0.0,19.0,0.0,0.0,0.0,0.5,0.5,0.17,-0.5,-0.5,https://fbref.com/en/players/18dc8533/Juan-Aguilera
+2018-2019,2019,Huesca,La Liga,Juanjo Camacho,ESP,"MF,DF",37,1980.0,0.4,0.0,3.0,2.0,66.7,7.3,4.86,0.0,0.0,28.1,0.0,0.0,1.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/1a1609ab/Juanjo-Camacho
+2018-2019,2019,Huesca,La Liga,Juanpi,VEN,"MF,FW",24,1994.0,7.4,2.0,14.0,2.0,14.3,1.88,0.27,0.07,0.5,23.1,1.0,1.0,4.0,2.0,1.2,0.09,0.0,-0.2,https://fbref.com/en/players/d79afcfc/Juanpi
+2018-2019,2019,Huesca,La Liga,Lluís Sastre,ESP,MF,32,1986.0,1.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5f186f5c/Lluis-Sastre
+2018-2019,2019,Huesca,La Liga,Luisinho,POR,DF,33,1985.0,5.6,0.0,3.0,1.0,33.3,0.53,0.18,0.0,0.0,25.9,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/a7f00c8c/Luisinho
+2018-2019,2019,Huesca,La Liga,Martín Mantovani,ARG,DF,34,1984.0,7.8,2.0,5.0,3.0,60.0,0.64,0.39,0.4,0.67,9.9,0.0,0.0,0.0,0.5,0.5,0.1,1.5,1.5,https://fbref.com/en/players/4ffb647d/Martin-Mantovani
+2018-2019,2019,Huesca,La Liga,Moi Gómez,ESP,MF,24,1994.0,33.9,2.0,25.0,8.0,32.0,0.74,0.24,0.08,0.25,23.0,0.0,0.0,2.0,2.1,2.1,0.08,-0.1,-0.1,https://fbref.com/en/players/5a626448/Moi-Gomez
+2018-2019,2019,Huesca,La Liga,Pablo Insua,ESP,DF,24,1993.0,8.6,0.0,2.0,1.0,50.0,0.23,0.12,0.0,0.0,10.5,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/4b5e7e90/Pablo-Insua
+2018-2019,2019,Huesca,La Liga,Rajko Brežančić,SRB,DF,28,1989.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1519a888/Rajko-Brezancic
+2018-2019,2019,Huesca,La Liga,Roberto Santamaría,ESP,GK,33,1985.0,20.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bca21ef3/Roberto-Santamaria
+2018-2019,2019,Huesca,La Liga,Rúben Semedo,POR,DF,24,1994.0,9.4,0.0,6.0,0.0,0.0,0.64,0.0,0.0,,10.1,0.0,0.0,0.0,0.6,0.6,0.1,-0.6,-0.6,https://fbref.com/en/players/c904f3d5/Ruben-Semedo
+2018-2019,2019,Huesca,La Liga,Samuele Longo,ITA,FW,26,1992.0,6.2,1.0,10.0,4.0,40.0,1.62,0.65,0.1,0.25,9.1,0.0,0.0,0.0,1.8,1.8,0.18,-0.8,-0.8,https://fbref.com/en/players/1163de29/Samuele-Longo
+2018-2019,2019,Huesca,La Liga,Serdar Gürler,TUR,"MF,FW",26,1991.0,5.4,0.0,7.0,2.0,28.6,1.31,0.37,0.0,0.0,14.5,0.0,0.0,0.0,0.7,0.7,0.11,-0.7,-0.7,https://fbref.com/en/players/8d2ad5c0/Serdar-Gurler
+2018-2019,2019,Huesca,La Liga,Xabier Etxeita,ESP,DF,30,1987.0,29.7,4.0,24.0,8.0,33.3,0.81,0.27,0.17,0.5,10.6,0.0,0.0,0.0,2.7,2.7,0.11,1.3,1.3,https://fbref.com/en/players/4a895384/Xabier-Etxeita
+2018-2019,2019,Huesca,La Liga,Yangel Herrera,VEN,"MF,DF",20,1998.0,12.8,0.0,14.0,2.0,14.3,1.09,0.16,0.0,0.0,22.2,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/e778654a/Yangel-Herrera
+2018-2019,2019,Huesca,La Liga,Álex Gallar,ESP,"MF,FW",26,1992.0,11.2,4.0,26.0,9.0,34.6,2.32,0.8,0.12,0.33,20.4,1.0,1.0,3.0,3.6,2.8,0.11,0.4,0.2,https://fbref.com/en/players/36d5469c/Alex-Gallar
+2018-2019,2019,Leganés,La Liga,Alexander,ARG,FW,29,1988.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3e1858af/Alexander
+2018-2019,2019,Leganés,La Liga,Allan Nyom,CMR,"DF,FW",30,1988.0,19.0,1.0,5.0,3.0,60.0,0.26,0.16,0.2,0.33,19.3,0.0,0.0,0.0,0.3,0.3,0.05,0.7,0.7,https://fbref.com/en/players/97572117/Allan-Nyom
+2018-2019,2019,Leganés,La Liga,Andriy Lunin,UKR,GK,19,1999.0,4.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3061e1ec/Andriy-Lunin
+2018-2019,2019,Leganés,La Liga,Dani Ojeda,ESP,"MF,DF",23,1994.0,2.1,0.0,2.0,1.0,50.0,0.93,0.47,0.0,0.0,12.1,0.0,0.0,0.0,0.4,0.4,0.19,-0.4,-0.4,https://fbref.com/en/players/375a669e/Dani-Ojeda
+2018-2019,2019,Leganés,La Liga,Diego Reyes,MEX,DF,25,1992.0,3.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d4f46475/Diego-Reyes
+2018-2019,2019,Leganés,La Liga,Diego Rolán,URU,"MF,FW",25,1993.0,2.4,0.0,2.0,0.0,0.0,0.84,0.0,0.0,,19.2,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/d1491e00/Diego-Rolan
+2018-2019,2019,Leganés,La Liga,Dimitris Siovas,GRE,DF,29,1988.0,32.9,1.0,21.0,3.0,14.3,0.64,0.09,0.05,0.33,14.5,0.0,0.0,0.0,1.9,1.9,0.09,-0.9,-0.9,https://fbref.com/en/players/92d38e6c/Dimitris-Siovas
+2018-2019,2019,Leganés,La Liga,Ezequiel Muñoz,ARG,DF,27,1990.0,2.3,0.0,2.0,0.0,0.0,0.85,0.0,0.0,,10.7,0.0,0.0,0.0,0.2,0.2,0.1,-0.2,-0.2,https://fbref.com/en/players/e4b8c5b6/Ezequiel-Munoz
+2018-2019,2019,Leganés,La Liga,Gerard Gumbau,ESP,MF,23,1994.0,13.3,1.0,18.0,5.0,27.8,1.35,0.38,0.0,0.0,25.3,1.0,1.0,3.0,2.0,1.2,0.07,-1.0,-1.2,https://fbref.com/en/players/ac454a4f/Gerard-Gumbau
+2018-2019,2019,Leganés,La Liga,Guido Carrillo,ARG,FW,27,1991.0,22.1,6.0,56.0,18.0,32.1,2.53,0.81,0.09,0.28,12.1,1.0,3.0,0.0,9.1,6.7,0.12,-3.1,-1.7,https://fbref.com/en/players/8f898ba8/Guido-Carrillo
+2018-2019,2019,Leganés,La Liga,Iván Cuéllar,ESP,GK,34,1984.0,33.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/75751c99/Ivan-Cuellar
+2018-2019,2019,Leganés,La Liga,Javier Eraso,ESP,"MF,FW",28,1990.0,7.0,0.0,3.0,2.0,66.7,0.43,0.29,0.0,0.0,17.2,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/aec0fb6f/Javier-Eraso
+2018-2019,2019,Leganés,La Liga,Jonathan Silva,ARG,"DF,FW",24,1994.0,30.0,3.0,23.0,8.0,34.8,0.77,0.27,0.13,0.38,18.2,0.0,0.0,0.0,1.6,1.6,0.07,1.4,1.4,https://fbref.com/en/players/f2308b33/Jonathan-Silva
+2018-2019,2019,Leganés,La Liga,José Arnaiz,ESP,"MF,FW",23,1995.0,1.3,0.0,1.0,0.0,0.0,0.8,0.0,0.0,,14.0,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/46e07328/Jose-Arnaiz
+2018-2019,2019,Leganés,La Liga,Juanfran,ESP,"DF,FW",29,1988.0,16.2,1.0,10.0,3.0,30.0,0.62,0.19,0.1,0.33,19.6,0.0,0.0,0.0,0.4,0.4,0.04,0.6,0.6,https://fbref.com/en/players/9ba48d64/Juanfran
+2018-2019,2019,Leganés,La Liga,Kenneth Omeruo,NGA,DF,24,1993.0,27.0,0.0,3.0,1.0,33.3,0.11,0.04,0.0,0.0,16.5,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/0f0aa5b4/Kenneth-Omeruo
+2018-2019,2019,Leganés,La Liga,Martin Braithwaite,DEN,FW,27,1991.0,15.6,4.0,29.0,8.0,27.6,1.86,0.51,0.14,0.5,12.2,0.0,0.0,0.0,5.1,5.1,0.19,-1.1,-1.1,https://fbref.com/en/players/fd771f95/Martin-Braithwaite
+2018-2019,2019,Leganés,La Liga,Michael Santos,URU,"FW,MF",25,1993.0,6.2,1.0,18.0,5.0,27.8,2.91,0.81,0.06,0.2,12.6,0.0,0.0,0.0,2.1,2.1,0.12,-1.1,-1.1,https://fbref.com/en/players/3cb6f224/Michael-Santos
+2018-2019,2019,Leganés,La Liga,Mikel Vesga,ESP,MF,25,1993.0,23.0,1.0,13.0,3.0,23.1,0.57,0.13,0.08,0.33,17.2,0.0,0.0,0.0,0.8,0.8,0.06,0.2,0.2,https://fbref.com/en/players/b0fce72c/Mikel-Vesga
+2018-2019,2019,Leganés,La Liga,Nabil El Zhar,MAR,"MF,FW",31,1986.0,10.7,4.0,25.0,8.0,32.0,2.33,0.75,0.12,0.38,22.6,1.0,1.0,0.0,2.9,2.1,0.08,1.1,0.9,https://fbref.com/en/players/37f96552/Nabil-El-Zhar
+2018-2019,2019,Leganés,La Liga,Raúl García,ESP,DF,29,1989.0,4.2,0.0,2.0,0.0,0.0,0.47,0.0,0.0,,31.0,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/1a317a1b/Raul-Garcia
+2018-2019,2019,Leganés,La Liga,Recio,ESP,MF,27,1991.0,14.3,0.0,10.0,4.0,40.0,0.7,0.28,0.0,0.0,23.9,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/54073b28/Recio
+2018-2019,2019,Leganés,La Liga,Rodrigo Tarín,ESP,DF,22,1996.0,15.9,0.0,4.0,0.0,0.0,0.25,0.0,0.0,,10.0,0.0,0.0,0.0,0.3,0.3,0.08,-0.3,-0.3,https://fbref.com/en/players/a03c82b2/Rodrigo-Tarin
+2018-2019,2019,Leganés,La Liga,Rubén Pérez,ESP,MF,29,1989.0,27.5,0.0,11.0,3.0,27.3,0.4,0.11,0.0,0.0,27.0,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/3c7bc9bd/Ruben-Perez
+2018-2019,2019,Leganés,La Liga,Sabin Merino,ESP,"FW,MF",26,1992.0,3.3,0.0,11.0,4.0,36.4,3.36,1.22,0.0,0.0,12.1,0.0,0.0,0.0,1.5,1.5,0.13,-1.5,-1.5,https://fbref.com/en/players/1d5f96d9/Sabin-Merino
+2018-2019,2019,Leganés,La Liga,Unai Bustinza,ESP,DF,26,1992.0,22.5,0.0,6.0,1.0,16.7,0.27,0.04,0.0,0.0,18.6,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/f3112790/Unai-Bustinza
+2018-2019,2019,Leganés,La Liga,Vasyl Kravets,UKR,"DF,FW",20,1997.0,5.3,0.0,4.0,2.0,50.0,0.75,0.37,0.0,0.0,24.1,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/29e48848/Vasyl-Kravets
+2018-2019,2019,Leganés,La Liga,Youssef En-Nesyri,MAR,FW,21,1997.0,23.4,9.0,74.0,24.0,32.4,3.16,1.03,0.12,0.38,15.1,0.0,0.0,0.0,7.1,7.1,0.1,1.9,1.9,https://fbref.com/en/players/04e17fd5/Youssef-En-Nesyri
+2018-2019,2019,Leganés,La Liga,Óscar Rodríguez Arnaiz,ESP,MF,20,1998.0,27.8,4.0,61.0,22.0,36.1,2.19,0.79,0.07,0.18,24.0,0.0,0.0,11.0,4.0,4.0,0.06,0.0,0.0,https://fbref.com/en/players/19709006/Oscar-Rodriguez-Arnaiz
+2018-2019,2019,Levante,La Liga,Aitor Fernández,ESP,GK,27,1991.0,16.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a01c3d54/Aitor-Fernandez
+2018-2019,2019,Levante,La Liga,Antonio Luna,ESP,"DF,FW",27,1991.0,14.0,0.0,3.0,1.0,33.3,0.21,0.07,0.0,0.0,18.7,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/ed239245/Antonio-Luna
+2018-2019,2019,Levante,La Liga,Borja Mayoral,ESP,FW,21,1997.0,18.0,3.0,24.0,15.0,62.5,1.33,0.83,0.13,0.2,11.1,0.0,0.0,0.0,4.7,4.7,0.2,-1.7,-1.7,https://fbref.com/en/players/64e8ed6d/Borja-Mayoral
+2018-2019,2019,Levante,La Liga,Cheick Doukouré,CIV,MF,25,1992.0,3.5,0.0,1.0,1.0,100.0,0.28,0.28,0.0,0.0,21.5,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/e208bcc8/Cheick-Doukoure
+2018-2019,2019,Levante,La Liga,Chema,ESP,DF,26,1992.0,13.9,2.0,6.0,2.0,33.3,0.43,0.14,0.33,1.0,18.7,0.0,0.0,0.0,0.6,0.6,0.12,1.4,1.4,https://fbref.com/en/players/7f203b54/Chema
+2018-2019,2019,Levante,La Liga,Coke,ESP,DF,31,1987.0,20.2,4.0,12.0,6.0,50.0,0.59,0.3,0.33,0.67,11.2,0.0,0.0,0.0,1.9,1.9,0.16,2.1,2.1,https://fbref.com/en/players/6d8f8441/Coke
+2018-2019,2019,Levante,La Liga,Emmanuel Boateng,GHA,FW,22,1996.0,7.8,1.0,18.0,3.0,16.7,2.32,0.39,0.06,0.33,14.5,0.0,0.0,0.0,1.2,1.2,0.06,-0.2,-0.2,https://fbref.com/en/players/2e23c66b/Emmanuel-Boateng
+2018-2019,2019,Levante,La Liga,Enis Bardhi,MKD,MF,23,1995.0,31.5,3.0,66.0,18.0,27.3,2.09,0.57,0.05,0.17,24.5,0.0,0.0,21.0,3.6,3.6,0.06,-0.6,-0.6,https://fbref.com/en/players/cac2537b/Enis-Bardhi
+2018-2019,2019,Levante,La Liga,Erick Cabaco,URU,DF,23,1995.0,18.1,2.0,10.0,3.0,30.0,0.55,0.17,0.2,0.67,10.8,0.0,0.0,0.0,1.5,1.5,0.15,0.5,0.5,https://fbref.com/en/players/e7ab4179/Erick-Cabaco
+2018-2019,2019,Levante,La Liga,Fran Manzanara,ESP,"DF,MF",21,1996.0,1.7,0.0,1.0,0.0,0.0,0.57,0.0,0.0,,3.0,0.0,0.0,0.0,0.6,0.6,0.63,-0.6,-0.6,https://fbref.com/en/players/bbfaeda4/Fran-Manzanara
+2018-2019,2019,Levante,La Liga,Jason,ESP,"DF,FW",24,1994.0,25.9,2.0,32.0,9.0,28.1,1.24,0.35,0.06,0.22,20.6,0.0,0.0,3.0,3.2,3.2,0.1,-1.2,-1.2,https://fbref.com/en/players/9038c2a1/Jason
+2018-2019,2019,Levante,La Liga,José Campaña,ESP,MF,25,1993.0,35.7,4.0,23.0,9.0,39.1,0.64,0.25,0.17,0.44,23.3,0.0,0.0,3.0,1.8,1.8,0.08,2.2,2.2,https://fbref.com/en/players/61220da2/Jose-Campana
+2018-2019,2019,Levante,La Liga,José Luis Morales,ESP,"FW,MF",31,1987.0,35.5,12.0,60.0,28.0,46.7,1.69,0.79,0.15,0.32,15.5,3.0,5.0,0.0,13.6,9.7,0.16,-1.6,-0.7,https://fbref.com/en/players/4a478107/Jose-Luis-Morales
+2018-2019,2019,Levante,La Liga,Koke Vegas,ESP,GK,22,1995.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bfb15d99/Koke-Vegas
+2018-2019,2019,Levante,La Liga,Moses Simon,NGA,"DF,MF",23,1995.0,8.7,1.0,15.0,5.0,33.3,1.72,0.57,0.07,0.2,18.3,0.0,0.0,0.0,1.3,1.3,0.09,-0.3,-0.3,https://fbref.com/en/players/5f3eaaf5/Moses-Simon
+2018-2019,2019,Levante,La Liga,Nikola Vukčević,MNE,MF,26,1991.0,7.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4442fbcd/Nikola-Vukcevic
+2018-2019,2019,Levante,La Liga,Oier Olazábal,ESP,GK,28,1989.0,21.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b5bdf144/Oier-Olazabal
+2018-2019,2019,Levante,La Liga,Pedro López Muñoz,ESP,DF,34,1983.0,5.2,0.0,2.0,1.0,50.0,0.39,0.19,0.0,0.0,20.6,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/a60823a4/Pedro-Lopez-Munoz
+2018-2019,2019,Levante,La Liga,Raphael Dwamena,GHA,FW,22,1995.0,2.5,0.0,4.0,2.0,50.0,1.62,0.81,0.0,0.0,13.8,0.0,0.0,0.0,0.7,0.7,0.17,-0.7,-0.7,https://fbref.com/en/players/525f9bf4/Raphael-Dwamena
+2018-2019,2019,Levante,La Liga,Rober,ESP,DF,23,1995.0,31.7,1.0,8.0,1.0,12.5,0.25,0.03,0.13,1.0,8.9,0.0,0.0,0.0,0.9,0.9,0.11,0.1,0.1,https://fbref.com/en/players/c00097d2/Rober
+2018-2019,2019,Levante,La Liga,Roger Martí,ESP,FW,27,1991.0,21.0,13.0,69.0,28.0,40.6,3.29,1.34,0.16,0.39,16.0,2.0,2.0,0.0,12.8,11.3,0.16,0.2,-0.3,https://fbref.com/en/players/0ae4e09a/Roger-Marti
+2018-2019,2019,Levante,La Liga,Rubén Rochina,ESP,MF,27,1991.0,20.0,4.0,46.0,12.0,26.1,2.3,0.6,0.09,0.33,26.4,0.0,0.0,4.0,2.4,2.4,0.05,1.6,1.6,https://fbref.com/en/players/ecd8c01e/Ruben-Rochina
+2018-2019,2019,Levante,La Liga,Rúben Vezo,POR,DF,24,1994.0,14.9,2.0,7.0,3.0,42.9,0.47,0.2,0.29,0.67,11.7,0.0,0.0,0.0,0.7,0.7,0.1,1.3,1.3,https://fbref.com/en/players/c67cd65c/Ruben-Vezo
+2018-2019,2019,Levante,La Liga,Sanjin Prcić,BIH,MF,24,1993.0,5.9,0.0,8.0,1.0,12.5,1.35,0.17,0.0,0.0,28.2,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/51c30111/Sanjin-Prcic
+2018-2019,2019,Levante,La Liga,Sergio Postigo,ESP,DF,29,1988.0,16.1,1.0,6.0,2.0,33.3,0.37,0.12,0.17,0.5,10.6,0.0,0.0,0.0,0.9,0.9,0.15,0.1,0.1,https://fbref.com/en/players/474ecac8/Sergio-Postigo
+2018-2019,2019,Levante,La Liga,Toño,ESP,"DF,FW",28,1989.0,19.6,1.0,14.0,4.0,28.6,0.71,0.2,0.07,0.25,25.2,0.0,0.0,1.0,1.3,1.3,0.09,-0.3,-0.3,https://fbref.com/en/players/d4ef9ac5/Tono
+2018-2019,2019,Rayo Vallecano,La Liga,Abdoulaye Ba,SEN,DF,27,1991.0,23.4,1.0,9.0,4.0,44.4,0.38,0.17,0.11,0.25,9.8,0.0,0.0,0.0,1.3,1.3,0.14,-0.3,-0.3,https://fbref.com/en/players/1f54ed90/Abdoulaye-Ba
+2018-2019,2019,Rayo Vallecano,La Liga,Adri Embarba,ESP,"MF,FW",26,1992.0,25.4,5.0,46.0,14.0,30.4,1.81,0.55,0.04,0.14,18.9,3.0,3.0,5.0,6.7,4.3,0.09,-1.7,-2.3,https://fbref.com/en/players/db8f0eba/Adri-Embarba
+2018-2019,2019,Rayo Vallecano,La Liga,Alberto García,ESP,GK,33,1985.0,17.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/17d9e354/Alberto-Garcia
+2018-2019,2019,Rayo Vallecano,La Liga,Bebé,CPV,"FW,MF",28,1990.0,14.5,1.0,59.0,12.0,20.3,4.08,0.83,0.02,0.08,27.5,0.0,0.0,4.0,2.2,2.2,0.04,-1.2,-1.2,https://fbref.com/en/players/d8712bf9/Bebe
+2018-2019,2019,Rayo Vallecano,La Liga,Catena,ESP,DF,23,1994.0,2.0,0.0,3.0,1.0,33.3,1.53,0.51,0.0,0.0,10.2,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/274ab13c/Catena
+2018-2019,2019,Rayo Vallecano,La Liga,Chechu,ESP,DF,36,1982.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e98f3a6a/Chechu
+2018-2019,2019,Rayo Vallecano,La Liga,Emiliano Velázquez,URU,DF,24,1994.0,14.2,0.0,8.0,3.0,37.5,0.56,0.21,0.0,0.0,8.5,0.0,0.0,0.0,1.0,1.0,0.13,-1.0,-1.0,https://fbref.com/en/players/5efb80d5/Emiliano-Velazquez
+2018-2019,2019,Rayo Vallecano,La Liga,Franco Di Santo,ARG,FW,29,1989.0,1.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/549c6ba7/Franco-Di-Santo
+2018-2019,2019,Rayo Vallecano,La Liga,Gaël Kakuta,COD,"MF,FW",27,1991.0,8.0,1.0,5.0,0.0,0.0,0.63,0.0,0.0,,20.5,1.0,1.0,1.0,1.1,0.3,0.07,-0.1,-0.3,https://fbref.com/en/players/5b1bf5e3/Gael-Kakuta
+2018-2019,2019,Rayo Vallecano,La Liga,Giannelli Imbula,COD,MF,25,1992.0,19.2,1.0,21.0,4.0,19.0,1.09,0.21,0.05,0.25,26.4,0.0,0.0,1.0,0.9,0.9,0.04,0.1,0.1,https://fbref.com/en/players/b86fe156/Giannelli-Imbula
+2018-2019,2019,Rayo Vallecano,La Liga,Gorka Elustondo,ESP,"MF,DF",31,1987.0,3.2,0.0,2.0,0.0,0.0,0.63,0.0,0.0,,30.2,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/7b309e55/Gorka-Elustondo
+2018-2019,2019,Rayo Vallecano,La Liga,Javi Guerra,ESP,"FW,MF",36,1982.0,2.6,0.0,7.0,0.0,0.0,2.67,0.0,0.0,,13.6,0.0,0.0,0.0,0.8,0.8,0.11,-0.8,-0.8,https://fbref.com/en/players/aa386464/Javi-Guerra
+2018-2019,2019,Rayo Vallecano,La Liga,Jordi Amat,IDN,DF,26,1992.0,30.7,0.0,5.0,1.0,20.0,0.16,0.03,0.0,0.0,7.9,0.0,0.0,0.0,0.5,0.5,0.11,-0.5,-0.5,https://fbref.com/en/players/d70a2141/Jordi-Amat
+2018-2019,2019,Rayo Vallecano,La Liga,José Pozo,ESP,MF,22,1996.0,18.0,3.0,22.0,10.0,45.5,1.22,0.56,0.14,0.3,18.5,0.0,0.0,0.0,2.6,2.6,0.12,0.4,0.4,https://fbref.com/en/players/fc8b614b/Jose-Pozo
+2018-2019,2019,Rayo Vallecano,La Liga,Luis Advíncula,PER,DF,28,1990.0,26.5,1.0,17.0,5.0,29.4,0.64,0.19,0.06,0.2,21.8,0.0,0.0,0.0,1.1,1.1,0.06,-0.1,-0.1,https://fbref.com/en/players/cacadf4f/Luis-Advincula
+2018-2019,2019,Rayo Vallecano,La Liga,Mario Suárez,ESP,MF,31,1987.0,11.4,2.0,18.0,4.0,22.2,1.58,0.35,0.11,0.5,15.9,0.0,0.0,0.0,1.1,1.1,0.06,0.9,0.9,https://fbref.com/en/players/7106f0a0/Mario-Suarez
+2018-2019,2019,Rayo Vallecano,La Liga,Raúl de Tomás,ESP,FW,23,1994.0,31.3,14.0,115.0,47.0,40.9,3.68,1.5,0.12,0.3,18.0,0.0,0.0,8.0,15.6,15.6,0.14,-1.6,-1.6,https://fbref.com/en/players/02ef8778/Raul-de-Tomas
+2018-2019,2019,Rayo Vallecano,La Liga,Santi Comesaña,ESP,MF,21,1996.0,22.6,1.0,8.0,1.0,12.5,0.35,0.04,0.13,1.0,15.4,0.0,0.0,0.0,0.7,0.7,0.08,0.3,0.3,https://fbref.com/en/players/5ae499d0/Santi-Comesana
+2018-2019,2019,Rayo Vallecano,La Liga,Sergio Akieme,ESP,DF,20,1997.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/06efa9dc/Sergio-Akieme
+2018-2019,2019,Rayo Vallecano,La Liga,Sergio Moreno,ESP,FW,19,1999.0,0.2,0.0,1.0,1.0,100.0,6.43,6.43,0.0,0.0,10.8,0.0,0.0,0.0,0.3,0.3,0.34,-0.3,-0.3,https://fbref.com/en/players/014b57f5/Sergio-Moreno
+2018-2019,2019,Rayo Vallecano,La Liga,Stole Dimitrievski,MKD,GK,24,1993.0,21.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fc70e345/Stole-Dimitrievski
+2018-2019,2019,Rayo Vallecano,La Liga,Tito,ESP,DF,33,1985.0,12.2,0.0,1.0,1.0,100.0,0.08,0.08,0.0,0.0,13.0,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/7cefa219/Tito
+2018-2019,2019,Rayo Vallecano,La Liga,Uche Henry Agbo,NGA,MF,22,1995.0,4.1,0.0,1.0,0.0,0.0,0.24,0.0,0.0,,29.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/98554bfd/Uche-Henry-Agbo
+2018-2019,2019,Rayo Vallecano,La Liga,Álex Alegría,ESP,"FW,MF",25,1992.0,1.6,0.0,3.0,2.0,66.7,1.93,1.29,0.0,0.0,16.8,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/46166b49/Alex-Alegria
+2018-2019,2019,Rayo Vallecano,La Liga,Álex Gálvez,ESP,DF,29,1989.0,15.7,1.0,7.0,3.0,42.9,0.45,0.19,0.14,0.33,7.1,0.0,0.0,0.0,2.1,2.1,0.31,-1.1,-1.1,https://fbref.com/en/players/960fb42d/Alex-Galvez
+2018-2019,2019,Rayo Vallecano,La Liga,Álex Moreno,ESP,DF,25,1993.0,34.8,1.0,25.0,7.0,28.0,0.72,0.2,0.04,0.14,19.5,0.0,0.0,0.0,1.1,1.1,0.04,-0.1,-0.1,https://fbref.com/en/players/16e9d0ea/Alex-Moreno
+2018-2019,2019,Rayo Vallecano,La Liga,Álvaro García,ESP,"FW,MF",25,1992.0,19.6,4.0,27.0,10.0,37.0,1.38,0.51,0.15,0.4,15.5,0.0,0.0,0.0,4.2,4.2,0.16,-0.2,-0.2,https://fbref.com/en/players/90bbd822/Alvaro-Garcia
+2018-2019,2019,Rayo Vallecano,La Liga,Álvaro Medrán,ESP,MF,24,1994.0,12.8,3.0,24.0,9.0,37.5,1.88,0.7,0.13,0.33,24.3,0.0,0.0,3.0,2.3,2.3,0.1,0.7,0.7,https://fbref.com/en/players/31223bcf/Alvaro-Medran
+2018-2019,2019,Rayo Vallecano,La Liga,Óscar Trejo,ARG,"MF,FW",30,1988.0,19.6,1.0,19.0,5.0,26.3,0.97,0.26,0.0,0.0,16.6,1.0,1.0,0.0,3.3,2.5,0.13,-2.3,-2.5,https://fbref.com/en/players/fc647b34/Oscar-Trejo
+2018-2019,2019,Real Madrid,La Liga,Brahim Díaz,ESP,FW,18,1999.0,4.2,1.0,7.0,5.0,71.4,1.68,1.2,0.14,0.2,12.5,0.0,0.0,0.0,1.2,1.2,0.17,-0.2,-0.2,https://fbref.com/en/players/407feb71/Brahim-Diaz
+2018-2019,2019,Real Madrid,La Liga,Casemiro,BRA,MF,26,1992.0,25.7,3.0,40.0,8.0,20.0,1.56,0.31,0.08,0.38,19.5,0.0,0.0,1.0,2.6,2.6,0.07,0.4,0.4,https://fbref.com/en/players/4d224fe8/Casemiro
+2018-2019,2019,Real Madrid,La Liga,Cristo González,ESP,FW,20,1997.0,0.5,0.0,1.0,0.0,0.0,2.0,0.0,0.0,,24.6,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/896b5df2/Cristo-Gonzalez
+2018-2019,2019,Real Madrid,La Liga,Dani Carvajal,ESP,DF,26,1992.0,23.4,1.0,11.0,4.0,36.4,0.47,0.17,0.09,0.25,22.0,0.0,0.0,0.0,0.4,0.4,0.03,0.6,0.6,https://fbref.com/en/players/4958bfb2/Dani-Carvajal
+2018-2019,2019,Real Madrid,La Liga,Dani Ceballos,ESP,"MF,FW",21,1996.0,13.9,3.0,22.0,5.0,22.7,1.59,0.36,0.14,0.6,18.9,0.0,0.0,1.0,2.3,2.3,0.1,0.7,0.7,https://fbref.com/en/players/c0617e2b/Dani-Ceballos
+2018-2019,2019,Real Madrid,La Liga,Federico Valverde,URU,MF,20,1998.0,7.3,0.0,7.0,1.0,14.3,0.96,0.14,0.0,0.0,24.9,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/0959c2a2/Federico-Valverde
+2018-2019,2019,Real Madrid,La Liga,Gareth Bale,WAL,FW,29,1989.0,19.8,8.0,75.0,31.0,41.3,3.78,1.56,0.09,0.23,18.7,1.0,1.0,10.0,9.1,8.3,0.11,-1.1,-1.3,https://fbref.com/en/players/a58bb1e1/Gareth-Bale
+2018-2019,2019,Real Madrid,La Liga,Isco,ESP,"MF,FW",26,1992.0,13.2,3.0,25.0,7.0,28.0,1.89,0.53,0.12,0.43,16.8,0.0,0.0,2.0,5.1,5.1,0.2,-2.1,-2.1,https://fbref.com/en/players/a0b4bb3e/Isco
+2018-2019,2019,Real Madrid,La Liga,Javi Sánchez,ESP,DF,21,1997.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/60359288/Javi-Sanchez
+2018-2019,2019,Real Madrid,La Liga,Jesús Vallejo,ESP,DF,21,1997.0,3.5,1.0,1.0,1.0,100.0,0.29,0.29,1.0,1.0,3.6,0.0,0.0,0.0,0.7,0.7,0.68,0.3,0.3,https://fbref.com/en/players/c2111b45/Jesus-Vallejo
+2018-2019,2019,Real Madrid,La Liga,Karim Benzema,FRA,FW,30,1987.0,32.8,21.0,101.0,41.0,40.6,3.08,1.25,0.18,0.44,14.0,3.0,3.0,0.0,17.7,15.3,0.15,3.3,2.7,https://fbref.com/en/players/70d74ece/Karim-Benzema
+2018-2019,2019,Real Madrid,La Liga,Keylor Navas,CRC,GK,31,1986.0,10.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ecada4fc/Keylor-Navas
+2018-2019,2019,Real Madrid,La Liga,Luca Zidane,FRA,GK,20,1998.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c818c4d9/Luca-Zidane
+2018-2019,2019,Real Madrid,La Liga,Lucas Vázquez,ESP,"FW,MF",27,1991.0,16.8,1.0,24.0,11.0,45.8,1.43,0.66,0.04,0.09,16.3,0.0,0.0,0.0,2.6,2.6,0.11,-1.6,-1.6,https://fbref.com/en/players/fd51b456/Lucas-Vazquez
+2018-2019,2019,Real Madrid,La Liga,Luka Modrić,CRO,MF,32,1985.0,29.0,3.0,37.0,12.0,32.4,1.28,0.41,0.08,0.25,21.1,0.0,0.0,0.0,2.7,2.7,0.07,0.3,0.3,https://fbref.com/en/players/6025fab1/Luka-Modric
+2018-2019,2019,Real Madrid,La Liga,Marcelo,BRA,DF,30,1988.0,20.6,2.0,35.0,12.0,34.3,1.7,0.58,0.06,0.17,21.5,0.0,0.0,0.0,1.9,1.9,0.06,0.1,0.1,https://fbref.com/en/players/603116a7/Marcelo
+2018-2019,2019,Real Madrid,La Liga,Marco Asensio,ESP,FW,22,1996.0,19.8,1.0,45.0,17.0,37.8,2.28,0.86,0.02,0.06,18.1,0.0,0.0,1.0,4.1,4.1,0.09,-3.1,-3.1,https://fbref.com/en/players/45af8a54/Marco-Asensio
+2018-2019,2019,Real Madrid,La Liga,Marcos Llorente,ESP,MF,23,1995.0,6.0,0.0,1.0,1.0,100.0,0.17,0.17,0.0,0.0,13.8,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/02c15616/Marcos-Llorente
+2018-2019,2019,Real Madrid,La Liga,Mariano,DOM,FW,24,1993.0,5.0,3.0,23.0,8.0,34.8,4.63,1.61,0.13,0.38,14.2,0.0,0.0,1.0,2.6,2.6,0.11,0.4,0.4,https://fbref.com/en/players/5c4dc0ff/Mariano
+2018-2019,2019,Real Madrid,La Liga,Nacho,ESP,DF,28,1990.0,18.9,0.0,5.0,0.0,0.0,0.27,0.0,0.0,,15.2,0.0,0.0,0.0,0.3,0.3,0.07,-0.3,-0.3,https://fbref.com/en/players/2946f9a1/Nacho
+2018-2019,2019,Real Madrid,La Liga,Raphaël Varane,FRA,DF,25,1993.0,30.6,2.0,19.0,4.0,21.1,0.62,0.13,0.11,0.5,10.1,0.0,0.0,0.0,2.1,2.1,0.11,-0.1,-0.1,https://fbref.com/en/players/9f8e9423/Raphael-Varane
+2018-2019,2019,Real Madrid,La Liga,Sergio Ramos,ESP,DF,32,1986.0,27.5,6.0,26.0,8.0,30.8,0.95,0.29,0.04,0.13,16.4,5.0,5.0,3.0,7.1,3.2,0.12,-1.1,-2.2,https://fbref.com/en/players/08511d65/Sergio-Ramos
+2018-2019,2019,Real Madrid,La Liga,Sergio Reguilón,ESP,DF,21,1996.0,12.4,0.0,6.0,0.0,0.0,0.48,0.0,0.0,,20.4,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/3353737a/Sergio-Reguilon
+2018-2019,2019,Real Madrid,La Liga,Thibaut Courtois,BEL,GK,26,1992.0,27.0,0.0,1.0,0.0,0.0,0.04,0.0,0.0,,11.9,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/1840e36d/Thibaut-Courtois
+2018-2019,2019,Real Madrid,La Liga,Toni Kroos,GER,MF,28,1990.0,24.7,0.0,30.0,9.0,30.0,1.22,0.36,0.0,0.0,25.2,0.0,0.0,0.0,1.4,1.4,0.05,-1.4,-1.4,https://fbref.com/en/players/6ce1f46f/Toni-Kroos
+2018-2019,2019,Real Madrid,La Liga,Vinicius Júnior,BRA,"FW,MF",18,2000.0,9.7,2.0,42.0,17.0,40.5,4.35,1.76,0.05,0.12,17.3,0.0,0.0,0.0,3.6,3.6,0.08,-1.6,-1.6,https://fbref.com/en/players/7111d552/Vinicius-Junior
+2018-2019,2019,Real Madrid,La Liga,Álvaro Odriozola,ESP,DF,22,1995.0,13.1,0.0,1.0,1.0,100.0,0.08,0.08,0.0,0.0,11.6,0.0,0.0,0.0,0.5,0.5,0.46,-0.5,-0.5,https://fbref.com/en/players/1d1691ad/Alvaro-Odriozola
+2018-2019,2019,Real Sociedad,La Liga,Adnan Januzaj,BEL,"FW,MF",23,1995.0,13.9,1.0,32.0,6.0,18.8,2.3,0.43,0.03,0.17,19.9,0.0,0.0,5.0,2.4,2.4,0.08,-1.4,-1.4,https://fbref.com/en/players/4737cebe/Adnan-Januzaj
+2018-2019,2019,Real Sociedad,La Liga,Aihen Muñoz,ESP,DF,20,1997.0,10.6,0.0,2.0,0.0,0.0,0.19,0.0,0.0,,16.7,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/228b0d9d/Aihen-Munoz
+2018-2019,2019,Real Sociedad,La Liga,Alex Sola,ESP,DF,19,1999.0,1.0,0.0,2.0,1.0,50.0,2.0,1.0,0.0,0.0,22.6,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/5fa714d5/Alex-Sola
+2018-2019,2019,Real Sociedad,La Liga,Ander Barrenetxea,ESP,"FW,MF",16,2001.0,4.4,1.0,5.0,1.0,20.0,1.13,0.23,0.2,1.0,14.0,0.0,0.0,0.0,0.5,0.5,0.1,0.5,0.5,https://fbref.com/en/players/200e89e1/Ander-Barrenetxea
+2018-2019,2019,Real Sociedad,La Liga,Ander Guevara,ESP,MF,21,1997.0,1.0,0.0,3.0,0.0,0.0,3.0,0.0,0.0,,28.2,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/8e48dc61/Ander-Guevara
+2018-2019,2019,Real Sociedad,La Liga,Andoni Gorosabel,ESP,DF,21,1996.0,5.1,0.0,2.0,0.0,0.0,0.4,0.0,0.0,,21.4,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/6f5f82c0/Andoni-Gorosabel
+2018-2019,2019,Real Sociedad,La Liga,Aritz Elustondo,ESP,DF,24,1994.0,25.0,1.0,10.0,5.0,50.0,0.4,0.2,0.1,0.2,10.2,0.0,0.0,0.0,1.5,1.5,0.15,-0.5,-0.5,https://fbref.com/en/players/f7dc2ae5/Aritz-Elustondo
+2018-2019,2019,Real Sociedad,La Liga,Asier Illarramendi,ESP,MF,28,1990.0,20.2,1.0,14.0,4.0,28.6,0.69,0.2,0.07,0.25,24.9,0.0,0.0,2.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/5ce0b5ba/Asier-Illarramendi
+2018-2019,2019,Real Sociedad,La Liga,David Zurutuza,ESP,MF,32,1986.0,13.6,2.0,10.0,2.0,20.0,0.74,0.15,0.2,1.0,17.3,0.0,0.0,0.0,1.6,1.6,0.16,0.4,0.4,https://fbref.com/en/players/d9bda115/David-Zurutuza
+2018-2019,2019,Real Sociedad,La Liga,Diego Llorente,ESP,DF,24,1993.0,19.5,0.0,7.0,1.0,14.3,0.36,0.05,0.0,0.0,19.4,0.0,0.0,1.0,0.5,0.5,0.07,-0.5,-0.5,https://fbref.com/en/players/bba30585/Diego-Llorente
+2018-2019,2019,Real Sociedad,La Liga,Gerónimo Rulli,ARG,GK,26,1992.0,27.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/625c144a/Geronimo-Rulli
+2018-2019,2019,Real Sociedad,La Liga,Héctor Moreno,MEX,DF,30,1988.0,21.5,1.0,6.0,1.0,16.7,0.28,0.05,0.17,1.0,10.4,0.0,0.0,0.0,0.6,0.6,0.09,0.4,0.4,https://fbref.com/en/players/5d311e8d/Hector-Moreno
+2018-2019,2019,Real Sociedad,La Liga,Igor Zubeldia,ESP,MF,21,1997.0,28.3,0.0,15.0,4.0,26.7,0.53,0.14,0.0,0.0,27.3,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/5c7845f6/Igor-Zubeldia
+2018-2019,2019,Real Sociedad,La Liga,Jon Bautista,ESP,FW,23,1995.0,6.6,1.0,20.0,5.0,25.0,3.02,0.75,0.05,0.2,13.0,0.0,0.0,0.0,2.7,2.7,0.14,-1.7,-1.7,https://fbref.com/en/players/debc6b55/Jon-Bautista
+2018-2019,2019,Real Sociedad,La Liga,Joseba Zaldúa,ESP,DF,26,1992.0,23.8,1.0,5.0,2.0,40.0,0.21,0.08,0.2,0.5,24.9,0.0,0.0,0.0,0.1,0.1,0.03,0.9,0.9,https://fbref.com/en/players/5ca20b7a/Joseba-Zaldua
+2018-2019,2019,Real Sociedad,La Liga,Juanmi,ESP,"FW,MF",25,1993.0,16.9,5.0,43.0,20.0,46.5,2.54,1.18,0.12,0.25,14.7,0.0,0.0,0.0,6.6,6.6,0.15,-1.6,-1.6,https://fbref.com/en/players/84399660/Juanmi
+2018-2019,2019,Real Sociedad,La Liga,Kévin Rodrigues,POR,DF,24,1994.0,5.4,0.0,2.0,1.0,50.0,0.37,0.19,0.0,0.0,26.0,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/f1bed920/Kevin-Rodrigues
+2018-2019,2019,Real Sociedad,La Liga,Luca Sangalli,ESP,"MF,FW",23,1995.0,11.1,1.0,11.0,5.0,45.5,0.99,0.45,0.09,0.2,19.0,0.0,0.0,0.0,1.5,1.5,0.14,-0.5,-0.5,https://fbref.com/en/players/7958dc65/Luca-Sangalli
+2018-2019,2019,Real Sociedad,La Liga,Martín Merquelanz,ESP,MF,23,1995.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ddd5348b/Martin-Merquelanz
+2018-2019,2019,Real Sociedad,La Liga,Martín Zubimendi,ESP,MF,19,1999.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3ee0dd59/Martin-Zubimendi
+2018-2019,2019,Real Sociedad,La Liga,Miguel Ángel Moyá,ESP,GK,34,1984.0,11.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/011d8c56/Miguel-Angel-Moya
+2018-2019,2019,Real Sociedad,La Liga,Mikel Merino,ESP,MF,22,1996.0,22.8,3.0,24.0,10.0,41.7,1.05,0.44,0.13,0.3,16.1,0.0,0.0,0.0,2.9,2.9,0.12,0.1,0.1,https://fbref.com/en/players/d080ed5e/Mikel-Merino
+2018-2019,2019,Real Sociedad,La Liga,Mikel Oyarzabal,ESP,"FW,MF",21,1997.0,35.0,13.0,63.0,25.0,39.7,1.8,0.71,0.16,0.4,16.4,3.0,3.0,0.0,11.1,8.8,0.14,1.9,1.2,https://fbref.com/en/players/8c3c640c/Mikel-Oyarzabal
+2018-2019,2019,Real Sociedad,La Liga,Raúl Navas,ESP,DF,30,1988.0,14.6,0.0,5.0,0.0,0.0,0.34,0.0,0.0,,19.6,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/ad178594/Raul-Navas
+2018-2019,2019,Real Sociedad,La Liga,Roberto López,ESP,MF,18,2000.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2a8c9f98/Roberto-Lopez
+2018-2019,2019,Real Sociedad,La Liga,Robin Le Normand,FRA,DF,21,1996.0,3.2,0.0,2.0,0.0,0.0,0.63,0.0,0.0,,6.2,0.0,0.0,0.0,0.2,0.2,0.09,-0.2,-0.2,https://fbref.com/en/players/9a64e67e/Robin-Le-Normand
+2018-2019,2019,Real Sociedad,La Liga,Rubén Pardo,ESP,"MF,FW",25,1992.0,15.2,1.0,21.0,4.0,19.0,1.38,0.26,0.05,0.25,26.9,0.0,0.0,3.0,1.0,1.0,0.05,0.0,0.0,https://fbref.com/en/players/2306bfde/Ruben-Pardo
+2018-2019,2019,Real Sociedad,La Liga,Sandro Ramírez,ESP,"FW,MF",23,1995.0,11.7,0.0,42.0,12.0,28.6,3.58,1.02,0.0,0.0,19.5,0.0,0.0,4.0,2.5,2.5,0.06,-2.5,-2.5,https://fbref.com/en/players/833fb62e/Sandro-Ramirez
+2018-2019,2019,Real Sociedad,La Liga,Theo Hernández,FRA,DF,20,1997.0,22.0,1.0,24.0,5.0,20.8,1.09,0.23,0.04,0.2,24.0,0.0,0.0,0.0,1.4,1.4,0.06,-0.4,-0.4,https://fbref.com/en/players/d4c9725f/Theo-Hernandez
+2018-2019,2019,Real Sociedad,La Liga,Willian José,BRA,FW,26,1991.0,26.3,11.0,48.0,19.0,39.6,1.83,0.72,0.13,0.32,17.4,5.0,7.0,1.0,11.7,6.5,0.13,-0.7,-0.5,https://fbref.com/en/players/d87e2cae/Willian-Jose
+2018-2019,2019,Sevilla,La Liga,Aleix Vidal,ESP,"DF,MF",28,1989.0,5.9,0.0,8.0,5.0,62.5,1.36,0.85,0.0,0.0,15.8,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/04965583/Aleix-Vidal
+2018-2019,2019,Sevilla,La Liga,André Silva,POR,FW,22,1995.0,24.0,9.0,63.0,26.0,41.3,2.63,1.08,0.14,0.35,13.2,0.0,0.0,0.0,10.3,10.3,0.16,-1.3,-1.3,https://fbref.com/en/players/3effaa34/Andre-Silva
+2018-2019,2019,Sevilla,La Liga,Bryan,ESP,"MF,FW",17,2001.0,1.9,1.0,4.0,1.0,25.0,2.16,0.54,0.25,1.0,18.7,0.0,0.0,0.0,0.8,0.8,0.21,0.2,0.2,https://fbref.com/en/players/7b5ab7f2/Bryan
+2018-2019,2019,Sevilla,La Liga,Daniel Carriço,POR,DF,29,1988.0,23.7,1.0,9.0,3.0,33.3,0.38,0.13,0.11,0.33,18.5,0.0,0.0,0.0,0.5,0.5,0.06,0.5,0.5,https://fbref.com/en/players/e1deea75/Daniel-Carrico
+2018-2019,2019,Sevilla,La Liga,Franco Vázquez,ARG,MF,29,1989.0,25.3,3.0,45.0,8.0,17.8,1.78,0.32,0.07,0.38,18.1,0.0,0.0,0.0,4.1,4.1,0.09,-1.1,-1.1,https://fbref.com/en/players/467bae22/Franco-Vazquez
+2018-2019,2019,Sevilla,La Liga,Gabriel Mercado,ARG,DF,31,1987.0,19.3,2.0,11.0,3.0,27.3,0.57,0.16,0.18,0.67,13.8,0.0,0.0,0.0,1.8,1.8,0.16,0.2,0.2,https://fbref.com/en/players/bf97c188/Gabriel-Mercado
+2018-2019,2019,Sevilla,La Liga,Guilherme Arana,BRA,DF,21,1997.0,7.0,0.0,6.0,2.0,33.3,0.86,0.29,0.0,0.0,14.6,0.0,0.0,0.0,0.9,0.9,0.16,-0.9,-0.9,https://fbref.com/en/players/2b15a82a/Guilherme-Arana
+2018-2019,2019,Sevilla,La Liga,Ibrahim Amadou,FRA,"MF,DF",25,1993.0,8.5,0.0,9.0,2.0,22.2,1.06,0.24,0.0,0.0,21.2,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/9260926b/Ibrahim-Amadou
+2018-2019,2019,Sevilla,La Liga,Javier Díaz,ESP,GK,21,1997.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/17a1299d/Javier-Diaz
+2018-2019,2019,Sevilla,La Liga,Jesús Navas,ESP,"DF,FW",32,1985.0,30.1,1.0,32.0,11.0,34.4,1.06,0.37,0.03,0.09,20.8,0.0,0.0,0.0,1.5,1.5,0.05,-0.5,-0.5,https://fbref.com/en/players/3f10bd22/Jesus-Navas
+2018-2019,2019,Sevilla,La Liga,Joris Gnagnon,FRA,"DF,MF",21,1997.0,5.0,0.0,3.0,1.0,33.3,0.61,0.2,0.0,0.0,16.7,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/1232e1dc/Joris-Gnagnon
+2018-2019,2019,Sevilla,La Liga,Juan Soriano,ESP,GK,20,1997.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5512b1a9/Juan-Soriano
+2018-2019,2019,Sevilla,La Liga,Luis Muriel,COL,"MF,FW",27,1991.0,1.4,1.0,4.0,1.0,25.0,2.93,0.73,0.25,1.0,18.3,0.0,0.0,0.0,0.2,0.2,0.06,0.8,0.8,https://fbref.com/en/players/eb2fe5b6/Luis-Muriel
+2018-2019,2019,Sevilla,La Liga,Marko Rog,CRO,MF,23,1995.0,4.0,0.0,2.0,0.0,0.0,0.5,0.0,0.0,,28.7,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/b6b2b820/Marko-Rog
+2018-2019,2019,Sevilla,La Liga,Maxime Gonalons,FRA,MF,29,1989.0,6.0,0.0,2.0,0.0,0.0,0.33,0.0,0.0,,16.7,0.0,0.0,0.0,0.2,0.2,0.12,-0.2,-0.2,https://fbref.com/en/players/b8c1de25/Maxime-Gonalons
+2018-2019,2019,Sevilla,La Liga,Maximilian Wöber,AUT,DF,20,1998.0,6.0,0.0,5.0,1.0,20.0,0.84,0.17,0.0,0.0,20.9,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/4b803b3c/Maximilian-Wober
+2018-2019,2019,Sevilla,La Liga,Munir El Haddadi,MAR,"FW,MF",22,1995.0,11.6,5.0,34.0,11.0,32.4,2.94,0.95,0.15,0.45,15.7,0.0,0.0,0.0,5.1,5.1,0.15,-0.1,-0.1,https://fbref.com/en/players/8696bc90/Munir-El-Haddadi
+2018-2019,2019,Sevilla,La Liga,Nolito,ESP,"FW,DF",31,1986.0,0.8,0.0,2.0,1.0,50.0,2.37,1.18,0.0,0.0,7.2,0.0,0.0,0.0,0.5,0.5,0.26,-0.5,-0.5,https://fbref.com/en/players/b2d0ec1b/Nolito
+2018-2019,2019,Sevilla,La Liga,Pablo Sarabia,ESP,"MF,FW",26,1992.0,30.3,12.0,74.0,30.0,40.5,2.44,0.99,0.15,0.37,17.1,1.0,1.0,2.0,12.0,11.3,0.15,0.0,-0.3,https://fbref.com/en/players/9744ff80/Pablo-Sarabia
+2018-2019,2019,Sevilla,La Liga,Quincy Promes,NED,"FW,DF",26,1992.0,17.6,2.0,30.0,4.0,13.3,1.71,0.23,0.07,0.5,20.9,0.0,1.0,0.0,2.9,2.0,0.07,-0.9,0.0,https://fbref.com/en/players/b182a240/Quincy-Promes
+2018-2019,2019,Sevilla,La Liga,Roque Mesa,ESP,MF,29,1989.0,19.4,2.0,28.0,7.0,25.0,1.44,0.36,0.07,0.29,21.0,0.0,0.0,1.0,1.2,1.2,0.04,0.8,0.8,https://fbref.com/en/players/7c4243d4/Roque-Mesa
+2018-2019,2019,Sevilla,La Liga,Sergi Gómez,ESP,DF,26,1992.0,30.7,0.0,9.0,3.0,33.3,0.29,0.1,0.0,0.0,11.9,0.0,0.0,0.0,0.8,0.8,0.09,-0.8,-0.8,https://fbref.com/en/players/bc6f5f06/Sergi-Gomez
+2018-2019,2019,Sevilla,La Liga,Sergio Escudero,ESP,"DF,FW",28,1989.0,17.2,0.0,27.0,2.0,7.4,1.57,0.12,0.0,0.0,21.2,0.0,0.0,1.0,1.4,1.4,0.05,-1.4,-1.4,https://fbref.com/en/players/b0616e3d/Sergio-Escudero
+2018-2019,2019,Sevilla,La Liga,Simon Kjær,DEN,DF,29,1989.0,22.3,0.0,13.0,3.0,23.1,0.58,0.13,0.0,0.0,14.0,0.0,0.0,0.0,0.9,0.9,0.07,-0.9,-0.9,https://fbref.com/en/players/8b8a56ce/Simon-Kjaer
+2018-2019,2019,Sevilla,La Liga,Tomáš Vaclík,CZE,GK,29,1989.0,33.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7b456af7/Tomas-Vaclik
+2018-2019,2019,Sevilla,La Liga,Wissam Ben Yedder,FRA,FW,27,1990.0,31.2,18.0,74.0,34.0,45.9,2.37,1.09,0.22,0.47,12.0,2.0,2.0,0.0,18.0,16.4,0.22,0.0,-0.4,https://fbref.com/en/players/942b4f90/Wissam-Ben-Yedder
+2018-2019,2019,Sevilla,La Liga,Éver Banega,ARG,MF,30,1988.0,29.6,3.0,30.0,8.0,26.7,1.01,0.27,0.03,0.13,26.3,2.0,2.0,7.0,2.8,1.2,0.04,0.2,-0.2,https://fbref.com/en/players/fa937f7a/Ever-Banega
+2018-2019,2019,Valencia,La Liga,Carlos Soler,ESP,MF,21,1997.0,27.3,2.0,41.0,14.0,34.1,1.5,0.51,0.05,0.14,19.2,0.0,0.0,0.0,4.1,4.1,0.1,-2.1,-2.1,https://fbref.com/en/players/fed17f5a/Carlos-Soler
+2018-2019,2019,Valencia,La Liga,Cristiano Piccini,ITA,DF,25,1992.0,20.8,1.0,12.0,3.0,25.0,0.58,0.14,0.08,0.33,21.6,0.0,0.0,0.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/32c0491f/Cristiano-Piccini
+2018-2019,2019,Valencia,La Liga,Daniel Parejo,ESP,MF,29,1989.0,34.0,9.0,38.0,15.0,39.5,1.12,0.44,0.11,0.27,25.5,5.0,6.0,10.0,8.1,3.4,0.09,0.9,0.6,https://fbref.com/en/players/7460ca0d/Daniel-Parejo
+2018-2019,2019,Valencia,La Liga,Daniel Wass,DEN,"DF,MF",29,1989.0,26.2,1.0,29.0,3.0,10.3,1.11,0.11,0.03,0.33,23.6,0.0,0.0,6.0,1.4,1.4,0.05,-0.4,-0.4,https://fbref.com/en/players/d83bbc54/Daniel-Wass
+2018-2019,2019,Valencia,La Liga,Denis Cheryshev,RUS,MF,27,1990.0,19.0,2.0,32.0,6.0,18.8,1.69,0.32,0.06,0.33,16.3,0.0,0.0,0.0,3.7,3.7,0.12,-1.7,-1.7,https://fbref.com/en/players/0ac94a23/Denis-Cheryshev
+2018-2019,2019,Valencia,La Liga,Ezequiel Garay,ARG,DF,31,1986.0,23.7,2.0,13.0,6.0,46.2,0.55,0.25,0.15,0.33,11.1,0.0,0.0,0.0,1.6,1.6,0.12,0.4,0.4,https://fbref.com/en/players/ac3fb1be/Ezequiel-Garay
+2018-2019,2019,Valencia,La Liga,Facundo Roncaglia,ARG,DF,31,1987.0,6.7,0.0,3.0,0.0,0.0,0.45,0.0,0.0,,8.9,0.0,0.0,0.0,0.4,0.4,0.14,-0.4,-0.4,https://fbref.com/en/players/51e3954c/Facundo-Roncaglia
+2018-2019,2019,Valencia,La Liga,Ferrán Torres,ESP,MF,18,2000.0,9.4,2.0,16.0,6.0,37.5,1.69,0.64,0.13,0.33,15.6,0.0,0.0,0.0,1.5,1.5,0.09,0.5,0.5,https://fbref.com/en/players/9e1035f8/Ferran-Torres
+2018-2019,2019,Valencia,La Liga,Francis Coquelin,FRA,MF,27,1991.0,19.6,0.0,9.0,3.0,33.3,0.46,0.15,0.0,0.0,20.2,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/a6951bf8/Francis-Coquelin
+2018-2019,2019,Valencia,La Liga,Gabriel Paulista,BRA,DF,27,1990.0,29.1,0.0,11.0,2.0,18.2,0.38,0.07,0.0,0.0,11.3,0.0,0.0,0.0,1.1,1.0,0.09,-1.1,-1.0,https://fbref.com/en/players/b7ca5c51/Gabriel-Paulista
+2018-2019,2019,Valencia,La Liga,Geoffrey Kondogbia,CTA,MF,25,1993.0,13.8,1.0,22.0,4.0,18.2,1.59,0.29,0.05,0.25,21.2,0.0,0.0,0.0,2.2,2.2,0.1,-1.2,-1.2,https://fbref.com/en/players/cce181df/Geoffrey-Kondogbia
+2018-2019,2019,Valencia,La Liga,Gonçalo Guedes,POR,"MF,FW",21,1996.0,16.3,5.0,35.0,14.0,40.0,2.15,0.86,0.14,0.36,21.3,0.0,0.0,1.0,2.1,2.1,0.06,2.9,2.9,https://fbref.com/en/players/e6bc67d7/Goncalo-Guedes
+2018-2019,2019,Valencia,La Liga,Jaume Doménech,ESP,GK,27,1990.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c9cb972b/Jaume-Domenech
+2018-2019,2019,Valencia,La Liga,Jeison Murillo,COL,DF,26,1992.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b233e8e4/Jeison-Murillo
+2018-2019,2019,Valencia,La Liga,José Luis Gayà,ESP,DF,23,1995.0,34.9,1.0,15.0,3.0,20.0,0.43,0.09,0.07,0.33,20.8,0.0,0.0,1.0,1.0,1.0,0.06,0.0,0.0,https://fbref.com/en/players/b05e2dbd/Jose-Luis-Gaya
+2018-2019,2019,Valencia,La Liga,Kévin Gameiro,FRA,FW,31,1987.0,17.9,6.0,36.0,15.0,41.7,2.01,0.84,0.17,0.4,12.5,0.0,0.0,0.0,8.8,8.8,0.24,-2.8,-2.8,https://fbref.com/en/players/42276181/Kevin-Gameiro
+2018-2019,2019,Valencia,La Liga,Lee Kangin,KOR,"MF,FW",17,2001.0,0.3,0.0,1.0,0.0,0.0,3.75,0.0,0.0,,31.5,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/8455ad90/Lee-Kangin
+2018-2019,2019,Valencia,La Liga,Michy Batshuayi,BEL,FW,24,1993.0,5.9,1.0,17.0,7.0,41.2,2.9,1.2,0.06,0.14,17.6,0.0,0.0,0.0,1.4,1.4,0.08,-0.4,-0.4,https://fbref.com/en/players/2973d8ff/Michy-Batshuayi
+2018-2019,2019,Valencia,La Liga,Mouctar Diakhaby,GUI,DF,21,1996.0,17.6,2.0,11.0,4.0,36.4,0.63,0.23,0.18,0.5,8.7,0.0,0.0,0.0,1.3,1.3,0.12,0.7,0.7,https://fbref.com/en/players/d2110326/Mouctar-Diakhaby
+2018-2019,2019,Valencia,La Liga,Neto,BRA,GK,29,1989.0,34.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a9dc785c/Neto
+2018-2019,2019,Valencia,La Liga,Rodrigo,ESP,FW,27,1991.0,28.1,8.0,79.0,30.0,38.0,2.81,1.07,0.1,0.27,14.9,0.0,1.0,0.0,13.8,13.0,0.16,-5.8,-5.0,https://fbref.com/en/players/1fb1c435/Rodrigo
+2018-2019,2019,Valencia,La Liga,Rubén Sobrino,ESP,"FW,MF",26,1992.0,2.1,0.0,3.0,0.0,0.0,1.4,0.0,0.0,,11.7,0.0,0.0,0.0,0.5,0.5,0.18,-0.5,-0.5,https://fbref.com/en/players/19b776e9/Ruben-Sobrino
+2018-2019,2019,Valencia,La Liga,Rúben Vezo,POR,DF,24,1994.0,2.2,0.0,2.0,0.0,0.0,0.92,0.0,0.0,,20.1,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/c67cd65c/Ruben-Vezo
+2018-2019,2019,Valencia,La Liga,Santi Mina,ESP,FW,22,1995.0,20.6,7.0,43.0,22.0,51.2,2.09,1.07,0.16,0.32,11.7,0.0,0.0,0.0,8.1,7.9,0.18,-1.1,-0.9,https://fbref.com/en/players/0b90bb97/Santi-Mina
+2018-2019,2019,Valencia,La Liga,Toni Lato,ESP,DF,20,1997.0,3.0,0.0,2.0,0.0,0.0,0.67,0.0,0.0,,16.1,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/8e088e04/Toni-Lato
+2018-2019,2019,Valladolid,La Liga,Antoñito,ESP,"DF,MF",30,1987.0,20.7,2.0,8.0,2.0,25.0,0.39,0.1,0.25,1.0,16.3,0.0,0.0,0.0,1.0,1.0,0.12,1.0,1.0,https://fbref.com/en/players/dbe519cf/Antonito
+2018-2019,2019,Valladolid,La Liga,Anuar,MAR,"MF,FW",23,1995.0,12.0,1.0,10.0,4.0,40.0,0.83,0.33,0.1,0.25,12.4,0.0,0.0,0.0,2.7,2.7,0.27,-1.7,-1.7,https://fbref.com/en/players/c93231dc/Anuar
+2018-2019,2019,Valladolid,La Liga,Borja Fernández,ESP,"MF,DF",37,1981.0,9.3,0.0,5.0,1.0,20.0,0.54,0.11,0.0,0.0,18.6,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/9127f9ce/Borja-Fernandez
+2018-2019,2019,Valladolid,La Liga,Chris Ramos,ESP,FW,21,1997.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/44e07fac/Chris-Ramos
+2018-2019,2019,Valladolid,La Liga,Daniele Verde,ITA,"MF,FW",22,1996.0,7.3,2.0,23.0,8.0,34.8,3.15,1.1,0.04,0.13,26.6,1.0,1.0,6.0,1.6,0.8,0.04,0.4,0.2,https://fbref.com/en/players/d3298c99/Daniele-Verde
+2018-2019,2019,Valladolid,La Liga,Duje Čop,CRO,FW,28,1990.0,7.6,0.0,16.0,5.0,31.3,2.1,0.66,0.0,0.0,12.4,0.0,0.0,0.0,2.2,2.2,0.14,-2.2,-2.2,https://fbref.com/en/players/8b0b02c9/Duje-Cop
+2018-2019,2019,Valladolid,La Liga,Enes Ünal,TUR,FW,21,1997.0,23.9,6.0,50.0,13.0,26.0,2.09,0.54,0.06,0.23,16.2,3.0,3.0,1.0,7.9,5.6,0.11,-1.9,-2.6,https://fbref.com/en/players/f8eca1b6/Enes-Unal
+2018-2019,2019,Valladolid,La Liga,Fernando Calero,ESP,DF,22,1995.0,34.8,1.0,10.0,2.0,20.0,0.29,0.06,0.1,0.5,10.6,0.0,0.0,0.0,0.8,0.8,0.08,0.2,0.2,https://fbref.com/en/players/41b3069f/Fernando-Calero
+2018-2019,2019,Valladolid,La Liga,Hacen,MTN,MF,20,1997.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7c689c48/Hacen
+2018-2019,2019,Valladolid,La Liga,Ivi,ESP,"MF,FW",24,1994.0,0.2,0.0,1.0,0.0,0.0,4.5,0.0,0.0,,28.8,0.0,0.0,1.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/d2fa73e7/Ivi
+2018-2019,2019,Valladolid,La Liga,Javi Moyano,ESP,DF,32,1986.0,23.3,0.0,6.0,2.0,33.3,0.26,0.09,0.0,0.0,16.9,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/933e8c8a/Javi-Moyano
+2018-2019,2019,Valladolid,La Liga,Joaquín Fernández,ESP,"DF,MF",22,1996.0,9.3,1.0,7.0,2.0,28.6,0.75,0.21,0.14,0.5,11.5,0.0,0.0,0.0,0.7,0.7,0.09,0.3,0.3,https://fbref.com/en/players/b86a64b2/Joaquin-Fernandez
+2018-2019,2019,Valladolid,La Liga,Jordi Masip,ESP,GK,29,1989.0,35.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8fae77ea/Jordi-Masip
+2018-2019,2019,Valladolid,La Liga,Keko,ESP,"MF,FW",26,1991.0,17.0,2.0,21.0,10.0,47.6,1.23,0.59,0.1,0.2,14.9,0.0,0.0,0.0,3.4,3.4,0.16,-1.4,-1.4,https://fbref.com/en/players/1512328c/Keko
+2018-2019,2019,Valladolid,La Liga,Kiko Olivas,ESP,DF,29,1988.0,34.4,0.0,6.0,1.0,16.7,0.17,0.03,0.0,0.0,8.8,0.0,0.0,0.0,1.3,1.3,0.21,-1.3,-1.3,https://fbref.com/en/players/72b07a9c/Kiko-Olivas
+2018-2019,2019,Valladolid,La Liga,Leonardo Suárez,ARG,"FW,MF",22,1996.0,5.7,2.0,10.0,3.0,30.0,1.74,0.52,0.2,0.67,19.0,0.0,0.0,0.0,1.3,1.3,0.13,0.7,0.7,https://fbref.com/en/players/25c72b36/Leonardo-Suarez
+2018-2019,2019,Valladolid,La Liga,Miguel,ESP,FW,18,1999.0,0.1,0.0,2.0,1.0,50.0,15.0,7.5,0.0,0.0,10.6,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/6763373d/Miguel
+2018-2019,2019,Valladolid,La Liga,Moisés Delgado,ESP,DF,24,1994.0,3.0,0.0,2.0,0.0,0.0,0.67,0.0,0.0,,32.5,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/248c409d/Moises-Delgado
+2018-2019,2019,Valladolid,La Liga,Míchel,ESP,MF,30,1988.0,28.4,1.0,20.0,4.0,20.0,0.71,0.14,0.05,0.25,28.0,0.0,1.0,2.0,1.5,0.7,0.03,-0.5,0.3,https://fbref.com/en/players/418f8f61/Michel
+2018-2019,2019,Valladolid,La Liga,Nacho,ESP,DF,29,1989.0,35.0,1.0,17.0,5.0,29.4,0.49,0.14,0.06,0.2,23.2,0.0,0.0,0.0,0.6,0.6,0.03,0.4,0.4,https://fbref.com/en/players/e29d1111/Nacho
+2018-2019,2019,Valladolid,La Liga,Pablo Hervías,ESP,MF,25,1993.0,1.8,0.0,3.0,1.0,33.3,1.69,0.56,0.0,0.0,25.0,0.0,0.0,1.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/ba5a9545/Pablo-Hervias
+2018-2019,2019,Valladolid,La Liga,Rubén Alcaraz,ESP,MF,27,1991.0,33.1,3.0,51.0,11.0,21.6,1.54,0.33,0.06,0.27,25.9,0.0,1.0,11.0,3.5,2.7,0.05,-0.5,0.3,https://fbref.com/en/players/036bba5f/Ruben-Alcaraz
+2018-2019,2019,Valladolid,La Liga,Sergi Guardiola,ESP,FW,27,1991.0,16.8,3.0,45.0,15.0,33.3,2.68,0.89,0.07,0.2,16.2,0.0,1.0,0.0,5.4,4.6,0.1,-2.4,-1.6,https://fbref.com/en/players/32974271/Sergi-Guardiola
+2018-2019,2019,Valladolid,La Liga,Stiven Plaza,ECU,"FW,MF",19,1999.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f4b7f2ec/Stiven-Plaza
+2018-2019,2019,Valladolid,La Liga,Toni Villa,ESP,"MF,FW",23,1995.0,19.6,2.0,35.0,14.0,40.0,1.79,0.72,0.06,0.14,23.4,0.0,0.0,1.0,1.9,1.9,0.06,0.1,0.1,https://fbref.com/en/players/636eae97/Toni-Villa
+2018-2019,2019,Valladolid,La Liga,Waldo Rubio,ESP,MF,22,1995.0,5.5,1.0,12.0,7.0,58.3,2.2,1.28,0.08,0.14,20.1,0.0,0.0,0.0,1.0,1.0,0.08,0.0,0.0,https://fbref.com/en/players/ccaa5728/Waldo-Rubio
+2018-2019,2019,Valladolid,La Liga,Yoel,ESP,GK,29,1988.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/61bb7498/Yoel
+2018-2019,2019,Valladolid,La Liga,Óscar Plano,ESP,"MF,FW",27,1991.0,29.9,3.0,46.0,14.0,30.4,1.54,0.47,0.07,0.21,18.8,0.0,0.0,1.0,4.2,4.2,0.09,-1.2,-1.2,https://fbref.com/en/players/7c388b20/Oscar-Plano
+2018-2019,2019,Villarreal,La Liga,Alfonso Pedraza,ESP,"DF,FW",22,1996.0,23.3,3.0,36.0,13.0,36.1,1.55,0.56,0.08,0.23,16.3,0.0,0.0,0.0,3.7,3.7,0.1,-0.7,-0.7,https://fbref.com/en/players/63f04c6c/Alfonso-Pedraza
+2018-2019,2019,Villarreal,La Liga,Andrés Fernández,ESP,GK,31,1986.0,6.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/307fcd26/Andres-Fernandez
+2018-2019,2019,Villarreal,La Liga,Carlos Bacca,COL,FW,31,1986.0,14.1,6.0,30.0,14.0,46.7,2.13,0.99,0.17,0.36,16.0,1.0,1.0,1.0,4.6,3.8,0.13,1.4,1.2,https://fbref.com/en/players/09a9e921/Carlos-Bacca
+2018-2019,2019,Villarreal,La Liga,Dani Raba,ESP,"MF,FW",22,1995.0,2.1,0.0,2.0,0.0,0.0,0.94,0.0,0.0,,17.3,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/ea6a7ab4/Dani-Raba
+2018-2019,2019,Villarreal,La Liga,Daniele Bonera,ITA,DF,37,1981.0,2.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/13b0c150/Daniele-Bonera
+2018-2019,2019,Villarreal,La Liga,Gerard Moreno,ESP,FW,26,1992.0,25.7,8.0,70.0,32.0,45.7,2.72,1.24,0.11,0.25,14.4,0.0,1.0,0.0,12.0,11.2,0.16,-4.0,-3.2,https://fbref.com/en/players/81f0781e/Gerard-Moreno
+2018-2019,2019,Villarreal,La Liga,Jaume Costa,ESP,DF,30,1988.0,16.6,1.0,13.0,2.0,15.4,0.78,0.12,0.08,0.5,21.3,0.0,0.0,0.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/808d48f3/Jaume-Costa
+2018-2019,2019,Villarreal,La Liga,Javi Fuego,ESP,MF,34,1984.0,2.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2e8fc160/Javi-Fuego
+2018-2019,2019,Villarreal,La Liga,Karl Toko Ekambi,CMR,"FW,MF",25,1992.0,23.8,10.0,58.0,32.0,55.2,2.43,1.34,0.17,0.31,14.8,0.0,1.0,0.0,10.6,10.0,0.17,-0.6,0.0,https://fbref.com/en/players/5ceba7fc/Karl-Toko-Ekambi
+2018-2019,2019,Villarreal,La Liga,Manu Morlanes,ESP,MF,19,1999.0,6.8,0.0,3.0,0.0,0.0,0.44,0.0,0.0,,27.8,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/a0255c67/Manu-Morlanes
+2018-2019,2019,Villarreal,La Liga,Manu Trigueros,ESP,MF,26,1991.0,17.2,0.0,18.0,1.0,5.6,1.05,0.06,0.0,0.0,25.5,0.0,0.0,1.0,1.0,1.0,0.06,-1.0,-1.0,https://fbref.com/en/players/963829d0/Manu-Trigueros
+2018-2019,2019,Villarreal,La Liga,Manuel Iturra,CHI,MF,34,1984.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/000b3da6/Manuel-Iturra
+2018-2019,2019,Villarreal,La Liga,Mario Gaspar,ESP,DF,27,1990.0,28.9,1.0,25.0,8.0,32.0,0.87,0.28,0.04,0.13,16.9,0.0,0.0,0.0,1.9,1.9,0.08,-0.9,-0.9,https://fbref.com/en/players/fb5d47b3/Mario-Gaspar
+2018-2019,2019,Villarreal,La Liga,Miguel Juan Llambrich,ESP,"DF,FW",22,1996.0,6.0,0.0,2.0,0.0,0.0,0.33,0.0,0.0,,15.5,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/d83f09ff/Miguel-Juan-Llambrich
+2018-2019,2019,Villarreal,La Liga,Miguel Layún,MEX,"MF,DF",30,1988.0,5.6,0.0,12.0,2.0,16.7,2.13,0.36,0.0,0.0,24.3,0.0,0.0,2.0,0.5,0.4,0.03,-0.5,-0.4,https://fbref.com/en/players/ad6295d4/Miguel-Layun
+2018-2019,2019,Villarreal,La Liga,Nicola Sansone,ITA,"FW,MF",26,1991.0,0.4,1.0,1.0,1.0,100.0,2.43,2.43,1.0,1.0,25.3,0.0,0.0,0.0,0.0,0.0,0.03,1.0,1.0,https://fbref.com/en/players/7eb97a8e/Nicola-Sansone
+2018-2019,2019,Villarreal,La Liga,Pablo Fornals,ESP,"MF,FW",22,1996.0,27.5,2.0,58.0,16.0,27.6,2.11,0.58,0.03,0.13,19.5,0.0,0.0,0.0,3.7,3.7,0.06,-1.7,-1.7,https://fbref.com/en/players/82927de4/Pablo-Fornals
+2018-2019,2019,Villarreal,La Liga,Ramiro Funes Mori,ARG,"DF,MF",27,1991.0,29.2,2.0,26.0,6.0,23.1,0.89,0.21,0.08,0.33,16.2,0.0,0.0,0.0,2.4,2.4,0.09,-0.4,-0.4,https://fbref.com/en/players/89cbc961/Ramiro-Funes-Mori
+2018-2019,2019,Villarreal,La Liga,Samuel Chukwueze,NGA,"MF,FW",19,1999.0,19.0,5.0,58.0,23.0,39.7,3.06,1.21,0.09,0.22,18.1,0.0,0.0,0.0,5.2,5.2,0.09,-0.2,-0.2,https://fbref.com/en/players/b8a642fc/Samuel-Chukwueze
+2018-2019,2019,Villarreal,La Liga,Santi Cazorla,ESP,"MF,FW",33,1984.0,29.4,4.0,28.0,8.0,28.6,0.95,0.27,0.07,0.25,22.1,2.0,3.0,4.0,4.4,2.1,0.07,-0.4,-0.1,https://fbref.com/en/players/e2e9c250/Santi-Cazorla
+2018-2019,2019,Villarreal,La Liga,Santiago Cáseres,ARG,MF,21,1997.0,17.6,0.0,5.0,1.0,20.0,0.28,0.06,0.0,0.0,16.2,0.0,0.0,0.0,0.5,0.5,0.1,-0.5,-0.5,https://fbref.com/en/players/958bba56/Santiago-Caseres
+2018-2019,2019,Villarreal,La Liga,Sergio Asenjo,ESP,GK,29,1989.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9f0ea33f/Sergio-Asenjo
+2018-2019,2019,Villarreal,La Liga,Vicente Iborra,ESP,MF,30,1988.0,18.5,3.0,18.0,7.0,38.9,0.97,0.38,0.17,0.43,13.4,0.0,0.0,0.0,2.3,2.3,0.13,0.7,0.7,https://fbref.com/en/players/ad1ffcfd/Vicente-Iborra
+2018-2019,2019,Villarreal,La Liga,Víctor Ruiz,ESP,DF,29,1989.0,21.9,0.0,8.0,1.0,12.5,0.36,0.05,0.0,0.0,10.5,0.0,0.0,0.0,0.5,0.5,0.07,-0.5,-0.5,https://fbref.com/en/players/b3dc6eca/Victor-Ruiz
+2018-2019,2019,Villarreal,La Liga,Xavi Quintillà,ESP,DF,21,1996.0,7.0,0.0,3.0,0.0,0.0,0.43,0.0,0.0,,16.8,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/84fb6aff/Xavi-Quintilla
+2018-2019,2019,Villarreal,La Liga,Álvaro González,ESP,DF,28,1990.0,32.9,1.0,14.0,2.0,14.3,0.43,0.06,0.07,0.5,14.8,0.0,0.0,0.0,1.2,1.2,0.08,-0.2,-0.2,https://fbref.com/en/players/42dcf26d/Alvaro-Gonzalez

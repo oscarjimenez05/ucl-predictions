@@ -1,0 +1,601 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2019-2020,2020,Atalanta,Serie A,Adrien Tameze,CMR,MF,25,1994.0,2.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8da74c05/Adrien-Tameze
+2019-2020,2020,Atalanta,Serie A,Amad Diallo,CIV,FW,17,2002.0,0.3,1.0,1.0,1.0,100.0,3.33,3.33,1.0,1.0,21.3,0.0,0.0,0.0,0.0,0.0,0.03,1.0,1.0,https://fbref.com/en/players/9dc96f10/Amad-Diallo
+2019-2020,2020,Atalanta,Serie A,Andrea Masiello,ITA,DF,33,1986.0,6.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e0314d87/Andrea-Masiello
+2019-2020,2020,Atalanta,Serie A,Berat Djimsiti,ALB,DF,26,1993.0,30.9,2.0,21.0,5.0,23.8,0.68,0.16,0.1,0.4,10.3,0.0,0.0,0.0,2.0,2.0,0.1,0.0,0.0,https://fbref.com/en/players/6eee05f1/Berat-Djimsiti
+2019-2020,2020,Atalanta,Serie A,Bosko Sutalo,CRO,DF,19,2000.0,3.1,0.0,1.0,0.0,0.0,0.32,0.0,0.0,,9.1,0.0,0.0,0.0,0.1,0.1,0.08,-0.1,-0.1,https://fbref.com/en/players/1d0bb7e4/Bosko-Sutalo
+2019-2020,2020,Atalanta,Serie A,Duván Zapata,COL,FW,28,1991.0,22.5,18.0,88.0,36.0,40.9,3.91,1.6,0.19,0.47,12.8,1.0,1.0,0.0,15.6,14.8,0.17,2.4,2.2,https://fbref.com/en/players/d3de9af0/Duvan-Zapata
+2019-2020,2020,Atalanta,Serie A,Ebrima Colley,GAM,FW,19,2000.0,0.9,0.0,5.0,2.0,40.0,5.49,2.2,0.0,0.0,16.5,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/bf356094/Ebrima-Colley
+2019-2020,2020,Atalanta,Serie A,Francesco Rossi,ITA,GK,28,1991.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7b5f516f/Francesco-Rossi
+2019-2020,2020,Atalanta,Serie A,Guilherme Arana,BRA,DF,22,1997.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2b15a82a/Guilherme-Arana
+2019-2020,2020,Atalanta,Serie A,Hans Hateboer,NED,DF,25,1994.0,26.2,0.0,19.0,3.0,15.8,0.73,0.11,0.0,0.0,13.1,0.0,0.0,0.0,2.3,2.3,0.12,-2.3,-2.3,https://fbref.com/en/players/3b333ac3/Hans-Hateboer
+2019-2020,2020,Atalanta,Serie A,Jacopo Da Riva,ITA,MF,18,2000.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9591723b/Jacopo-Da-Riva
+2019-2020,2020,Atalanta,Serie A,Josip Iličić,SVN,"FW,MF",31,1988.0,18.5,15.0,81.0,36.0,44.4,4.38,1.95,0.19,0.42,18.6,0.0,0.0,8.0,10.2,10.2,0.13,4.8,4.8,https://fbref.com/en/players/68252d6d/Josip-Ilicic
+2019-2020,2020,Atalanta,Serie A,José Luis Palomino,ARG,DF,29,1990.0,27.6,2.0,16.0,3.0,18.8,0.58,0.11,0.13,0.67,10.9,0.0,0.0,0.0,3.2,3.2,0.2,-1.2,-1.2,https://fbref.com/en/players/921f6058/Jose-Luis-Palomino
+2019-2020,2020,Atalanta,Serie A,Lennart-Marten Czyborra,GER,DF,20,1999.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7ba1f1ef/Lennart-Marten-Czyborra
+2019-2020,2020,Atalanta,Serie A,Luis Muriel,COL,FW,28,1991.0,14.0,18.0,70.0,34.0,48.6,5.0,2.43,0.17,0.35,19.9,6.0,7.0,9.0,12.7,7.2,0.1,5.3,4.8,https://fbref.com/en/players/eb2fe5b6/Luis-Muriel
+2019-2020,2020,Atalanta,Serie A,Marco Sportiello,ITA,GK,27,1992.0,5.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ac4003af/Marco-Sportiello
+2019-2020,2020,Atalanta,Serie A,Mario Pašalić,CRO,MF,24,1995.0,26.9,9.0,58.0,17.0,29.3,2.16,0.63,0.16,0.53,12.7,0.0,0.0,0.0,9.5,9.5,0.16,-0.5,-0.5,https://fbref.com/en/players/e599253a/Mario-Pasalic
+2019-2020,2020,Atalanta,Serie A,Marten de Roon,NED,"MF,DF",28,1991.0,30.2,2.0,31.0,5.0,16.1,1.03,0.17,0.06,0.4,23.1,0.0,0.0,0.0,1.2,1.2,0.04,0.8,0.8,https://fbref.com/en/players/2a1beb34/Marten-de-Roon
+2019-2020,2020,Atalanta,Serie A,Mattia Caldara,ITA,DF,25,1994.0,10.7,0.0,5.0,0.0,0.0,0.47,0.0,0.0,,11.1,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/ac7e640b/Mattia-Caldara
+2019-2020,2020,Atalanta,Serie A,Musa Barrow,GAM,"FW,MF",20,1998.0,2.1,0.0,11.0,5.0,45.5,5.21,2.37,0.0,0.0,14.5,0.0,1.0,0.0,2.4,1.6,0.15,-2.4,-1.6,https://fbref.com/en/players/e5bf73f3/Musa-Barrow
+2019-2020,2020,Atalanta,Serie A,Papu Gómez,ARG,"MF,FW",31,1988.0,31.6,7.0,95.0,41.0,43.2,3.01,1.3,0.07,0.17,20.1,0.0,0.0,2.0,7.8,7.8,0.08,-0.8,-0.8,https://fbref.com/en/players/6e4df551/Papu-Gomez
+2019-2020,2020,Atalanta,Serie A,Pierluigi Gollini,ITA,GK,24,1995.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f0f7f62f/Pierluigi-Gollini
+2019-2020,2020,Atalanta,Serie A,Rafael Tolói,ITA,DF,28,1990.0,29.0,2.0,27.0,9.0,33.3,0.93,0.31,0.07,0.22,14.0,0.0,0.0,0.0,3.1,3.1,0.12,-1.1,-1.1,https://fbref.com/en/players/c56dc39e/Rafael-Toloi
+2019-2020,2020,Atalanta,Serie A,Raoul Bellanova,ITA,DF,19,2000.0,0.2,0.0,2.0,0.0,0.0,10.0,0.0,0.0,,18.7,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/e3756e72/Raoul-Bellanova
+2019-2020,2020,Atalanta,Serie A,Remo Freuler,SUI,MF,27,1992.0,26.0,2.0,19.0,7.0,36.8,0.73,0.27,0.11,0.29,18.4,0.0,0.0,0.0,1.6,1.6,0.1,0.4,0.4,https://fbref.com/en/players/98d2c2c4/Remo-Freuler
+2019-2020,2020,Atalanta,Serie A,Roberto Piccoli,ITA,FW,18,2001.0,0.2,0.0,1.0,0.0,0.0,5.29,0.0,0.0,,10.7,0.0,0.0,0.0,0.3,0.3,0.35,-0.3,-0.3,https://fbref.com/en/players/1cadaf34/Roberto-Piccoli
+2019-2020,2020,Atalanta,Serie A,Robin Gosens,GER,DF,25,1994.0,29.1,9.0,52.0,19.0,36.5,1.79,0.65,0.17,0.47,14.9,0.0,0.0,0.0,5.9,5.9,0.11,3.1,3.1,https://fbref.com/en/players/2d970560/Robin-Gosens
+2019-2020,2020,Atalanta,Serie A,Ruslan Malinovskyi,UKR,"MF,FW",26,1993.0,17.1,8.0,78.0,27.0,34.6,4.57,1.58,0.1,0.3,24.8,0.0,1.0,12.0,4.4,3.6,0.05,3.6,4.4,https://fbref.com/en/players/48d5bd33/Ruslan-Malinovskyi
+2019-2020,2020,Atalanta,Serie A,Simon Kjær,DEN,DF,30,1989.0,3.2,0.0,1.0,1.0,100.0,0.31,0.31,0.0,0.0,9.3,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/8b8a56ce/Simon-Kjaer
+2019-2020,2020,Atalanta,Serie A,Timothy Castagne,BEL,DF,23,1995.0,19.7,1.0,18.0,5.0,27.8,0.92,0.25,0.06,0.2,13.2,0.0,0.0,0.0,2.0,2.0,0.12,-1.0,-1.0,https://fbref.com/en/players/197640fd/Timothy-Castagne
+2019-2020,2020,Bologna,Serie A,Andrea Poli,ITA,MF,29,1989.0,21.3,2.0,25.0,7.0,28.0,1.17,0.33,0.08,0.29,17.9,0.0,0.0,0.0,2.0,2.0,0.08,0.0,0.0,https://fbref.com/en/players/b3fd7075/Andrea-Poli
+2019-2020,2020,Bologna,Serie A,Andreas Skov Olsen,DEN,"FW,MF",19,1999.0,8.4,1.0,20.0,7.0,35.0,2.37,0.83,0.05,0.14,17.4,0.0,0.0,1.0,2.1,2.1,0.1,-1.1,-1.1,https://fbref.com/en/players/c50cee19/Andreas-Skov-Olsen
+2019-2020,2020,Bologna,Serie A,Andri Fannar Baldursson,ISL,MF,17,2002.0,1.6,0.0,2.0,0.0,0.0,1.26,0.0,0.0,,23.5,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/61f2f56a/Andri-Fannar-Baldursson
+2019-2020,2020,Bologna,Serie A,Angelo da Costa Júnior,BRA,GK,35,1983.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/18736214/Angelo-da-Costa-Junior
+2019-2020,2020,Bologna,Serie A,Blerim Džemaili,SUI,MF,33,1986.0,7.8,1.0,16.0,4.0,25.0,2.06,0.52,0.06,0.25,23.7,0.0,0.0,0.0,0.5,0.5,0.03,0.5,0.5,https://fbref.com/en/players/756959aa/Blerim-Dzemaili
+2019-2020,2020,Bologna,Serie A,Danilo Larangeira,BRA,DF,35,1984.0,29.3,2.0,8.0,2.0,25.0,0.27,0.07,0.25,1.0,16.0,0.0,0.0,0.0,0.9,0.9,0.11,1.1,1.1,https://fbref.com/en/players/fed5f993/Danilo-Larangeira
+2019-2020,2020,Bologna,Serie A,Dion Ruffo Luci,ITA,MF,18,2001.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f239e6dd/Dion-Ruffo-Luci
+2019-2020,2020,Bologna,Serie A,Federico Bonini,ITA,DF,17,2001.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f8f0744b/Federico-Bonini
+2019-2020,2020,Bologna,Serie A,Federico Santander,PAR,FW,28,1991.0,8.6,1.0,24.0,5.0,20.8,2.81,0.58,0.0,0.0,17.2,1.0,1.0,2.0,3.5,2.7,0.12,-2.5,-2.7,https://fbref.com/en/players/df85d472/Federico-Santander
+2019-2020,2020,Bologna,Serie A,Gabriele Corbo,ITA,DF,19,2000.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/091795f2/Gabriele-Corbo
+2019-2020,2020,Bologna,Serie A,Gary Medel,CHI,MF,31,1987.0,19.8,0.0,5.0,1.0,20.0,0.25,0.05,0.0,0.0,26.6,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/563a68ad/Gary-Medel
+2019-2020,2020,Bologna,Serie A,Gianmarco Cangiano,ITA,"FW,MF",17,2001.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a36084cd/Gianmarco-Cangiano
+2019-2020,2020,Bologna,Serie A,Ibrahima Mbaye,SEN,DF,24,1994.0,16.7,0.0,6.0,1.0,16.7,0.36,0.06,0.0,0.0,11.9,0.0,0.0,0.0,0.7,0.7,0.12,-0.7,-0.7,https://fbref.com/en/players/cfbf9881/Ibrahima-Mbaye
+2019-2020,2020,Bologna,Serie A,Jerdy Schouten,NED,MF,22,1997.0,12.0,0.0,7.0,1.0,14.3,0.58,0.08,0.0,0.0,25.4,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/2cfae697/Jerdy-Schouten
+2019-2020,2020,Bologna,Serie A,Kingsley Michael,NGA,MF,19,1999.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e63e122d/Kingsley-Michael
+2019-2020,2020,Bologna,Serie A,Ladislav Krejčí,CZE,DF,27,1992.0,11.7,1.0,3.0,1.0,33.3,0.26,0.09,0.33,1.0,11.1,0.0,0.0,0.0,0.5,0.5,0.18,0.5,0.5,https://fbref.com/en/players/58027adc/Ladislav-Krejci
+2019-2020,2020,Bologna,Serie A,Mattia Bani,ITA,DF,25,1993.0,24.5,4.0,16.0,7.0,43.8,0.65,0.29,0.25,0.57,10.3,0.0,0.0,0.0,3.7,3.7,0.23,0.3,0.3,https://fbref.com/en/players/0821331c/Mattia-Bani
+2019-2020,2020,Bologna,Serie A,Mattia Destro,ITA,FW,28,1991.0,2.1,0.0,5.0,1.0,20.0,2.43,0.49,0.0,0.0,15.1,0.0,0.0,0.0,0.6,0.6,0.12,-0.6,-0.6,https://fbref.com/en/players/d7d32194/Mattia-Destro
+2019-2020,2020,Bologna,Serie A,Mattias Svanberg,SWE,MF,20,1999.0,11.7,1.0,38.0,9.0,23.7,3.25,0.77,0.03,0.11,21.8,0.0,0.0,1.0,1.6,1.6,0.04,-0.6,-0.6,https://fbref.com/en/players/92d83c27/Mattias-Svanberg
+2019-2020,2020,Bologna,Serie A,Mitchell Dijks,NED,DF,26,1993.0,11.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0a3065c8/Mitchell-Dijks
+2019-2020,2020,Bologna,Serie A,Musa Barrow,GAM,"FW,MF",20,1998.0,15.0,9.0,64.0,21.0,32.8,4.25,1.4,0.13,0.38,21.2,1.0,1.0,7.0,5.3,4.5,0.07,3.7,3.5,https://fbref.com/en/players/e5bf73f3/Musa-Barrow
+2019-2020,2020,Bologna,Serie A,Musa Juwara,GAM,"FW,MF",17,2001.0,1.7,1.0,6.0,4.0,66.7,3.53,2.35,0.17,0.25,18.2,0.0,0.0,0.0,0.3,0.3,0.05,0.7,0.7,https://fbref.com/en/players/7737dee2/Musa-Juwara
+2019-2020,2020,Bologna,Serie A,Nehuén Paz,ARG,DF,26,1993.0,1.3,0.0,2.0,0.0,0.0,1.51,0.0,0.0,,12.8,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/42b1a58a/Nehuen-Paz
+2019-2020,2020,Bologna,Serie A,Nicola Sansone,ITA,"FW,MF",27,1991.0,25.2,4.0,76.0,19.0,25.0,3.01,0.75,0.01,0.05,21.4,3.0,4.0,7.0,9.9,6.7,0.09,-5.9,-5.7,https://fbref.com/en/players/7eb97a8e/Nicola-Sansone
+2019-2020,2020,Bologna,Serie A,Nicolás Domínguez,ARG,MF,21,1998.0,7.8,0.0,10.0,1.0,10.0,1.29,0.13,0.0,0.0,24.2,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/20b3a502/Nicolas-Dominguez
+2019-2020,2020,Bologna,Serie A,Riccardo Orsolini,ITA,"FW,MF",22,1997.0,29.8,8.0,90.0,25.0,27.8,3.02,0.84,0.09,0.32,17.6,0.0,0.0,9.0,9.6,9.6,0.11,-1.6,-1.6,https://fbref.com/en/players/e14ec482/Riccardo-Orsolini
+2019-2020,2020,Bologna,Serie A,Roberto Soriano,ITA,MF,28,1991.0,27.4,5.0,37.0,16.0,43.2,1.35,0.58,0.14,0.31,19.9,0.0,0.0,0.0,4.3,4.3,0.12,0.7,0.7,https://fbref.com/en/players/9d4c45d6/Roberto-Soriano
+2019-2020,2020,Bologna,Serie A,Rodrigo Palacio,ARG,FW,37,1982.0,28.0,7.0,60.0,25.0,41.7,2.15,0.89,0.12,0.28,16.0,0.0,0.0,2.0,8.9,8.9,0.15,-1.9,-1.9,https://fbref.com/en/players/8d8178ac/Rodrigo-Palacio
+2019-2020,2020,Bologna,Serie A,Stefano Denswil,NED,DF,26,1993.0,24.9,0.0,10.0,1.0,10.0,0.4,0.04,0.0,0.0,10.9,0.0,0.0,0.0,1.2,1.2,0.12,-1.2,-1.2,https://fbref.com/en/players/5832ebfe/Stefano-Denswil
+2019-2020,2020,Bologna,Serie A,Takehiro Tomiyasu,JPN,DF,20,1998.0,28.1,1.0,19.0,2.0,10.5,0.68,0.07,0.05,0.5,17.0,0.0,0.0,0.0,1.1,1.1,0.06,-0.1,-0.1,https://fbref.com/en/players/b3af9be1/Takehiro-Tomiyasu
+2019-2020,2020,Bologna,Serie A,Łukasz Skorupski,POL,GK,28,1991.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ab4449d6/Lukasz-Skorupski
+2019-2020,2020,Brescia,Serie A,Alessandro Matri,ITA,"FW,MF",34,1984.0,1.0,0.0,6.0,1.0,16.7,6.07,1.01,0.0,0.0,16.0,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/58d97e77/Alessandro-Matri
+2019-2020,2020,Brescia,Serie A,Alessandro Semprini,ITA,DF,21,1998.0,7.0,1.0,2.0,1.0,50.0,0.29,0.14,0.5,1.0,18.6,0.0,0.0,0.0,0.9,0.9,0.43,0.1,0.1,https://fbref.com/en/players/dd29f81d/Alessandro-Semprini
+2019-2020,2020,Brescia,Serie A,Aleš Matějů,CZE,DF,23,1996.0,28.3,0.0,6.0,4.0,66.7,0.21,0.14,0.0,0.0,14.5,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/deb748c9/Ales-Mateju
+2019-2020,2020,Brescia,Serie A,Alfredo Donnarumma,ITA,FW,28,1990.0,18.7,7.0,40.0,13.0,32.5,2.14,0.69,0.13,0.38,16.4,2.0,2.0,0.0,6.8,5.2,0.13,0.2,-0.2,https://fbref.com/en/players/5592007b/Alfredo-Donnarumma
+2019-2020,2020,Brescia,Serie A,Andrea Cistana,ITA,DF,22,1997.0,20.4,1.0,6.0,2.0,33.3,0.29,0.1,0.17,0.5,11.6,0.0,0.0,0.0,0.4,0.4,0.07,0.6,0.6,https://fbref.com/en/players/fe6a7685/Andrea-Cistana
+2019-2020,2020,Brescia,Serie A,Andrea Ghezzi,ITA,"FW,MF",18,2001.0,0.4,0.0,2.0,0.0,0.0,4.86,0.0,0.0,,17.6,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/c840baa2/Andrea-Ghezzi
+2019-2020,2020,Brescia,Serie A,Andrea Papetti,ITA,DF,17,2002.0,10.2,1.0,2.0,1.0,50.0,0.2,0.1,0.5,1.0,12.8,0.0,0.0,0.0,0.1,0.1,0.06,0.9,0.9,https://fbref.com/en/players/4195b8b6/Andrea-Papetti
+2019-2020,2020,Brescia,Serie A,Birkir Bjarnason,ISL,"MF,FW",31,1988.0,8.9,0.0,8.0,3.0,37.5,0.9,0.34,0.0,0.0,20.1,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/da13074e/Birkir-Bjarnason
+2019-2020,2020,Brescia,Serie A,Bruno Martella,ITA,DF,26,1992.0,14.1,0.0,10.0,2.0,20.0,0.71,0.14,0.0,0.0,23.9,0.0,0.0,1.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/1e12c53b/Bruno-Martella
+2019-2020,2020,Brescia,Serie A,Daniele Dessena,ITA,MF,32,1987.0,20.8,2.0,18.0,5.0,27.8,0.87,0.24,0.11,0.4,15.1,0.0,0.0,0.0,1.9,1.9,0.11,0.1,0.1,https://fbref.com/en/players/02b2937c/Daniele-Dessena
+2019-2020,2020,Brescia,Serie A,Daniele Gastaldello,ITA,DF,36,1983.0,4.3,0.0,1.0,0.0,0.0,0.23,0.0,0.0,,14.0,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/13f89eaa/Daniele-Gastaldello
+2019-2020,2020,Brescia,Serie A,Dimitri Bisoli,ITA,MF,25,1994.0,23.9,1.0,25.0,9.0,36.0,1.05,0.38,0.04,0.11,13.3,0.0,0.0,0.0,2.3,2.3,0.09,-1.3,-1.3,https://fbref.com/en/players/16569fef/Dimitri-Bisoli
+2019-2020,2020,Brescia,Serie A,Emanuele Ndoj,ALB,MF,22,1996.0,6.2,0.0,9.0,4.0,44.4,1.46,0.65,0.0,0.0,17.4,0.0,0.0,0.0,1.5,1.5,0.16,-1.5,-1.5,https://fbref.com/en/players/482145e9/Emanuele-Ndoj
+2019-2020,2020,Brescia,Serie A,Enrico Alfonso,ITA,GK,31,1988.0,3.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/95adf1e1/Enrico-Alfonso
+2019-2020,2020,Brescia,Serie A,Ernesto Torregrossa,VEN,FW,27,1992.0,20.5,7.0,61.0,21.0,34.4,2.98,1.02,0.08,0.24,17.1,2.0,2.0,1.0,8.1,6.6,0.11,-1.1,-1.6,https://fbref.com/en/players/bf39bdec/Ernesto-Torregrossa
+2019-2020,2020,Brescia,Serie A,Felipe Curcio,BRA,DF,25,1993.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8913a9f9/Felipe-Curcio
+2019-2020,2020,Brescia,Serie A,Florian Ayé,FRA,"FW,MF",22,1997.0,15.3,0.0,23.0,7.0,30.4,1.5,0.46,0.0,0.0,14.7,0.0,0.0,0.0,2.4,2.4,0.1,-2.4,-2.4,https://fbref.com/en/players/718b8afd/Florian-Aye
+2019-2020,2020,Brescia,Serie A,Giangiacomo Magnani,ITA,DF,23,1995.0,1.3,0.0,2.0,1.0,50.0,1.57,0.78,0.0,0.0,11.1,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/cce9f582/Giangiacomo-Magnani
+2019-2020,2020,Brescia,Serie A,Jaromír Zmrhal,CZE,MF,25,1993.0,12.5,2.0,14.0,7.0,50.0,1.12,0.56,0.14,0.29,16.6,0.0,0.0,2.0,1.1,1.1,0.08,0.9,0.9,https://fbref.com/en/players/cbec1196/Jaromir-Zmrhal
+2019-2020,2020,Brescia,Serie A,Jesse Joronen,FIN,GK,26,1993.0,29.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7f66ea09/Jesse-Joronen
+2019-2020,2020,Brescia,Serie A,Jhon Chancellor,VEN,DF,27,1992.0,24.9,3.0,13.0,3.0,23.1,0.52,0.12,0.23,1.0,8.1,0.0,0.0,0.0,2.4,2.4,0.18,0.6,0.6,https://fbref.com/en/players/84b6acaa/Jhon-Chancellor
+2019-2020,2020,Brescia,Serie A,Leonardo Morosini,ITA,"FW,DF",23,1995.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d89b0ebb/Leonardo-Morosini
+2019-2020,2020,Brescia,Serie A,Lorenzo Andrenacci,ITA,GK,24,1995.0,5.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fe471a89/Lorenzo-Andrenacci
+2019-2020,2020,Brescia,Serie A,Luca Tremolada,ITA,MF,27,1991.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ed65da8c/Luca-Tremolada
+2019-2020,2020,Brescia,Serie A,Mario Balotelli,ITA,FW,28,1990.0,15.6,5.0,72.0,25.0,34.7,4.62,1.6,0.07,0.2,20.7,0.0,0.0,16.0,7.1,7.1,0.1,-2.1,-2.1,https://fbref.com/en/players/8ff07990/Mario-Balotelli
+2019-2020,2020,Brescia,Serie A,Massimiliano Mangraviti,ITA,DF,21,1998.0,10.8,0.0,3.0,0.0,0.0,0.28,0.0,0.0,,9.7,0.0,0.0,0.0,0.3,0.3,0.09,-0.3,-0.3,https://fbref.com/en/players/33914f14/Massimiliano-Mangraviti
+2019-2020,2020,Brescia,Serie A,Mattia Viviani,ITA,MF,18,2000.0,3.8,0.0,3.0,0.0,0.0,0.78,0.0,0.0,,25.0,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/360b2bb1/Mattia-Viviani
+2019-2020,2020,Brescia,Serie A,Nikolas Špalek,SVK,"MF,FW",22,1997.0,17.5,2.0,25.0,10.0,40.0,1.42,0.57,0.08,0.2,15.7,0.0,0.0,0.0,3.2,3.2,0.13,-1.2,-1.2,https://fbref.com/en/players/9e90fb5d/Nikolas-Spalek
+2019-2020,2020,Brescia,Serie A,Rômulo,ITA,MF,32,1987.0,19.1,1.0,18.0,7.0,38.9,0.94,0.37,0.06,0.14,16.5,0.0,0.0,0.0,2.4,2.4,0.13,-1.4,-1.4,https://fbref.com/en/players/07abb358/Romulo
+2019-2020,2020,Brescia,Serie A,Sandro Tonali,ITA,MF,19,2000.0,33.5,1.0,29.0,7.0,24.1,0.87,0.21,0.03,0.14,28.4,0.0,0.0,10.0,1.2,1.2,0.04,-0.2,-0.2,https://fbref.com/en/players/0db169ae/Sandro-Tonali
+2019-2020,2020,Brescia,Serie A,Simon Skrabb,FIN,"FW,MF",24,1995.0,2.9,0.0,3.0,1.0,33.3,1.05,0.35,0.0,0.0,21.0,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/45af5134/Simon-Skrabb
+2019-2020,2020,Brescia,Serie A,Stefano Sabelli,ITA,DF,26,1993.0,35.2,0.0,13.0,4.0,30.8,0.37,0.11,0.0,0.0,23.8,0.0,0.0,2.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/0ccac09c/Stefano-Sabelli
+2019-2020,2020,Cagliari,Serie A,Alberto Cerri,ITA,FW,23,1996.0,2.7,1.0,7.0,3.0,42.9,2.58,1.11,0.14,0.33,17.4,0.0,0.0,0.0,0.4,0.4,0.06,0.6,0.6,https://fbref.com/en/players/1079c685/Alberto-Cerri
+2019-2020,2020,Cagliari,Serie A,Alberto Paloschi,ITA,"FW,MF",29,1990.0,2.3,0.0,3.0,0.0,0.0,1.32,0.0,0.0,,27.3,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/b5cae4e6/Alberto-Paloschi
+2019-2020,2020,Cagliari,Serie A,Alessandro Deiola,ITA,MF,23,1995.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7f267d66/Alessandro-Deiola
+2019-2020,2020,Cagliari,Serie A,Alessio Cragno,ITA,GK,25,1994.0,16.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f554e29b/Alessio-Cragno
+2019-2020,2020,Cagliari,Serie A,Andrea Carboni,ITA,DF,18,2001.0,4.1,0.0,1.0,0.0,0.0,0.24,0.0,0.0,,28.0,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/f7e2af2c/Andrea-Carboni
+2019-2020,2020,Cagliari,Serie A,Artur Ioniță,MDA,MF,28,1990.0,21.1,0.0,17.0,3.0,17.6,0.81,0.14,0.0,0.0,20.0,0.0,0.0,0.0,1.3,1.3,0.08,-1.3,-1.3,https://fbref.com/en/players/cedb3e36/Artur-Ionita
+2019-2020,2020,Cagliari,Serie A,Charalambos Lykogiannis,GRE,DF,25,1993.0,14.9,0.0,14.0,3.0,21.4,0.94,0.2,0.0,0.0,27.4,0.0,0.0,4.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/5efc5389/Charalambos-Lykogiannis
+2019-2020,2020,Cagliari,Serie A,Christian Oliva,URU,MF,23,1996.0,5.2,1.0,3.0,1.0,33.3,0.58,0.19,0.33,1.0,25.1,0.0,0.0,0.0,0.1,0.1,0.04,0.9,0.9,https://fbref.com/en/players/d3b888e3/Christian-Oliva
+2019-2020,2020,Cagliari,Serie A,Daniele Ragatzu,ITA,"MF,FW",27,1991.0,3.5,1.0,8.0,4.0,50.0,2.3,1.15,0.13,0.25,14.2,0.0,0.0,0.0,0.8,0.8,0.1,0.2,0.2,https://fbref.com/en/players/282b3a4d/Daniele-Ragatzu
+2019-2020,2020,Cagliari,Serie A,Fabio Pisacane,ITA,DF,33,1986.0,27.1,1.0,7.0,1.0,14.3,0.26,0.04,0.14,1.0,10.8,0.0,0.0,0.0,0.6,0.6,0.09,0.4,0.4,https://fbref.com/en/players/56400c01/Fabio-Pisacane
+2019-2020,2020,Cagliari,Serie A,Fabrizio Cacciatore,ITA,DF,32,1986.0,12.8,0.0,3.0,0.0,0.0,0.23,0.0,0.0,,13.5,0.0,0.0,0.0,0.3,0.3,0.1,-0.3,-0.3,https://fbref.com/en/players/00b0bb87/Fabrizio-Cacciatore
+2019-2020,2020,Cagliari,Serie A,Federico Marigosu,ITA,MF,18,2001.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/66a9470c/Federico-Marigosu
+2019-2020,2020,Cagliari,Serie A,Federico Mattiello,ITA,DF,24,1995.0,10.3,0.0,7.0,2.0,28.6,0.68,0.19,0.0,0.0,21.8,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/fba81826/Federico-Mattiello
+2019-2020,2020,Cagliari,Serie A,Gastón Pereiro,URU,"MF,FW",24,1995.0,3.9,1.0,14.0,4.0,28.6,3.62,1.03,0.07,0.25,21.4,0.0,0.0,1.0,0.6,0.6,0.04,0.4,0.4,https://fbref.com/en/players/7ec7738e/Gaston-Pereiro
+2019-2020,2020,Cagliari,Serie A,Giovanni Simeone,ARG,FW,24,1995.0,32.5,12.0,87.0,30.0,34.5,2.68,0.92,0.14,0.4,15.1,0.0,0.0,0.0,11.8,11.8,0.14,0.2,0.2,https://fbref.com/en/players/343c0d52/Giovanni-Simeone
+2019-2020,2020,Cagliari,Serie A,João Pedro,ITA,"FW,MF",27,1992.0,35.0,18.0,81.0,32.0,39.5,2.31,0.91,0.17,0.44,16.1,4.0,6.0,3.0,13.7,8.9,0.11,4.3,5.1,https://fbref.com/en/players/81255c03/Joao-Pedro
+2019-2020,2020,Cagliari,Serie A,Leonardo Pavoletti,ITA,FW,30,1988.0,0.5,0.0,2.0,0.0,0.0,4.0,0.0,0.0,,23.7,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/d37b0350/Leonardo-Pavoletti
+2019-2020,2020,Cagliari,Serie A,Luca Ceppitelli,ITA,DF,29,1989.0,13.8,2.0,5.0,2.0,40.0,0.36,0.14,0.4,1.0,14.2,0.0,0.0,0.0,0.4,0.4,0.08,1.6,1.6,https://fbref.com/en/players/7d50454d/Luca-Ceppitelli
+2019-2020,2020,Cagliari,Serie A,Luca Cigarini,ITA,MF,33,1986.0,17.8,0.0,7.0,1.0,14.3,0.39,0.06,0.0,0.0,23.4,0.0,0.0,2.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/ae64d449/Luca-Cigarini
+2019-2020,2020,Cagliari,Serie A,Luca Gagliano,ITA,FW,19,2000.0,0.6,1.0,2.0,2.0,100.0,3.46,3.46,0.5,0.5,13.1,0.0,0.0,0.0,0.7,0.7,0.33,0.3,0.3,https://fbref.com/en/players/1d00a56c/Luca-Gagliano
+2019-2020,2020,Cagliari,Serie A,Luca Pellegrini,ITA,DF,20,1999.0,21.2,0.0,14.0,5.0,35.7,0.66,0.24,0.0,0.0,22.9,0.0,0.0,1.0,0.8,0.8,0.06,-0.8,-0.8,https://fbref.com/en/players/3b61c9ec/Luca-Pellegrini
+2019-2020,2020,Cagliari,Serie A,Lucas Castro,ARG,MF,30,1989.0,6.7,2.0,14.0,3.0,21.4,2.08,0.45,0.14,0.67,21.6,0.0,0.0,0.0,0.9,0.9,0.07,1.1,1.1,https://fbref.com/en/players/56b2957b/Lucas-Castro
+2019-2020,2020,Cagliari,Serie A,Marko Rog,CRO,MF,24,1995.0,25.7,1.0,30.0,8.0,26.7,1.17,0.31,0.03,0.13,24.5,0.0,0.0,1.0,1.9,1.9,0.06,-0.9,-0.9,https://fbref.com/en/players/b6b2b820/Marko-Rog
+2019-2020,2020,Cagliari,Serie A,Nahitan Nández,URU,"MF,DF",23,1995.0,32.2,2.0,26.0,9.0,34.6,0.81,0.28,0.08,0.22,18.9,0.0,0.0,0.0,1.7,1.7,0.06,0.3,0.3,https://fbref.com/en/players/95facda1/Nahitan-Nandez
+2019-2020,2020,Cagliari,Serie A,Paolo Faragò,ITA,"DF,MF",26,1993.0,14.9,1.0,13.0,3.0,23.1,0.87,0.2,0.08,0.33,14.8,0.0,0.0,0.0,1.5,1.5,0.11,-0.5,-0.5,https://fbref.com/en/players/9085dd7c/Paolo-Farago
+2019-2020,2020,Cagliari,Serie A,Radja Nainggolan,BEL,MF,31,1988.0,23.0,6.0,65.0,20.0,30.8,2.82,0.87,0.09,0.3,26.0,0.0,0.0,4.0,2.9,2.9,0.04,3.1,3.1,https://fbref.com/en/players/1f9328da/Radja-Nainggolan
+2019-2020,2020,Cagliari,Serie A,Rafael,BRA,GK,37,1982.0,5.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dd06d56c/Rafael
+2019-2020,2020,Cagliari,Serie A,Ragnar Klavan,EST,DF,33,1985.0,26.2,0.0,4.0,0.0,0.0,0.15,0.0,0.0,,18.3,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/008a6e6d/Ragnar-Klavan
+2019-2020,2020,Cagliari,Serie A,Riccardo Ladinetti,ITA,MF,18,2000.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ff4296df/Riccardo-Ladinetti
+2019-2020,2020,Cagliari,Serie A,Robin Olsen,SWE,GK,29,1990.0,16.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e7ee38c3/Robin-Olsen
+2019-2020,2020,Cagliari,Serie A,Sebastian Walukiewicz,POL,DF,19,2000.0,12.9,0.0,1.0,0.0,0.0,0.08,0.0,0.0,,6.8,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/217875a4/Sebastian-Walukiewicz
+2019-2020,2020,Cagliari,Serie A,Simone Pinna,ITA,DF,21,1997.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6523afa4/Simone-Pinna
+2019-2020,2020,Cagliari,Serie A,Valter Birsa,SVN,"MF,FW",32,1986.0,4.8,0.0,3.0,0.0,0.0,0.63,0.0,0.0,,24.7,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/455a2b79/Valter-Birsa
+2019-2020,2020,Fiorentina,Serie A,Aleksa Terzić,SRB,MF,19,1999.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3ef0a2d7/Aleksa-Terzic
+2019-2020,2020,Fiorentina,Serie A,Alfred Duncan,GHA,MF,26,1993.0,9.9,1.0,15.0,5.0,33.3,1.52,0.51,0.07,0.2,23.9,0.0,0.0,0.0,0.6,0.6,0.04,0.4,0.4,https://fbref.com/en/players/528492ea/Alfred-Duncan
+2019-2020,2020,Fiorentina,Serie A,Bartłomiej Drągowski,POL,GK,21,1997.0,31.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/085e71a7/Bartlomiej-Dragowski
+2019-2020,2020,Fiorentina,Serie A,Christian Dalle Mura,ITA,FW,17,2002.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f32df091/Christian-Dalle-Mura
+2019-2020,2020,Fiorentina,Serie A,Christian Kouamé,CIV,"FW,MF",21,1997.0,3.3,1.0,10.0,3.0,30.0,2.99,0.9,0.1,0.33,14.9,0.0,0.0,0.0,1.1,1.1,0.11,-0.1,-0.1,https://fbref.com/en/players/58e933d2/Christian-Kouame
+2019-2020,2020,Fiorentina,Serie A,Dalbert Henrique,BRA,"DF,MF",25,1993.0,27.6,0.0,18.0,5.0,27.8,0.65,0.18,0.0,0.0,23.9,0.0,0.0,0.0,0.8,0.8,0.05,-0.8,-0.8,https://fbref.com/en/players/f45f9427/Dalbert-Henrique
+2019-2020,2020,Fiorentina,Serie A,Dušan Vlahović,SRB,FW,19,2000.0,16.7,6.0,64.0,17.0,26.6,3.84,1.02,0.08,0.29,15.8,1.0,1.0,6.0,7.0,6.2,0.1,-1.0,-1.2,https://fbref.com/en/players/79443529/Dusan-Vlahovic
+2019-2020,2020,Fiorentina,Serie A,Erick Pulgar,CHI,MF,25,1994.0,32.8,7.0,24.0,6.0,25.0,0.73,0.18,0.0,0.0,30.0,7.0,8.0,10.0,7.6,1.3,0.05,-0.6,-1.3,https://fbref.com/en/players/4611e028/Erick-Pulgar
+2019-2020,2020,Fiorentina,Serie A,Federico Brancolini,ITA,GK,18,2001.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d4890c25/Federico-Brancolini
+2019-2020,2020,Fiorentina,Serie A,Federico Ceccherini,ITA,DF,27,1992.0,9.3,0.0,4.0,0.0,0.0,0.43,0.0,0.0,,15.2,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/d9624b51/Federico-Ceccherini
+2019-2020,2020,Fiorentina,Serie A,Federico Chiesa,ITA,"FW,DF",21,1997.0,29.3,10.0,109.0,41.0,37.6,3.72,1.4,0.08,0.22,18.3,1.0,2.0,2.0,12.2,10.6,0.1,-2.2,-1.6,https://fbref.com/en/players/b0f7e36c/Federico-Chiesa
+2019-2020,2020,Fiorentina,Serie A,Franck Ribéry,FRA,FW,36,1983.0,15.7,3.0,24.0,13.0,54.2,1.53,0.83,0.13,0.23,16.8,0.0,0.0,1.0,2.6,2.6,0.11,0.4,0.4,https://fbref.com/en/players/f61c7c4e/Franck-Ribery
+2019-2020,2020,Fiorentina,Serie A,Gaetano Castrovilli,ITA,MF,22,1997.0,29.7,3.0,49.0,11.0,22.4,1.65,0.37,0.06,0.27,19.4,0.0,0.0,1.0,3.5,3.5,0.07,-0.5,-0.5,https://fbref.com/en/players/0728bebe/Gaetano-Castrovilli
+2019-2020,2020,Fiorentina,Serie A,Germán Pezzella,ARG,DF,28,1991.0,31.4,3.0,34.0,8.0,23.5,1.08,0.25,0.09,0.38,11.5,0.0,0.0,0.0,3.1,3.1,0.09,-0.1,-0.1,https://fbref.com/en/players/8c725b43/German-Pezzella
+2019-2020,2020,Fiorentina,Serie A,Igor,BRA,DF,21,1998.0,6.8,0.0,1.0,0.0,0.0,0.15,0.0,0.0,,12.0,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/a4e85758/Igor
+2019-2020,2020,Fiorentina,Serie A,Kevin Agudelo,COL,"MF,FW",20,1998.0,0.7,0.0,4.0,0.0,0.0,5.63,0.0,0.0,,22.6,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/46fa7204/Kevin-Agudelo
+2019-2020,2020,Fiorentina,Serie A,Kevin-Prince Boateng,GHA,FW,32,1987.0,6.7,1.0,18.0,3.0,16.7,2.7,0.45,0.06,0.33,14.3,0.0,0.0,0.0,1.3,1.3,0.07,-0.3,-0.3,https://fbref.com/en/players/f4ec4fd0/Kevin-Prince-Boateng
+2019-2020,2020,Fiorentina,Serie A,Lorenzo Venuti,ITA,"DF,MF",24,1995.0,9.5,0.0,4.0,2.0,50.0,0.42,0.21,0.0,0.0,19.1,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/983ff2c7/Lorenzo-Venuti
+2019-2020,2020,Fiorentina,Serie A,Luca Ranieri,ITA,DF,20,1999.0,2.6,0.0,3.0,0.0,0.0,1.16,0.0,0.0,,19.0,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/8c63fae5/Luca-Ranieri
+2019-2020,2020,Fiorentina,Serie A,Marco Benassi,ITA,MF,24,1994.0,10.9,1.0,20.0,4.0,20.0,1.84,0.37,0.05,0.25,19.2,0.0,0.0,0.0,1.0,1.0,0.05,0.0,0.0,https://fbref.com/en/players/0000acda/Marco-Benassi
+2019-2020,2020,Fiorentina,Serie A,Martín Cáceres,URU,DF,32,1987.0,26.2,1.0,12.0,3.0,25.0,0.46,0.11,0.08,0.33,12.2,0.0,0.0,0.0,2.0,2.0,0.17,-1.0,-1.0,https://fbref.com/en/players/e94d79e3/Martin-Caceres
+2019-2020,2020,Fiorentina,Serie A,Maximiliano Olivera,URU,MF,27,1992.0,0.1,0.0,1.0,0.0,0.0,10.0,0.0,0.0,,27.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/32a33c68/Maximiliano-Olivera
+2019-2020,2020,Fiorentina,Serie A,Milan Badelj,CRO,MF,30,1989.0,17.6,1.0,15.0,2.0,13.3,0.85,0.11,0.07,0.5,23.6,0.0,0.0,0.0,1.1,1.1,0.07,-0.1,-0.1,https://fbref.com/en/players/e8c930bb/Milan-Badelj
+2019-2020,2020,Fiorentina,Serie A,Nikola Milenković,SRB,DF,21,1997.0,36.2,5.0,29.0,12.0,41.4,0.8,0.33,0.17,0.42,14.5,0.0,0.0,0.0,2.6,2.6,0.09,2.4,2.4,https://fbref.com/en/players/bee704fc/Nikola-Milenkovic
+2019-2020,2020,Fiorentina,Serie A,Patrick Cutrone,ITA,FW,21,1998.0,9.3,4.0,21.0,13.0,61.9,2.26,1.4,0.19,0.31,14.0,0.0,0.0,0.0,3.9,3.9,0.19,0.1,0.1,https://fbref.com/en/players/a4fe8cda/Patrick-Cutrone
+2019-2020,2020,Fiorentina,Serie A,Pedro,BRA,FW,22,1997.0,0.7,0.0,5.0,1.0,20.0,7.14,1.43,0.0,0.0,13.8,0.0,0.0,0.0,0.4,0.4,0.08,-0.4,-0.4,https://fbref.com/en/players/1ab6fad3/Pedro
+2019-2020,2020,Fiorentina,Serie A,Pietro Terracciano,ITA,GK,29,1990.0,6.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e1b0a70d/Pietro-Terracciano
+2019-2020,2020,Fiorentina,Serie A,Pol Lirola,ESP,DF,21,1997.0,29.4,0.0,24.0,8.0,33.3,0.82,0.27,0.0,0.0,18.4,0.0,0.0,0.0,1.5,1.5,0.06,-1.5,-1.5,https://fbref.com/en/players/ff800ed8/Pol-Lirola
+2019-2020,2020,Fiorentina,Serie A,Rachid Ghezzal,ALG,"MF,FW",27,1992.0,9.2,1.0,11.0,4.0,36.4,1.2,0.43,0.09,0.25,21.2,0.0,0.0,3.0,0.5,0.5,0.05,0.5,0.5,https://fbref.com/en/players/dc3a9a0d/Rachid-Ghezzal
+2019-2020,2020,Fiorentina,Serie A,Riccardo Sottil,ITA,"FW,DF",20,1999.0,5.7,0.0,16.0,8.0,50.0,2.8,1.4,0.0,0.0,22.3,0.0,0.0,0.0,1.0,1.0,0.06,-1.0,-1.0,https://fbref.com/en/players/94816803/Riccardo-Sottil
+2019-2020,2020,Fiorentina,Serie A,Sebastián Cristóforo,URU,MF,25,1993.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3c05c659/Sebastian-Cristoforo
+2019-2020,2020,Fiorentina,Serie A,Szymon Żurkowski,POL,MF,21,1997.0,0.1,0.0,1.0,0.0,0.0,7.5,0.0,0.0,,14.2,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/4e1d5e59/Szymon-Zurkowski
+2019-2020,2020,Fiorentina,Serie A,Valentin Eysseric,FRA,"FW,MF",27,1992.0,0.5,0.0,2.0,1.0,50.0,4.29,2.14,0.0,0.0,26.5,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/ae82fa48/Valentin-Eysseric
+2019-2020,2020,Genoa,Serie A,Adama Soumaoro,FRA,DF,27,1992.0,7.1,1.0,1.0,1.0,100.0,0.14,0.14,1.0,1.0,5.7,0.0,0.0,0.0,0.4,0.4,0.36,0.6,0.6,https://fbref.com/en/players/7b075c75/Adama-Soumaoro
+2019-2020,2020,Genoa,Serie A,Andrea Favilli,ITA,FW,22,1997.0,7.3,0.0,14.0,3.0,21.4,1.91,0.41,0.0,0.0,14.1,0.0,0.0,0.0,1.3,1.3,0.09,-1.3,-1.3,https://fbref.com/en/players/44510fde/Andrea-Favilli
+2019-2020,2020,Genoa,Serie A,Andrea Masiello,ITA,DF,33,1986.0,14.7,0.0,7.0,1.0,14.3,0.48,0.07,0.0,0.0,22.2,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/e0314d87/Andrea-Masiello
+2019-2020,2020,Genoa,Serie A,Andrea Pinamonti,ITA,FW,20,1999.0,24.8,5.0,49.0,14.0,28.6,1.97,0.56,0.08,0.29,16.7,1.0,2.0,1.0,6.0,4.3,0.09,-1.0,-0.3,https://fbref.com/en/players/08aa9cd1/Andrea-Pinamonti
+2019-2020,2020,Genoa,Serie A,Antonio Barreca,ITA,"DF,FW",24,1995.0,12.2,0.0,6.0,3.0,50.0,0.49,0.25,0.0,0.0,22.7,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/6a189491/Antonio-Barreca
+2019-2020,2020,Genoa,Serie A,Antonio Sanabria,PAR,FW,23,1996.0,15.4,6.0,41.0,20.0,48.8,2.66,1.3,0.15,0.3,17.9,0.0,0.0,2.0,4.6,4.6,0.11,1.4,1.4,https://fbref.com/en/players/0a447501/Antonio-Sanabria
+2019-2020,2020,Genoa,Serie A,Christian Kouamé,CIV,FW,21,1997.0,10.2,5.0,22.0,9.0,40.9,2.16,0.89,0.23,0.56,16.3,0.0,0.0,0.0,1.8,1.8,0.08,3.2,3.2,https://fbref.com/en/players/58e933d2/Christian-Kouame
+2019-2020,2020,Genoa,Serie A,Cristian Romero,ARG,DF,21,1998.0,28.6,1.0,15.0,3.0,20.0,0.52,0.1,0.07,0.33,12.7,0.0,0.0,0.0,2.0,2.0,0.13,-1.0,-1.0,https://fbref.com/en/players/a3d94a58/Cristian-Romero
+2019-2020,2020,Genoa,Serie A,Cristián Zapata,COL,DF,32,1986.0,19.1,1.0,12.0,2.0,16.7,0.63,0.1,0.08,0.5,11.9,0.0,0.0,0.0,0.8,0.8,0.06,0.2,0.2,https://fbref.com/en/players/b1deecf8/Cristian-Zapata
+2019-2020,2020,Genoa,Serie A,Davide Biraschi,ITA,DF,25,1994.0,21.9,0.0,7.0,2.0,28.6,0.32,0.09,0.0,0.0,14.4,0.0,0.0,0.0,0.5,0.5,0.07,-0.5,-0.5,https://fbref.com/en/players/64cd167d/Davide-Biraschi
+2019-2020,2020,Genoa,Serie A,Denilho Cleonise,NED,FW,17,2001.0,0.5,0.0,1.0,0.0,0.0,1.91,0.0,0.0,,11.9,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/91c9de34/Denilho-Cleonise
+2019-2020,2020,Genoa,Serie A,Domenico Criscito,ITA,DF,32,1986.0,22.8,8.0,14.0,3.0,21.4,0.61,0.13,0.0,0.0,37.1,8.0,10.0,1.0,8.3,0.4,0.03,-0.3,-0.4,https://fbref.com/en/players/35dd6d80/Domenico-Criscito
+2019-2020,2020,Genoa,Serie A,Edoardo Goldaniga,ITA,DF,25,1993.0,8.7,1.0,6.0,4.0,66.7,0.69,0.46,0.17,0.25,11.1,0.0,0.0,0.0,1.0,1.0,0.23,0.0,0.0,https://fbref.com/en/players/4b029b31/Edoardo-Goldaniga
+2019-2020,2020,Genoa,Serie A,Filip Jagiełło,POL,MF,21,1997.0,6.1,0.0,5.0,1.0,20.0,0.81,0.16,0.0,0.0,20.8,0.0,0.0,1.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/4cdcbc14/Filip-Jagiello
+2019-2020,2020,Genoa,Serie A,Francesco Cassata,ITA,MF,22,1997.0,16.2,2.0,12.0,7.0,58.3,0.74,0.43,0.17,0.29,21.9,0.0,0.0,0.0,1.2,1.2,0.1,0.8,0.8,https://fbref.com/en/players/96960855/Francesco-Cassata
+2019-2020,2020,Genoa,Serie A,Goran Pandev,MKD,"FW,MF",36,1983.0,18.7,9.0,37.0,22.0,59.5,1.98,1.18,0.24,0.41,15.6,0.0,0.0,0.0,5.4,5.4,0.16,3.6,3.6,https://fbref.com/en/players/d711d04f/Goran-Pandev
+2019-2020,2020,Genoa,Serie A,Iago Falque,ESP,MF,29,1990.0,5.8,2.0,12.0,2.0,16.7,2.08,0.35,0.0,0.0,26.8,2.0,3.0,2.0,2.9,0.6,0.05,-0.9,-0.6,https://fbref.com/en/players/440c84ed/Iago-Falque
+2019-2020,2020,Genoa,Serie A,Ionuț Radu,ROU,GK,22,1997.0,17.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/67f649be/Ionut-Radu
+2019-2020,2020,Genoa,Serie A,Ivan Radovanović,SRB,MF,30,1988.0,14.6,0.0,17.0,5.0,29.4,1.16,0.34,0.0,0.0,24.3,0.0,0.0,0.0,0.9,0.9,0.06,-0.9,-0.9,https://fbref.com/en/players/023937a9/Ivan-Radovanovic
+2019-2020,2020,Genoa,Serie A,Jawad El Yamiq,MAR,DF,27,1992.0,2.2,0.0,2.0,0.0,0.0,0.91,0.0,0.0,,20.8,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/f6f6b6e8/Jawad-El-Yamiq
+2019-2020,2020,Genoa,Serie A,Kevin Agudelo,COL,"MF,FW",20,1998.0,7.4,1.0,10.0,2.0,20.0,1.35,0.27,0.1,0.5,17.4,0.0,0.0,0.0,1.2,1.2,0.12,-0.2,-0.2,https://fbref.com/en/players/46fa7204/Kevin-Agudelo
+2019-2020,2020,Genoa,Serie A,Lasse Schöne,DEN,MF,33,1986.0,27.0,2.0,34.0,9.0,26.5,1.26,0.33,0.06,0.22,23.7,0.0,1.0,14.0,3.6,2.8,0.08,-1.6,-0.8,https://fbref.com/en/players/c3a8bcd8/Lasse-Schone
+2019-2020,2020,Genoa,Serie A,Lukas Lerager,DEN,MF,26,1993.0,15.4,1.0,14.0,5.0,35.7,0.91,0.32,0.07,0.2,15.4,0.0,0.0,0.0,0.8,0.8,0.06,0.2,0.2,https://fbref.com/en/players/1b82f8df/Lukas-Lerager
+2019-2020,2020,Genoa,Serie A,Marko Pajač,CRO,"DF,FW",26,1993.0,8.4,0.0,7.0,1.0,14.3,0.83,0.12,0.0,0.0,23.9,0.0,0.0,1.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/5df4ef30/Marko-Pajac
+2019-2020,2020,Genoa,Serie A,Mattia Destro,ITA,"FW,MF",28,1991.0,1.7,0.0,7.0,4.0,57.1,4.2,2.4,0.0,0.0,12.9,0.0,0.0,0.0,0.8,0.8,0.11,-0.8,-0.8,https://fbref.com/en/players/d7d32194/Mattia-Destro
+2019-2020,2020,Genoa,Serie A,Mattia Perin,ITA,GK,26,1992.0,21.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4c62d0c8/Mattia-Perin
+2019-2020,2020,Genoa,Serie A,Nicolò Rovella,ITA,MF,17,2001.0,1.2,0.0,1.0,0.0,0.0,0.86,0.0,0.0,,26.2,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/e58cbfd5/Nicolo-Rovella
+2019-2020,2020,Genoa,Serie A,Paolo Ghiglione,ITA,"DF,FW",22,1997.0,19.1,0.0,23.0,5.0,21.7,1.21,0.26,0.0,0.0,22.9,0.0,0.0,0.0,1.8,1.8,0.08,-1.8,-1.8,https://fbref.com/en/players/71dc23da/Paolo-Ghiglione
+2019-2020,2020,Genoa,Serie A,Peter Ankersen,DEN,DF,28,1990.0,11.8,0.0,13.0,3.0,23.1,1.1,0.25,0.0,0.0,23.6,0.0,0.0,0.0,0.4,0.4,0.03,-0.4,-0.4,https://fbref.com/en/players/df525574/Peter-Ankersen
+2019-2020,2020,Genoa,Serie A,Riccardo Saponara,ITA,"MF,FW",27,1991.0,1.9,0.0,5.0,0.0,0.0,2.68,0.0,0.0,,16.3,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/3bb7af3b/Riccardo-Saponara
+2019-2020,2020,Genoa,Serie A,Rômulo,ITA,DF,32,1987.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/07abb358/Romulo
+2019-2020,2020,Genoa,Serie A,Sinan Gümüş,TUR,"FW,MF",25,1994.0,1.1,0.0,3.0,2.0,66.7,2.81,1.87,0.0,0.0,18.0,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/ac1f056e/Sinan-Gumus
+2019-2020,2020,Genoa,Serie A,Stefano Sturaro,ITA,MF,26,1993.0,13.9,1.0,18.0,6.0,33.3,1.29,0.43,0.06,0.17,19.2,0.0,0.0,2.0,1.8,1.8,0.11,-0.8,-0.8,https://fbref.com/en/players/2334478a/Stefano-Sturaro
+2019-2020,2020,Genoa,Serie A,Valon Behrami,SUI,MF,34,1985.0,12.3,0.0,5.0,1.0,20.0,0.41,0.08,0.0,0.0,22.5,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/d3d758d8/Valon-Behrami
+2019-2020,2020,Hellas Verona,Serie A,Alan Empereur,BRA,DF,25,1994.0,9.5,0.0,2.0,0.0,0.0,0.21,0.0,0.0,,14.0,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/825b8997/Alan-Empereur
+2019-2020,2020,Hellas Verona,Serie A,Amir Rrahmani,KVX,DF,25,1994.0,35.9,0.0,43.0,13.0,30.2,1.2,0.36,0.0,0.0,13.7,0.0,0.0,0.0,3.5,3.5,0.08,-3.5,-3.5,https://fbref.com/en/players/4b3e1a38/Amir-Rrahmani
+2019-2020,2020,Hellas Verona,Serie A,Andrea Danzi,ITA,MF,20,1999.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/263b855a/Andrea-Danzi
+2019-2020,2020,Hellas Verona,Serie A,Boris Radunović,SRB,GK,23,1996.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0dfce079/Boris-Radunovic
+2019-2020,2020,Hellas Verona,Serie A,Claud Adjapong,ITA,DF,21,1998.0,2.6,0.0,3.0,1.0,33.3,1.17,0.39,0.0,0.0,14.1,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/ce5b170a/Claud-Adjapong
+2019-2020,2020,Hellas Verona,Serie A,Darko Lazović,SRB,DF,28,1990.0,36.0,3.0,36.0,17.0,47.2,1.0,0.47,0.08,0.18,17.4,0.0,0.0,1.0,2.3,2.3,0.06,0.7,0.7,https://fbref.com/en/players/5128bde4/Darko-Lazovic
+2019-2020,2020,Hellas Verona,Serie A,Davide Faraoni,ITA,DF,27,1991.0,35.9,5.0,42.0,14.0,33.3,1.17,0.39,0.12,0.36,17.7,0.0,0.0,0.0,4.2,4.2,0.1,0.8,0.8,https://fbref.com/en/players/aae9d04a/Davide-Faraoni
+2019-2020,2020,Hellas Verona,Serie A,Eddie Salcedo,ITA,"FW,MF",17,2001.0,7.6,1.0,21.0,7.0,33.3,2.78,0.93,0.05,0.14,16.9,0.0,0.0,0.0,1.7,1.7,0.08,-0.7,-0.7,https://fbref.com/en/players/0489bb30/Eddie-Salcedo
+2019-2020,2020,Hellas Verona,Serie A,Emmanuel Agyemang-Badu,GHA,MF,28,1990.0,2.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fe0b8f0e/Emmanuel-Agyemang-Badu
+2019-2020,2020,Hellas Verona,Serie A,Fabio Borini,ITA,"MF,FW",28,1991.0,9.0,3.0,38.0,14.0,36.8,4.23,1.56,0.05,0.14,18.0,1.0,1.0,0.0,3.2,2.4,0.06,-0.2,-0.4,https://fbref.com/en/players/ef5b337e/Fabio-Borini
+2019-2020,2020,Hellas Verona,Serie A,Federico Dimarco,ITA,DF,21,1997.0,5.8,0.0,13.0,3.0,23.1,2.25,0.52,0.0,0.0,20.2,0.0,0.0,0.0,0.7,0.7,0.05,-0.7,-0.7,https://fbref.com/en/players/970b8574/Federico-Dimarco
+2019-2020,2020,Hellas Verona,Serie A,Gennaro Tutino,ITA,"FW,MF",22,1996.0,2.5,0.0,3.0,0.0,0.0,1.2,0.0,0.0,,13.1,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/8b303bcb/Gennaro-Tutino
+2019-2020,2020,Hellas Verona,Serie A,Giampaolo Pazzini,ITA,"FW,MF",34,1984.0,3.4,4.0,10.0,4.0,40.0,2.93,1.17,0.1,0.25,17.7,3.0,3.0,0.0,4.0,1.7,0.17,0.0,-0.7,https://fbref.com/en/players/6ca663b4/Giampaolo-Pazzini
+2019-2020,2020,Hellas Verona,Serie A,Koray Günter,GER,DF,24,1994.0,30.4,0.0,6.0,1.0,16.7,0.2,0.03,0.0,0.0,13.8,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/f1f1f238/Koray-Gunter
+2019-2020,2020,Hellas Verona,Serie A,Liam Henderson,SCO,MF,23,1996.0,2.2,0.0,3.0,0.0,0.0,1.38,0.0,0.0,,34.0,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/d7918b13/Liam-Henderson
+2019-2020,2020,Hellas Verona,Serie A,Lucas Felippe,BRA,"MF,DF",19,2000.0,0.3,0.0,1.0,0.0,0.0,3.21,0.0,0.0,,26.0,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/85e51909/Lucas-Felippe
+2019-2020,2020,Hellas Verona,Serie A,Luigi Vitale,ITA,DF,31,1987.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fe479e17/Luigi-Vitale
+2019-2020,2020,Hellas Verona,Serie A,Marash Kumbulla,ALB,DF,19,2000.0,21.7,1.0,9.0,4.0,44.4,0.42,0.18,0.11,0.25,7.4,0.0,0.0,0.0,1.7,1.7,0.19,-0.7,-0.7,https://fbref.com/en/players/a40819d9/Marash-Kumbulla
+2019-2020,2020,Hellas Verona,Serie A,Marco Silvestri,ITA,GK,28,1991.0,35.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0d422df7/Marco-Silvestri
+2019-2020,2020,Hellas Verona,Serie A,Mariusz Stępiński,POL,"FW,MF",24,1995.0,7.8,3.0,16.0,7.0,43.8,2.04,0.89,0.19,0.43,10.9,0.0,0.0,0.0,2.9,2.9,0.18,0.1,0.1,https://fbref.com/en/players/7b536033/Mariusz-Stepinski
+2019-2020,2020,Hellas Verona,Serie A,Matteo Lovato,ITA,DF,19,2000.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5fa57166/Matteo-Lovato
+2019-2020,2020,Hellas Verona,Serie A,Matteo Pessina,ITA,MF,22,1997.0,27.7,7.0,30.0,12.0,40.0,1.08,0.43,0.23,0.58,15.7,0.0,0.0,0.0,4.9,4.9,0.16,2.1,2.1,https://fbref.com/en/players/780e3631/Matteo-Pessina
+2019-2020,2020,Hellas Verona,Serie A,Mattia Zaccagni,ITA,"MF,FW",24,1995.0,23.5,2.0,27.0,8.0,29.6,1.15,0.34,0.07,0.25,16.3,0.0,0.0,0.0,4.0,4.0,0.15,-2.0,-2.0,https://fbref.com/en/players/d85c238b/Mattia-Zaccagni
+2019-2020,2020,Hellas Verona,Serie A,Miguel Veloso,POR,MF,33,1986.0,31.2,3.0,36.0,7.0,19.4,1.15,0.22,0.08,0.43,26.8,0.0,0.0,10.0,2.1,2.1,0.06,0.9,0.9,https://fbref.com/en/players/ab1ca213/Miguel-Veloso
+2019-2020,2020,Hellas Verona,Serie A,Paweł Dawidowicz,POL,DF,24,1995.0,7.7,1.0,4.0,1.0,25.0,0.52,0.13,0.25,1.0,6.3,0.0,0.0,0.0,0.4,0.4,0.09,0.6,0.6,https://fbref.com/en/players/16bb656a/Pawel-Dawidowicz
+2019-2020,2020,Hellas Verona,Serie A,Salvatore Bocchetti,ITA,DF,32,1986.0,3.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/faa1b07d/Salvatore-Bocchetti
+2019-2020,2020,Hellas Verona,Serie A,Samuel Di Carmine,ITA,"FW,MF",30,1988.0,14.4,8.0,30.0,14.0,46.7,2.09,0.97,0.23,0.5,12.4,1.0,2.0,0.0,6.7,5.2,0.17,1.3,1.8,https://fbref.com/en/players/ef94dc2f/Samuel-Di-Carmine
+2019-2020,2020,Hellas Verona,Serie A,Sofyan Amrabat,MAR,MF,22,1996.0,32.4,1.0,18.0,6.0,33.3,0.55,0.18,0.0,0.0,22.7,1.0,1.0,0.0,2.0,1.3,0.07,-1.0,-1.3,https://fbref.com/en/players/5a2cb25d/Sofyan-Amrabat
+2019-2020,2020,Hellas Verona,Serie A,Valentin Eysseric,FRA,"MF,FW",27,1992.0,3.9,0.0,5.0,1.0,20.0,1.27,0.25,0.0,0.0,20.7,0.0,0.0,1.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/ae82fa48/Valentin-Eysseric
+2019-2020,2020,Hellas Verona,Serie A,Valerio Verre,ITA,"MF,FW",25,1994.0,19.7,3.0,39.0,12.0,30.8,1.98,0.61,0.03,0.08,20.2,2.0,2.0,0.0,5.8,4.3,0.11,-2.8,-3.3,https://fbref.com/en/players/33ecf462/Valerio-Verre
+2019-2020,2020,Inter,Serie A,Alessandro Bastoni,ITA,DF,20,1999.0,21.3,2.0,8.0,4.0,50.0,0.37,0.19,0.25,0.5,10.1,0.0,0.0,0.0,1.3,1.3,0.16,0.7,0.7,https://fbref.com/en/players/75b86fb3/Alessandro-Bastoni
+2019-2020,2020,Inter,Serie A,Alexis Sánchez,CHI,FW,30,1988.0,10.3,4.0,21.0,11.0,52.4,2.05,1.07,0.14,0.27,16.3,1.0,1.0,1.0,4.3,3.5,0.17,-0.3,-0.5,https://fbref.com/en/players/2c0f8e9e/Alexis-Sanchez
+2019-2020,2020,Inter,Serie A,Andrea Ranocchia,ITA,DF,31,1988.0,5.8,0.0,4.0,0.0,0.0,0.68,0.0,0.0,,14.6,0.0,0.0,0.0,0.5,0.5,0.13,-0.5,-0.5,https://fbref.com/en/players/539230cf/Andrea-Ranocchia
+2019-2020,2020,Inter,Serie A,Antonio Candreva,ITA,DF,32,1987.0,22.1,5.0,42.0,14.0,33.3,1.9,0.63,0.12,0.36,21.7,0.0,0.0,0.0,2.3,2.3,0.05,2.7,2.7,https://fbref.com/en/players/356c9002/Antonio-Candreva
+2019-2020,2020,Inter,Serie A,Ashley Young,ENG,DF,34,1985.0,13.2,4.0,15.0,9.0,60.0,1.14,0.68,0.27,0.44,19.5,0.0,0.0,0.0,0.9,0.9,0.06,3.1,3.1,https://fbref.com/en/players/be927d03/Ashley-Young
+2019-2020,2020,Inter,Serie A,Borja Valero,ESP,MF,34,1985.0,10.3,2.0,11.0,3.0,27.3,1.06,0.29,0.18,0.67,15.1,0.0,0.0,0.0,1.8,1.8,0.17,0.2,0.2,https://fbref.com/en/players/0e21fc3c/Borja-Valero
+2019-2020,2020,Inter,Serie A,Christian Eriksen,DEN,MF,27,1992.0,7.8,1.0,24.0,9.0,37.5,3.07,1.15,0.04,0.11,21.1,0.0,0.0,5.0,2.0,2.0,0.12,-1.0,-1.0,https://fbref.com/en/players/980522ec/Christian-Eriksen
+2019-2020,2020,Inter,Serie A,Cristiano Biraghi,ITA,DF,26,1992.0,17.5,2.0,9.0,5.0,55.6,0.51,0.29,0.22,0.4,19.6,0.0,0.0,5.0,0.6,0.6,0.06,1.4,1.4,https://fbref.com/en/players/9e1577aa/Cristiano-Biraghi
+2019-2020,2020,Inter,Serie A,Daniele Padelli,ITA,GK,33,1985.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cf1c23d8/Daniele-Padelli
+2019-2020,2020,Inter,Serie A,Danilo D'Ambrosio,ITA,DF,30,1988.0,15.6,4.0,7.0,4.0,57.1,0.45,0.26,0.57,1.0,7.5,0.0,0.0,0.0,1.7,1.7,0.25,2.3,2.3,https://fbref.com/en/players/44eb9093/Danilo-DAmbrosio
+2019-2020,2020,Inter,Serie A,Diego Godín,URU,DF,33,1986.0,18.1,1.0,11.0,2.0,18.2,0.61,0.11,0.09,0.5,13.3,0.0,0.0,0.0,0.9,0.9,0.08,0.1,0.1,https://fbref.com/en/players/fc4f85b1/Diego-Godin
+2019-2020,2020,Inter,Serie A,Federico Dimarco,ITA,DF,21,1997.0,0.3,0.0,1.0,0.0,0.0,3.33,0.0,0.0,,21.2,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/970b8574/Federico-Dimarco
+2019-2020,2020,Inter,Serie A,Kwadwo Asamoah,GHA,"DF,FW",30,1988.0,7.1,0.0,3.0,1.0,33.3,0.42,0.14,0.0,0.0,18.0,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/089550f5/Kwadwo-Asamoah
+2019-2020,2020,Inter,Serie A,Lautaro Martínez,ARG,FW,21,1997.0,27.2,14.0,122.0,41.0,33.6,4.48,1.5,0.1,0.29,15.9,2.0,3.0,1.0,14.6,12.3,0.1,-0.6,-0.3,https://fbref.com/en/players/f7036e1c/Lautaro-Martinez
+2019-2020,2020,Inter,Serie A,Lorenzo Pirola,ITA,DF,17,2002.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/caec77da/Lorenzo-Pirola
+2019-2020,2020,Inter,Serie A,Lucien Agoume,FRA,MF,17,2002.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8bc8829a/Lucien-Agoume
+2019-2020,2020,Inter,Serie A,Marcelo Brozović,CRO,MF,26,1992.0,30.0,3.0,55.0,16.0,29.1,1.83,0.53,0.05,0.19,22.6,0.0,0.0,2.0,3.2,3.2,0.06,-0.2,-0.2,https://fbref.com/en/players/33b8d077/Marcelo-Brozovic
+2019-2020,2020,Inter,Serie A,Matteo Politano,ITA,"FW,MF",25,1993.0,2.9,0.0,15.0,4.0,26.7,5.21,1.39,0.0,0.0,20.8,0.0,0.0,2.0,0.7,0.7,0.04,-0.7,-0.7,https://fbref.com/en/players/5e861944/Matteo-Politano
+2019-2020,2020,Inter,Serie A,Matías Vecino,URU,MF,27,1991.0,14.2,2.0,28.0,9.0,32.1,1.97,0.63,0.07,0.22,16.4,0.0,0.0,0.0,3.5,3.5,0.12,-1.5,-1.5,https://fbref.com/en/players/44ac04e9/Matias-Vecino
+2019-2020,2020,Inter,Serie A,Milan Škriniar,SVK,DF,24,1995.0,29.2,0.0,13.0,4.0,30.8,0.45,0.14,0.0,0.0,16.8,0.0,0.0,0.0,1.0,1.0,0.07,-1.0,-1.0,https://fbref.com/en/players/30f5ffa9/Milan-Skriniar
+2019-2020,2020,Inter,Serie A,Nicolò Barella,ITA,MF,22,1997.0,22.4,1.0,24.0,5.0,20.8,1.07,0.22,0.04,0.2,21.0,0.0,0.0,0.0,2.1,2.1,0.09,-1.1,-1.1,https://fbref.com/en/players/6928979a/Nicolo-Barella
+2019-2020,2020,Inter,Serie A,Roberto Gagliardini,ITA,MF,25,1994.0,20.0,4.0,34.0,15.0,44.1,1.7,0.75,0.12,0.27,16.2,0.0,0.0,0.0,4.7,4.6,0.14,-0.7,-0.6,https://fbref.com/en/players/ce30bfc8/Roberto-Gagliardini
+2019-2020,2020,Inter,Serie A,Romelu Lukaku,BEL,FW,26,1993.0,33.1,23.0,93.0,41.0,44.1,2.81,1.24,0.18,0.41,14.9,6.0,6.0,1.0,19.0,14.3,0.15,4.0,2.7,https://fbref.com/en/players/5eae500a/Romelu-Lukaku
+2019-2020,2020,Inter,Serie A,Samir Handanović,SVN,GK,35,1984.0,35.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/74419746/Samir-Handanovic
+2019-2020,2020,Inter,Serie A,Sebastiano Esposito,ITA,FW,17,2002.0,2.2,1.0,10.0,3.0,30.0,4.52,1.36,0.0,0.0,19.2,1.0,1.0,1.0,1.8,1.0,0.1,-0.8,-1.0,https://fbref.com/en/players/7ff93107/Sebastiano-Esposito
+2019-2020,2020,Inter,Serie A,Stefan de Vrij,NED,DF,27,1992.0,31.4,4.0,20.0,6.0,30.0,0.64,0.19,0.2,0.67,12.0,0.0,0.0,0.0,2.0,2.0,0.1,2.0,2.0,https://fbref.com/en/players/d0d8dd44/Stefan-de-Vrij
+2019-2020,2020,Inter,Serie A,Stefano Sensi,ITA,MF,23,1995.0,8.0,3.0,29.0,10.0,34.5,3.61,1.24,0.1,0.3,22.4,0.0,0.0,4.0,1.4,1.4,0.05,1.6,1.6,https://fbref.com/en/players/b70bde8f/Stefano-Sensi
+2019-2020,2020,Inter,Serie A,Valentino Lazaro,AUT,DF,23,1996.0,3.6,0.0,3.0,0.0,0.0,0.84,0.0,0.0,,21.7,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/016ff750/Valentino-Lazaro
+2019-2020,2020,Inter,Serie A,Victor Moses,NGA,DF,28,1990.0,4.7,0.0,5.0,0.0,0.0,1.07,0.0,0.0,,17.9,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/e726e11e/Victor-Moses
+2019-2020,2020,Juventus,Serie A,Aaron Ramsey,WAL,MF,28,1990.0,11.7,3.0,28.0,9.0,32.1,2.4,0.77,0.11,0.33,17.5,0.0,0.0,0.0,2.5,2.5,0.09,0.5,0.5,https://fbref.com/en/players/ef619b0b/Aaron-Ramsey
+2019-2020,2020,Juventus,Serie A,Adrien Rabiot,FRA,MF,24,1995.0,21.2,1.0,20.0,6.0,30.0,0.94,0.28,0.05,0.17,19.1,0.0,0.0,0.0,1.5,1.5,0.07,-0.5,-0.5,https://fbref.com/en/players/8794e251/Adrien-Rabiot
+2019-2020,2020,Juventus,Serie A,Alex Sandro,BRA,DF,28,1991.0,26.5,1.0,16.0,4.0,25.0,0.6,0.15,0.06,0.25,17.8,0.0,0.0,0.0,0.8,0.8,0.05,0.2,0.2,https://fbref.com/en/players/0d82903c/Alex-Sandro
+2019-2020,2020,Juventus,Serie A,Blaise Matuidi,FRA,MF,32,1987.0,24.9,0.0,14.0,6.0,42.9,0.56,0.24,0.0,0.0,20.0,0.0,0.0,0.0,0.9,0.9,0.06,-0.9,-0.9,https://fbref.com/en/players/c0cddebe/Blaise-Matuidi
+2019-2020,2020,Juventus,Serie A,Carlo Pinsoglio,ITA,GK,29,1990.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f6a06749/Carlo-Pinsoglio
+2019-2020,2020,Juventus,Serie A,Cristiano Ronaldo,POR,FW,34,1985.0,32.4,31.0,195.0,67.0,34.4,6.02,2.07,0.1,0.28,19.5,12.0,13.0,19.0,28.6,18.4,0.09,2.4,0.6,https://fbref.com/en/players/dea698d9/Cristiano-Ronaldo
+2019-2020,2020,Juventus,Serie A,Daniele Rugani,ITA,DF,25,1994.0,7.7,0.0,6.0,2.0,33.3,0.78,0.26,0.0,0.0,16.8,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/14b8fcdf/Daniele-Rugani
+2019-2020,2020,Juventus,Serie A,Danilo,BRA,DF,28,1991.0,16.0,2.0,14.0,4.0,28.6,0.87,0.25,0.14,0.5,24.3,0.0,0.0,0.0,0.9,0.9,0.07,1.1,1.1,https://fbref.com/en/players/94b2001f/Danilo
+2019-2020,2020,Juventus,Serie A,Daouda Peeters,BEL,MF,20,1999.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e83f8ebb/Daouda-Peeters
+2019-2020,2020,Juventus,Serie A,Douglas Costa,BRA,"FW,MF",28,1990.0,8.9,1.0,18.0,8.0,44.4,2.02,0.9,0.06,0.13,22.3,0.0,0.0,0.0,0.7,0.7,0.04,0.3,0.3,https://fbref.com/en/players/4fa7cb9b/Douglas-Costa
+2019-2020,2020,Juventus,Serie A,Emre Can,GER,MF,25,1994.0,3.2,0.0,7.0,2.0,28.6,2.22,0.63,0.0,0.0,15.9,0.0,0.0,0.0,1.2,1.2,0.17,-1.2,-1.2,https://fbref.com/en/players/a65ce836/Emre-Can
+2019-2020,2020,Juventus,Serie A,Federico Bernardeschi,ITA,"MF,FW",25,1994.0,17.5,1.0,50.0,9.0,18.0,2.86,0.52,0.02,0.11,20.0,0.0,0.0,2.0,4.4,4.4,0.09,-3.4,-3.4,https://fbref.com/en/players/ee93c1a9/Federico-Bernardeschi
+2019-2020,2020,Juventus,Serie A,Giacomo Vrioni,ALB,FW,20,1998.0,0.1,0.0,1.0,0.0,0.0,7.5,0.0,0.0,,4.1,0.0,0.0,0.0,0.4,0.4,0.39,-0.4,-0.4,https://fbref.com/en/players/bf4d31d3/Giacomo-Vrioni
+2019-2020,2020,Juventus,Serie A,Gianluca Frabotta,ITA,DF,20,1999.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,17.9,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/d80b1835/Gianluca-Frabotta
+2019-2020,2020,Juventus,Serie A,Gianluigi Buffon,ITA,GK,41,1978.0,9.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e40d028b/Gianluigi-Buffon
+2019-2020,2020,Juventus,Serie A,Giorgio Chiellini,ITA,DF,34,1984.0,2.2,1.0,1.0,1.0,100.0,0.45,0.45,1.0,1.0,8.6,0.0,0.0,0.0,0.2,0.2,0.19,0.8,0.8,https://fbref.com/en/players/e85fb9b8/Giorgio-Chiellini
+2019-2020,2020,Juventus,Serie A,Gonzalo Higuaín,ARG,FW,31,1987.0,20.7,8.0,75.0,33.0,44.0,3.62,1.59,0.11,0.24,15.4,0.0,0.0,0.0,9.7,9.7,0.13,-1.7,-1.7,https://fbref.com/en/players/8a08491a/Gonzalo-Higuain
+2019-2020,2020,Juventus,Serie A,Juan Cuadrado,COL,"DF,FW",31,1988.0,29.5,2.0,20.0,5.0,25.0,0.68,0.17,0.1,0.4,19.6,0.0,0.0,0.0,1.2,1.2,0.06,0.8,0.8,https://fbref.com/en/players/0ab1f153/Juan-Cuadrado
+2019-2020,2020,Juventus,Serie A,Leonardo Bonucci,ITA,DF,32,1987.0,34.2,3.0,23.0,8.0,34.8,0.67,0.23,0.13,0.38,14.7,0.0,0.0,0.0,3.4,3.4,0.15,-0.4,-0.4,https://fbref.com/en/players/52ec54d0/Leonardo-Bonucci
+2019-2020,2020,Juventus,Serie A,Luca Zanimacchia,ITA,"FW,MF",21,1998.0,1.3,0.0,2.0,1.0,50.0,1.5,0.75,0.0,0.0,29.1,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/5e834dce/Luca-Zanimacchia
+2019-2020,2020,Juventus,Serie A,Marco Olivieri,ITA,FW,20,1999.0,0.3,0.0,1.0,1.0,100.0,3.0,3.0,0.0,0.0,12.1,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/f5ba8903/Marco-Olivieri
+2019-2020,2020,Juventus,Serie A,Matthijs de Ligt,NED,DF,19,1999.0,27.2,4.0,18.0,9.0,50.0,0.66,0.33,0.22,0.44,14.5,0.0,0.0,0.0,2.4,2.4,0.13,1.6,1.6,https://fbref.com/en/players/d6e53a3a/Matthijs-de-Ligt
+2019-2020,2020,Juventus,Serie A,Mattia De Sciglio,ITA,DF,26,1992.0,5.2,0.0,1.0,0.0,0.0,0.19,0.0,0.0,,25.9,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/ae4e2852/Mattia-De-Sciglio
+2019-2020,2020,Juventus,Serie A,Merih Demiral,TUR,DF,21,1998.0,4.6,1.0,2.0,1.0,50.0,0.43,0.22,0.5,1.0,9.0,0.0,0.0,0.0,0.3,0.3,0.16,0.7,0.7,https://fbref.com/en/players/e3cceee6/Merih-Demiral
+2019-2020,2020,Juventus,Serie A,Miralem Pjanić,BIH,MF,29,1990.0,25.3,3.0,21.0,5.0,23.8,0.83,0.2,0.14,0.6,26.5,0.0,0.0,9.0,1.0,1.0,0.05,2.0,2.0,https://fbref.com/en/players/ad6df2d5/Miralem-Pjanic
+2019-2020,2020,Juventus,Serie A,Paulo Dybala,ARG,"FW,MF",25,1993.0,23.9,11.0,99.0,35.0,35.4,4.13,1.46,0.1,0.29,19.7,1.0,1.0,10.0,9.4,8.6,0.09,1.6,1.4,https://fbref.com/en/players/e0921a4f/Paulo-Dybala
+2019-2020,2020,Juventus,Serie A,Rodrigo Bentancur,URU,MF,22,1997.0,24.4,0.0,16.0,3.0,18.8,0.66,0.12,0.0,0.0,23.0,0.0,0.0,0.0,0.7,0.7,0.04,-0.7,-0.7,https://fbref.com/en/players/3b8674e6/Rodrigo-Bentancur
+2019-2020,2020,Juventus,Serie A,Sami Khedira,GER,MF,32,1987.0,7.6,0.0,12.0,3.0,25.0,1.59,0.4,0.0,0.0,15.4,0.0,0.0,0.0,1.2,1.2,0.1,-1.2,-1.2,https://fbref.com/en/players/38ac43d3/Sami-Khedira
+2019-2020,2020,Juventus,Serie A,Simone Muratore,ITA,MF,21,1998.0,1.8,0.0,4.0,2.0,50.0,2.18,1.09,0.0,0.0,30.8,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/04989945/Simone-Muratore
+2019-2020,2020,Juventus,Serie A,Wojciech Szczęsny,POL,GK,29,1990.0,28.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/01b8a2b2/Wojciech-Szczesny
+2019-2020,2020,Lazio,Serie A,Adam Marušić,MNE,DF,26,1992.0,10.5,2.0,11.0,6.0,54.5,1.05,0.57,0.18,0.33,12.6,0.0,0.0,0.0,1.9,1.9,0.17,0.1,0.1,https://fbref.com/en/players/d4535821/Adam-Marusic
+2019-2020,2020,Lazio,Serie A,Anderson Lima,BRA,"MF,DF",19,1999.0,0.7,0.0,5.0,2.0,40.0,7.26,2.9,0.0,0.0,23.6,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/59be3a74/Anderson-Lima
+2019-2020,2020,Lazio,Serie A,Bastos,ANG,DF,28,1991.0,8.5,1.0,7.0,2.0,28.6,0.82,0.24,0.14,0.5,17.9,0.0,0.0,0.0,0.4,0.4,0.06,0.6,0.6,https://fbref.com/en/players/c01c66d9/Bastos
+2019-2020,2020,Lazio,Serie A,Bobby Adekanye,NED,FW,20,1999.0,2.1,1.0,5.0,4.0,80.0,2.39,1.91,0.2,0.25,11.3,0.0,0.0,0.0,1.4,1.4,0.27,-0.4,-0.4,https://fbref.com/en/players/3ed84b2c/Bobby-Adekanye
+2019-2020,2020,Lazio,Serie A,Ciro Immobile,ITA,FW,29,1990.0,35.2,36.0,127.0,56.0,44.1,3.61,1.59,0.17,0.39,17.3,14.0,15.0,0.0,27.2,15.3,0.12,8.8,6.7,https://fbref.com/en/players/4431aed2/Ciro-Immobile
+2019-2020,2020,Lazio,Serie A,Danilo Cataldi,ITA,MF,24,1994.0,6.6,1.0,9.0,1.0,11.1,1.37,0.15,0.11,1.0,33.3,0.0,0.0,2.0,0.5,0.5,0.05,0.5,0.5,https://fbref.com/en/players/ba3d3bea/Danilo-Cataldi
+2019-2020,2020,Lazio,Serie A,Denis Vavro,SVK,DF,23,1996.0,3.6,0.0,3.0,0.0,0.0,0.82,0.0,0.0,,20.0,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/08990838/Denis-Vavro
+2019-2020,2020,Lazio,Serie A,Djavan Anderson,NED,"FW,DF",24,1995.0,1.9,0.0,1.0,0.0,0.0,0.54,0.0,0.0,,17.3,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/ca241ad3/Djavan-Anderson
+2019-2020,2020,Lazio,Serie A,Felipe Caicedo,ECU,FW,30,1988.0,15.6,9.0,29.0,13.0,44.8,1.86,0.83,0.31,0.69,13.2,0.0,1.0,0.0,5.5,4.7,0.16,3.5,4.3,https://fbref.com/en/players/93b891d1/Felipe-Caicedo
+2019-2020,2020,Lazio,Serie A,Francesco Acerbi,ITA,DF,31,1988.0,35.1,2.0,16.0,5.0,31.3,0.46,0.14,0.13,0.4,14.5,0.0,0.0,0.0,2.4,2.4,0.15,-0.4,-0.4,https://fbref.com/en/players/b96b595c/Francesco-Acerbi
+2019-2020,2020,Lazio,Serie A,Joaquín Correa,ARG,FW,24,1994.0,22.2,9.0,77.0,39.0,50.6,3.46,1.75,0.12,0.23,15.8,0.0,1.0,0.0,10.4,9.7,0.13,-1.4,-0.7,https://fbref.com/en/players/45b9b619/Joaquin-Correa
+2019-2020,2020,Lazio,Serie A,Jony,ESP,"DF,FW",28,1991.0,13.1,0.0,11.0,1.0,9.1,0.84,0.08,0.0,0.0,25.0,0.0,0.0,1.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/244f57b9/Jony
+2019-2020,2020,Lazio,Serie A,Jordan Lukaku,BEL,DF,25,1994.0,4.4,0.0,2.0,0.0,0.0,0.45,0.0,0.0,,17.8,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/0cd0e21b/Jordan-Lukaku
+2019-2020,2020,Lazio,Serie A,Luca Falbo,ITA,DF,19,2000.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ca8fa0c0/Luca-Falbo
+2019-2020,2020,Lazio,Serie A,Lucas Leiva,BRA,MF,32,1987.0,20.1,0.0,10.0,3.0,30.0,0.5,0.15,0.0,0.0,21.4,0.0,0.0,0.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/4c78b5ed/Lucas-Leiva
+2019-2020,2020,Lazio,Serie A,Luis Alberto,ESP,MF,26,1992.0,34.6,6.0,97.0,27.0,27.8,2.8,0.78,0.05,0.19,21.6,1.0,1.0,11.0,6.6,5.8,0.06,-0.6,-0.8,https://fbref.com/en/players/5294a83f/Luis-Alberto
+2019-2020,2020,Lazio,Serie A,Luiz Felipe,ITA,DF,22,1997.0,22.5,1.0,8.0,1.0,12.5,0.36,0.04,0.13,1.0,12.0,0.0,0.0,0.0,1.0,1.0,0.13,0.0,0.0,https://fbref.com/en/players/15d0c248/Luiz-Felipe
+2019-2020,2020,Lazio,Serie A,Manuel Lazzari,ITA,DF,25,1993.0,28.3,0.0,15.0,9.0,60.0,0.53,0.32,0.0,0.0,17.1,0.0,0.0,0.0,1.3,1.3,0.09,-1.3,-1.3,https://fbref.com/en/players/02caf6e0/Manuel-Lazzari
+2019-2020,2020,Lazio,Serie A,Marco Parolo,ITA,MF,34,1985.0,18.9,1.0,17.0,6.0,35.3,0.9,0.32,0.06,0.17,20.1,0.0,0.0,0.0,0.8,0.8,0.05,0.2,0.2,https://fbref.com/en/players/ed5886d2/Marco-Parolo
+2019-2020,2020,Lazio,Serie A,Nicolò Armini,ITA,DF,18,2001.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2f7407fa/Nicolo-Armini
+2019-2020,2020,Lazio,Serie A,Patric,ESP,DF,26,1993.0,18.6,0.0,6.0,0.0,0.0,0.32,0.0,0.0,,25.2,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/f7223718/Patric
+2019-2020,2020,Lazio,Serie A,Raúl Moro,ESP,FW,16,2002.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/919dd4b1/Raul-Moro
+2019-2020,2020,Lazio,Serie A,Senad Lulić,BIH,DF,33,1986.0,17.5,0.0,15.0,3.0,20.0,0.86,0.17,0.0,0.0,16.1,0.0,0.0,0.0,1.2,1.2,0.08,-1.2,-1.2,https://fbref.com/en/players/7fd58fe3/Senad-Lulic
+2019-2020,2020,Lazio,Serie A,Sergej Milinković-Savić,SRB,MF,24,1995.0,33.7,7.0,87.0,25.0,28.7,2.59,0.74,0.08,0.28,18.2,0.0,0.0,7.0,6.6,6.6,0.08,0.4,0.4,https://fbref.com/en/players/4e6dbac4/Sergej-Milinkovic-Savic
+2019-2020,2020,Lazio,Serie A,Thomas Strakosha,ALB,GK,24,1995.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/339fe0e8/Thomas-Strakosha
+2019-2020,2020,Lazio,Serie A,Valon Berisha,KVX,MF,26,1993.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d5575935/Valon-Berisha
+2019-2020,2020,Lazio,Serie A,Ștefan Radu,ROU,DF,32,1986.0,25.6,1.0,4.0,1.0,25.0,0.16,0.04,0.25,1.0,26.0,0.0,0.0,0.0,0.1,0.1,0.03,0.9,0.9,https://fbref.com/en/players/53de807a/Stefan-Radu
+2019-2020,2020,Lecce,Serie A,Alessandro Deiola,ITA,MF,23,1995.0,8.0,1.0,9.0,2.0,22.2,1.13,0.25,0.11,0.5,22.3,0.0,0.0,0.0,0.4,0.4,0.04,0.6,0.6,https://fbref.com/en/players/7f267d66/Alessandro-Deiola
+2019-2020,2020,Lecce,Serie A,Andrea La Mantia,ITA,FW,28,1991.0,6.1,2.0,21.0,7.0,33.3,3.42,1.14,0.1,0.29,11.9,0.0,0.0,0.0,3.9,3.9,0.2,-1.9,-1.9,https://fbref.com/en/players/c375dfa5/Andrea-La-Mantia
+2019-2020,2020,Lecce,Serie A,Andrea Rispoli,ITA,DF,30,1988.0,21.2,0.0,12.0,3.0,25.0,0.57,0.14,0.0,0.0,22.8,0.0,0.0,0.0,1.2,1.2,0.1,-1.2,-1.2,https://fbref.com/en/players/39ee6cb6/Andrea-Rispoli
+2019-2020,2020,Lecce,Serie A,Andrea Tabanelli,ITA,MF,29,1990.0,10.7,1.0,11.0,2.0,18.2,1.03,0.19,0.09,0.5,15.8,0.0,0.0,1.0,1.1,1.1,0.1,-0.1,-0.1,https://fbref.com/en/players/b59e02da/Andrea-Tabanelli
+2019-2020,2020,Lecce,Serie A,Antonín Barák,CZE,MF,24,1994.0,15.2,2.0,33.0,13.0,39.4,2.17,0.85,0.06,0.15,17.0,0.0,0.0,0.0,3.9,3.9,0.12,-1.9,-1.9,https://fbref.com/en/players/01efac19/Antonin-Barak
+2019-2020,2020,Lecce,Serie A,Biagio Meccariello,ITA,DF,28,1991.0,8.5,1.0,6.0,2.0,33.3,0.7,0.23,0.17,0.5,15.1,0.0,0.0,0.0,0.4,0.4,0.07,0.6,0.6,https://fbref.com/en/players/1eeeff8a/Biagio-Meccariello
+2019-2020,2020,Lecce,Serie A,Brayan Vera,COL,"DF,FW",20,1999.0,1.7,0.0,4.0,0.0,0.0,2.32,0.0,0.0,,28.1,0.0,0.0,1.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/80c718dd/Brayan-Vera
+2019-2020,2020,Lecce,Serie A,Cristian Dell'Orco,ITA,DF,25,1994.0,11.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b0243215/Cristian-DellOrco
+2019-2020,2020,Lecce,Serie A,Davide Riccardi,ITA,DF,23,1996.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7b4b9221/Davide-Riccardi
+2019-2020,2020,Lecce,Serie A,Diego Farias,BRA,"MF,FW",29,1990.0,9.2,2.0,23.0,7.0,30.4,2.51,0.76,0.09,0.29,20.1,0.0,0.0,0.0,1.7,1.7,0.08,0.3,0.3,https://fbref.com/en/players/157d29b6/Diego-Farias
+2019-2020,2020,Lecce,Serie A,Edgaras Dubickas,LTU,DF,21,1998.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c59f90b0/Edgaras-Dubickas
+2019-2020,2020,Lecce,Serie A,Fabio Lucioni,ITA,DF,31,1987.0,34.8,3.0,14.0,4.0,28.6,0.4,0.11,0.21,0.75,13.0,0.0,0.0,0.0,1.7,1.7,0.12,1.3,1.3,https://fbref.com/en/players/8efa621b/Fabio-Lucioni
+2019-2020,2020,Lecce,Serie A,Filippo Falco,ITA,"FW,MF",27,1992.0,22.4,4.0,57.0,22.0,38.6,2.55,0.98,0.07,0.18,21.9,0.0,0.0,5.0,2.8,2.8,0.05,1.2,1.2,https://fbref.com/en/players/e23f56c1/Filippo-Falco
+2019-2020,2020,Lecce,Serie A,Gabriel,BRA,GK,26,1992.0,33.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f93ed0df/Gabriel
+2019-2020,2020,Lecce,Serie A,Gianluca Lapadula,PER,FW,29,1990.0,19.8,11.0,59.0,22.0,37.3,2.98,1.11,0.15,0.41,14.2,2.0,2.0,0.0,9.8,8.2,0.14,1.2,0.8,https://fbref.com/en/players/2ead2809/Gianluca-Lapadula
+2019-2020,2020,Lecce,Serie A,Giannelli Imbula,COD,MF,26,1992.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b86fe156/Giannelli-Imbula
+2019-2020,2020,Lecce,Serie A,Giulio Donati,ITA,DF,29,1990.0,19.6,1.0,9.0,2.0,22.2,0.46,0.1,0.11,0.5,23.7,0.0,0.0,0.0,0.3,0.3,0.04,0.7,0.7,https://fbref.com/en/players/22051fbe/Giulio-Donati
+2019-2020,2020,Lecce,Serie A,Ilario Monterisi,ITA,DF,17,2001.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/31b252fc/Ilario-Monterisi
+2019-2020,2020,Lecce,Serie A,Jacopo Petriccione,ITA,MF,24,1995.0,23.8,0.0,18.0,7.0,38.9,0.76,0.29,0.0,0.0,26.2,0.0,0.0,0.0,0.5,0.5,0.03,-0.5,-0.5,https://fbref.com/en/players/909bce7f/Jacopo-Petriccione
+2019-2020,2020,Lecce,Serie A,Khouma Babacar,SEN,FW,26,1993.0,15.8,3.0,47.0,16.0,34.0,2.97,1.01,0.06,0.19,16.0,0.0,2.0,0.0,6.6,4.9,0.1,-3.6,-1.9,https://fbref.com/en/players/422ec08a/Khouma-Babacar
+2019-2020,2020,Lecce,Serie A,Luca Rossettini,ITA,DF,34,1985.0,25.1,0.0,4.0,0.0,0.0,0.16,0.0,0.0,,25.6,0.0,0.0,1.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/47a500ae/Luca-Rossettini
+2019-2020,2020,Lecce,Serie A,Marco Calderoni,ITA,DF,30,1989.0,22.9,3.0,23.0,5.0,21.7,1.0,0.22,0.13,0.6,25.8,0.0,0.0,0.0,0.7,0.7,0.03,2.3,2.3,https://fbref.com/en/players/652811aa/Marco-Calderoni
+2019-2020,2020,Lecce,Serie A,Marco Mancosu,ITA,"MF,FW",30,1988.0,27.1,14.0,73.0,22.0,30.1,2.69,0.81,0.07,0.23,21.4,9.0,11.0,10.0,15.5,6.9,0.09,-1.5,-1.9,https://fbref.com/en/players/2c3a6c21/Marco-Mancosu
+2019-2020,2020,Lecce,Serie A,Mauro Vigorito,ITA,GK,29,1990.0,4.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/582a251c/Mauro-Vigorito
+2019-2020,2020,Lecce,Serie A,Nehuén Paz,ARG,DF,26,1993.0,9.4,0.0,3.0,0.0,0.0,0.32,0.0,0.0,,12.6,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/42b1a58a/Nehuen-Paz
+2019-2020,2020,Lecce,Serie A,Panagiotis Tachtsidis,GRE,MF,28,1991.0,22.3,0.0,27.0,7.0,25.9,1.21,0.31,0.0,0.0,25.7,0.0,0.0,0.0,0.8,0.8,0.03,-0.8,-0.8,https://fbref.com/en/players/e26bd2f4/Panagiotis-Tachtsidis
+2019-2020,2020,Lecce,Serie A,Riccardo Saponara,ITA,"MF,FW",27,1991.0,10.5,2.0,26.0,9.0,34.6,2.47,0.86,0.08,0.22,19.1,0.0,0.0,0.0,1.9,1.9,0.08,0.1,0.1,https://fbref.com/en/players/3bb7af3b/Riccardo-Saponara
+2019-2020,2020,Lecce,Serie A,Romario Benzar,ROU,DF,27,1992.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2e3596d1/Romario-Benzar
+2019-2020,2020,Lecce,Serie A,Yevhen Shakhov,UKR,"MF,FW",28,1990.0,12.1,1.0,14.0,5.0,35.7,1.16,0.41,0.07,0.2,21.0,0.0,0.0,0.0,0.9,0.9,0.06,0.1,0.1,https://fbref.com/en/players/ff764de3/Yevhen-Shakhov
+2019-2020,2020,Lecce,Serie A,Žan Majer,SVN,MF,27,1992.0,18.5,1.0,20.0,8.0,40.0,1.08,0.43,0.05,0.13,21.4,0.0,0.0,1.0,1.8,1.8,0.09,-0.8,-0.8,https://fbref.com/en/players/bf13975c/Zan-Majer
+2019-2020,2020,Milan,Serie A,Alessio Romagnoli,ITA,DF,24,1995.0,34.3,1.0,15.0,3.0,20.0,0.44,0.09,0.07,0.33,10.2,0.0,0.0,0.0,1.6,1.6,0.11,-0.6,-0.6,https://fbref.com/en/players/3ead85f9/Alessio-Romagnoli
+2019-2020,2020,Milan,Serie A,Alexis Saelemaekers,BEL,"FW,DF",20,1999.0,7.6,1.0,9.0,2.0,22.2,1.18,0.26,0.11,0.5,17.6,0.0,0.0,0.0,0.6,0.6,0.07,0.4,0.4,https://fbref.com/en/players/ee251371/Alexis-Saelemaekers
+2019-2020,2020,Milan,Serie A,Andrea Conti,ITA,DF,25,1994.0,19.2,0.0,1.0,0.0,0.0,0.05,0.0,0.0,,33.5,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/8fef5412/Andrea-Conti
+2019-2020,2020,Milan,Serie A,André Silva,POR,FW,23,1995.0,0.7,0.0,2.0,0.0,0.0,3.0,0.0,0.0,,11.6,0.0,0.0,0.0,0.2,0.2,0.11,-0.2,-0.2,https://fbref.com/en/players/3effaa34/Andre-Silva
+2019-2020,2020,Milan,Serie A,Ante Rebić,CRO,"FW,MF",25,1993.0,15.5,11.0,42.0,20.0,47.6,2.71,1.29,0.26,0.55,15.1,0.0,0.0,0.0,6.8,6.8,0.17,4.2,4.2,https://fbref.com/en/players/536cebe5/Ante-Rebic
+2019-2020,2020,Milan,Serie A,Asmir Begović,BIH,GK,32,1987.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7b4de647/Asmir-Begovic
+2019-2020,2020,Milan,Serie A,Daniel Maldini,ITA,"FW,MF",17,2001.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/801831fe/Daniel-Maldini
+2019-2020,2020,Milan,Serie A,Davide Calabria,ITA,DF,22,1996.0,18.0,1.0,13.0,2.0,15.4,0.72,0.11,0.08,0.5,22.9,0.0,0.0,0.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/2146785a/Davide-Calabria
+2019-2020,2020,Milan,Serie A,Diego Laxalt,URU,DF,26,1993.0,1.9,0.0,1.0,1.0,100.0,0.52,0.52,0.0,0.0,22.5,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/f26e3c59/Diego-Laxalt
+2019-2020,2020,Milan,Serie A,Fabio Borini,ITA,MF,28,1991.0,0.8,0.0,2.0,0.0,0.0,2.57,0.0,0.0,,17.3,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/ef5b337e/Fabio-Borini
+2019-2020,2020,Milan,Serie A,Franck Kessié,CIV,MF,22,1996.0,32.3,4.0,38.0,11.0,28.9,1.18,0.34,0.05,0.18,18.7,2.0,2.0,0.0,4.6,3.0,0.08,-0.6,-1.0,https://fbref.com/en/players/05e19d6a/Franck-Kessie
+2019-2020,2020,Milan,Serie A,Giacomo Bonaventura,ITA,"MF,FW",29,1989.0,14.9,3.0,44.0,14.0,31.8,2.96,0.94,0.07,0.21,20.8,0.0,0.0,0.0,3.3,3.3,0.08,-0.3,-0.3,https://fbref.com/en/players/d995ed27/Giacomo-Bonaventura
+2019-2020,2020,Milan,Serie A,Gianluigi Donnarumma,ITA,GK,20,1999.0,35.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/08f5afaa/Gianluigi-Donnarumma
+2019-2020,2020,Milan,Serie A,Hakan Çalhanoğlu,TUR,"MF,FW",25,1994.0,30.0,9.0,100.0,33.0,33.0,3.33,1.1,0.08,0.24,22.6,1.0,1.0,12.0,7.8,7.0,0.07,1.2,1.0,https://fbref.com/en/players/cd0fa27b/Hakan-Calhanoglu
+2019-2020,2020,Milan,Serie A,Ismaël Bennacer,ALG,MF,21,1997.0,27.6,1.0,15.0,1.0,6.7,0.54,0.04,0.07,1.0,27.4,0.0,0.0,1.0,0.7,0.7,0.05,0.3,0.3,https://fbref.com/en/players/db092d3b/Ismael-Bennacer
+2019-2020,2020,Milan,Serie A,Krzysztof Piątek,POL,FW,24,1995.0,13.1,4.0,45.0,12.0,26.7,3.42,0.91,0.02,0.08,16.3,3.0,3.0,0.0,7.3,4.9,0.11,-3.3,-3.9,https://fbref.com/en/players/17f3620a/Krzysztof-Piatek
+2019-2020,2020,Milan,Serie A,Lorenzo Colombo,ITA,FW,17,2002.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/04df29a5/Lorenzo-Colombo
+2019-2020,2020,Milan,Serie A,Lucas Biglia,ARG,MF,33,1986.0,7.6,0.0,6.0,1.0,16.7,0.79,0.13,0.0,0.0,22.2,0.0,0.0,1.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/5710a281/Lucas-Biglia
+2019-2020,2020,Milan,Serie A,Lucas Paquetá,BRA,"MF,FW",21,1997.0,12.3,0.0,33.0,11.0,33.3,2.69,0.9,0.0,0.0,21.1,0.0,0.0,0.0,2.1,2.1,0.06,-2.1,-2.1,https://fbref.com/en/players/9b6f7fd5/Lucas-Paqueta
+2019-2020,2020,Milan,Serie A,Léo Duarte,BRA,DF,23,1996.0,4.5,0.0,3.0,0.0,0.0,0.67,0.0,0.0,,9.6,0.0,0.0,0.0,0.4,0.4,0.13,-0.4,-0.4,https://fbref.com/en/players/73ddc40c/Leo-Duarte
+2019-2020,2020,Milan,Serie A,Marco Brescianini,ITA,MF,19,2000.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dfd56738/Marco-Brescianini
+2019-2020,2020,Milan,Serie A,Mateo Musacchio,ARG,DF,28,1990.0,16.3,0.0,5.0,0.0,0.0,0.31,0.0,0.0,,11.2,0.0,0.0,0.0,0.7,0.7,0.13,-0.7,-0.7,https://fbref.com/en/players/91899ca8/Mateo-Musacchio
+2019-2020,2020,Milan,Serie A,Matteo Gabbia,ITA,DF,19,1999.0,7.6,0.0,4.0,2.0,50.0,0.53,0.26,0.0,0.0,17.4,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/c235e803/Matteo-Gabbia
+2019-2020,2020,Milan,Serie A,Pepe Reina,ESP,GK,36,1982.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e358587b/Pepe-Reina
+2019-2020,2020,Milan,Serie A,Rade Krunić,BIH,"MF,FW",25,1993.0,6.0,0.0,6.0,2.0,33.3,1.01,0.34,0.0,0.0,19.9,0.0,0.0,0.0,0.5,0.5,0.08,-0.5,-0.5,https://fbref.com/en/players/817c6964/Rade-Krunic
+2019-2020,2020,Milan,Serie A,Rafael Leão,POR,FW,20,1999.0,15.6,6.0,44.0,15.0,34.1,2.82,0.96,0.14,0.4,16.1,0.0,0.0,0.0,4.3,4.3,0.1,1.7,1.7,https://fbref.com/en/players/20730eae/Rafael-Leao
+2019-2020,2020,Milan,Serie A,Ricardo Rodríguez,SUI,DF,26,1992.0,4.3,0.0,1.0,0.0,0.0,0.23,0.0,0.0,,29.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/7f78ad23/Ricardo-Rodriguez
+2019-2020,2020,Milan,Serie A,Samu Castillejo,ESP,"FW,MF",24,1995.0,13.4,2.0,31.0,8.0,25.8,2.31,0.6,0.06,0.25,17.2,0.0,0.0,0.0,4.1,4.1,0.13,-2.1,-2.1,https://fbref.com/en/players/130a7a3f/Samu-Castillejo
+2019-2020,2020,Milan,Serie A,Simon Kjær,DEN,DF,30,1989.0,13.8,0.0,6.0,1.0,16.7,0.44,0.07,0.0,0.0,11.2,0.0,0.0,0.0,0.5,0.5,0.09,-0.5,-0.5,https://fbref.com/en/players/8b8a56ce/Simon-Kjaer
+2019-2020,2020,Milan,Serie A,Suso,ESP,"FW,MF",25,1993.0,15.1,1.0,31.0,12.0,38.7,2.05,0.79,0.03,0.08,24.8,0.0,0.0,2.0,1.1,1.1,0.04,-0.1,-0.1,https://fbref.com/en/players/4e219ad2/Suso
+2019-2020,2020,Milan,Serie A,Theo Hernández,FRA,DF,21,1997.0,31.3,6.0,50.0,17.0,34.0,1.6,0.54,0.12,0.35,18.1,0.0,0.0,0.0,5.8,5.8,0.12,0.2,0.2,https://fbref.com/en/players/d4c9725f/Theo-Hernandez
+2019-2020,2020,Milan,Serie A,Zlatan Ibrahimović,SWE,FW,37,1981.0,15.1,10.0,63.0,18.0,28.6,4.16,1.19,0.13,0.44,16.9,2.0,3.0,8.0,10.6,8.3,0.13,-0.6,-0.3,https://fbref.com/en/players/4cde5509/Zlatan-Ibrahimovic
+2019-2020,2020,Napoli,Serie A,Alex Meret,ITA,GK,22,1997.0,21.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9413b19f/Alex-Meret
+2019-2020,2020,Napoli,Serie A,Allan,BRA,MF,28,1991.0,14.2,2.0,12.0,7.0,58.3,0.84,0.49,0.17,0.29,21.1,0.0,0.0,0.0,0.5,0.5,0.05,1.5,1.5,https://fbref.com/en/players/cc700722/Allan
+2019-2020,2020,Napoli,Serie A,Amin Younes,GER,"FW,MF",25,1993.0,2.0,1.0,7.0,1.0,14.3,3.58,0.51,0.14,1.0,17.6,0.0,0.0,0.0,0.7,0.7,0.1,0.3,0.3,https://fbref.com/en/players/228f73ae/Amin-Younes
+2019-2020,2020,Napoli,Serie A,Arkadiusz Milik,POL,FW,25,1994.0,19.4,11.0,68.0,29.0,42.6,3.5,1.49,0.16,0.38,13.7,0.0,0.0,3.0,9.8,9.8,0.15,1.2,1.2,https://fbref.com/en/players/85613cf0/Arkadiusz-Milik
+2019-2020,2020,Napoli,Serie A,David Ospina,COL,GK,30,1988.0,16.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/82b1198a/David-Ospina
+2019-2020,2020,Napoli,Serie A,Diego Demme,GER,MF,27,1991.0,10.0,1.0,4.0,1.0,25.0,0.4,0.1,0.25,1.0,19.2,0.0,0.0,0.0,0.4,0.4,0.11,0.6,0.6,https://fbref.com/en/players/dc3fa3b5/Diego-Demme
+2019-2020,2020,Napoli,Serie A,Dries Mertens,BEL,FW,32,1987.0,18.8,9.0,76.0,23.0,30.3,4.05,1.23,0.12,0.39,19.9,0.0,0.0,4.0,6.0,6.0,0.08,3.0,3.0,https://fbref.com/en/players/89b2c8a9/Dries-Mertens
+2019-2020,2020,Napoli,Serie A,Elif Elmas,MKD,MF,19,1999.0,12.6,1.0,23.0,8.0,34.8,1.83,0.63,0.04,0.13,16.6,0.0,0.0,0.0,2.0,2.0,0.09,-1.0,-1.0,https://fbref.com/en/players/cf007308/Elif-Elmas
+2019-2020,2020,Napoli,Serie A,Elseid Hysaj,ALB,DF,25,1994.0,16.5,1.0,5.0,3.0,60.0,0.3,0.18,0.2,0.33,20.4,0.0,0.0,0.0,0.2,0.2,0.04,0.8,0.8,https://fbref.com/en/players/2f3452eb/Elseid-Hysaj
+2019-2020,2020,Napoli,Serie A,Fabián Ruiz Peña,ESP,MF,23,1996.0,29.8,3.0,71.0,18.0,25.4,2.38,0.6,0.04,0.17,23.9,0.0,0.0,0.0,3.2,3.2,0.05,-0.2,-0.2,https://fbref.com/en/players/c0c7ff58/Fabian-Ruiz-Pena
+2019-2020,2020,Napoli,Serie A,Faouzi Ghoulam,ALG,DF,28,1991.0,4.2,0.0,4.0,2.0,50.0,0.96,0.48,0.0,0.0,25.0,0.0,0.0,1.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/c5adc293/Faouzi-Ghoulam
+2019-2020,2020,Napoli,Serie A,Fernando Llorente,ESP,FW,34,1985.0,5.6,3.0,33.0,11.0,33.3,5.93,1.98,0.09,0.27,10.5,0.0,0.0,0.0,4.8,4.8,0.14,-1.8,-1.8,https://fbref.com/en/players/82dbf623/Fernando-Llorente
+2019-2020,2020,Napoli,Serie A,Giovanni Di Lorenzo,ITA,DF,25,1993.0,33.0,3.0,20.0,6.0,30.0,0.61,0.18,0.15,0.5,12.8,0.0,0.0,0.0,3.2,3.2,0.16,-0.2,-0.2,https://fbref.com/en/players/230a2fac/Giovanni-Di-Lorenzo
+2019-2020,2020,Napoli,Serie A,Hirving Lozano,MEX,"FW,MF",24,1995.0,11.4,4.0,34.0,13.0,38.2,2.99,1.14,0.12,0.31,16.1,0.0,0.0,0.0,4.2,4.2,0.12,-0.2,-0.2,https://fbref.com/en/players/a69e4806/Hirving-Lozano
+2019-2020,2020,Napoli,Serie A,José Callejón,ESP,"FW,MF",32,1987.0,24.1,4.0,42.0,14.0,33.3,1.74,0.58,0.1,0.29,15.7,0.0,0.0,0.0,5.2,5.2,0.12,-1.2,-1.2,https://fbref.com/en/players/78841da9/Jose-Callejon
+2019-2020,2020,Napoli,Serie A,Kalidou Koulibaly,SEN,DF,28,1991.0,23.4,0.0,14.0,4.0,28.6,0.6,0.17,0.0,0.0,13.7,0.0,0.0,0.0,0.8,0.8,0.05,-0.8,-0.8,https://fbref.com/en/players/da974c7b/Kalidou-Koulibaly
+2019-2020,2020,Napoli,Serie A,Kostas Manolas,GRE,DF,28,1991.0,24.2,4.0,17.0,7.0,41.2,0.7,0.29,0.24,0.57,11.4,0.0,0.0,0.0,1.6,1.6,0.1,2.4,2.4,https://fbref.com/en/players/c707411f/Kostas-Manolas
+2019-2020,2020,Napoli,Serie A,Kévin Malcuit,MAR,DF,28,1991.0,2.8,0.0,2.0,0.0,0.0,0.7,0.0,0.0,,23.7,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/d6a889ea/Kevin-Malcuit
+2019-2020,2020,Napoli,Serie A,Lorenzo Insigne,ITA,"FW,MF",28,1991.0,31.2,8.0,116.0,38.0,32.8,3.72,1.22,0.03,0.08,20.6,5.0,5.0,7.0,12.5,8.6,0.07,-4.5,-5.6,https://fbref.com/en/players/2f557579/Lorenzo-Insigne
+2019-2020,2020,Napoli,Serie A,Matteo Politano,ITA,FW,25,1993.0,8.3,2.0,19.0,8.0,42.1,2.3,0.97,0.11,0.25,19.2,0.0,0.0,0.0,1.5,1.5,0.08,0.5,0.5,https://fbref.com/en/players/5e861944/Matteo-Politano
+2019-2020,2020,Napoli,Serie A,Mário Rui,POR,DF,28,1991.0,21.8,0.0,31.0,9.0,29.0,1.42,0.41,0.0,0.0,26.8,0.0,0.0,2.0,1.1,1.1,0.03,-1.1,-1.1,https://fbref.com/en/players/0b5a292a/Mario-Rui
+2019-2020,2020,Napoli,Serie A,Nikola Maksimović,SRB,DF,27,1991.0,20.0,1.0,4.0,1.0,25.0,0.2,0.05,0.25,1.0,11.3,0.0,0.0,0.0,0.4,0.4,0.1,0.6,0.6,https://fbref.com/en/players/16b9d5cf/Nikola-Maksimovic
+2019-2020,2020,Napoli,Serie A,Piotr Zieliński,POL,MF,25,1994.0,32.5,2.0,78.0,22.0,28.2,2.4,0.68,0.03,0.09,24.3,0.0,0.0,0.0,4.1,4.1,0.05,-2.1,-2.1,https://fbref.com/en/players/a5296e55/Piotr-Zielinski
+2019-2020,2020,Napoli,Serie A,Sebastiano Luperto,ITA,DF,22,1996.0,5.9,0.0,1.0,0.0,0.0,0.17,0.0,0.0,,29.1,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/997fff07/Sebastiano-Luperto
+2019-2020,2020,Napoli,Serie A,Stanislav Lobotka,SVK,MF,24,1994.0,8.4,0.0,2.0,0.0,0.0,0.24,0.0,0.0,,15.5,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/e1cbb531/Stanislav-Lobotka
+2019-2020,2020,Parma,Serie A,Alberto Grassi,ITA,MF,24,1995.0,7.1,1.0,8.0,2.0,25.0,1.12,0.28,0.13,0.5,21.0,0.0,0.0,0.0,0.3,0.3,0.04,0.7,0.7,https://fbref.com/en/players/6cc97b6a/Alberto-Grassi
+2019-2020,2020,Parma,Serie A,Andreas Cornelius,DEN,FW,26,1993.0,16.6,12.0,46.0,20.0,43.5,2.77,1.2,0.26,0.6,14.3,0.0,0.0,0.0,6.8,6.8,0.15,5.2,5.2,https://fbref.com/en/players/c693347d/Andreas-Cornelius
+2019-2020,2020,Parma,Serie A,Antonino Barillà,ITA,MF,31,1988.0,18.8,1.0,17.0,3.0,17.6,0.91,0.16,0.06,0.33,20.2,0.0,0.0,0.0,1.6,1.6,0.1,-0.6,-0.6,https://fbref.com/en/players/a64cbd35/Antonino-Barilla
+2019-2020,2020,Parma,Serie A,Bruno Alves,POR,DF,37,1981.0,29.7,0.0,24.0,1.0,4.2,0.81,0.03,0.0,0.0,20.0,0.0,0.0,10.0,1.3,1.3,0.05,-1.3,-1.3,https://fbref.com/en/players/585a73a8/Bruno-Alves
+2019-2020,2020,Parma,Serie A,Dejan Kulusevski,SWE,"FW,MF",19,2000.0,32.6,10.0,61.0,25.0,41.0,1.87,0.77,0.15,0.36,16.9,1.0,1.0,0.0,6.7,5.9,0.1,3.3,3.1,https://fbref.com/en/players/df3cda47/Dejan-Kulusevski
+2019-2020,2020,Parma,Serie A,Gastón Brugman,URU,MF,26,1992.0,16.2,0.0,10.0,1.0,10.0,0.62,0.06,0.0,0.0,27.9,0.0,0.0,1.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/e947ee4a/Gaston-Brugman
+2019-2020,2020,Parma,Serie A,Gervinho,CIV,FW,32,1987.0,25.2,7.0,56.0,22.0,39.3,2.22,0.87,0.13,0.32,15.7,0.0,1.0,0.0,9.4,8.6,0.15,-2.4,-1.6,https://fbref.com/en/players/e468c053/Gervinho
+2019-2020,2020,Parma,Serie A,Gianluca Caprari,ITA,"FW,MF",26,1993.0,6.5,2.0,15.0,7.0,46.7,2.29,1.07,0.07,0.14,18.9,1.0,1.0,0.0,2.4,1.6,0.1,-0.4,-0.6,https://fbref.com/en/players/54e53b7e/Gianluca-Caprari
+2019-2020,2020,Parma,Serie A,Giuseppe Pezzella,ITA,DF,21,1997.0,10.5,0.0,2.0,1.0,50.0,0.19,0.09,0.0,0.0,24.5,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/149c5f5d/Giuseppe-Pezzella
+2019-2020,2020,Parma,Serie A,Hernani,BRA,MF,25,1994.0,26.9,0.0,35.0,8.0,22.9,1.3,0.3,0.0,0.0,26.7,0.0,0.0,8.0,1.3,1.3,0.04,-1.3,-1.3,https://fbref.com/en/players/6f5ead86/Hernani
+2019-2020,2020,Parma,Serie A,Jasmin Kurtić,SVN,"MF,FW",30,1989.0,18.5,2.0,23.0,7.0,30.4,1.24,0.38,0.09,0.29,26.3,0.0,0.0,0.0,0.7,0.7,0.03,1.3,1.3,https://fbref.com/en/players/144607cc/Jasmin-Kurtic
+2019-2020,2020,Parma,Serie A,Juraj Kucka,SVK,"MF,FW",32,1987.0,21.5,6.0,46.0,10.0,21.7,2.14,0.47,0.09,0.4,21.5,2.0,2.0,3.0,4.8,3.3,0.07,1.2,0.7,https://fbref.com/en/players/5aaef9ef/Juraj-Kucka
+2019-2020,2020,Parma,Serie A,Kastriot Dermaku,ALB,DF,27,1992.0,11.4,0.0,3.0,2.0,66.7,0.26,0.18,0.0,0.0,14.1,0.0,0.0,0.0,0.7,0.7,0.25,-0.7,-0.7,https://fbref.com/en/players/2990c466/Kastriot-Dermaku
+2019-2020,2020,Parma,Serie A,Luca Siligardi,ITA,"MF,FW",31,1988.0,3.7,0.0,11.0,3.0,27.3,2.94,0.8,0.0,0.0,22.5,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/1cac99dc/Luca-Siligardi
+2019-2020,2020,Parma,Serie A,Luigi Sepe,ITA,GK,28,1991.0,34.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/343f753a/Luigi-Sepe
+2019-2020,2020,Parma,Serie A,Matteo Darmian,ITA,DF,29,1989.0,29.8,1.0,8.0,2.0,25.0,0.27,0.07,0.13,0.5,14.7,0.0,0.0,0.0,0.8,0.8,0.1,0.2,0.2,https://fbref.com/en/players/96e0490d/Matteo-Darmian
+2019-2020,2020,Parma,Serie A,Matteo Scozzarella,ITA,MF,31,1988.0,10.2,0.0,4.0,1.0,25.0,0.39,0.1,0.0,0.0,29.1,0.0,0.0,1.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/ea164f99/Matteo-Scozzarella
+2019-2020,2020,Parma,Serie A,Mattia Sprocati,ITA,"FW,MF",26,1993.0,6.6,1.0,14.0,6.0,42.9,2.14,0.92,0.07,0.17,21.7,0.0,0.0,0.0,0.7,0.7,0.05,0.3,0.3,https://fbref.com/en/players/bdd0692f/Mattia-Sprocati
+2019-2020,2020,Parma,Serie A,Riccardo Gagliolo,SWE,DF,29,1990.0,28.9,3.0,31.0,8.0,25.8,1.07,0.28,0.1,0.38,18.6,0.0,0.0,0.0,2.8,2.8,0.09,0.2,0.2,https://fbref.com/en/players/173061c0/Riccardo-Gagliolo
+2019-2020,2020,Parma,Serie A,Roberto Inglese,ITA,FW,27,1991.0,8.5,4.0,23.0,10.0,43.5,2.7,1.17,0.17,0.4,13.6,0.0,1.0,0.0,5.3,4.5,0.2,-1.3,-0.5,https://fbref.com/en/players/6c1f7328/Roberto-Inglese
+2019-2020,2020,Parma,Serie A,Simone Colombi,ITA,GK,28,1991.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/72be9309/Simone-Colombi
+2019-2020,2020,Parma,Serie A,Simone Iacoponi,ITA,DF,32,1987.0,33.9,2.0,10.0,2.0,20.0,0.29,0.06,0.2,1.0,9.5,0.0,0.0,0.0,1.3,1.3,0.13,0.7,0.7,https://fbref.com/en/players/63071a3f/Simone-Iacoponi
+2019-2020,2020,Parma,Serie A,Vasco Regini,ITA,DF,28,1990.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/339c6ed4/Vasco-Regini
+2019-2020,2020,Parma,Serie A,Vincent Laurini,FRA,DF,30,1989.0,9.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3535098b/Vincent-Laurini
+2019-2020,2020,Parma,Serie A,Yann Karamoh,FRA,"FW,MF",21,1998.0,6.4,1.0,11.0,4.0,36.4,1.73,0.63,0.09,0.25,19.0,0.0,0.0,0.0,0.6,0.6,0.06,0.4,0.4,https://fbref.com/en/players/8b66d9cc/Yann-Karamoh
+2019-2020,2020,Roma,Serie A,Aleksandar Kolarov,SRB,DF,33,1985.0,30.4,7.0,68.0,17.0,25.0,2.24,0.56,0.07,0.29,26.1,2.0,4.0,27.0,6.7,3.5,0.05,0.3,1.5,https://fbref.com/en/players/eda40760/Aleksandar-Kolarov
+2019-2020,2020,Roma,Serie A,Alessandro Florenzi,ITA,"DF,FW",28,1991.0,11.1,0.0,14.0,2.0,14.3,1.26,0.18,0.0,0.0,25.7,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/e288d4b3/Alessandro-Florenzi
+2019-2020,2020,Roma,Serie A,Amadou Diawara,GUI,MF,22,1997.0,16.9,1.0,9.0,3.0,33.3,0.53,0.18,0.0,0.0,29.0,1.0,1.0,0.0,1.0,0.3,0.03,0.0,-0.3,https://fbref.com/en/players/bf309d24/Amadou-Diawara
+2019-2020,2020,Roma,Serie A,Antonio Mirante,ITA,GK,36,1983.0,5.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/30223b33/Antonio-Mirante
+2019-2020,2020,Roma,Serie A,Bruno Peres,BRA,DF,29,1990.0,11.7,2.0,14.0,5.0,35.7,1.19,0.43,0.14,0.4,18.3,0.0,0.0,0.0,1.0,1.0,0.07,1.0,1.0,https://fbref.com/en/players/852351df/Bruno-Peres
+2019-2020,2020,Roma,Serie A,Bryan Cristante,ITA,MF,24,1995.0,18.0,1.0,29.0,9.0,31.0,1.62,0.5,0.03,0.11,21.3,0.0,0.0,0.0,1.6,1.6,0.06,-0.6,-0.6,https://fbref.com/en/players/16657b95/Bryan-Cristante
+2019-2020,2020,Roma,Serie A,Carles Pérez,ESP,"FW,MF",21,1998.0,6.3,1.0,21.0,8.0,38.1,3.34,1.27,0.05,0.13,20.0,0.0,0.0,0.0,1.2,1.2,0.06,-0.2,-0.2,https://fbref.com/en/players/a8f21b9f/Carles-Perez
+2019-2020,2020,Roma,Serie A,Cengiz Ünder,TUR,FW,22,1997.0,9.7,3.0,27.0,9.0,33.3,2.78,0.93,0.11,0.33,20.1,0.0,0.0,0.0,2.0,2.0,0.07,1.0,1.0,https://fbref.com/en/players/1880614f/Cengiz-Under
+2019-2020,2020,Roma,Serie A,Chris Smalling,ENG,DF,29,1989.0,28.5,3.0,19.0,5.0,26.3,0.67,0.18,0.16,0.6,9.8,0.0,0.0,0.0,1.9,1.7,0.09,1.1,1.3,https://fbref.com/en/players/b6964eb6/Chris-Smalling
+2019-2020,2020,Roma,Serie A,Daniel Fuzato,BRA,GK,22,1997.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/82328faf/Daniel-Fuzato
+2019-2020,2020,Roma,Serie A,Davide Santon,ITA,DF,28,1991.0,6.9,0.0,2.0,1.0,50.0,0.29,0.15,0.0,0.0,26.2,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/88c89891/Davide-Santon
+2019-2020,2020,Roma,Serie A,Davide Zappacosta,ITA,DF,27,1992.0,5.0,0.0,4.0,0.0,0.0,0.8,0.0,0.0,,15.7,0.0,0.0,0.0,0.6,0.6,0.16,-0.6,-0.6,https://fbref.com/en/players/7fe90ccd/Davide-Zappacosta
+2019-2020,2020,Roma,Serie A,Diego Perotti,ARG,"FW,MF",31,1988.0,9.7,5.0,11.0,3.0,27.3,1.13,0.31,0.09,0.33,23.4,4.0,4.0,0.0,4.2,1.1,0.1,0.8,-0.1,https://fbref.com/en/players/a40d5a0c/Diego-Perotti
+2019-2020,2020,Roma,Serie A,Edin Džeko,BIH,FW,33,1986.0,31.7,16.0,122.0,46.0,37.7,3.85,1.45,0.13,0.35,13.8,0.0,0.0,0.0,19.0,19.0,0.16,-3.0,-3.0,https://fbref.com/en/players/3bb7f478/Edin-Dzeko
+2019-2020,2020,Roma,Serie A,Federico Fazio,ARG,DF,32,1987.0,13.5,1.0,4.0,1.0,25.0,0.3,0.07,0.25,1.0,8.6,0.0,0.0,0.0,0.5,0.5,0.12,0.5,0.5,https://fbref.com/en/players/4e358a2d/Federico-Fazio
+2019-2020,2020,Roma,Serie A,Gianluca Mancini,ITA,"DF,MF",23,1996.0,30.4,1.0,21.0,5.0,23.8,0.69,0.16,0.05,0.2,11.5,0.0,0.0,0.0,2.6,2.6,0.13,-1.6,-1.6,https://fbref.com/en/players/5aa53281/Gianluca-Mancini
+2019-2020,2020,Roma,Serie A,Gonzalo Villar,ESP,MF,21,1998.0,3.3,0.0,2.0,2.0,100.0,0.6,0.6,0.0,0.0,9.4,0.0,0.0,0.0,1.0,1.0,0.52,-1.0,-1.0,https://fbref.com/en/players/bdc74a8f/Gonzalo-Villar
+2019-2020,2020,Roma,Serie A,Henrikh Mkhitaryan,ARM,"MF,FW",30,1989.0,17.0,9.0,43.0,17.0,39.5,2.53,1.0,0.21,0.53,17.4,0.0,0.0,0.0,5.7,5.7,0.13,3.3,3.3,https://fbref.com/en/players/dd0daf32/Henrikh-Mkhitaryan
+2019-2020,2020,Roma,Serie A,Javier Pastore,ARG,MF,30,1989.0,5.7,0.0,16.0,3.0,18.8,2.8,0.53,0.0,0.0,14.7,0.0,0.0,0.0,2.0,2.0,0.12,-2.0,-2.0,https://fbref.com/en/players/881ef58c/Javier-Pastore
+2019-2020,2020,Roma,Serie A,Jordan Veretout,FRA,MF,26,1993.0,29.2,6.0,24.0,8.0,33.3,0.82,0.27,0.04,0.13,27.8,5.0,5.0,2.0,4.9,1.0,0.04,1.1,0.0,https://fbref.com/en/players/4a56052c/Jordan-Veretout
+2019-2020,2020,Roma,Serie A,Juan Jesus,BRA,DF,28,1991.0,1.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/79083382/Juan-Jesus
+2019-2020,2020,Roma,Serie A,Justin Kluivert,NED,FW,20,1999.0,16.8,4.0,34.0,11.0,32.4,2.02,0.65,0.12,0.36,21.9,0.0,0.0,0.0,2.5,2.5,0.07,1.5,1.5,https://fbref.com/en/players/4c3a6744/Justin-Kluivert
+2019-2020,2020,Roma,Serie A,Leonardo Spinazzola,ITA,DF,26,1993.0,17.2,1.0,14.0,4.0,28.6,0.81,0.23,0.07,0.25,16.6,0.0,0.0,0.0,1.1,1.1,0.08,-0.1,-0.1,https://fbref.com/en/players/3626daea/Leonardo-Spinazzola
+2019-2020,2020,Roma,Serie A,Lorenzo Pellegrini,ITA,MF,23,1996.0,23.3,1.0,58.0,10.0,17.2,2.49,0.43,0.02,0.1,21.2,0.0,0.0,6.0,4.4,4.4,0.08,-3.4,-3.4,https://fbref.com/en/players/4a5a45c7/Lorenzo-Pellegrini
+2019-2020,2020,Roma,Serie A,Mirko Antonucci,ITA,"FW,MF",20,1999.0,0.9,0.0,3.0,0.0,0.0,3.29,0.0,0.0,,12.3,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/91976866/Mirko-Antonucci
+2019-2020,2020,Roma,Serie A,Nicolò Zaniolo,ITA,"FW,MF",20,1999.0,16.7,6.0,46.0,21.0,45.7,2.75,1.26,0.13,0.29,18.6,0.0,0.0,0.0,3.6,3.6,0.08,2.4,2.4,https://fbref.com/en/players/9907b1c8/Nicolo-Zaniolo
+2019-2020,2020,Roma,Serie A,Nikola Kalinić,CRO,FW,31,1988.0,6.3,5.0,19.0,8.0,42.1,2.99,1.26,0.26,0.63,9.3,0.0,0.0,0.0,5.7,5.7,0.3,-0.7,-0.7,https://fbref.com/en/players/d4931a5a/Nikola-Kalinic
+2019-2020,2020,Roma,Serie A,Pau López,ESP,GK,24,1994.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/20b9f052/Pau-Lopez
+2019-2020,2020,Roma,Serie A,Riccardo Calafiori,ITA,DF,17,2002.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/aded8e6f/Riccardo-Calafiori
+2019-2020,2020,Roma,Serie A,Roger Ibanez,BRA,DF,20,1998.0,6.8,0.0,3.0,0.0,0.0,0.44,0.0,0.0,,9.2,0.0,0.0,0.0,0.3,0.3,0.1,-0.3,-0.3,https://fbref.com/en/players/82efe6fa/Roger-Ibanez
+2019-2020,2020,Roma,Serie A,Yıldırım Mert Çetin,TUR,DF,22,1997.0,2.9,0.0,3.0,0.0,0.0,1.05,0.0,0.0,,11.9,0.0,0.0,0.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/c730da00/Yildirim-Mert-Cetin
+2019-2020,2020,SPAL,Serie A,Alberto Cerri,ITA,FW,23,1996.0,4.7,1.0,11.0,5.0,45.5,2.36,1.07,0.09,0.2,13.6,0.0,0.0,0.0,1.5,1.5,0.14,-0.5,-0.5,https://fbref.com/en/players/1079c685/Alberto-Cerri
+2019-2020,2020,SPAL,Serie A,Alberto Paloschi,ITA,FW,29,1990.0,4.9,0.0,10.0,1.0,10.0,2.05,0.21,0.0,0.0,10.7,0.0,0.0,0.0,1.7,1.7,0.17,-1.7,-1.7,https://fbref.com/en/players/b5cae4e6/Alberto-Paloschi
+2019-2020,2020,SPAL,Serie A,Alessandro Murgia,ITA,MF,22,1996.0,19.4,0.0,24.0,6.0,25.0,1.23,0.31,0.0,0.0,21.9,0.0,0.0,7.0,2.4,2.4,0.1,-2.4,-2.4,https://fbref.com/en/players/fb2c533b/Alessandro-Murgia
+2019-2020,2020,SPAL,Serie A,Andrea Petagna,ITA,FW,24,1995.0,33.7,12.0,103.0,26.0,25.2,3.06,0.77,0.07,0.27,18.7,5.0,7.0,5.0,13.4,7.9,0.08,-1.4,-0.9,https://fbref.com/en/players/03f946ed/Andrea-Petagna
+2019-2020,2020,SPAL,Serie A,Arkadiusz Reca,POL,DF,24,1995.0,21.4,0.0,19.0,4.0,21.1,0.89,0.19,0.0,0.0,16.6,0.0,0.0,0.0,1.8,1.8,0.09,-1.8,-1.8,https://fbref.com/en/players/6213fd82/Arkadiusz-Reca
+2019-2020,2020,SPAL,Serie A,Bartosz Salamon,POL,DF,28,1991.0,3.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9b30df1e/Bartosz-Salamon
+2019-2020,2020,SPAL,Serie A,Bryan Dabo,BFA,MF,27,1992.0,12.5,1.0,8.0,3.0,37.5,0.64,0.24,0.13,0.33,22.7,0.0,0.0,0.0,0.9,0.9,0.15,0.1,0.1,https://fbref.com/en/players/c53083ad/Bryan-Dabo
+2019-2020,2020,SPAL,Serie A,Demba Thiam,SEN,GK,21,1998.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0f47717b/Demba-Thiam
+2019-2020,2020,SPAL,Serie A,Ervin Zukanović,BIH,DF,32,1987.0,2.3,0.0,2.0,0.0,0.0,0.88,0.0,0.0,,33.2,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/1253a12e/Ervin-Zukanovic
+2019-2020,2020,SPAL,Serie A,Etrit Berisha,ALB,GK,30,1989.0,26.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ee833569/Etrit-Berisha
+2019-2020,2020,SPAL,Serie A,Federico Di Francesco,ITA,FW,25,1994.0,12.0,2.0,25.0,9.0,36.0,2.08,0.75,0.08,0.22,18.5,0.0,0.0,1.0,2.1,2.1,0.09,-0.1,-0.1,https://fbref.com/en/players/1fca9171/Federico-Di-Francesco
+2019-2020,2020,SPAL,Serie A,Felipe dal Belo,BRA,DF,35,1984.0,11.1,0.0,6.0,2.0,33.3,0.54,0.18,0.0,0.0,11.9,0.0,0.0,0.0,0.7,0.7,0.11,-0.7,-0.7,https://fbref.com/en/players/8cea6319/Felipe-dal-Belo
+2019-2020,2020,SPAL,Serie A,Francesco Vicari,ITA,DF,24,1994.0,32.2,0.0,10.0,2.0,20.0,0.31,0.06,0.0,0.0,16.0,0.0,0.0,1.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/de045b15/Francesco-Vicari
+2019-2020,2020,SPAL,Serie A,Gabriel Strefezza,BRA,"DF,MF",22,1997.0,23.4,1.0,53.0,11.0,20.8,2.26,0.47,0.02,0.09,21.5,0.0,0.0,0.0,2.6,2.6,0.05,-1.6,-1.6,https://fbref.com/en/players/674cfc5a/Gabriel-Strefezza
+2019-2020,2020,SPAL,Serie A,Gabriele Moncini,ITA,"FW,MF",23,1996.0,1.7,0.0,3.0,0.0,0.0,1.75,0.0,0.0,,9.7,0.0,0.0,0.0,0.6,0.6,0.2,-0.6,-0.6,https://fbref.com/en/players/c4efe2b4/Gabriele-Moncini
+2019-2020,2020,SPAL,Serie A,Georgi Tunjov,EST,MF,18,2001.0,3.2,0.0,6.0,0.0,0.0,1.9,0.0,0.0,,23.7,0.0,0.0,2.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/7aa84ac5/Georgi-Tunjov
+2019-2020,2020,SPAL,Serie A,Igor,BRA,DF,21,1998.0,14.9,0.0,4.0,1.0,25.0,0.27,0.07,0.0,0.0,25.4,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/a4e85758/Igor
+2019-2020,2020,SPAL,Serie A,Jacopo Sala,ITA,DF,27,1991.0,9.5,0.0,14.0,2.0,14.3,1.48,0.21,0.0,0.0,21.6,0.0,0.0,0.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/da5a981b/Jacopo-Sala
+2019-2020,2020,SPAL,Serie A,Jakub Iskra,POL,DF,16,2002.0,0.9,0.0,1.0,0.0,0.0,1.15,0.0,0.0,,14.8,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/103b7264/Jakub-Iskra
+2019-2020,2020,SPAL,Serie A,Jasmin Kurtić,SVN,MF,30,1989.0,15.7,2.0,47.0,11.0,23.4,3.0,0.7,0.04,0.18,22.5,0.0,0.0,5.0,2.4,2.4,0.05,-0.4,-0.4,https://fbref.com/en/players/144607cc/Jasmin-Kurtic
+2019-2020,2020,SPAL,Serie A,Jaume Cuéllar,BOL,"MF,FW",17,2001.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/934e264d/Jaume-Cuellar
+2019-2020,2020,SPAL,Serie A,Karlo Letica,CRO,GK,22,1997.0,10.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4a6914ff/Karlo-Letica
+2019-2020,2020,SPAL,Serie A,Kevin Bonifazi,ITA,DF,23,1996.0,13.2,1.0,5.0,1.0,20.0,0.38,0.08,0.2,1.0,12.7,0.0,0.0,0.0,1.2,1.2,0.23,-0.2,-0.2,https://fbref.com/en/players/fb77bfef/Kevin-Bonifazi
+2019-2020,2020,SPAL,Serie A,Krisztofer Horváth,HUN,"FW,DF",17,2002.0,0.5,0.0,1.0,0.0,0.0,2.05,0.0,0.0,,27.7,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/4ce8f4a3/Krisztofer-Horvath
+2019-2020,2020,SPAL,Serie A,Lucas Castro,ARG,MF,30,1989.0,4.7,0.0,10.0,2.0,20.0,2.12,0.42,0.0,0.0,22.8,0.0,0.0,0.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/56b2957b/Lucas-Castro
+2019-2020,2020,SPAL,Serie A,Marco D'Alessandro,ITA,"MF,DF",28,1991.0,8.7,2.0,6.0,3.0,50.0,0.69,0.35,0.33,0.67,18.0,0.0,0.0,0.0,0.4,0.4,0.06,1.6,1.6,https://fbref.com/en/players/060606ec/Marco-DAlessandro
+2019-2020,2020,SPAL,Serie A,Marko Janković,MNE,"FW,DF",24,1995.0,1.3,0.0,1.0,0.0,0.0,0.78,0.0,0.0,,16.1,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/9866afec/Marko-Jankovic
+2019-2020,2020,SPAL,Serie A,Mattia Valoti,ITA,"MF,FW",25,1993.0,17.0,3.0,31.0,11.0,35.5,1.83,0.65,0.1,0.27,17.8,0.0,0.0,2.0,3.3,3.3,0.11,-0.3,-0.3,https://fbref.com/en/players/c414df9d/Mattia-Valoti
+2019-2020,2020,SPAL,Serie A,Mirko Valdifiori,ITA,MF,33,1986.0,15.6,0.0,4.0,2.0,50.0,0.26,0.13,0.0,0.0,30.7,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/c710f7d5/Mirko-Valdifiori
+2019-2020,2020,SPAL,Serie A,Mohamed Fares,ALG,"DF,MF",23,1996.0,4.7,0.0,7.0,2.0,28.6,1.5,0.43,0.0,0.0,24.0,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/b7a5bc86/Mohamed-Fares
+2019-2020,2020,SPAL,Serie A,Nenad Tomović,SRB,DF,31,1987.0,19.5,0.0,10.0,3.0,30.0,0.51,0.15,0.0,0.0,19.5,0.0,0.0,0.0,0.8,0.8,0.08,-0.8,-0.8,https://fbref.com/en/players/6aafdc27/Nenad-Tomovic
+2019-2020,2020,SPAL,Serie A,Sergio Floccari,ITA,FW,37,1981.0,10.5,1.0,18.0,6.0,33.3,1.72,0.57,0.06,0.17,16.3,0.0,0.0,0.0,1.3,1.3,0.07,-0.3,-0.3,https://fbref.com/en/players/df301450/Sergio-Floccari
+2019-2020,2020,SPAL,Serie A,Simone Missiroli,ITA,MF,33,1986.0,31.1,1.0,12.0,2.0,16.7,0.39,0.06,0.08,0.5,19.1,0.0,0.0,0.0,0.7,0.7,0.06,0.3,0.3,https://fbref.com/en/players/331c0a43/Simone-Missiroli
+2019-2020,2020,SPAL,Serie A,Thiago Cionek,POL,DF,33,1986.0,24.1,0.0,11.0,2.0,18.2,0.46,0.08,0.0,0.0,17.4,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/46f5c54d/Thiago-Cionek
+2019-2020,2020,Sampdoria,Serie A,Albin Ekdal,SWE,MF,30,1989.0,26.5,0.0,16.0,2.0,12.5,0.6,0.08,0.0,0.0,21.3,0.0,0.0,0.0,1.5,1.5,0.09,-1.5,-1.5,https://fbref.com/en/players/f503ea63/Albin-Ekdal
+2019-2020,2020,Sampdoria,Serie A,Alex Ferrari,ITA,DF,25,1994.0,11.2,0.0,4.0,1.0,25.0,0.36,0.09,0.0,0.0,13.5,0.0,0.0,0.0,0.9,0.9,0.22,-0.9,-0.9,https://fbref.com/en/players/d0dbca9f/Alex-Ferrari
+2019-2020,2020,Sampdoria,Serie A,Andrea Bertolacci,ITA,MF,28,1991.0,5.9,0.0,4.0,2.0,50.0,0.67,0.34,0.0,0.0,26.6,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/c75b6a02/Andrea-Bertolacci
+2019-2020,2020,Sampdoria,Serie A,Antonino La Gumina,ITA,FW,23,1996.0,2.1,0.0,4.0,2.0,50.0,1.94,0.97,0.0,0.0,13.9,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/822a7761/Antonino-La-Gumina
+2019-2020,2020,Sampdoria,Serie A,Bartosz Bereszyński,POL,DF,27,1992.0,26.7,0.0,16.0,1.0,6.3,0.6,0.04,0.0,0.0,28.1,0.0,0.0,0.0,0.4,0.4,0.02,-0.4,-0.4,https://fbref.com/en/players/61b3978f/Bartosz-Bereszynski
+2019-2020,2020,Sampdoria,Serie A,Emil Audero,ITA,GK,22,1997.0,36.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/649b01d8/Emil-Audero
+2019-2020,2020,Sampdoria,Serie A,Emiliano Rigoni,ARG,"MF,FW",26,1993.0,4.8,0.0,7.0,2.0,28.6,1.46,0.42,0.0,0.0,18.5,0.0,0.0,1.0,1.3,1.3,0.19,-1.3,-1.3,https://fbref.com/en/players/a1216563/Emiliano-Rigoni
+2019-2020,2020,Sampdoria,Serie A,Fabio Depaoli,ITA,"MF,DF",22,1997.0,20.6,0.0,26.0,4.0,15.4,1.26,0.19,0.0,0.0,21.3,0.0,0.0,0.0,1.1,1.1,0.04,-1.1,-1.1,https://fbref.com/en/players/d97f2e8d/Fabio-Depaoli
+2019-2020,2020,Sampdoria,Serie A,Fabio Quagliarella,ITA,FW,36,1983.0,25.3,11.0,95.0,29.0,30.5,3.76,1.15,0.06,0.21,16.8,5.0,7.0,2.0,12.9,7.4,0.08,-1.9,-1.4,https://fbref.com/en/players/ee4f2f3b/Fabio-Quagliarella
+2019-2020,2020,Sampdoria,Serie A,Federico Bonazzoli,ITA,FW,22,1997.0,8.3,6.0,43.0,15.0,34.9,5.2,1.81,0.14,0.4,17.5,0.0,0.0,0.0,3.6,3.6,0.08,2.4,2.4,https://fbref.com/en/players/bf57eaab/Federico-Bonazzoli
+2019-2020,2020,Sampdoria,Serie A,Felice D'Amico,ITA,MF,18,2000.0,0.0,0.0,1.0,0.0,0.0,30.0,0.0,0.0,,18.8,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/0c35d28d/Felice-DAmico
+2019-2020,2020,Sampdoria,Serie A,Gastón Ramírez,URU,"MF,FW",28,1990.0,15.5,7.0,37.0,15.0,40.5,2.39,0.97,0.11,0.27,19.8,3.0,3.0,5.0,5.9,3.5,0.09,1.1,0.5,https://fbref.com/en/players/2c851997/Gaston-Ramirez
+2019-2020,2020,Sampdoria,Serie A,Gianluca Caprari,ITA,"FW,MF",26,1993.0,7.4,3.0,23.0,8.0,34.8,3.1,1.08,0.13,0.38,19.6,0.0,0.0,3.0,1.2,1.2,0.05,1.8,1.8,https://fbref.com/en/players/54e53b7e/Gianluca-Caprari
+2019-2020,2020,Sampdoria,Serie A,Gonzalo Maroni,ARG,"MF,FW",20,1999.0,2.0,0.0,4.0,1.0,25.0,1.99,0.5,0.0,0.0,27.5,0.0,1.0,1.0,1.0,0.2,0.05,-1.0,-0.2,https://fbref.com/en/players/e01ca8f4/Gonzalo-Maroni
+2019-2020,2020,Sampdoria,Serie A,Jakub Jankto,CZE,"MF,FW",23,1996.0,23.3,2.0,42.0,10.0,23.8,1.8,0.43,0.05,0.2,19.4,0.0,0.0,0.0,2.5,2.5,0.06,-0.5,-0.5,https://fbref.com/en/players/1ea5f91c/Jakub-Jankto
+2019-2020,2020,Sampdoria,Serie A,Jeison Murillo,COL,DF,27,1992.0,7.4,0.0,3.0,0.0,0.0,0.41,0.0,0.0,,17.0,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/b233e8e4/Jeison-Murillo
+2019-2020,2020,Sampdoria,Serie A,Julian Chabot,GER,DF,21,1998.0,6.3,1.0,1.0,1.0,100.0,0.16,0.16,1.0,1.0,8.5,0.0,0.0,0.0,0.1,0.1,0.1,0.9,0.9,https://fbref.com/en/players/ae7058f9/Julian-Chabot
+2019-2020,2020,Sampdoria,Serie A,Karol Linetty,POL,MF,24,1995.0,22.4,4.0,32.0,9.0,28.1,1.43,0.4,0.13,0.44,21.3,0.0,0.0,0.0,1.8,1.8,0.06,2.2,2.2,https://fbref.com/en/players/d023d70f/Karol-Linetty
+2019-2020,2020,Sampdoria,Serie A,Kristoffer Askildsen,NOR,MF,18,2001.0,0.8,1.0,1.0,1.0,100.0,1.18,1.18,1.0,1.0,31.0,0.0,0.0,0.0,0.0,0.0,0.02,1.0,1.0,https://fbref.com/en/players/a69cc629/Kristoffer-Askildsen
+2019-2020,2020,Sampdoria,Serie A,Lorenzo Tonelli,ITA,DF,29,1990.0,7.8,0.0,5.0,1.0,20.0,0.64,0.13,0.0,0.0,21.6,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/8cc29864/Lorenzo-Tonelli
+2019-2020,2020,Sampdoria,Serie A,Manolo Gabbiadini,ITA,FW,27,1991.0,22.6,11.0,85.0,35.0,41.2,3.76,1.55,0.12,0.29,21.8,1.0,1.0,12.0,8.1,7.3,0.09,2.9,2.7,https://fbref.com/en/players/8f866fe8/Manolo-Gabbiadini
+2019-2020,2020,Sampdoria,Serie A,Maya Yoshida,JPN,DF,30,1988.0,13.2,0.0,6.0,1.0,16.7,0.45,0.08,0.0,0.0,15.0,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/caffaf5a/Maya-Yoshida
+2019-2020,2020,Sampdoria,Serie A,Mehdi Léris,ALG,"MF,FW",21,1998.0,5.7,1.0,12.0,4.0,33.3,2.12,0.71,0.08,0.25,21.1,0.0,0.0,1.0,0.6,0.5,0.04,0.4,0.5,https://fbref.com/en/players/7d3cbc67/Mehdi-Leris
+2019-2020,2020,Sampdoria,Serie A,Morten Thorsby,NOR,"MF,DF",23,1996.0,20.7,1.0,18.0,4.0,22.2,0.87,0.19,0.06,0.25,14.2,0.0,0.0,0.0,1.9,1.9,0.11,-0.9,-0.9,https://fbref.com/en/players/d1b49282/Morten-Thorsby
+2019-2020,2020,Sampdoria,Serie A,Nicola Murru,ITA,DF,24,1994.0,25.1,0.0,8.0,1.0,12.5,0.32,0.04,0.0,0.0,20.5,0.0,0.0,0.0,0.6,0.6,0.08,-0.6,-0.6,https://fbref.com/en/players/d183e9d6/Nicola-Murru
+2019-2020,2020,Sampdoria,Serie A,Omar Colley,GAM,DF,26,1992.0,30.8,0.0,24.0,5.0,20.8,0.78,0.16,0.0,0.0,11.4,0.0,0.0,0.0,3.0,3.0,0.12,-3.0,-3.0,https://fbref.com/en/players/8b95acda/Omar-Colley
+2019-2020,2020,Sampdoria,Serie A,Ronaldo Vieira,GNB,MF,21,1998.0,20.2,0.0,31.0,7.0,22.6,1.53,0.35,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/75e60d75/Ronaldo-Vieira
+2019-2020,2020,Sampdoria,Serie A,Tommaso Augello,ITA,DF,24,1994.0,12.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3cd3b384/Tommaso-Augello
+2019-2020,2020,Sampdoria,Serie A,Vasco Regini,ITA,DF,28,1990.0,1.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/339c6ed4/Vasco-Regini
+2019-2020,2020,Sampdoria,Serie A,Wladimiro Falcone,ITA,GK,24,1995.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9f5a610b/Wladimiro-Falcone
+2019-2020,2020,Sampdoria,Serie A,Édgar Barreto,PAR,MF,35,1984.0,1.0,0.0,1.0,1.0,100.0,1.0,1.0,0.0,0.0,20.4,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/43a1bea5/Edgar-Barreto
+2019-2020,2020,Sassuolo,Serie A,Alessandro Tripaldelli,ITA,DF,20,1999.0,1.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4571fa88/Alessandro-Tripaldelli
+2019-2020,2020,Sassuolo,Serie A,Alfred Duncan,GHA,MF,26,1993.0,9.4,1.0,16.0,3.0,18.8,1.71,0.32,0.06,0.33,24.5,0.0,0.0,0.0,1.1,1.1,0.07,-0.1,-0.1,https://fbref.com/en/players/528492ea/Alfred-Duncan
+2019-2020,2020,Sassuolo,Serie A,Andrea Consigli,ITA,GK,32,1987.0,31.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8cabdc1e/Andrea-Consigli
+2019-2020,2020,Sassuolo,Serie A,Andrea Ghion,ITA,"FW,MF",19,2000.0,0.5,0.0,1.0,0.0,0.0,1.87,0.0,0.0,,20.7,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/7f24b3eb/Andrea-Ghion
+2019-2020,2020,Sassuolo,Serie A,Domenico Berardi,ITA,FW,24,1994.0,27.7,14.0,117.0,44.0,37.6,4.22,1.59,0.1,0.27,23.2,2.0,3.0,16.0,10.7,8.4,0.07,3.3,3.6,https://fbref.com/en/players/53a0e358/Domenico-Berardi
+2019-2020,2020,Sassuolo,Serie A,Federico Peluso,ITA,DF,35,1984.0,16.8,0.0,8.0,0.0,0.0,0.48,0.0,0.0,,9.6,0.0,0.0,0.0,0.8,0.8,0.09,-0.8,-0.8,https://fbref.com/en/players/4f2908e5/Federico-Peluso
+2019-2020,2020,Sassuolo,Serie A,Filip Đuričić,SRB,"MF,FW",27,1992.0,18.1,5.0,42.0,9.0,21.4,2.31,0.5,0.12,0.56,20.1,0.0,0.0,2.0,3.0,3.0,0.07,2.0,2.0,https://fbref.com/en/players/eccbe56a/Filip-Djuricic
+2019-2020,2020,Sassuolo,Serie A,Filippo Romagna,ITA,DF,22,1997.0,16.4,0.0,2.0,1.0,50.0,0.12,0.06,0.0,0.0,13.1,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/84594618/Filippo-Romagna
+2019-2020,2020,Sassuolo,Serie A,Francesco Caputo,ITA,FW,31,1987.0,32.6,21.0,71.0,33.0,46.5,2.18,1.01,0.27,0.58,13.4,2.0,2.0,0.0,13.9,12.4,0.18,7.1,6.6,https://fbref.com/en/players/5bd72174/Francesco-Caputo
+2019-2020,2020,Sassuolo,Serie A,Francesco Magnanelli,ITA,MF,34,1984.0,15.5,0.0,9.0,0.0,0.0,0.58,0.0,0.0,,27.4,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/07767f42/Francesco-Magnanelli
+2019-2020,2020,Sassuolo,Serie A,Giacomo Manzari,ITA,"FW,MF",18,2000.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d8dfae8a/Giacomo-Manzari
+2019-2020,2020,Sassuolo,Serie A,Giacomo Raspadori,ITA,"MF,FW",19,2000.0,2.9,2.0,11.0,5.0,45.5,3.75,1.7,0.18,0.4,13.8,0.0,0.0,0.0,1.3,1.3,0.12,0.7,0.7,https://fbref.com/en/players/6e058f06/Giacomo-Raspadori
+2019-2020,2020,Sassuolo,Serie A,Gian Marco Ferrari,ITA,DF,27,1992.0,21.1,0.0,12.0,2.0,16.7,0.57,0.09,0.0,0.0,9.0,0.0,0.0,0.0,1.3,1.3,0.11,-1.3,-1.3,https://fbref.com/en/players/8650af85/Gian-Marco-Ferrari
+2019-2020,2020,Sassuolo,Serie A,Giangiacomo Magnani,ITA,DF,23,1995.0,1.6,1.0,2.0,2.0,100.0,1.24,1.24,0.5,0.5,5.1,0.0,0.0,0.0,0.8,0.8,0.39,0.2,0.2,https://fbref.com/en/players/cce9f582/Giangiacomo-Magnani
+2019-2020,2020,Sassuolo,Serie A,Gianluca Pegolo,ITA,GK,38,1981.0,5.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f058ed1f/Gianluca-Pegolo
+2019-2020,2020,Sassuolo,Serie A,Giorgos Kyriakopoulos,GRE,DF,23,1996.0,18.3,0.0,21.0,8.0,38.1,1.15,0.44,0.0,0.0,23.9,0.0,0.0,2.0,0.8,0.8,0.04,-0.8,-0.8,https://fbref.com/en/players/0a483542/Giorgos-Kyriakopoulos
+2019-2020,2020,Sassuolo,Serie A,Grégoire Defrel,MTQ,"FW,MF",28,1991.0,10.9,3.0,20.0,8.0,40.0,1.84,0.73,0.1,0.25,18.7,1.0,1.0,0.0,3.1,2.3,0.12,-0.1,-0.3,https://fbref.com/en/players/854ee61a/Gregoire-Defrel
+2019-2020,2020,Sassuolo,Serie A,Hamed Junior Traorè,CIV,"MF,FW",19,2000.0,17.4,4.0,46.0,23.0,50.0,2.64,1.32,0.09,0.17,19.7,0.0,0.0,3.0,5.2,5.2,0.11,-1.2,-1.2,https://fbref.com/en/players/570bb4b9/Hamed-Junior-Traore
+2019-2020,2020,Sassuolo,Serie A,Jeremie Boga,CIV,FW,22,1997.0,27.9,11.0,57.0,20.0,35.1,2.04,0.72,0.19,0.55,17.4,0.0,0.0,1.0,4.4,4.4,0.08,6.6,6.6,https://fbref.com/en/players/fe012aca/Jeremie-Boga
+2019-2020,2020,Sassuolo,Serie A,Jeremy Toljan,GER,DF,24,1994.0,24.3,1.0,8.0,2.0,25.0,0.33,0.08,0.13,0.5,19.1,0.0,0.0,0.0,0.6,0.6,0.08,0.4,0.4,https://fbref.com/en/players/a96e5dc0/Jeremy-Toljan
+2019-2020,2020,Sassuolo,Serie A,Luca Mazzitelli,ITA,MF,23,1995.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dc61b402/Luca-Mazzitelli
+2019-2020,2020,Sassuolo,Serie A,Lukáš Haraslín,SVK,FW,23,1996.0,4.3,1.0,10.0,2.0,20.0,2.34,0.47,0.1,0.5,19.7,0.0,0.0,0.0,1.0,1.0,0.1,0.0,0.0,https://fbref.com/en/players/5c397195/Lukas-Haraslin
+2019-2020,2020,Sassuolo,Serie A,Manuel Locatelli,ITA,MF,21,1998.0,28.7,0.0,32.0,5.0,15.6,1.11,0.17,0.0,0.0,25.1,0.0,0.0,5.0,1.5,1.5,0.05,-1.5,-1.5,https://fbref.com/en/players/a8a874f1/Manuel-Locatelli
+2019-2020,2020,Sassuolo,Serie A,Marlon,BRA,DF,23,1995.0,20.2,0.0,4.0,1.0,25.0,0.2,0.05,0.0,0.0,15.1,0.0,0.0,0.0,0.7,0.7,0.18,-0.7,-0.7,https://fbref.com/en/players/cdf65d12/Marlon
+2019-2020,2020,Sassuolo,Serie A,Mehdi Bourabia,MAR,MF,27,1991.0,10.3,1.0,10.0,5.0,50.0,0.97,0.49,0.1,0.2,32.9,0.0,0.0,2.0,0.3,0.3,0.03,0.7,0.7,https://fbref.com/en/players/0d077b88/Mehdi-Bourabia
+2019-2020,2020,Sassuolo,Serie A,Mert Müldür,TUR,DF,20,1999.0,14.1,2.0,13.0,7.0,53.8,0.92,0.49,0.15,0.29,18.0,0.0,0.0,0.0,1.0,1.0,0.08,1.0,1.0,https://fbref.com/en/players/1295552e/Mert-Muldur
+2019-2020,2020,Sassuolo,Serie A,Pedro Obiang,EQG,MF,27,1992.0,18.6,1.0,22.0,7.0,31.8,1.18,0.38,0.05,0.14,22.3,0.0,0.0,0.0,1.7,1.7,0.08,-0.7,-0.7,https://fbref.com/en/players/ba1e04b3/Pedro-Obiang
+2019-2020,2020,Sassuolo,Serie A,Rogério,BRA,DF,21,1998.0,11.3,1.0,11.0,4.0,36.4,0.98,0.35,0.09,0.25,21.3,0.0,0.0,1.0,0.4,0.4,0.04,0.6,0.6,https://fbref.com/en/players/10e7f486/Rogerio
+2019-2020,2020,Sassuolo,Serie A,Stefano Piccinini,ITA,DF,16,2002.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6010ba04/Stefano-Piccinini
+2019-2020,2020,Sassuolo,Serie A,Stefano Turati,ITA,GK,17,2001.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bf168004/Stefano-Turati
+2019-2020,2020,Sassuolo,Serie A,Vlad Chiricheș,ROU,DF,29,1989.0,7.9,0.0,2.0,0.0,0.0,0.25,0.0,0.0,,8.8,0.0,0.0,0.0,0.2,0.2,0.11,-0.2,-0.2,https://fbref.com/en/players/c316607a/Vlad-Chiriches
+2019-2020,2020,Torino,Serie A,Andrea Belotti,ITA,FW,25,1993.0,33.4,16.0,96.0,33.0,34.4,2.87,0.99,0.09,0.27,17.2,7.0,8.0,5.0,16.7,10.5,0.11,-0.7,-1.5,https://fbref.com/en/players/d705ba44/Andrea-Belotti
+2019-2020,2020,Torino,Serie A,Antonio Rosati,ITA,GK,36,1983.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/28a15394/Antonio-Rosati
+2019-2020,2020,Torino,Serie A,Armando Izzo,ITA,DF,27,1992.0,29.8,1.0,12.0,4.0,33.3,0.4,0.13,0.08,0.25,10.3,0.0,0.0,0.0,1.7,1.7,0.14,-0.7,-0.7,https://fbref.com/en/players/89976232/Armando-Izzo
+2019-2020,2020,Torino,Serie A,Christian Celesia,ITA,DF,17,2002.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d2fd20d6/Christian-Celesia
+2019-2020,2020,Torino,Serie A,Cristian Ansaldi,ARG,"DF,MF",32,1986.0,19.6,4.0,29.0,8.0,27.6,1.48,0.41,0.14,0.5,21.0,0.0,0.0,1.0,1.9,1.9,0.06,2.1,2.1,https://fbref.com/en/players/bbafc0c4/Cristian-Ansaldi
+2019-2020,2020,Torino,Serie A,Daniele Baselli,ITA,MF,27,1992.0,14.2,0.0,7.0,3.0,42.9,0.49,0.21,0.0,0.0,23.0,0.0,0.0,1.0,0.7,0.7,0.09,-0.7,-0.7,https://fbref.com/en/players/ea06dd97/Daniele-Baselli
+2019-2020,2020,Torino,Serie A,Diego Laxalt,URU,"DF,MF",26,1993.0,6.6,0.0,5.0,1.0,20.0,0.76,0.15,0.0,0.0,19.2,0.0,0.0,0.0,0.4,0.4,0.08,-0.4,-0.4,https://fbref.com/en/players/f26e3c59/Diego-Laxalt
+2019-2020,2020,Torino,Serie A,Gleison Bremer,BRA,DF,22,1997.0,25.2,3.0,14.0,6.0,42.9,0.56,0.24,0.21,0.5,11.3,0.0,0.0,0.0,1.7,1.7,0.12,1.3,1.3,https://fbref.com/en/players/5fd5ed86/Gleison-Bremer
+2019-2020,2020,Torino,Serie A,Iago Falque,ESP,"FW,MF",29,1990.0,1.1,0.0,3.0,2.0,66.7,2.65,1.76,0.0,0.0,22.4,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/440c84ed/Iago-Falque
+2019-2020,2020,Torino,Serie A,Kevin Bonifazi,ITA,DF,23,1996.0,2.7,1.0,3.0,1.0,33.3,1.09,0.36,0.33,1.0,13.3,0.0,0.0,0.0,0.3,0.3,0.1,0.7,0.7,https://fbref.com/en/players/fb77bfef/Kevin-Bonifazi
+2019-2020,2020,Torino,Serie A,Koffi Djidji,CIV,DF,26,1992.0,9.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/933d3b51/Koffi-Djidji
+2019-2020,2020,Torino,Serie A,Lorenzo De Silvestri,ITA,DF,31,1988.0,24.9,0.0,22.0,5.0,22.7,0.88,0.2,0.0,0.0,12.5,0.0,0.0,0.0,2.3,2.3,0.11,-2.3,-2.3,https://fbref.com/en/players/e74f0e59/Lorenzo-De-Silvestri
+2019-2020,2020,Torino,Serie A,Lyanco,BRA,DF,22,1997.0,13.1,0.0,5.0,0.0,0.0,0.38,0.0,0.0,,33.2,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/b5bf1770/Lyanco
+2019-2020,2020,Torino,Serie A,Michel Ndary Adopo,FRA,"DF,MF",19,2000.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/599d91d0/Michel-Ndary-Adopo
+2019-2020,2020,Torino,Serie A,Nicolas Nkoulou,CMR,DF,29,1990.0,29.9,1.0,10.0,3.0,30.0,0.33,0.1,0.1,0.33,9.7,0.0,0.0,0.0,1.6,1.6,0.16,-0.6,-0.6,https://fbref.com/en/players/93cf32a8/Nicolas-Nkoulou
+2019-2020,2020,Torino,Serie A,Ola Aina,NGA,DF,22,1996.0,23.1,0.0,12.0,2.0,16.7,0.52,0.09,0.0,0.0,24.0,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/246d153b/Ola-Aina
+2019-2020,2020,Torino,Serie A,Salvatore Sirigu,ITA,GK,32,1987.0,36.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/10dc46f0/Salvatore-Sirigu
+2019-2020,2020,Torino,Serie A,Samir Ujkani,KVX,GK,31,1988.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/96640846/Samir-Ujkani
+2019-2020,2020,Torino,Serie A,Saša Lukić,SRB,MF,22,1996.0,20.7,1.0,17.0,4.0,23.5,0.82,0.19,0.06,0.25,19.7,0.0,0.0,0.0,1.1,1.1,0.07,-0.1,-0.1,https://fbref.com/en/players/c6e8cf1f/Sasa-Lukic
+2019-2020,2020,Torino,Serie A,Simone Edera,ITA,"MF,FW",22,1997.0,4.4,1.0,15.0,7.0,46.7,3.39,1.58,0.07,0.14,20.0,0.0,0.0,1.0,1.2,1.2,0.08,-0.2,-0.2,https://fbref.com/en/players/8697c095/Simone-Edera
+2019-2020,2020,Torino,Serie A,Simone Verdi,ITA,"MF,FW",27,1992.0,23.0,2.0,53.0,18.0,34.0,2.3,0.78,0.04,0.11,22.7,0.0,0.0,11.0,3.7,3.7,0.07,-1.7,-1.7,https://fbref.com/en/players/0375723e/Simone-Verdi
+2019-2020,2020,Torino,Serie A,Simone Zaza,ITA,FW,28,1991.0,18.2,6.0,48.0,22.0,45.8,2.63,1.21,0.13,0.27,15.1,0.0,0.0,2.0,5.8,5.8,0.12,0.2,0.2,https://fbref.com/en/players/9592289a/Simone-Zaza
+2019-2020,2020,Torino,Serie A,Soualiho Meïté,FRA,MF,25,1994.0,24.5,0.0,23.0,3.0,13.0,0.94,0.12,0.0,0.0,23.7,0.0,0.0,0.0,1.2,1.2,0.05,-1.2,-1.2,https://fbref.com/en/players/5cec2c74/Soualiho-Meite
+2019-2020,2020,Torino,Serie A,Tomás Rincón,VEN,MF,31,1988.0,30.0,1.0,16.0,7.0,43.8,0.53,0.23,0.06,0.14,21.1,0.0,0.0,0.0,1.0,1.0,0.06,0.0,0.0,https://fbref.com/en/players/f1cfc209/Tomas-Rincon
+2019-2020,2020,Torino,Serie A,Vincenzo Millico,ITA,"MF,FW",18,2000.0,2.4,0.0,6.0,0.0,0.0,2.5,0.0,0.0,,25.8,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/6817095b/Vincenzo-Millico
+2019-2020,2020,Torino,Serie A,Wilfried Singo,CIV,DF,18,2000.0,1.5,1.0,2.0,1.0,50.0,1.36,0.68,0.5,1.0,13.7,0.0,0.0,0.0,0.1,0.1,0.05,0.9,0.9,https://fbref.com/en/players/8b609c34/Wilfried-Singo
+2019-2020,2020,Torino,Serie A,Álex Berenguer,ESP,"MF,DF",24,1995.0,20.3,6.0,40.0,14.0,35.0,1.97,0.69,0.15,0.43,17.8,0.0,0.0,0.0,4.0,4.0,0.1,2.0,2.0,https://fbref.com/en/players/dc1c2fce/Alex-Berenguer
+2019-2020,2020,Udinese,Serie A,Antonín Barák,CZE,"MF,FW",24,1994.0,2.2,0.0,4.0,2.0,50.0,1.86,0.93,0.0,0.0,26.1,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/01efac19/Antonin-Barak
+2019-2020,2020,Udinese,Serie A,Bram Nuytinck,NED,DF,29,1990.0,24.7,0.0,6.0,0.0,0.0,0.24,0.0,0.0,,10.7,0.0,0.0,0.0,0.5,0.5,0.09,-0.5,-0.5,https://fbref.com/en/players/e33f36d5/Bram-Nuytinck
+2019-2020,2020,Udinese,Serie A,Giuseppe Pezzella,ITA,DF,21,1997.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/149c5f5d/Giuseppe-Pezzella
+2019-2020,2020,Udinese,Serie A,Hidde ter Avest,NED,DF,22,1997.0,7.6,0.0,2.0,1.0,50.0,0.26,0.13,0.0,0.0,17.4,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/18f9dbd0/Hidde-ter-Avest
+2019-2020,2020,Udinese,Serie A,Ignacio Pussetto,ARG,"FW,MF",23,1995.0,3.8,1.0,10.0,4.0,40.0,2.64,1.06,0.1,0.25,17.8,0.0,0.0,0.0,0.9,0.9,0.09,0.1,0.1,https://fbref.com/en/players/62437b4f/Ignacio-Pussetto
+2019-2020,2020,Udinese,Serie A,Ilija Nestorovski,MKD,FW,29,1990.0,13.9,3.0,35.0,10.0,28.6,2.52,0.72,0.09,0.3,14.3,0.0,0.0,0.0,3.7,3.7,0.11,-0.7,-0.7,https://fbref.com/en/players/b1236c63/Ilija-Nestorovski
+2019-2020,2020,Udinese,Serie A,Jens Stryger Larsen,DEN,DF,28,1991.0,31.0,1.0,12.0,3.0,25.0,0.39,0.1,0.08,0.33,14.7,0.0,0.0,0.0,1.3,1.3,0.1,-0.3,-0.3,https://fbref.com/en/players/f91e81c9/Jens-Stryger-Larsen
+2019-2020,2020,Udinese,Serie A,Juan Musso,ARG,GK,25,1994.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a111cf41/Juan-Musso
+2019-2020,2020,Udinese,Serie A,Ken Sema,SWE,"DF,MF",25,1993.0,27.3,2.0,17.0,4.0,23.5,0.62,0.15,0.12,0.5,21.7,0.0,0.0,1.0,0.6,0.6,0.04,1.4,1.4,https://fbref.com/en/players/1770bd68/Ken-Sema
+2019-2020,2020,Udinese,Serie A,Kevin Lasagna,ITA,FW,26,1992.0,28.5,10.0,79.0,34.0,43.0,2.77,1.19,0.13,0.29,15.1,0.0,0.0,1.0,10.6,10.6,0.13,-0.6,-0.6,https://fbref.com/en/players/09538fdb/Kevin-Lasagna
+2019-2020,2020,Udinese,Serie A,Marco Ballarini,ITA,MF,18,2001.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8cb494c9/Marco-Ballarini
+2019-2020,2020,Udinese,Serie A,Martin Palumbo,NOR,MF,17,2002.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f8d41a8c/Martin-Palumbo
+2019-2020,2020,Udinese,Serie A,Marvin Zeegelaar,NED,DF,28,1990.0,6.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8abd0c03/Marvin-Zeegelaar
+2019-2020,2020,Udinese,Serie A,Mato Jajalo,BIH,MF,31,1988.0,18.3,0.0,16.0,7.0,43.8,0.87,0.38,0.0,0.0,28.1,0.0,0.0,1.0,0.4,0.4,0.03,-0.4,-0.4,https://fbref.com/en/players/8c65eb5f/Mato-Jajalo
+2019-2020,2020,Udinese,Serie A,Nicholas Opoku,GHA,DF,21,1997.0,5.3,0.0,3.0,1.0,33.3,0.56,0.19,0.0,0.0,19.3,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/b871bf55/Nicholas-Opoku
+2019-2020,2020,Udinese,Serie A,Rodrigo Becão,BRA,DF,23,1996.0,24.6,1.0,7.0,2.0,28.6,0.28,0.08,0.14,0.5,15.0,0.0,0.0,0.0,0.6,0.6,0.09,0.4,0.4,https://fbref.com/en/players/19e4eab9/Rodrigo-Becao
+2019-2020,2020,Udinese,Serie A,Rodrigo De Paul,ARG,MF,25,1994.0,31.4,7.0,85.0,29.0,34.1,2.71,0.92,0.08,0.24,22.1,0.0,0.0,3.0,5.1,5.1,0.06,1.9,1.9,https://fbref.com/en/players/162efffd/Rodrigo-De-Paul
+2019-2020,2020,Udinese,Serie A,Rolando Mandragora,ITA,MF,22,1997.0,22.8,0.0,55.0,8.0,14.5,2.41,0.35,0.0,0.0,21.2,0.0,0.0,5.0,3.6,3.6,0.07,-3.6,-3.6,https://fbref.com/en/players/c7259b83/Rolando-Mandragora
+2019-2020,2020,Udinese,Serie A,Samir Santos,BRA,DF,24,1994.0,17.2,1.0,5.0,2.0,40.0,0.29,0.12,0.2,0.5,16.9,0.0,0.0,0.0,0.7,0.7,0.14,0.3,0.3,https://fbref.com/en/players/92b4758e/Samir-Santos
+2019-2020,2020,Udinese,Serie A,Sebastien De Maio,FRA,DF,32,1987.0,16.7,0.0,9.0,3.0,33.3,0.54,0.18,0.0,0.0,13.4,0.0,0.0,0.0,1.3,1.3,0.14,-1.3,-1.3,https://fbref.com/en/players/952a03fe/Sebastien-De-Maio
+2019-2020,2020,Udinese,Serie A,Seko Fofana,CIV,MF,24,1995.0,25.0,3.0,46.0,13.0,28.3,1.84,0.52,0.07,0.23,23.0,0.0,0.0,0.0,3.4,3.4,0.07,-0.4,-0.4,https://fbref.com/en/players/5313ed43/Seko-Fofana
+2019-2020,2020,Udinese,Serie A,Stefano Okaka,ITA,FW,29,1989.0,26.8,8.0,57.0,14.0,24.6,2.12,0.52,0.14,0.57,13.2,0.0,0.0,0.0,7.7,7.7,0.14,0.3,0.3,https://fbref.com/en/players/601ef102/Stefano-Okaka
+2019-2020,2020,Udinese,Serie A,Walace,BRA,MF,24,1995.0,12.7,0.0,11.0,2.0,18.2,0.87,0.16,0.0,0.0,20.4,0.0,0.0,1.0,0.8,0.8,0.07,-0.8,-0.8,https://fbref.com/en/players/26db8853/Walace
+2019-2020,2020,Udinese,Serie A,William Troost-Ekong,NGA,DF,25,1993.0,28.6,0.0,6.0,0.0,0.0,0.21,0.0,0.0,,15.1,0.0,0.0,0.0,0.8,0.8,0.13,-0.8,-0.8,https://fbref.com/en/players/7ed4921e/William-Troost-Ekong
+2019-2020,2020,Udinese,Serie A,Łukasz Teodorczyk,POL,FW,28,1991.0,2.5,0.0,4.0,2.0,50.0,1.62,0.81,0.0,0.0,15.4,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/7e81a17d/Lukasz-Teodorczyk

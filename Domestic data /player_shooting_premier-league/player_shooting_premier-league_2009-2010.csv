@@ -1,0 +1,567 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2009-2010,2010,Arsenal,Premier League,Aaron Ramsey,WAL,MF,18,1990.0,8.7,3.0,,6.0,,,0.69,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef619b0b/Aaron-Ramsey
+2009-2010,2010,Arsenal,Premier League,Abou Diaby,FRA,MF,23,1986.0,25.8,6.0,,15.0,,,0.58,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c8b5071/Abou-Diaby
+2009-2010,2010,Arsenal,Premier League,Alex Song,CMR,"DF,MF",21,1987.0,24.9,1.0,,3.0,,,0.12,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c32281d/Alex-Song
+2009-2010,2010,Arsenal,Premier League,Andrey Arshavin,RUS,"FW,MF",28,1981.0,25.1,10.0,,29.0,,,1.16,,0.34,,0.0,0.0,,,,,,,https://fbref.com/en/players/8fd1ea1f/Andrey-Arshavin
+2009-2010,2010,Arsenal,Premier League,Armand Traoré,SEN,"DF,MF",19,1989.0,8.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/021ea92d/Armand-Traore
+2009-2010,2010,Arsenal,Premier League,Bacary Sagna,FRA,DF,26,1983.0,30.7,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ef56efd/Bacary-Sagna
+2009-2010,2010,Arsenal,Premier League,Carlos Vela,MEX,"FW,MF",20,1989.0,2.6,1.0,,2.0,,,0.77,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0cd04e0/Carlos-Vela
+2009-2010,2010,Arsenal,Premier League,Cesc Fàbregas,ESP,"FW,MF",22,1987.0,24.3,15.0,,34.0,,,1.4,,0.35,,3.0,4.0,,,,,,,https://fbref.com/en/players/33508c78/Cesc-Fabregas
+2009-2010,2010,Arsenal,Premier League,Craig Eastmond,ENG,"DF,MF",18,1990.0,1.9,0.0,,2.0,,,1.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a8c40a73/Craig-Eastmond
+2009-2010,2010,Arsenal,Premier League,Denílson,BRA,MF,21,1988.0,17.4,4.0,,10.0,,,0.57,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f07dee0/Denilson
+2009-2010,2010,Arsenal,Premier League,Eduardo da Silva,CRO,FW,26,1983.0,12.4,4.0,,16.0,,,1.29,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/10ba6807/Eduardo-da-Silva
+2009-2010,2010,Arsenal,Premier League,Emmanuel Eboué,CIV,"DF,MF",26,1983.0,16.6,0.0,,4.0,,,0.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1bfae04c/Emmanuel-Eboue
+2009-2010,2010,Arsenal,Premier League,Fran Mérida,ESP,MF,19,1990.0,0.7,1.0,,1.0,,,1.38,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e50f929/Fran-Merida
+2009-2010,2010,Arsenal,Premier League,Gaël Clichy,FRA,DF,24,1985.0,23.2,0.0,,4.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/450ad405/Gael-Clichy
+2009-2010,2010,Arsenal,Premier League,Henri Lansbury,ENG,MF,18,1990.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe8e6fa1/Henri-Lansbury
+2009-2010,2010,Arsenal,Premier League,Jack Wilshere,ENG,MF,17,1992.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c318325/Jack-Wilshere
+2009-2010,2010,Arsenal,Premier League,Johan Djourou,SUI,DF,22,1987.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8673e18/Johan-Djourou
+2009-2010,2010,Arsenal,Premier League,Kieran Gibbs,ENG,"DF,MF",19,1989.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/46ee5234/Kieran-Gibbs
+2009-2010,2010,Arsenal,Premier League,Manuel Almunia,ESP,GK,32,1977.0,29.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f6b2f8c/Manuel-Almunia
+2009-2010,2010,Arsenal,Premier League,Mikaël Silvestre,FRA,DF,31,1977.0,9.5,1.0,,2.0,,,0.21,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/4dde97ea/Mikael-Silvestre
+2009-2010,2010,Arsenal,Premier League,Nicklas Bendtner,DEN,FW,21,1988.0,13.7,6.0,,19.0,,,1.39,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f9c57f0/Nicklas-Bendtner
+2009-2010,2010,Arsenal,Premier League,Robin van Persie,NED,FW,25,1983.0,13.9,9.0,,28.0,,,2.01,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/3fcab3a8/Robin-van-Persie
+2009-2010,2010,Arsenal,Premier League,Samir Nasri,FRA,"FW,MF",22,1987.0,20.9,2.0,,12.0,,,0.57,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/165bed61/Samir-Nasri
+2009-2010,2010,Arsenal,Premier League,Sol Campbell,ENG,"DF,FW",34,1974.0,10.6,0.0,,3.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e3b2fbd/Sol-Campbell
+2009-2010,2010,Arsenal,Premier League,Theo Walcott,ENG,"FW,MF",20,1989.0,12.5,3.0,,12.0,,,0.96,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ecb65be/Theo-Walcott
+2009-2010,2010,Arsenal,Premier League,Thomas Vermaelen,BEL,DF,23,1985.0,31.1,7.0,,14.0,,,0.45,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0d79694/Thomas-Vermaelen
+2009-2010,2010,Arsenal,Premier League,Tomáš Rosický,CZE,MF,28,1980.0,14.5,3.0,,12.0,,,0.83,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/dbb688e3/Tomas-Rosicky
+2009-2010,2010,Arsenal,Premier League,Vito Mannone,ITA,GK,21,1988.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4173f1a/Vito-Mannone
+2009-2010,2010,Arsenal,Premier League,William Gallas,FRA,DF,31,1977.0,26.0,3.0,,7.0,,,0.27,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/286fb7e0/William-Gallas
+2009-2010,2010,Arsenal,Premier League,Łukasz Fabiański,POL,GK,24,1985.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9328b835/Lukasz-Fabianski
+2009-2010,2010,Aston Villa,Premier League,Ashley Young,ENG,"DF,FW",24,1985.0,36.7,5.0,,16.0,,,0.44,,0.25,,1.0,2.0,,,,,,,https://fbref.com/en/players/be927d03/Ashley-Young
+2009-2010,2010,Aston Villa,Premier League,Brad Friedel,USA,GK,38,1971.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8c0a975/Brad-Friedel
+2009-2010,2010,Aston Villa,Premier League,Carlos Cuéllar,ESP,DF,27,1981.0,36.0,2.0,,6.0,,,0.17,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1222ab35/Carlos-Cuellar
+2009-2010,2010,Aston Villa,Premier League,Ciaran Clark,IRL,"DF,MF",19,1989.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b91cf8e/Ciaran-Clark
+2009-2010,2010,Aston Villa,Premier League,Craig Gardner,ENG,MF,22,1986.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1117b9ff/Craig-Gardner
+2009-2010,2010,Aston Villa,Premier League,Curtis Davies,ENG,DF,24,1985.0,2.0,1.0,,2.0,,,1.0,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/607fb965/Curtis-Davies
+2009-2010,2010,Aston Villa,Premier League,Emile Heskey,ENG,FW,31,1978.0,14.5,3.0,,7.0,,,0.48,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/30184789/Emile-Heskey
+2009-2010,2010,Aston Villa,Premier League,Fabian Delph,ENG,"DF,MF",19,1989.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/111c3236/Fabian-Delph
+2009-2010,2010,Aston Villa,Premier League,Gabby Agbonlahor,ENG,"FW,MF",22,1986.0,34.2,13.0,,41.0,,,1.2,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/db80f5f1/Gabby-Agbonlahor
+2009-2010,2010,Aston Villa,Premier League,Habib Beye,SEN,DF,31,1977.0,4.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/459b0b19/Habib-Beye
+2009-2010,2010,Aston Villa,Premier League,James Collins,WAL,DF,25,1983.0,26.3,1.0,,8.0,,,0.3,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/c61f1719/James-Collins
+2009-2010,2010,Aston Villa,Premier League,James Milner,ENG,"DF,MF",23,1986.0,35.2,7.0,,21.0,,,0.6,,0.19,,3.0,4.0,,,,,,,https://fbref.com/en/players/2f90f6b8/James-Milner
+2009-2010,2010,Aston Villa,Premier League,John Carew,NOR,FW,29,1979.0,23.4,10.0,,27.0,,,1.16,,0.33,,1.0,2.0,,,,,,,https://fbref.com/en/players/91ef929d/John-Carew
+2009-2010,2010,Aston Villa,Premier League,Luke Young,ENG,DF,30,1979.0,14.3,0.0,,3.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/409a29d7/Luke-Young
+2009-2010,2010,Aston Villa,Premier League,Marc Albrighton,ENG,"DF,FW",19,1989.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b827d5b3/Marc-Albrighton
+2009-2010,2010,Aston Villa,Premier League,Nathan Delfouneso,ENG,"FW,MF",18,1991.0,2.2,1.0,,2.0,,,0.91,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/49ae4072/Nathan-Delfouneso
+2009-2010,2010,Aston Villa,Premier League,Nicky Shorey,ENG,"DF,MF",28,1981.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9665e2ea/Nicky-Shorey
+2009-2010,2010,Aston Villa,Premier League,Nigel Reo-Coker,ENG,MF,25,1984.0,5.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/110d0643/Nigel-Reo-Coker
+2009-2010,2010,Aston Villa,Premier League,Richard Dunne,IRL,DF,29,1979.0,34.8,3.0,,6.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cbc015d/Richard-Dunne
+2009-2010,2010,Aston Villa,Premier League,Stephen Warnock,ENG,DF,27,1981.0,28.8,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/07869028/Stephen-Warnock
+2009-2010,2010,Aston Villa,Premier League,Steve Sidwell,ENG,MF,26,1982.0,13.6,0.0,,3.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed083afd/Steve-Sidwell
+2009-2010,2010,Aston Villa,Premier League,Stewart Downing,ENG,"FW,MF",25,1984.0,23.0,2.0,,13.0,,,0.57,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/b13c4620/Stewart-Downing
+2009-2010,2010,Aston Villa,Premier League,Stiliyan Petrov,BUL,MF,30,1979.0,36.3,0.0,,8.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/61e5c1a8/Stiliyan-Petrov
+2009-2010,2010,Birmingham City,Premier League,Barry Ferguson,SCO,MF,31,1978.0,37.0,0.0,,2.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/43420ade/Barry-Ferguson
+2009-2010,2010,Birmingham City,Premier League,Cameron Jerome,ENG,FW,22,1986.0,29.7,10.0,,31.0,,,1.04,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/680fb5ee/Cameron-Jerome
+2009-2010,2010,Birmingham City,Premier League,Christian Benítez,ECU,FW,23,1986.0,21.5,3.0,,26.0,,,1.21,,0.12,,0.0,1.0,,,,,,,https://fbref.com/en/players/41d48e25/Christian-Benitez
+2009-2010,2010,Birmingham City,Premier League,Craig Gardner,ENG,MF,22,1986.0,10.0,1.0,,5.0,,,0.5,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/1117b9ff/Craig-Gardner
+2009-2010,2010,Birmingham City,Premier League,Damien Johnson,NIR,MF,30,1978.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1c0a75f/Damien-Johnson
+2009-2010,2010,Birmingham City,Premier League,Franck Queudrue,FRA,DF,30,1978.0,5.5,0.0,,2.0,,,0.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b7d3170/Franck-Queudrue
+2009-2010,2010,Birmingham City,Premier League,Garry O'Connor,SCO,FW,26,1983.0,6.2,1.0,,4.0,,,0.65,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/07fffbc5/Garry-OConnor
+2009-2010,2010,Birmingham City,Premier League,Gary McSheffrey,ENG,"FW,MF",26,1982.0,1.1,0.0,,1.0,,,0.87,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4852a2c/Gary-McSheffrey
+2009-2010,2010,Birmingham City,Premier League,Grégory Vignal,FRA,DF,28,1981.0,5.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5027d998/Gregory-Vignal
+2009-2010,2010,Birmingham City,Premier League,James McFadden,SCO,"FW,MF",26,1983.0,29.3,5.0,,20.0,,,0.68,,0.15,,2.0,3.0,,,,,,,https://fbref.com/en/players/2cfdae75/James-McFadden
+2009-2010,2010,Birmingham City,Premier League,Jay O'Shea,IRL,MF,20,1988.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2100a116/Jay-OShea
+2009-2010,2010,Birmingham City,Premier League,Joe Hart,ENG,GK,22,1987.0,36.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cb4f24c6/Joe-Hart
+2009-2010,2010,Birmingham City,Premier League,Keith Fahey,IRL,MF,26,1983.0,19.0,0.0,,10.0,,,0.53,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4def09b/Keith-Fahey
+2009-2010,2010,Birmingham City,Premier League,Kevin Phillips,ENG,FW,36,1973.0,4.8,4.0,,9.0,,,1.87,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/23d97ca1/Kevin-Phillips
+2009-2010,2010,Birmingham City,Premier League,Lee Bowyer,ENG,MF,32,1977.0,33.4,5.0,,17.0,,,0.51,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4fd57ba/Lee-Bowyer
+2009-2010,2010,Birmingham City,Premier League,Lee Carsley,IRL,MF,35,1974.0,3.9,0.0,,1.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8393a60b/Lee-Carsley
+2009-2010,2010,Birmingham City,Premier League,Liam Ridgewell,ENG,DF,25,1984.0,30.5,3.0,,5.0,,,0.16,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c9e057e/Liam-Ridgewell
+2009-2010,2010,Birmingham City,Premier League,Maik Taylor,NIR,GK,37,1971.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/755ea891/Maik-Taylor
+2009-2010,2010,Birmingham City,Premier League,Míchel,ESP,MF,23,1985.0,3.4,0.0,,1.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d425e6e/Michel
+2009-2010,2010,Birmingham City,Premier League,Roger Johnson,ENG,DF,26,1983.0,38.0,0.0,,3.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6e08a82/Roger-Johnson
+2009-2010,2010,Birmingham City,Premier League,Scott Dann,ENG,DF,22,1987.0,30.0,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/52105203/Scott-Dann
+2009-2010,2010,Birmingham City,Premier League,Seb Larsson,SWE,MF,24,1985.0,26.4,4.0,,16.0,,,0.61,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/b26efc36/Seb-Larsson
+2009-2010,2010,Birmingham City,Premier League,Stephen Carr,IRL,DF,32,1976.0,34.5,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb0ae1e9/Stephen-Carr
+2009-2010,2010,Birmingham City,Premier League,Stuart Parnaby,ENG,DF,27,1982.0,6.1,0.0,,1.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/389cc3d7/Stuart-Parnaby
+2009-2010,2010,Birmingham City,Premier League,Teemu Tainio,FIN,MF,29,1979.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b6b6b04/Teemu-Tainio
+2009-2010,2010,Blackburn,Premier League,Amine Linganzi,CGO,MF,19,1989.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e465378c/Amine-Linganzi
+2009-2010,2010,Blackburn,Premier League,Benni McCarthy,RSA,FW,31,1977.0,7.9,1.0,,11.0,,,1.39,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6f401c6/Benni-McCarthy
+2009-2010,2010,Blackburn,Premier League,Brett Emerton,AUS,"DF,MF",30,1979.0,15.8,0.0,,6.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1866af0/Brett-Emerton
+2009-2010,2010,Blackburn,Premier League,Christopher Samba,CGO,DF,25,1984.0,28.8,4.0,,18.0,,,0.62,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/e43cada1/Christopher-Samba
+2009-2010,2010,Blackburn,Premier League,David Dunn,ENG,MF,29,1979.0,19.0,9.0,,19.0,,,1.0,,0.37,,2.0,2.0,,,,,,,https://fbref.com/en/players/7ecdf483/David-Dunn
+2009-2010,2010,Blackburn,Premier League,El Hadji Diouf,SEN,"FW,MF",28,1981.0,21.5,3.0,,9.0,,,0.42,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a4542c8/El-Hadji-Diouf
+2009-2010,2010,Blackburn,Premier League,Franco Di Santo,ARG,FW,20,1989.0,12.8,1.0,,11.0,,,0.86,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/549c6ba7/Franco-Di-Santo
+2009-2010,2010,Blackburn,Premier League,Gaël Givet,FRA,DF,27,1981.0,31.1,2.0,,6.0,,,0.19,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d28f149/Gael-Givet
+2009-2010,2010,Blackburn,Premier League,Grant Hanley,SCO,DF,17,1991.0,1.0,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/e9254eec/Grant-Hanley
+2009-2010,2010,Blackburn,Premier League,Jason Brown,WAL,GK,27,1982.0,3.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/02bc5b92/Jason-Brown
+2009-2010,2010,Blackburn,Premier League,Jason Roberts,GRN,FW,31,1978.0,17.3,5.0,,14.0,,,0.81,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/62487637/Jason-Roberts
+2009-2010,2010,Blackburn,Premier League,Junior Hoilett,CAN,"FW,MF",19,1990.0,10.6,0.0,,8.0,,,0.76,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/33af5b9e/Junior-Hoilett
+2009-2010,2010,Blackburn,Premier League,Keith Andrews,IRL,MF,28,1980.0,23.6,1.0,,6.0,,,0.25,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/5bca867f/Keith-Andrews
+2009-2010,2010,Blackburn,Premier League,Lars Jacobsen,DEN,DF,29,1979.0,11.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bef72e41/Lars-Jacobsen
+2009-2010,2010,Blackburn,Premier League,Martin Olsson,SWE,"DF,MF",21,1988.0,19.1,0.0,,11.0,,,0.58,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f72f79e/Martin-Olsson
+2009-2010,2010,Blackburn,Premier League,Morten Gamst Pedersen,NOR,"FW,MF",27,1981.0,26.9,3.0,,19.0,,,0.71,,0.16,,0.0,0.0,,,,,,,https://fbref.com/en/players/c75d2fba/Morten-Gamst-Pedersen
+2009-2010,2010,Blackburn,Premier League,Míchel Salgado,ESP,DF,33,1975.0,15.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/68f36bc6/Michel-Salgado
+2009-2010,2010,Blackburn,Premier League,Nikola Kalinić,CRO,FW,21,1988.0,16.1,2.0,,7.0,,,0.43,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4931a5a/Nikola-Kalinic
+2009-2010,2010,Blackburn,Premier League,Pascal Chimbonda,FRA,DF,30,1979.0,21.9,1.0,,4.0,,,0.18,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/5cbb464e/Pascal-Chimbonda
+2009-2010,2010,Blackburn,Premier League,Paul Gallagher,SCO,"FW,MF",24,1984.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f0fb63c/Paul-Gallagher
+2009-2010,2010,Blackburn,Premier League,Paul Robinson,ENG,GK,29,1979.0,34.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3515ba56/Paul-Robinson
+2009-2010,2010,Blackburn,Premier League,Phil Jones,ENG,"DF,MF",17,1992.0,7.4,0.0,,1.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/def899bd/Phil-Jones
+2009-2010,2010,Blackburn,Premier League,Ryan Nelsen,NZL,DF,31,1977.0,25.2,4.0,,8.0,,,0.32,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/510f2c7c/Ryan-Nelsen
+2009-2010,2010,Blackburn,Premier League,Stephen Warnock,ENG,DF,27,1981.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/07869028/Stephen-Warnock
+2009-2010,2010,Blackburn,Premier League,Steven Nzonzi,FRA,MF,20,1988.0,31.8,2.0,,8.0,,,0.25,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7526c18/Steven-Nzonzi
+2009-2010,2010,Blackburn,Premier League,Steven Reid,IRL,"DF,MF",28,1981.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e26f852b/Steven-Reid
+2009-2010,2010,Blackburn,Premier League,Vince Grella,AUS,MF,29,1979.0,10.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/db61f587/Vince-Grella
+2009-2010,2010,Blackburn,Premier League,Yıldıray Baştürk,TUR,MF,30,1978.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d31c998/Yildiray-Basturk
+2009-2010,2010,Bolton,Premier League,Andy O'Brien,IRL,DF,30,1979.0,5.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1719f6b2/Andy-OBrien
+2009-2010,2010,Bolton,Premier League,Chris Basham,ENG,"DF,MF",21,1988.0,2.7,0.0,,2.0,,,0.75,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1aa84968/Chris-Basham
+2009-2010,2010,Bolton,Premier League,Danny Ward,ENG,"FW,MF",17,1991.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfb29823/Danny-Ward
+2009-2010,2010,Bolton,Premier League,Fabrice Muamba,ENG,MF,21,1988.0,32.6,1.0,,7.0,,,0.21,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5a2bebe/Fabrice-Muamba
+2009-2010,2010,Bolton,Premier League,Gary Cahill,ENG,DF,23,1985.0,29.0,5.0,,13.0,,,0.45,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/7914b9fe/Gary-Cahill
+2009-2010,2010,Bolton,Premier League,Gavin McCann,ENG,MF,31,1978.0,6.0,0.0,,2.0,,,0.34,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d1e78f75/Gavin-McCann
+2009-2010,2010,Bolton,Premier League,Grétar Steinsson,ISL,DF,27,1982.0,24.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a79e86c4/Gretar-Steinsson
+2009-2010,2010,Bolton,Premier League,Ivan Klasnić,CRO,FW,29,1980.0,13.5,8.0,,28.0,,,2.08,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/214ed478/Ivan-Klasnic
+2009-2010,2010,Bolton,Premier League,Jack Wilshere,ENG,MF,17,1992.0,12.0,1.0,,5.0,,,0.42,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c318325/Jack-Wilshere
+2009-2010,2010,Bolton,Premier League,Jlloyd Samuel,TRI,"DF,MF",28,1981.0,11.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/efc9ff16/Jlloyd-Samuel
+2009-2010,2010,Bolton,Premier League,Johan Elmander,SWE,FW,28,1981.0,15.1,3.0,,16.0,,,1.06,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/3438cef9/Johan-Elmander
+2009-2010,2010,Bolton,Premier League,Jussi Jääskeläinen,FIN,GK,34,1975.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/340d2a24/Jussi-Jaaskelainen
+2009-2010,2010,Bolton,Premier League,Kevin Davies,ENG,FW,32,1977.0,36.8,7.0,,24.0,,,0.65,,0.25,,1.0,1.0,,,,,,,https://fbref.com/en/players/2f726a89/Kevin-Davies
+2009-2010,2010,Bolton,Premier League,Lee Chung-yong,KOR,"FW,MF",21,1988.0,26.7,4.0,,13.0,,,0.49,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/49b05a83/Lee-Chung-yong
+2009-2010,2010,Bolton,Premier League,Mark Davies,ENG,MF,21,1988.0,6.2,0.0,,3.0,,,0.48,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3de91e73/Mark-Davies
+2009-2010,2010,Bolton,Premier League,Matthew Taylor,ENG,"DF,MF",27,1981.0,28.6,8.0,,34.0,,,1.19,,0.15,,3.0,3.0,,,,,,,https://fbref.com/en/players/3b2c9cac/Matthew-Taylor
+2009-2010,2010,Bolton,Premier League,Paul Robinson,ENG,DF,30,1978.0,24.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/80cdbbe1/Paul-Robinson
+2009-2010,2010,Bolton,Premier League,Ricardo Gardner,JAM,"DF,MF",30,1978.0,12.3,1.0,,3.0,,,0.24,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6a1eaa0/Ricardo-Gardner
+2009-2010,2010,Bolton,Premier League,Riga Mustapha,NED,"FW,MF",27,1981.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb666286/Riga-Mustapha
+2009-2010,2010,Bolton,Premier League,Sam Ricketts,WAL,DF,27,1981.0,24.1,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f8ef948/Sam-Ricketts
+2009-2010,2010,Bolton,Premier League,Sean Davis,ENG,MF,29,1979.0,2.6,0.0,,1.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3feaa94/Sean-Davis
+2009-2010,2010,Bolton,Premier League,Stuart Holden,USA,MF,23,1985.0,1.3,0.0,,2.0,,,1.57,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8e24504/Stuart-Holden
+2009-2010,2010,Bolton,Premier League,Tamir Cohen,ISR,MF,25,1984.0,23.2,3.0,,12.0,,,0.52,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/d1b983de/Tamir-Cohen
+2009-2010,2010,Bolton,Premier League,Vladimír Weiss,SVK,"FW,MF",19,1989.0,4.4,0.0,,1.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e17dfc7/Vladimir-Weiss
+2009-2010,2010,Bolton,Premier League,Zat Knight,ENG,DF,29,1980.0,35.0,1.0,,3.0,,,0.09,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/607efc45/Zat-Knight
+2009-2010,2010,Burnley,Premier League,Alex MacDonald,SCO,"FW,MF",19,1990.0,0.1,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/1c3a435a/Alex-MacDonald
+2009-2010,2010,Burnley,Premier League,André Bikey,CMR,"DF,MF",24,1985.0,24.2,1.0,,8.0,,,0.33,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c3ab6dd/Andre-Bikey
+2009-2010,2010,Burnley,Premier League,Brian Jensen,DEN,GK,34,1975.0,37.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6a6a1f4/Brian-Jensen
+2009-2010,2010,Burnley,Premier League,Chris Eagles,ENG,MF,23,1985.0,21.9,2.0,,25.0,,,1.14,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/92aadee9/Chris-Eagles
+2009-2010,2010,Burnley,Premier League,Chris McCann,IRL,"DF,MF",22,1987.0,5.4,0.0,,1.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6fdaa90/Chris-McCann
+2009-2010,2010,Burnley,Premier League,Christian Kalvenes,NOR,"DF,MF",32,1977.0,3.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3fc2817/Christian-Kalvenes
+2009-2010,2010,Burnley,Premier League,Clarke Carlisle,ENG,DF,29,1979.0,26.4,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4128d875/Clarke-Carlisle
+2009-2010,2010,Burnley,Premier League,Danny Fox,SCO,"DF,MF",23,1986.0,12.7,1.0,,6.0,,,0.47,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/857ec97f/Danny-Fox
+2009-2010,2010,Burnley,Premier League,David Edgar,CAN,DF,22,1987.0,2.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4815a59/David-Edgar
+2009-2010,2010,Burnley,Premier League,David Nugent,ENG,FW,24,1985.0,20.8,6.0,,21.0,,,1.01,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9b5e5bd/David-Nugent
+2009-2010,2010,Burnley,Premier League,Diego Penny,PER,GK,25,1984.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c9dc17f/Diego-Penny
+2009-2010,2010,Burnley,Premier League,Fernando Guerrero,ECU,"FW,MF",19,1989.0,0.9,0.0,,1.0,,,1.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fb561f18/Fernando-Guerrero
+2009-2010,2010,Burnley,Premier League,Frédéric Nimani,CTA,FW,20,1988.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/698e5cb8/Frederic-Nimani
+2009-2010,2010,Burnley,Premier League,Graham Alexander,SCO,"DF,MF",37,1971.0,30.4,7.0,,11.0,,,0.36,,0.09,,6.0,6.0,,,,,,,https://fbref.com/en/players/44317668/Graham-Alexander
+2009-2010,2010,Burnley,Premier League,Jack Cork,ENG,"DF,MF",20,1989.0,8.6,1.0,,5.0,,,0.58,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/74e12f1e/Jack-Cork
+2009-2010,2010,Burnley,Premier League,Joey Guðjónsson,ISL,MF,29,1980.0,3.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b79e0fde/Joey-Gudjonsson
+2009-2010,2010,Burnley,Premier League,Kevin McDonald,SCO,MF,20,1988.0,16.3,1.0,,3.0,,,0.18,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/71a08f97/Kevin-McDonald
+2009-2010,2010,Burnley,Premier League,Leon Cort,GUY,DF,29,1979.0,14.3,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/312b5891/Leon-Cort
+2009-2010,2010,Burnley,Premier League,Martin Paterson,NIR,FW,22,1987.0,15.9,4.0,,14.0,,,0.88,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/53daa1e9/Martin-Paterson
+2009-2010,2010,Burnley,Premier League,Michael Duff,NIR,DF,31,1978.0,10.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/eabdc970/Michael-Duff
+2009-2010,2010,Burnley,Premier League,Robbie Blake,ENG,"FW,MF",33,1976.0,18.3,2.0,,10.0,,,0.55,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/ddc0a1fd/Robbie-Blake
+2009-2010,2010,Burnley,Premier League,Stephen Jordan,ENG,DF,27,1982.0,22.5,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a3d94b5/Stephen-Jordan
+2009-2010,2010,Burnley,Premier League,Steven Caldwell,SCO,DF,28,1980.0,11.8,1.0,,2.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6839f68e/Steven-Caldwell
+2009-2010,2010,Burnley,Premier League,Steven Fletcher,SCO,FW,22,1987.0,31.6,8.0,,23.0,,,0.73,,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c9c3502/Steven-Fletcher
+2009-2010,2010,Burnley,Premier League,Steven Thompson,SCO,FW,30,1978.0,4.5,4.0,,4.0,,,0.9,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/20f187ba/Steven-Thompson
+2009-2010,2010,Burnley,Premier League,Tyrone Mears,JAM,DF,26,1983.0,38.0,0.0,,5.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f34d0b5/Tyrone-Mears
+2009-2010,2010,Burnley,Premier League,Wade Elliott,ENG,MF,30,1978.0,34.7,4.0,,10.0,,,0.29,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/20435992/Wade-Elliott
+2009-2010,2010,Chelsea,Premier League,Alex,BRA,DF,27,1982.0,14.1,1.0,,6.0,,,0.43,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/58721835/Alex
+2009-2010,2010,Chelsea,Premier League,Andriy Shevchenko,UKR,FW,32,1976.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/32eb0f30/Andriy-Shevchenko
+2009-2010,2010,Chelsea,Premier League,Ashley Cole,ENG,DF,28,1980.0,23.9,4.0,,8.0,,,0.33,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/be091289/Ashley-Cole
+2009-2010,2010,Chelsea,Premier League,Branislav Ivanović,SRB,DF,25,1984.0,25.0,1.0,,10.0,,,0.4,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/85f8571a/Branislav-Ivanovic
+2009-2010,2010,Chelsea,Premier League,Daniel Sturridge,ENG,"FW,MF",19,1989.0,3.3,1.0,,6.0,,,1.81,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b7ec703/Daniel-Sturridge
+2009-2010,2010,Chelsea,Premier League,Deco,POR,MF,31,1977.0,13.8,2.0,,7.0,,,0.51,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/a8a2f283/Deco
+2009-2010,2010,Chelsea,Premier League,Didier Drogba,CIV,FW,31,1978.0,30.8,29.0,,67.0,,,2.18,,0.42,,1.0,1.0,,,,,,,https://fbref.com/en/players/945dea33/Didier-Drogba
+2009-2010,2010,Chelsea,Premier League,Fabio Borini,ITA,"FW,MF",18,1991.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef5b337e/Fabio-Borini
+2009-2010,2010,Chelsea,Premier League,Florent Malouda,FRA,"FW,MF",29,1980.0,25.6,12.0,,25.0,,,0.98,,0.48,,0.0,0.0,,,,,,,https://fbref.com/en/players/6fe6d820/Florent-Malouda
+2009-2010,2010,Chelsea,Premier League,Frank Lampard,ENG,MF,31,1978.0,35.8,22.0,,53.0,,,1.48,,0.23,,10.0,11.0,,,,,,,https://fbref.com/en/players/268df6b1/Frank-Lampard
+2009-2010,2010,Chelsea,Premier League,Gaël Kakuta,COD,"FW,MF",18,1991.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b1bf5e3/Gael-Kakuta
+2009-2010,2010,Chelsea,Premier League,Henrique Hilário,POR,GK,33,1975.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0fbcbed1/Henrique-Hilario
+2009-2010,2010,Chelsea,Premier League,Jeffrey Bruma,NED,DF,17,1991.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbffc4b1/Jeffrey-Bruma
+2009-2010,2010,Chelsea,Premier League,Joe Cole,ENG,MF,27,1981.0,14.3,2.0,,11.0,,,0.77,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c2f117b/Joe-Cole
+2009-2010,2010,Chelsea,Premier League,John Obi Mikel,NGA,MF,22,1987.0,19.3,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/424d5f72/John-Obi-Mikel
+2009-2010,2010,Chelsea,Premier League,John Terry,ENG,DF,28,1980.0,36.2,2.0,,5.0,,,0.14,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/68517cfd/John-Terry
+2009-2010,2010,Chelsea,Premier League,José Bosingwa,POR,DF,26,1982.0,7.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/13dd442f/Jose-Bosingwa
+2009-2010,2010,Chelsea,Premier League,Juliano Belletti,BRA,"DF,MF",33,1976.0,5.4,0.0,,1.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a4432ca2/Juliano-Belletti
+2009-2010,2010,Chelsea,Premier League,Michael Ballack,GER,MF,32,1976.0,26.3,4.0,,12.0,,,0.46,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d1b8b6b/Michael-Ballack
+2009-2010,2010,Chelsea,Premier League,Michael Essien,GHA,"DF,MF",26,1982.0,13.3,3.0,,11.0,,,0.83,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6577282/Michael-Essien
+2009-2010,2010,Chelsea,Premier League,Nemanja Matić,SRB,MF,20,1988.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb7822d7/Nemanja-Matic
+2009-2010,2010,Chelsea,Premier League,Nicolas Anelka,FRA,FW,30,1979.0,29.9,11.0,,44.0,,,1.47,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/931ed5e9/Nicolas-Anelka
+2009-2010,2010,Chelsea,Premier League,Patrick van Aanholt,NED,DF,18,1990.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f09991f/Patrick-van-Aanholt
+2009-2010,2010,Chelsea,Premier League,Paulo Ferreira,POR,DF,30,1979.0,10.5,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ca16d65/Paulo-Ferreira
+2009-2010,2010,Chelsea,Premier League,Petr Čech,CZE,GK,27,1982.0,33.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/71672fa0/Petr-Cech
+2009-2010,2010,Chelsea,Premier League,Ricardo Carvalho,POR,DF,31,1978.0,20.5,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/57e7081e/Ricardo-Carvalho
+2009-2010,2010,Chelsea,Premier League,Ross Turnbull,ENG,GK,24,1985.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6db380ef/Ross-Turnbull
+2009-2010,2010,Chelsea,Premier League,Salomon Kalou,CIV,"FW,MF",23,1985.0,10.6,5.0,,13.0,,,1.22,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/2042d931/Salomon-Kalou
+2009-2010,2010,Chelsea,Premier League,Sam Hutchinson,ENG,"DF,MF",19,1989.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/800a3404/Sam-Hutchinson
+2009-2010,2010,Chelsea,Premier League,Yuri Zhirkov,RUS,"DF,MF",25,1983.0,10.6,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed2b33cb/Yuri-Zhirkov
+2009-2010,2010,Everton,Premier League,Dan Gosling,ENG,"DF,MF",19,1990.0,3.9,2.0,,4.0,,,1.03,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/7fec31a0/Dan-Gosling
+2009-2010,2010,Everton,Premier League,Diniyar Bilyaletdinov,RUS,MF,24,1985.0,15.9,6.0,,14.0,,,0.88,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/7e8050c6/Diniyar-Bilyaletdinov
+2009-2010,2010,Everton,Premier League,Jack Rodwell,ENG,"DF,MF",18,1991.0,18.0,2.0,,12.0,,,0.67,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/a07579ee/Jack-Rodwell
+2009-2010,2010,Everton,Premier League,James Vaughan,ENG,FW,21,1988.0,0.7,1.0,,2.0,,,2.81,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/4fb0dc59/James-Vaughan
+2009-2010,2010,Everton,Premier League,John Heitinga,NED,"DF,MF",25,1983.0,28.8,0.0,,5.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2661360d/John-Heitinga
+2009-2010,2010,Everton,Premier League,Joleon Lescott,ENG,DF,26,1982.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/62393d3b/Joleon-Lescott
+2009-2010,2010,Everton,Premier League,Jose Baxter,ENG,"FW,MF",17,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/185990eb/Jose-Baxter
+2009-2010,2010,Everton,Premier League,Joseph Yobo,NGA,DF,28,1980.0,13.1,1.0,,2.0,,,0.15,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/acd633df/Joseph-Yobo
+2009-2010,2010,Everton,Premier League,Jô,BRA,FW,22,1987.0,5.8,0.0,,4.0,,,0.69,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e47d11f8/Jo
+2009-2010,2010,Everton,Premier League,Kieran Agard,ENG,"FW,MF",19,1989.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6c9bf1c/Kieran-Agard
+2009-2010,2010,Everton,Premier League,Landon Donovan,USA,"FW,MF",27,1982.0,7.2,2.0,,4.0,,,0.56,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/594d4046/Landon-Donovan
+2009-2010,2010,Everton,Premier League,Leighton Baines,ENG,DF,24,1984.0,37.0,1.0,,11.0,,,0.3,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/b18095b6/Leighton-Baines
+2009-2010,2010,Everton,Premier League,Leon Osman,ENG,MF,28,1981.0,22.0,2.0,,10.0,,,0.46,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/a014c247/Leon-Osman
+2009-2010,2010,Everton,Premier League,Louis Saha,FRA,FW,30,1978.0,25.8,13.0,,29.0,,,1.12,,0.38,,2.0,2.0,,,,,,,https://fbref.com/en/players/7106e4fe/Louis-Saha
+2009-2010,2010,Everton,Premier League,Lucas Neill,AUS,DF,31,1978.0,10.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6cf046f/Lucas-Neill
+2009-2010,2010,Everton,Premier League,Marouane Fellaini,BEL,MF,21,1987.0,19.6,2.0,,16.0,,,0.82,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/87575fd9/Marouane-Fellaini
+2009-2010,2010,Everton,Premier League,Mikel Arteta,ESP,MF,27,1982.0,11.5,6.0,,11.0,,,0.96,,0.36,,2.0,2.0,,,,,,,https://fbref.com/en/players/d934d1e6/Mikel-Arteta
+2009-2010,2010,Everton,Premier League,Phil Jagielka,ENG,"DF,MF",26,1982.0,11.5,0.0,,5.0,,,0.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3233eefd/Phil-Jagielka
+2009-2010,2010,Everton,Premier League,Phil Neville,ENG,"DF,MF",32,1977.0,21.7,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3db5e0ec/Phil-Neville
+2009-2010,2010,Everton,Premier League,Philippe Senderos,SUI,DF,24,1985.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b1d82fc2/Philippe-Senderos
+2009-2010,2010,Everton,Premier League,Steven Pienaar,RSA,MF,27,1982.0,29.5,4.0,,18.0,,,0.61,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/8056f6e6/Steven-Pienaar
+2009-2010,2010,Everton,Premier League,Sylvain Distin,FRA,DF,31,1977.0,28.8,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/002d06bb/Sylvain-Distin
+2009-2010,2010,Everton,Premier League,Séamus Coleman,IRL,"DF,MF",20,1988.0,1.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0420d84f/Seamus-Coleman
+2009-2010,2010,Everton,Premier League,Tim Cahill,AUS,"FW,MF",29,1979.0,31.8,8.0,,35.0,,,1.1,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/e5a2dfc2/Tim-Cahill
+2009-2010,2010,Everton,Premier League,Tim Howard,USA,GK,30,1979.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c444465e/Tim-Howard
+2009-2010,2010,Everton,Premier League,Tony Hibbert,ENG,DF,28,1981.0,16.4,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c878c4bf/Tony-Hibbert
+2009-2010,2010,Everton,Premier League,Victor Anichebe,NGA,FW,21,1988.0,5.3,1.0,,5.0,,,0.94,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/4aed5c19/Victor-Anichebe
+2009-2010,2010,Everton,Premier League,Yakubu Aiyegbeni,NGA,FW,26,1982.0,12.2,5.0,,16.0,,,1.31,,0.31,,0.0,1.0,,,,,,,https://fbref.com/en/players/a1fe3f62/Yakubu-Aiyegbeni
+2009-2010,2010,Fulham,Premier League,Aaron Hughes,NIR,DF,29,1979.0,34.0,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/dccccccc/Aaron-Hughes
+2009-2010,2010,Fulham,Premier League,Andrew Johnson,ENG,FW,28,1981.0,6.6,0.0,,5.0,,,0.76,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/facd1b3e/Andrew-Johnson
+2009-2010,2010,Fulham,Premier League,Bjørn Helge Riise,NOR,MF,26,1983.0,4.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/831674a5/Bjorn-Helge-Riise
+2009-2010,2010,Fulham,Premier League,Bobby Zamora,ENG,FW,28,1981.0,24.6,8.0,,22.0,,,0.89,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ddb3563/Bobby-Zamora
+2009-2010,2010,Fulham,Premier League,Brede Hangeland,NOR,DF,28,1981.0,31.2,1.0,,3.0,,,0.1,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cbeb80c/Brede-Hangeland
+2009-2010,2010,Fulham,Premier League,Chris Baird,NIR,"DF,MF",27,1982.0,29.5,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/55fd8c81/Chris-Baird
+2009-2010,2010,Fulham,Premier League,Chris Smalling,ENG,DF,19,1989.0,9.7,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6964eb6/Chris-Smalling
+2009-2010,2010,Fulham,Premier League,Clint Dempsey,USA,"FW,MF",26,1983.0,26.6,7.0,,28.0,,,1.05,,0.21,,1.0,1.0,,,,,,,https://fbref.com/en/players/523d9de6/Clint-Dempsey
+2009-2010,2010,Fulham,Premier League,Damien Duff,IRL,"FW,MF",30,1979.0,28.2,6.0,,22.0,,,0.78,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/057a6936/Damien-Duff
+2009-2010,2010,Fulham,Premier League,Danny Murphy,ENG,MF,32,1977.0,23.7,5.0,,8.0,,,0.34,,0.25,,3.0,3.0,,,,,,,https://fbref.com/en/players/03a97c40/Danny-Murphy
+2009-2010,2010,Fulham,Premier League,David Elm,SWE,FW,26,1983.0,3.7,1.0,,4.0,,,1.08,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab595e2d/David-Elm
+2009-2010,2010,Fulham,Premier League,David Stockdale,ENG,GK,23,1985.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc168826/David-Stockdale
+2009-2010,2010,Fulham,Premier League,Dickson Etuhu,NGA,MF,27,1982.0,14.8,0.0,,3.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f04d7b6/Dickson-Etuhu
+2009-2010,2010,Fulham,Premier League,Diomansy Kamara,SEN,FW,28,1980.0,5.0,1.0,,3.0,,,0.59,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/71e8454e/Diomansy-Kamara
+2009-2010,2010,Fulham,Premier League,Eddie Johnson,USA,FW,25,1984.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3552c7f5/Eddie-Johnson
+2009-2010,2010,Fulham,Premier League,Erik Nevland,NOR,FW,31,1977.0,13.0,3.0,,9.0,,,0.69,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/57836258/Erik-Nevland
+2009-2010,2010,Fulham,Premier League,Fredrik Stoor,SWE,DF,25,1984.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/83b6d0d6/Fredrik-Stoor
+2009-2010,2010,Fulham,Premier League,John Paintsil,GHA,"DF,MF",28,1981.0,21.0,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2def72a3/John-Paintsil
+2009-2010,2010,Fulham,Premier League,Jonathan Greening,ENG,MF,30,1979.0,16.7,1.0,,2.0,,,0.12,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/892c1d7a/Jonathan-Greening
+2009-2010,2010,Fulham,Premier League,Kagisho Dikgacoi,RSA,MF,24,1984.0,6.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/701d7cac/Kagisho-Dikgacoi
+2009-2010,2010,Fulham,Premier League,Mark Schwarzer,AUS,GK,36,1972.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/da409c6f/Mark-Schwarzer
+2009-2010,2010,Fulham,Premier League,Nicky Shorey,ENG,"DF,MF",28,1981.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9665e2ea/Nicky-Shorey
+2009-2010,2010,Fulham,Premier League,Paul Konchesky,ENG,"DF,FW",28,1981.0,26.3,1.0,,2.0,,,0.08,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/941bcf75/Paul-Konchesky
+2009-2010,2010,Fulham,Premier League,Seol Ki-hyeon,KOR,"FW,MF",30,1979.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd5cfcd5/Seol-Ki-hyeon
+2009-2010,2010,Fulham,Premier League,Simon Davies,WAL,MF,29,1979.0,11.1,0.0,,4.0,,,0.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/522b6d6c/Simon-Davies
+2009-2010,2010,Fulham,Premier League,Stefano Okaka,ITA,FW,19,1989.0,5.0,2.0,,6.0,,,1.21,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/601ef102/Stefano-Okaka
+2009-2010,2010,Fulham,Premier League,Stephen Kelly,IRL,DF,25,1983.0,6.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d7dd756/Stephen-Kelly
+2009-2010,2010,Fulham,Premier League,Toni Kallio,FIN,DF,30,1978.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/270dec9e/Toni-Kallio
+2009-2010,2010,Fulham,Premier League,Zoltán Gera,HUN,MF,30,1979.0,20.8,2.0,,14.0,,,0.67,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/08bd23a0/Zoltan-Gera
+2009-2010,2010,Hull City,Premier League,Amr Zaki,EGY,FW,26,1983.0,2.5,0.0,,1.0,,,0.39,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fb1fca2e/Amr-Zaki
+2009-2010,2010,Hull City,Premier League,Andy Dawson,ENG,DF,30,1978.0,34.1,1.0,,2.0,,,0.06,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d87a80b2/Andy-Dawson
+2009-2010,2010,Hull City,Premier League,Anthony Gardner,ENG,DF,28,1980.0,24.0,0.0,,3.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f2da318/Anthony-Gardner
+2009-2010,2010,Hull City,Premier League,Bernard Mendy,FRA,"DF,FW",27,1981.0,15.5,0.0,,2.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea52a7a5/Bernard-Mendy
+2009-2010,2010,Hull City,Premier League,Boaz Myhill,WAL,GK,26,1982.0,27.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ca2d989/Boaz-Myhill
+2009-2010,2010,Hull City,Premier League,Caleb Folan,IRL,FW,26,1982.0,6.3,2.0,,5.0,,,0.8,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/bc0bc597/Caleb-Folan
+2009-2010,2010,Hull City,Premier League,Craig Fagan,ENG,"FW,MF",26,1982.0,20.3,2.0,,4.0,,,0.2,,0.25,,1.0,1.0,,,,,,,https://fbref.com/en/players/26d9e452/Craig-Fagan
+2009-2010,2010,Hull City,Premier League,Daniel Cousin,GAB,FW,32,1977.0,0.9,0.0,,1.0,,,1.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c666c11f/Daniel-Cousin
+2009-2010,2010,Hull City,Premier League,Dean Marney,ENG,MF,25,1984.0,13.5,1.0,,5.0,,,0.37,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/b3379356/Dean-Marney
+2009-2010,2010,Hull City,Premier League,George Boateng,NED,MF,33,1975.0,24.8,1.0,,4.0,,,0.16,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/a44a9f65/George-Boateng
+2009-2010,2010,Hull City,Premier League,Geovanni,BRA,"FW,MF",29,1980.0,17.1,3.0,,13.0,,,0.76,,0.23,,0.0,1.0,,,,,,,https://fbref.com/en/players/ffeaaebe/Geovanni
+2009-2010,2010,Hull City,Premier League,Ibrahima Sonko,SEN,DF,28,1981.0,9.0,0.0,,2.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e7c36d0/Ibrahima-Sonko
+2009-2010,2010,Hull City,Premier League,Jan Vennegoor of Hesselink,NED,FW,30,1978.0,16.5,3.0,,9.0,,,0.54,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/13a250bb/Jan-Vennegoor-of-Hesselink
+2009-2010,2010,Hull City,Premier League,Jimmy Bullard,ENG,MF,30,1978.0,11.7,4.0,,10.0,,,0.86,,0.0,,4.0,5.0,,,,,,,https://fbref.com/en/players/d46ae0c2/Jimmy-Bullard
+2009-2010,2010,Hull City,Premier League,Jozy Altidore,USA,FW,19,1989.0,16.2,1.0,,10.0,,,0.62,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/8db8ad1e/Jozy-Altidore
+2009-2010,2010,Hull City,Premier League,Kamel Ghilas,ALG,FW,25,1984.0,6.5,1.0,,4.0,,,0.61,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b144fc2/Kamel-Ghilas
+2009-2010,2010,Hull City,Premier League,Kamil Zayatte,GUI,"DF,MF",24,1985.0,20.8,2.0,,3.0,,,0.14,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/1914aaad/Kamil-Zayatte
+2009-2010,2010,Hull City,Premier League,Kevin Kilbane,IRL,"DF,MF",32,1977.0,15.1,1.0,,4.0,,,0.27,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/56cf4517/Kevin-Kilbane
+2009-2010,2010,Hull City,Premier League,Liam Cooper,SCO,DF,17,1991.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc64b8b3/Liam-Cooper
+2009-2010,2010,Hull City,Premier League,Mark Cullen,ENG,FW,17,1992.0,2.2,1.0,,1.0,,,0.46,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6f5f773/Mark-Cullen
+2009-2010,2010,Hull City,Premier League,Matt Duke,ENG,GK,32,1977.0,11.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/752fc876/Matt-Duke
+2009-2010,2010,Hull City,Premier League,Michael Turner,ENG,DF,25,1983.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/422a65eb/Michael-Turner
+2009-2010,2010,Hull City,Premier League,Nick Barmby,ENG,"FW,MF",35,1974.0,8.4,0.0,,6.0,,,0.71,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4af0a400/Nick-Barmby
+2009-2010,2010,Hull City,Premier League,Paul McShane,IRL,DF,23,1986.0,25.5,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5785993d/Paul-McShane
+2009-2010,2010,Hull City,Premier League,Richard Garcia,AUS,"FW,MF",27,1981.0,12.2,0.0,,5.0,,,0.41,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3ae2db4/Richard-Garcia
+2009-2010,2010,Hull City,Premier League,Seyi Olofinjana,NGA,MF,29,1980.0,12.6,1.0,,6.0,,,0.47,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9ad4d20/Seyi-Olofinjana
+2009-2010,2010,Hull City,Premier League,Stephen Hunt,IRL,"FW,MF",27,1981.0,25.7,6.0,,13.0,,,0.51,,0.38,,1.0,1.0,,,,,,,https://fbref.com/en/players/51ac7604/Stephen-Hunt
+2009-2010,2010,Hull City,Premier League,Steven Mouyokolo,CGO,DF,22,1987.0,18.6,1.0,,2.0,,,0.11,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d60be73/Steven-Mouyokolo
+2009-2010,2010,Hull City,Premier League,Tom Cairney,SCO,MF,18,1991.0,10.0,1.0,,2.0,,,0.2,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/a8748947/Tom-Cairney
+2009-2010,2010,Hull City,Premier League,Will Atkinson,ENG,MF,20,1988.0,2.0,1.0,,2.0,,,1.0,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/a16b77f1/Will-Atkinson
+2009-2010,2010,Liverpool,Premier League,Albert Riera,ESP,"DF,FW",27,1982.0,7.2,0.0,,4.0,,,0.56,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3a0a5056/Albert-Riera
+2009-2010,2010,Liverpool,Premier League,Alberto Aquilani,ITA,MF,25,1984.0,9.1,1.0,,7.0,,,0.77,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad340e17/Alberto-Aquilani
+2009-2010,2010,Liverpool,Premier League,Andrea Dossena,ITA,"DF,MF",27,1981.0,0.6,0.0,,1.0,,,1.67,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ae59b9c/Andrea-Dossena
+2009-2010,2010,Liverpool,Premier League,Andriy Voronin,UKR,"FW,MF",30,1979.0,2.3,0.0,,3.0,,,1.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0404459/Andriy-Voronin
+2009-2010,2010,Liverpool,Premier League,Daniel Agger,DEN,DF,24,1984.0,22.0,0.0,,3.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1ea4af0/Daniel-Agger
+2009-2010,2010,Liverpool,Premier League,Daniel Ayala,ESP,DF,18,1990.0,2.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/302560a0/Daniel-Ayala
+2009-2010,2010,Liverpool,Premier League,Daniel Pacheco,ESP,"FW,MF",18,1991.0,0.5,0.0,,2.0,,,3.83,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b2a4b8d/Daniel-Pacheco
+2009-2010,2010,Liverpool,Premier League,David N'Gog,FRA,FW,20,1989.0,11.4,5.0,,13.0,,,1.14,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/beec2968/David-NGog
+2009-2010,2010,Liverpool,Premier League,Dirk Kuyt,NED,"DF,FW",29,1980.0,33.4,9.0,,32.0,,,0.96,,0.25,,1.0,1.0,,,,,,,https://fbref.com/en/players/cd53ecf4/Dirk-Kuyt
+2009-2010,2010,Liverpool,Premier League,Emiliano Insúa,ARG,DF,20,1989.0,30.2,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3cccffe/Emiliano-Insua
+2009-2010,2010,Liverpool,Premier League,Fernando Torres,ESP,FW,25,1984.0,18.9,18.0,,34.0,,,1.8,,0.53,,0.0,0.0,,,,,,,https://fbref.com/en/players/bdf7b97d/Fernando-Torres
+2009-2010,2010,Liverpool,Premier League,Fábio Aurélio,BRA,"DF,MF",29,1979.0,7.3,0.0,,3.0,,,0.41,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/68f0ce09/Fabio-Aurelio
+2009-2010,2010,Liverpool,Premier League,Glen Johnson,ENG,DF,24,1984.0,23.7,3.0,,8.0,,,0.34,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cceca90/Glen-Johnson
+2009-2010,2010,Liverpool,Premier League,Jack Robinson,ENG,DF,15,1993.0,0.0,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/7399c7a8/Jack-Robinson
+2009-2010,2010,Liverpool,Premier League,Jamie Carragher,ENG,"DF,MF",31,1978.0,36.1,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0ebce19/Jamie-Carragher
+2009-2010,2010,Liverpool,Premier League,Javier Mascherano,ARG,"DF,MF",25,1984.0,30.6,0.0,,7.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5070881b/Javier-Mascherano
+2009-2010,2010,Liverpool,Premier League,Jay Spearing,ENG,MF,20,1988.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f26579f5/Jay-Spearing
+2009-2010,2010,Liverpool,Premier League,Lucas Leiva,BRA,MF,22,1987.0,31.6,0.0,,6.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c78b5ed/Lucas-Leiva
+2009-2010,2010,Liverpool,Premier League,Martin Kelly,ENG,"DF,MF",19,1990.0,0.2,0.0,,1.0,,,4.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7492450/Martin-Kelly
+2009-2010,2010,Liverpool,Premier League,Martin Škrtel,SVK,DF,24,1984.0,15.7,1.0,,3.0,,,0.19,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/defb905a/Martin-Skrtel
+2009-2010,2010,Liverpool,Premier League,Maxi Rodríguez,ARG,"FW,MF",28,1981.0,13.4,1.0,,6.0,,,0.45,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f06b1e0/Maxi-Rodriguez
+2009-2010,2010,Liverpool,Premier League,Nabil El Zhar,MAR,"FW,MF",22,1986.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/37f96552/Nabil-El-Zhar
+2009-2010,2010,Liverpool,Premier League,Nathan Eccleston,ENG,FW,18,1990.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d83b302/Nathan-Eccleston
+2009-2010,2010,Liverpool,Premier League,Pepe Reina,ESP,GK,26,1982.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e358587b/Pepe-Reina
+2009-2010,2010,Liverpool,Premier League,Philipp Degen,SUI,"DF,FW",26,1983.0,3.7,0.0,,1.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/910443f6/Philipp-Degen
+2009-2010,2010,Liverpool,Premier League,Ryan Babel,NED,"FW,MF",22,1986.0,10.7,4.0,,8.0,,,0.75,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6438d426/Ryan-Babel
+2009-2010,2010,Liverpool,Premier League,Sotirios Kyrgiakos,GRE,DF,30,1979.0,13.3,1.0,,3.0,,,0.23,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/2bc82fdc/Sotirios-Kyrgiakos
+2009-2010,2010,Liverpool,Premier League,Stephen Darby,ENG,DF,20,1988.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f2909779/Stephen-Darby
+2009-2010,2010,Liverpool,Premier League,Steven Gerrard,ENG,MF,29,1980.0,31.6,9.0,,30.0,,,0.95,,0.23,,2.0,2.0,,,,,,,https://fbref.com/en/players/caeb5442/Steven-Gerrard
+2009-2010,2010,Liverpool,Premier League,Yossi Benayoun,ISR,MF,29,1980.0,20.5,6.0,,14.0,,,0.68,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/8414bb13/Yossi-Benayoun
+2009-2010,2010,Manchester City,Premier League,Abdisalam Ibrahim,NOR,"DF,MF",18,1991.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/477bc5db/Abdisalam-Ibrahim
+2009-2010,2010,Manchester City,Premier League,Adam Johnson,ENG,MF,22,1987.0,13.0,1.0,,4.0,,,0.31,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ba61951/Adam-Johnson
+2009-2010,2010,Manchester City,Premier League,Alex Nimely,ENG,FW,18,1991.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e5597a4d/Alex-Nimely
+2009-2010,2010,Manchester City,Premier League,Benjani Mwaruwari,ZIM,FW,30,1978.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9fc277ee/Benjani-Mwaruwari
+2009-2010,2010,Manchester City,Premier League,Carlos Tevez,ARG,"FW,MF",25,1984.0,31.8,23.0,,58.0,,,1.82,,0.31,,5.0,5.0,,,,,,,https://fbref.com/en/players/c1a26d43/Carlos-Tevez
+2009-2010,2010,Manchester City,Premier League,Craig Bellamy,WAL,FW,30,1979.0,26.4,10.0,,28.0,,,1.06,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/b9eae55b/Craig-Bellamy
+2009-2010,2010,Manchester City,Premier League,Dedryck Boyata,BEL,DF,18,1990.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c473e12/Dedryck-Boyata
+2009-2010,2010,Manchester City,Premier League,Emmanuel Adebayor,TOG,FW,25,1984.0,24.5,14.0,,29.0,,,1.18,,0.48,,0.0,0.0,,,,,,,https://fbref.com/en/players/936d9e3e/Emmanuel-Adebayor
+2009-2010,2010,Manchester City,Premier League,Gareth Barry,ENG,MF,28,1981.0,33.3,2.0,,7.0,,,0.21,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/7dbbe367/Gareth-Barry
+2009-2010,2010,Manchester City,Premier League,Greg Cunningham,IRL,"DF,MF",18,1991.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc10b26c/Greg-Cunningham
+2009-2010,2010,Manchester City,Premier League,Gunnar Nielsen,FRO,GK,22,1986.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/72997b6e/Gunnar-Nielsen
+2009-2010,2010,Manchester City,Premier League,Javier Garrido,ESP,DF,24,1985.0,7.0,1.0,,1.0,,,0.14,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b142ce5/Javier-Garrido
+2009-2010,2010,Manchester City,Premier League,Joleon Lescott,ENG,DF,26,1982.0,17.4,1.0,,2.0,,,0.11,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/62393d3b/Joleon-Lescott
+2009-2010,2010,Manchester City,Premier League,Kolo Touré,CIV,DF,28,1981.0,30.1,1.0,,6.0,,,0.2,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/3301c9f4/Kolo-Toure
+2009-2010,2010,Manchester City,Premier League,Martin Petrov,BUL,"FW,MF",30,1979.0,8.1,4.0,,10.0,,,1.24,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/011360ce/Martin-Petrov
+2009-2010,2010,Manchester City,Premier League,Micah Richards,ENG,DF,21,1988.0,18.3,3.0,,6.0,,,0.33,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff87875a/Micah-Richards
+2009-2010,2010,Manchester City,Premier League,Michael Johnson,ENG,MF,21,1988.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b44ee3cd/Michael-Johnson
+2009-2010,2010,Manchester City,Premier League,Márton Fülöp,HUN,GK,26,1983.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3267fa3b/Marton-Fulop
+2009-2010,2010,Manchester City,Premier League,Nedum Onuoha,ENG,DF,22,1986.0,6.4,1.0,,1.0,,,0.16,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b28a0b5a/Nedum-Onuoha
+2009-2010,2010,Manchester City,Premier League,Nigel de Jong,NED,MF,24,1984.0,29.2,0.0,,5.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0e209bc/Nigel-de-Jong
+2009-2010,2010,Manchester City,Premier League,Pablo Zabaleta,ARG,"DF,MF",24,1985.0,23.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6813ac34/Pablo-Zabaleta
+2009-2010,2010,Manchester City,Premier League,Patrick Vieira,FRA,MF,33,1976.0,9.1,1.0,,4.0,,,0.44,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/f90f1086/Patrick-Vieira
+2009-2010,2010,Manchester City,Premier League,Richard Dunne,IRL,DF,29,1979.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cbc015d/Richard-Dunne
+2009-2010,2010,Manchester City,Premier League,Robinho,BRA,"FW,MF",25,1984.0,6.0,0.0,,8.0,,,1.34,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f034613c/Robinho
+2009-2010,2010,Manchester City,Premier League,Roque Santa Cruz,PAR,FW,27,1981.0,7.2,3.0,,7.0,,,0.97,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f2107eb/Roque-Santa-Cruz
+2009-2010,2010,Manchester City,Premier League,Shaun Wright-Phillips,ENG,"FW,MF",27,1981.0,19.5,4.0,,11.0,,,0.57,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1e0b05f/Shaun-Wright-Phillips
+2009-2010,2010,Manchester City,Premier League,Shay Given,IRL,GK,33,1976.0,34.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0db918ff/Shay-Given
+2009-2010,2010,Manchester City,Premier League,Stephen Ireland,IRL,MF,22,1986.0,16.1,2.0,,5.0,,,0.31,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/bcf30f17/Stephen-Ireland
+2009-2010,2010,Manchester City,Premier League,Sylvinho,BRA,DF,35,1974.0,5.4,0.0,,1.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b46e497d/Sylvinho
+2009-2010,2010,Manchester City,Premier League,Vincent Kompany,BEL,DF,23,1986.0,21.3,2.0,,2.0,,,0.09,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2bff301/Vincent-Kompany
+2009-2010,2010,Manchester City,Premier League,Wayne Bridge,ENG,DF,28,1980.0,21.0,0.0,,4.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/86b982bc/Wayne-Bridge
+2009-2010,2010,Manchester Utd,Premier League,Anderson,BRA,MF,21,1988.0,9.5,1.0,,3.0,,,0.31,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ffcbeb74/Anderson
+2009-2010,2010,Manchester Utd,Premier League,Antonio Valencia,ECU,"DF,MF",23,1985.0,29.0,5.0,,16.0,,,0.55,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/08aa17d0/Antonio-Valencia
+2009-2010,2010,Manchester Utd,Premier League,Ben Foster,ENG,GK,26,1983.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0b3ceb9/Ben-Foster
+2009-2010,2010,Manchester Utd,Premier League,Danny Welbeck,ENG,"FW,MF",18,1990.0,1.6,0.0,,2.0,,,1.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce5143da/Danny-Welbeck
+2009-2010,2010,Manchester Utd,Premier League,Darren Fletcher,SCO,MF,25,1984.0,28.5,4.0,,12.0,,,0.42,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/184e4970/Darren-Fletcher
+2009-2010,2010,Manchester Utd,Premier League,Darron Gibson,IRL,MF,21,1987.0,6.6,2.0,,12.0,,,1.82,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0e72e1c/Darron-Gibson
+2009-2010,2010,Manchester Utd,Premier League,Dimitar Berbatov,BUL,FW,28,1981.0,23.3,12.0,,39.0,,,1.68,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5781978/Dimitar-Berbatov
+2009-2010,2010,Manchester Utd,Premier League,Edwin van der Sar,NED,GK,38,1970.0,21.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/98ee8a67/Edwin-van-der-Sar
+2009-2010,2010,Manchester Utd,Premier League,Federico Macheda,ITA,FW,17,1991.0,1.5,1.0,,1.0,,,0.68,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e14daddc/Federico-Macheda
+2009-2010,2010,Manchester Utd,Premier League,Fábio,BRA,DF,19,1990.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bc7b4580/Fabio
+2009-2010,2010,Manchester Utd,Premier League,Gabriel Obertan,FRA,"FW,MF",20,1989.0,1.9,0.0,,2.0,,,1.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/adc264a8/Gabriel-Obertan
+2009-2010,2010,Manchester Utd,Premier League,Gary Neville,ENG,DF,34,1975.0,15.0,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b013e33/Gary-Neville
+2009-2010,2010,Manchester Utd,Premier League,John O'Shea,IRL,"DF,MF",28,1981.0,12.4,1.0,,1.0,,,0.08,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c1f4685/John-OShea
+2009-2010,2010,Manchester Utd,Premier League,Jonny Evans,NIR,DF,21,1988.0,17.6,0.0,,5.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f8fcd2a5/Jonny-Evans
+2009-2010,2010,Manchester Utd,Premier League,Mame Biram Diouf,SEN,"FW,MF",21,1987.0,1.0,1.0,,1.0,,,0.96,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f4f3e49/Mame-Biram-Diouf
+2009-2010,2010,Manchester Utd,Premier League,Michael Carrick,ENG,MF,28,1981.0,23.5,2.0,,12.0,,,0.51,,0.17,,0.0,1.0,,,,,,,https://fbref.com/en/players/ab7263c1/Michael-Carrick
+2009-2010,2010,Manchester Utd,Premier League,Michael Owen,ENG,FW,29,1979.0,6.7,3.0,,8.0,,,1.2,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/88b3f52c/Michael-Owen
+2009-2010,2010,Manchester Utd,Premier League,Nani,POR,"FW,MF",22,1986.0,17.6,3.0,,22.0,,,1.25,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/15e9c7e6/Nani
+2009-2010,2010,Manchester Utd,Premier League,Nemanja Vidić,SRB,DF,27,1981.0,23.4,1.0,,4.0,,,0.17,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b30b37e/Nemanja-Vidic
+2009-2010,2010,Manchester Utd,Premier League,Owen Hargreaves,ENG,MF,28,1981.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b2b5b86/Owen-Hargreaves
+2009-2010,2010,Manchester Utd,Premier League,Park Ji-sung,KOR,MF,28,1981.0,10.8,3.0,,6.0,,,0.56,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/3de4cb30/Park-Ji-sung
+2009-2010,2010,Manchester Utd,Premier League,Patrice Evra,FRA,DF,28,1981.0,36.5,0.0,,8.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/51a3caf1/Patrice-Evra
+2009-2010,2010,Manchester Utd,Premier League,Paul Scholes,ENG,MF,34,1974.0,21.6,3.0,,8.0,,,0.37,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/24a3a72c/Paul-Scholes
+2009-2010,2010,Manchester Utd,Premier League,Rafael,BRA,"DF,MF",19,1990.0,7.6,1.0,,2.0,,,0.26,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a1f2e1c/Rafael
+2009-2010,2010,Manchester Utd,Premier League,Rio Ferdinand,ENG,DF,30,1978.0,12.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/52465662/Rio-Ferdinand
+2009-2010,2010,Manchester Utd,Premier League,Ritchie De Laet,BEL,DF,20,1988.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc234f98/Ritchie-De-Laet
+2009-2010,2010,Manchester Utd,Premier League,Ryan Giggs,WAL,"FW,MF",35,1973.0,20.1,5.0,,18.0,,,0.9,,0.17,,2.0,2.0,,,,,,,https://fbref.com/en/players/561de8d0/Ryan-Giggs
+2009-2010,2010,Manchester Utd,Premier League,Tomasz Kuszczak,POL,GK,27,1982.0,8.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a924380b/Tomasz-Kuszczak
+2009-2010,2010,Manchester Utd,Premier League,Wayne Rooney,ENG,"FW,MF",23,1985.0,30.3,26.0,,61.0,,,2.01,,0.36,,4.0,5.0,,,,,,,https://fbref.com/en/players/f07be45a/Wayne-Rooney
+2009-2010,2010,Manchester Utd,Premier League,Wes Brown,ENG,DF,29,1979.0,17.5,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/659ccc97/Wes-Brown
+2009-2010,2010,Portsmouth,Premier League,Aaron Mokoena,RSA,"DF,MF",28,1980.0,19.1,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8eedd90f/Aaron-Mokoena
+2009-2010,2010,Portsmouth,Premier League,Angelos Basinas,GRE,MF,33,1976.0,8.6,0.0,,2.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d9168da/Angelos-Basinas
+2009-2010,2010,Portsmouth,Premier League,Anthony Vanden Borre,BEL,"DF,MF",21,1987.0,14.8,0.0,,3.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d31e0c1/Anthony-Vanden-Borre
+2009-2010,2010,Portsmouth,Premier League,Aruna Dindane,CIV,FW,28,1980.0,16.4,8.0,,18.0,,,1.1,,0.39,,1.0,2.0,,,,,,,https://fbref.com/en/players/80d687ee/Aruna-Dindane
+2009-2010,2010,Portsmouth,Premier League,Asmir Begović,BIH,GK,22,1987.0,8.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b4de647/Asmir-Begovic
+2009-2010,2010,Portsmouth,Premier League,Danny Webber,ENG,FW,27,1981.0,5.3,1.0,,2.0,,,0.38,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/046789e9/Danny-Webber
+2009-2010,2010,Portsmouth,Premier League,David James,ENG,GK,38,1970.0,24.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/86841dfb/David-James
+2009-2010,2010,Portsmouth,Premier League,David Nugent,ENG,FW,24,1985.0,0.3,0.0,,1.0,,,2.9,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9b5e5bd/David-Nugent
+2009-2010,2010,Portsmouth,Premier League,Frédéric Piquionne,FRA,FW,30,1978.0,25.3,5.0,,24.0,,,0.95,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/62f579c5/Frederic-Piquionne
+2009-2010,2010,Portsmouth,Premier League,Hassan Yebda,ALG,MF,25,1984.0,14.2,2.0,,8.0,,,0.56,,0.13,,1.0,1.0,,,,,,,https://fbref.com/en/players/4907d688/Hassan-Yebda
+2009-2010,2010,Portsmouth,Premier League,Hayden Mullins,ENG,MF,30,1979.0,14.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e5ae692/Hayden-Mullins
+2009-2010,2010,Portsmouth,Premier League,Hermann Hreiðarsson,ISL,DF,35,1974.0,15.7,1.0,,2.0,,,0.13,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/18e3787e/Hermann-Hreidarsson
+2009-2010,2010,Portsmouth,Premier League,Jamie Ashdown,ENG,GK,28,1980.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f056348/Jamie-Ashdown
+2009-2010,2010,Portsmouth,Premier League,Jamie O'Hara,ENG,MF,22,1986.0,25.0,2.0,,22.0,,,0.88,,0.09,,0.0,1.0,,,,,,,https://fbref.com/en/players/7578d85c/Jamie-OHara
+2009-2010,2010,Portsmouth,Premier League,Joel Ward,ENG,"DF,MF",19,1989.0,1.6,0.0,,1.0,,,0.62,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a7ff278/Joel-Ward
+2009-2010,2010,Portsmouth,Premier League,John Utaka,NGA,"FW,MF",27,1982.0,11.7,1.0,,6.0,,,0.51,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f0d78f4/John-Utaka
+2009-2010,2010,Portsmouth,Premier League,Kevin-Prince Boateng,GHA,"FW,MF",22,1987.0,20.5,3.0,,18.0,,,0.88,,0.11,,1.0,2.0,,,,,,,https://fbref.com/en/players/f4ec4fd0/Kevin-Prince-Boateng
+2009-2010,2010,Portsmouth,Premier League,Lennard Sowah,GHA,DF,16,1992.0,3.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c06c0ae7/Lennard-Sowah
+2009-2010,2010,Portsmouth,Premier League,Marc Wilson,IRL,"DF,MF",21,1987.0,26.8,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c325c010/Marc-Wilson
+2009-2010,2010,Portsmouth,Premier League,Matt Ritchie,SCO,"DF,MF",19,1989.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/71ef519e/Matt-Ritchie
+2009-2010,2010,Portsmouth,Premier League,Michael Brown,ENG,MF,32,1977.0,21.4,2.0,,6.0,,,0.28,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/85543572/Michael-Brown
+2009-2010,2010,Portsmouth,Premier League,Nadir Belhadj,ALG,"DF,MF",27,1982.0,16.3,3.0,,8.0,,,0.49,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/2288ed6f/Nadir-Belhadj
+2009-2010,2010,Portsmouth,Premier League,Niko Kranjčar,CRO,MF,24,1984.0,4.0,0.0,,3.0,,,0.75,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/403d2184/Niko-Kranjcar
+2009-2010,2010,Portsmouth,Premier League,Nwankwo Kanu,NGA,FW,32,1976.0,9.3,2.0,,3.0,,,0.32,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/12578cde/Nwankwo-Kanu
+2009-2010,2010,Portsmouth,Premier League,Papa Bouba Diop,SEN,"DF,MF",31,1978.0,7.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7994a7f9/Papa-Bouba-Diop
+2009-2010,2010,Portsmouth,Premier League,Quincy Owusu-Abeyie,GHA,"FW,MF",23,1986.0,4.0,0.0,,4.0,,,1.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1d1f404/Quincy-Owusu-Abeyie
+2009-2010,2010,Portsmouth,Premier League,Ricardo Rocha,POR,DF,30,1978.0,8.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a3b9b2e/Ricardo-Rocha
+2009-2010,2010,Portsmouth,Premier League,Richard Hughes,SCO,MF,30,1979.0,8.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ff95c96/Richard-Hughes
+2009-2010,2010,Portsmouth,Premier League,Steve Finnan,IRL,DF,33,1976.0,20.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5596a89f/Steve-Finnan
+2009-2010,2010,Portsmouth,Premier League,Sylvain Distin,FRA,DF,31,1977.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/002d06bb/Sylvain-Distin
+2009-2010,2010,Portsmouth,Premier League,Tal Ben Haim,ISR,DF,27,1982.0,21.3,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2277a390/Tal-Ben-Haim
+2009-2010,2010,Portsmouth,Premier League,Tommy Smith,ENG,"FW,MF",29,1980.0,11.3,1.0,,5.0,,,0.44,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/066be641/Tommy-Smith
+2009-2010,2010,Portsmouth,Premier League,Younès Kaboul,FRA,DF,23,1986.0,19.0,3.0,,8.0,,,0.42,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/3680d723/Younes-Kaboul
+2009-2010,2010,Stoke City,Premier League,Abdoulaye Faye,SEN,"DF,MF",31,1978.0,26.4,2.0,,5.0,,,0.19,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/99df1bff/Abdoulaye-Faye
+2009-2010,2010,Stoke City,Premier League,Andy Wilkinson,ENG,DF,24,1984.0,22.7,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9aca56d3/Andy-Wilkinson
+2009-2010,2010,Stoke City,Premier League,Asmir Begović,BIH,GK,22,1987.0,3.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b4de647/Asmir-Begovic
+2009-2010,2010,Stoke City,Premier League,Danny Collins,WAL,DF,28,1980.0,23.1,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b89cd819/Danny-Collins
+2009-2010,2010,Stoke City,Premier League,Danny Higginbotham,GIB,DF,30,1978.0,22.2,1.0,,4.0,,,0.18,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/688135a1/Danny-Higginbotham
+2009-2010,2010,Stoke City,Premier League,Danny Pugh,ENG,"DF,MF",26,1982.0,2.1,1.0,,3.0,,,1.45,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f60e79c/Danny-Pugh
+2009-2010,2010,Stoke City,Premier League,Dave Kitson,ENG,FW,29,1980.0,10.3,3.0,,7.0,,,0.68,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/53c758b9/Dave-Kitson
+2009-2010,2010,Stoke City,Premier League,Dean Whitehead,ENG,"DF,MF",27,1982.0,32.2,0.0,,5.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a32204c9/Dean-Whitehead
+2009-2010,2010,Stoke City,Premier League,Glenn Whelan,IRL,MF,25,1984.0,26.2,2.0,,5.0,,,0.19,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/d5bd56a5/Glenn-Whelan
+2009-2010,2010,Stoke City,Premier League,James Beattie,ENG,FW,31,1978.0,8.9,2.0,,11.0,,,1.23,,0.09,,1.0,1.0,,,,,,,https://fbref.com/en/players/7c881089/James-Beattie
+2009-2010,2010,Stoke City,Premier League,Liam Lawrence,IRL,MF,27,1981.0,15.4,1.0,,8.0,,,0.52,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/60727f47/Liam-Lawrence
+2009-2010,2010,Stoke City,Premier League,Louis Moult,ENG,FW,17,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/240267a4/Louis-Moult
+2009-2010,2010,Stoke City,Premier League,Mamady Sidibé,MLI,FW,29,1979.0,16.9,2.0,,5.0,,,0.3,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4fe1d3a/Mamady-Sidibe
+2009-2010,2010,Stoke City,Premier League,Matthew Etherington,ENG,MF,27,1981.0,32.1,5.0,,8.0,,,0.25,,0.5,,1.0,1.0,,,,,,,https://fbref.com/en/players/ef616df9/Matthew-Etherington
+2009-2010,2010,Stoke City,Premier League,Ricardo Fuller,JAM,FW,29,1979.0,24.9,3.0,,26.0,,,1.05,,0.12,,0.0,0.0,,,,,,,https://fbref.com/en/players/c764fa54/Ricardo-Fuller
+2009-2010,2010,Stoke City,Premier League,Richard Cresswell,ENG,FW,31,1977.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2feffa68/Richard-Cresswell
+2009-2010,2010,Stoke City,Premier League,Robert Huth,GER,DF,24,1984.0,30.5,3.0,,6.0,,,0.2,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/0bd1ea64/Robert-Huth
+2009-2010,2010,Stoke City,Premier League,Rory Delap,IRL,MF,33,1976.0,32.0,0.0,,4.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b0dac73/Rory-Delap
+2009-2010,2010,Stoke City,Premier League,Ryan Shawcross,ENG,DF,21,1987.0,27.2,2.0,,6.0,,,0.22,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/285a3d44/Ryan-Shawcross
+2009-2010,2010,Stoke City,Premier League,Salif Diao,SEN,MF,32,1977.0,10.5,1.0,,1.0,,,0.1,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/acc326da/Salif-Diao
+2009-2010,2010,Stoke City,Premier League,Steve Simonsen,ENG,GK,30,1979.0,2.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b37c3eea/Steve-Simonsen
+2009-2010,2010,Stoke City,Premier League,Thomas Sørensen,DEN,GK,33,1976.0,31.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/31d82fec/Thomas-Sorensen
+2009-2010,2010,Stoke City,Premier League,Tuncay Şanlı,TUR,"FW,MF",27,1982.0,14.3,4.0,,13.0,,,0.91,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/e7a2dc67/Tuncay-Sanli
+2009-2010,2010,Sunderland,Premier League,Alan Hutton,SCO,DF,24,1984.0,10.5,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/688ae34c/Alan-Hutton
+2009-2010,2010,Sunderland,Premier League,Andy Reid,IRL,MF,27,1982.0,18.3,2.0,,8.0,,,0.44,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c4c0cf8/Andy-Reid
+2009-2010,2010,Sunderland,Premier League,Anton Ferdinand,ENG,DF,24,1985.0,19.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d1891093/Anton-Ferdinand
+2009-2010,2010,Sunderland,Premier League,Benjani Mwaruwari,ZIM,FW,30,1978.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9fc277ee/Benjani-Mwaruwari
+2009-2010,2010,Sunderland,Premier League,Boudewijn Zenden,NED,"DF,FW",32,1976.0,5.8,2.0,,8.0,,,1.37,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e27a622/Boudewijn-Zenden
+2009-2010,2010,Sunderland,Premier League,Craig Gordon,SCO,GK,26,1982.0,25.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b15780e3/Craig-Gordon
+2009-2010,2010,Sunderland,Premier League,Danny Collins,WAL,DF,28,1980.0,3.0,0.0,,1.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b89cd819/Danny-Collins
+2009-2010,2010,Sunderland,Premier League,Darren Bent,ENG,FW,25,1984.0,37.6,24.0,,53.0,,,1.41,,0.36,,5.0,8.0,,,,,,,https://fbref.com/en/players/fe97f10b/Darren-Bent
+2009-2010,2010,Sunderland,Premier League,Daryl Murphy,IRL,"FW,MF",26,1983.0,1.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac99973f/Daryl-Murphy
+2009-2010,2010,Sunderland,Premier League,David Healy,NIR,FW,29,1979.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c757265f/David-Healy
+2009-2010,2010,Sunderland,Premier League,David Meyler,IRL,MF,20,1989.0,8.1,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ea6417a/David-Meyler
+2009-2010,2010,Sunderland,Premier League,Fraizer Campbell,ENG,FW,21,1987.0,21.3,4.0,,10.0,,,0.47,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/81d63375/Fraizer-Campbell
+2009-2010,2010,Sunderland,Premier League,George McCartney,NIR,DF,28,1981.0,19.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6c4946d/George-McCartney
+2009-2010,2010,Sunderland,Premier League,Grant Leadbitter,ENG,MF,23,1986.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/516f7fc1/Grant-Leadbitter
+2009-2010,2010,Sunderland,Premier League,Jack Colback,ENG,"DF,MF",19,1989.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/963a9201/Jack-Colback
+2009-2010,2010,Sunderland,Premier League,John Mensah,GHA,DF,26,1982.0,11.8,1.0,,2.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/142ed694/John-Mensah
+2009-2010,2010,Sunderland,Premier League,Jordan Henderson,ENG,MF,19,1990.0,24.3,1.0,,8.0,,,0.33,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/935e6b8f/Jordan-Henderson
+2009-2010,2010,Sunderland,Premier League,Kenwyne Jones,TRI,FW,24,1984.0,24.2,9.0,,28.0,,,1.15,,0.29,,1.0,1.0,,,,,,,https://fbref.com/en/players/5f3b634e/Kenwyne-Jones
+2009-2010,2010,Sunderland,Premier League,Kieran Richardson,ENG,"DF,MF",24,1984.0,26.8,1.0,,6.0,,,0.22,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2bf40b4/Kieran-Richardson
+2009-2010,2010,Sunderland,Premier League,Lee Cattermole,ENG,MF,21,1988.0,16.6,0.0,,2.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/538e77d5/Lee-Cattermole
+2009-2010,2010,Sunderland,Premier League,Lorik Cana,ALB,"DF,MF",26,1983.0,28.9,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/01ceeb0f/Lorik-Cana
+2009-2010,2010,Sunderland,Premier League,Matthew Kilgallon,ENG,DF,25,1984.0,6.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c6a3c44/Matthew-Kilgallon
+2009-2010,2010,Sunderland,Premier League,Michael Turner,ENG,DF,25,1983.0,28.3,1.0,,5.0,,,0.18,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/422a65eb/Michael-Turner
+2009-2010,2010,Sunderland,Premier League,Márton Fülöp,HUN,GK,26,1983.0,12.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3267fa3b/Marton-Fulop
+2009-2010,2010,Sunderland,Premier League,Nyron Nosworthy,JAM,DF,28,1980.0,7.9,0.0,,1.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/288c9867/Nyron-Nosworthy
+2009-2010,2010,Sunderland,Premier League,Paulo da Silva,PAR,DF,29,1980.0,12.9,0.0,,2.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/47560da8/Paulo-da-Silva
+2009-2010,2010,Sunderland,Premier League,Phil Bardsley,SCO,DF,24,1985.0,18.9,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ae30132/Phil-Bardsley
+2009-2010,2010,Sunderland,Premier League,Steed Malbranque,FRA,MF,29,1980.0,22.9,0.0,,11.0,,,0.48,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e3df61bc/Steed-Malbranque
+2009-2010,2010,Tottenham,Premier League,Aaron Lennon,ENG,"FW,MF",22,1987.0,20.0,3.0,,11.0,,,0.55,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ff964a0/Aaron-Lennon
+2009-2010,2010,Tottenham,Premier League,Alan Hutton,SCO,DF,24,1984.0,2.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/688ae34c/Alan-Hutton
+2009-2010,2010,Tottenham,Premier League,Ben Alnwick,ENG,GK,22,1987.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/55b11e73/Ben-Alnwick
+2009-2010,2010,Tottenham,Premier League,Benoît Assou-Ekotto,CMR,DF,25,1984.0,28.1,1.0,,1.0,,,0.04,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a557e6b0/Benoit-Assou-Ekotto
+2009-2010,2010,Tottenham,Premier League,Carlo Cudicini,ITA,GK,35,1973.0,6.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/df77463a/Carlo-Cudicini
+2009-2010,2010,Tottenham,Premier League,Danny Rose,ENG,"DF,MF",19,1990.0,0.5,1.0,,1.0,,,2.0,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/89d10e53/Danny-Rose
+2009-2010,2010,Tottenham,Premier League,David Bentley,ENG,MF,24,1984.0,10.9,1.0,,13.0,,,1.19,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/a00fbcec/David-Bentley
+2009-2010,2010,Tottenham,Premier League,Eiður Guðjohnsen,ISL,"FW,MF",30,1978.0,4.3,1.0,,3.0,,,0.69,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/32fc9ff2/Eidur-Gudjohnsen
+2009-2010,2010,Tottenham,Premier League,Gareth Bale,WAL,"FW,MF",20,1989.0,19.0,3.0,,8.0,,,0.42,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/a58bb1e1/Gareth-Bale
+2009-2010,2010,Tottenham,Premier League,Giovani dos Santos,MEX,"FW,MF",20,1989.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7dba6233/Giovani-dos-Santos
+2009-2010,2010,Tottenham,Premier League,Heurelho Gomes,BRA,GK,28,1981.0,30.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d596e193/Heurelho-Gomes
+2009-2010,2010,Tottenham,Premier League,Jake Livermore,ENG,MF,19,1989.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b98570d1/Jake-Livermore
+2009-2010,2010,Tottenham,Premier League,Jamie O'Hara,ENG,MF,22,1986.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7578d85c/Jamie-OHara
+2009-2010,2010,Tottenham,Premier League,Jermain Defoe,ENG,FW,26,1982.0,28.4,18.0,,46.0,,,1.62,,0.37,,1.0,2.0,,,,,,,https://fbref.com/en/players/f1e8372d/Jermain-Defoe
+2009-2010,2010,Tottenham,Premier League,Jermaine Jenas,ENG,MF,26,1983.0,10.4,1.0,,5.0,,,0.48,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/3149f712/Jermaine-Jenas
+2009-2010,2010,Tottenham,Premier League,Jonathan Woodgate,ENG,DF,29,1980.0,2.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9482a3bd/Jonathan-Woodgate
+2009-2010,2010,Tottenham,Premier League,Kyle Naughton,ENG,DF,20,1988.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e860c42f/Kyle-Naughton
+2009-2010,2010,Tottenham,Premier League,Kyle Walker,ENG,DF,19,1990.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/86dd77d1/Kyle-Walker
+2009-2010,2010,Tottenham,Premier League,Ledley King,ENG,"DF,MF",28,1980.0,17.1,2.0,,5.0,,,0.29,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/83ca192d/Ledley-King
+2009-2010,2010,Tottenham,Premier League,Luka Modrić,CRO,MF,23,1985.0,21.2,3.0,,14.0,,,0.66,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/6025fab1/Luka-Modric
+2009-2010,2010,Tottenham,Premier League,Michael Dawson,ENG,DF,25,1983.0,26.0,2.0,,5.0,,,0.19,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/4771114f/Michael-Dawson
+2009-2010,2010,Tottenham,Premier League,Niko Kranjčar,CRO,MF,24,1984.0,18.4,6.0,,18.0,,,0.98,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/403d2184/Niko-Kranjcar
+2009-2010,2010,Tottenham,Premier League,Peter Crouch,ENG,FW,28,1981.0,24.8,8.0,,41.0,,,1.66,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/73d9bdc7/Peter-Crouch
+2009-2010,2010,Tottenham,Premier League,Robbie Keane,IRL,FW,29,1980.0,12.8,6.0,,16.0,,,1.25,,0.31,,1.0,1.0,,,,,,,https://fbref.com/en/players/f45e1bb2/Robbie-Keane
+2009-2010,2010,Tottenham,Premier League,Roman Pavlyuchenko,RUS,FW,27,1981.0,8.3,5.0,,16.0,,,1.93,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd7afe52/Roman-Pavlyuchenko
+2009-2010,2010,Tottenham,Premier League,Sébastien Bassong,CMR,DF,23,1986.0,25.5,1.0,,2.0,,,0.08,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d521662/Sebastien-Bassong
+2009-2010,2010,Tottenham,Premier League,Tom Huddlestone,ENG,MF,22,1986.0,31.6,2.0,,15.0,,,0.47,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/464cbbc9/Tom-Huddlestone
+2009-2010,2010,Tottenham,Premier League,Vedran Ćorluka,CRO,DF,23,1986.0,28.4,1.0,,3.0,,,0.11,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ceef869/Vedran-Corluka
+2009-2010,2010,Tottenham,Premier League,Wilson Palacios,HON,MF,25,1984.0,28.1,1.0,,6.0,,,0.21,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/58df81fc/Wilson-Palacios
+2009-2010,2010,Tottenham,Premier League,Younès Kaboul,FRA,DF,23,1986.0,8.8,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3680d723/Younes-Kaboul
+2009-2010,2010,West Ham,Premier League,Alessandro Diamanti,ITA,"FW,MF",26,1983.0,20.2,7.0,,31.0,,,1.54,,0.1,,4.0,5.0,,,,,,,https://fbref.com/en/players/cb5af1af/Alessandro-Diamanti
+2009-2010,2010,West Ham,Premier League,Benni McCarthy,RSA,FW,31,1977.0,1.7,0.0,,1.0,,,0.57,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6f401c6/Benni-McCarthy
+2009-2010,2010,West Ham,Premier League,Carlton Cole,ENG,FW,25,1983.0,25.4,10.0,,36.0,,,1.42,,0.25,,1.0,1.0,,,,,,,https://fbref.com/en/players/51b2effb/Carlton-Cole
+2009-2010,2010,West Ham,Premier League,Danny Gabbidon,WAL,DF,29,1979.0,7.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/90148433/Danny-Gabbidon
+2009-2010,2010,West Ham,Premier League,Fabio Daprelà,SUI,"DF,MF",18,1991.0,4.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6bff8a73/Fabio-Daprela
+2009-2010,2010,West Ham,Premier League,Frank Nouble,ENG,"FW,MF",17,1991.0,2.8,0.0,,3.0,,,1.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0a8e46da/Frank-Nouble
+2009-2010,2010,West Ham,Premier League,Freddie Sears,ENG,"FW,MF",19,1989.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/07059b2e/Freddie-Sears
+2009-2010,2010,West Ham,Premier League,Guillermo Franco,MEX,FW,32,1976.0,15.2,5.0,,12.0,,,0.79,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/15e15558/Guillermo-Franco
+2009-2010,2010,West Ham,Premier League,Hérita Ilunga,COD,DF,27,1982.0,13.4,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1550f0e0/Herita-Ilunga
+2009-2010,2010,West Ham,Premier League,Ilan,BRA,FW,28,1980.0,6.4,4.0,,10.0,,,1.56,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0a36f0c/Ilan
+2009-2010,2010,West Ham,Premier League,Jack Collison,WAL,MF,20,1988.0,18.4,2.0,,11.0,,,0.6,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/0566f8a9/Jack-Collison
+2009-2010,2010,West Ham,Premier League,James Collins,WAL,DF,25,1983.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c61f1719/James-Collins
+2009-2010,2010,West Ham,Premier League,James Tomkins,ENG,"DF,MF",20,1989.0,22.2,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e7ca0439/James-Tomkins
+2009-2010,2010,West Ham,Premier League,Jonathan Spector,USA,"DF,MF",23,1986.0,24.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3670bd5c/Jonathan-Spector
+2009-2010,2010,West Ham,Premier League,Jordan Spence,ENG,DF,19,1990.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7780381/Jordan-Spence
+2009-2010,2010,West Ham,Premier League,Julien Faubert,FRA,"DF,FW",25,1983.0,31.3,1.0,,1.0,,,0.03,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/525642e0/Julien-Faubert
+2009-2010,2010,West Ham,Premier League,Junior Stanislas,ENG,"FW,MF",19,1989.0,13.9,2.0,,12.0,,,0.86,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/6992791d/Junior-Stanislas
+2009-2010,2010,West Ham,Premier League,Kieron Dyer,ENG,MF,30,1978.0,4.0,0.0,,5.0,,,1.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/90b5a2f2/Kieron-Dyer
+2009-2010,2010,West Ham,Premier League,Luis Jiménez,CHI,"FW,MF",25,1984.0,7.3,1.0,,4.0,,,0.55,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/8e3320c6/Luis-Jimenez
+2009-2010,2010,West Ham,Premier League,Luís Boa Morte,POR,"FW,MF",31,1977.0,0.7,1.0,,1.0,,,1.43,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/59ab6332/Luis-Boa-Morte
+2009-2010,2010,West Ham,Premier League,Manuel da Costa,MAR,DF,23,1986.0,12.2,2.0,,3.0,,,0.25,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/50e14b3c/Manuel-da-Costa
+2009-2010,2010,West Ham,Premier League,Mark Noble,ENG,MF,22,1987.0,23.5,2.0,,14.0,,,0.59,,0.07,,1.0,1.0,,,,,,,https://fbref.com/en/players/ff527768/Mark-Noble
+2009-2010,2010,West Ham,Premier League,Matthew Upson,ENG,DF,30,1979.0,32.3,3.0,,5.0,,,0.15,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a6e6d03/Matthew-Upson
+2009-2010,2010,West Ham,Premier League,Mido,EGY,FW,26,1983.0,5.4,0.0,,4.0,,,0.73,,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/91d87d09/Mido
+2009-2010,2010,West Ham,Premier League,Péter Kurucz,HUN,GK,21,1988.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dedc6acd/Peter-Kurucz
+2009-2010,2010,West Ham,Premier League,Radoslav Kováč,CZE,"DF,MF",29,1979.0,25.1,2.0,,4.0,,,0.16,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf3f2f6d/Radoslav-Kovac
+2009-2010,2010,West Ham,Premier League,Robert Green,ENG,GK,29,1980.0,37.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a350680b/Robert-Green
+2009-2010,2010,West Ham,Premier League,Scott Parker,ENG,MF,28,1980.0,28.6,2.0,,17.0,,,0.59,,0.12,,0.0,0.0,,,,,,,https://fbref.com/en/players/65faf2a1/Scott-Parker
+2009-2010,2010,West Ham,Premier League,Valon Behrami,SUI,"DF,MF",24,1985.0,22.8,1.0,,7.0,,,0.31,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3d758d8/Valon-Behrami
+2009-2010,2010,West Ham,Premier League,Zavon Hines,ENG,"FW,MF",20,1988.0,6.7,1.0,,3.0,,,0.45,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/29b8c15b/Zavon-Hines
+2009-2010,2010,Wigan Athletic,Premier League,Ben Watson,ENG,MF,24,1985.0,3.7,1.0,,2.0,,,0.54,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/df540668/Ben-Watson
+2009-2010,2010,Wigan Athletic,Premier League,Charles N'Zogbia,FRA,"DF,FW",23,1986.0,33.7,5.0,,26.0,,,0.77,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e31f3e2/Charles-NZogbia
+2009-2010,2010,Wigan Athletic,Premier League,Cho Won-hee,KOR,"DF,MF",26,1983.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b4c91b1/Cho-Won-hee
+2009-2010,2010,Wigan Athletic,Premier League,Chris Kirkland,ENG,GK,28,1981.0,30.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/710265d2/Chris-Kirkland
+2009-2010,2010,Wigan Athletic,Premier League,Emmerson Boyce,BRB,DF,29,1979.0,22.6,3.0,,4.0,,,0.18,,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/84bfbd38/Emmerson-Boyce
+2009-2010,2010,Wigan Athletic,Premier League,Erik Edman,SWE,DF,30,1978.0,2.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf98b935/Erik-Edman
+2009-2010,2010,Wigan Athletic,Premier League,Gary Caldwell,SCO,"DF,MF",27,1982.0,15.0,2.0,,2.0,,,0.13,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5dc37f4a/Gary-Caldwell
+2009-2010,2010,Wigan Athletic,Premier League,Hendry Thomas,HON,MF,24,1985.0,25.9,0.0,,4.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bf53ebe9/Hendry-Thomas
+2009-2010,2010,Wigan Athletic,Premier League,Hugo Rodallega,COL,FW,24,1985.0,36.8,10.0,,55.0,,,1.5,,0.16,,1.0,2.0,,,,,,,https://fbref.com/en/players/9683d0b2/Hugo-Rodallega
+2009-2010,2010,Wigan Athletic,Premier League,James McCarthy,IRL,MF,18,1990.0,18.1,1.0,,8.0,,,0.44,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/64b08de7/James-McCarthy
+2009-2010,2010,Wigan Athletic,Premier League,Jason Koumas,WAL,MF,29,1979.0,4.6,1.0,,6.0,,,1.29,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/e3c6ba7b/Jason-Koumas
+2009-2010,2010,Wigan Athletic,Premier League,Jason Scotland,TRI,FW,30,1979.0,17.3,1.0,,12.0,,,0.69,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/07c4ef8b/Jason-Scotland
+2009-2010,2010,Wigan Athletic,Premier League,Jordi Gómez,ESP,MF,24,1985.0,14.1,1.0,,11.0,,,0.78,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/d92b0327/Jordi-Gomez
+2009-2010,2010,Wigan Athletic,Premier League,Marcelo Martins Moreno,BOL,FW,22,1987.0,8.0,0.0,,3.0,,,0.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/26e17f25/Marcelo-Martins-Moreno
+2009-2010,2010,Wigan Athletic,Premier League,Mario Melchiot,NED,DF,32,1976.0,31.7,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f5e2ed9/Mario-Melchiot
+2009-2010,2010,Wigan Athletic,Premier League,Marlon King,JAM,FW,29,1980.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0fc9488a/Marlon-King
+2009-2010,2010,Wigan Athletic,Premier League,Maynor Figueroa,HON,DF,26,1983.0,34.3,1.0,,4.0,,,0.12,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/d8524b21/Maynor-Figueroa
+2009-2010,2010,Wigan Athletic,Premier League,Michael Brown,ENG,MF,32,1977.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/85543572/Michael-Brown
+2009-2010,2010,Wigan Athletic,Premier League,Mike Pollitt,ENG,GK,37,1972.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a31d9d81/Mike-Pollitt
+2009-2010,2010,Wigan Athletic,Premier League,Mohamed Diamé,SEN,MF,22,1987.0,31.7,1.0,,8.0,,,0.25,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7d082af/Mohamed-Diame
+2009-2010,2010,Wigan Athletic,Premier League,Olivier Kapo,FRA,"FW,MF",28,1980.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/992c2db8/Olivier-Kapo
+2009-2010,2010,Wigan Athletic,Premier League,Paul Scharner,AUT,"DF,MF",29,1980.0,28.0,4.0,,21.0,,,0.75,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/d8bcce3d/Paul-Scharner
+2009-2010,2010,Wigan Athletic,Premier League,Scott Sinclair,ENG,"FW,MF",20,1989.0,4.0,1.0,,4.0,,,1.0,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/273c483b/Scott-Sinclair
+2009-2010,2010,Wigan Athletic,Premier League,Steve Gohouri,CIV,DF,28,1981.0,4.1,1.0,,2.0,,,0.49,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d058ab8/Steve-Gohouri
+2009-2010,2010,Wigan Athletic,Premier League,Titus Bramble,ENG,DF,28,1981.0,34.6,2.0,,5.0,,,0.14,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/83ac7c3c/Titus-Bramble
+2009-2010,2010,Wigan Athletic,Premier League,Victor Moses,NGA,"DF,FW",18,1990.0,4.9,1.0,,4.0,,,0.81,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/e726e11e/Victor-Moses
+2009-2010,2010,Wigan Athletic,Premier League,Vladimir Stojković,SRB,GK,26,1983.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c089980e/Vladimir-Stojkovic
+2009-2010,2010,Wolves,Premier League,Adlène Guedioura,ALG,MF,23,1985.0,6.6,1.0,,3.0,,,0.46,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f75825e3/Adlene-Guedioura
+2009-2010,2010,Wolves,Premier League,Andrew Surman,ENG,MF,22,1986.0,3.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7d41b619/Andrew-Surman
+2009-2010,2010,Wolves,Premier League,Andy Keogh,IRL,"FW,MF",23,1986.0,8.3,1.0,,7.0,,,0.85,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7e84594/Andy-Keogh
+2009-2010,2010,Wolves,Premier League,Chris Iwelumo,SCO,FW,30,1978.0,4.7,0.0,,1.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/628dd7b5/Chris-Iwelumo
+2009-2010,2010,Wolves,Premier League,Christophe Berra,SCO,DF,24,1985.0,31.5,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8455984a/Christophe-Berra
+2009-2010,2010,Wolves,Premier League,David Edwards,WAL,MF,23,1986.0,15.0,1.0,,5.0,,,0.33,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/9961eefb/David-Edwards
+2009-2010,2010,Wolves,Premier League,David Jones,ENG,MF,24,1984.0,15.7,1.0,,9.0,,,0.57,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f0edbe7/David-Jones
+2009-2010,2010,Wolves,Premier League,Geoffrey Mujangi Bia,BEL,MF,19,1989.0,0.7,0.0,,3.0,,,4.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3a90713b/Geoffrey-Mujangi-Bia
+2009-2010,2010,Wolves,Premier League,George Elokobi,CMR,DF,23,1986.0,18.2,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/36aad3ed/George-Elokobi
+2009-2010,2010,Wolves,Premier League,George Friend,ENG,"DF,MF",21,1987.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f97147d/George-Friend
+2009-2010,2010,Wolves,Premier League,Greg Halford,ENG,"DF,FW",24,1984.0,9.9,0.0,,5.0,,,0.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/06d45e81/Greg-Halford
+2009-2010,2010,Wolves,Premier League,Jody Craddock,ENG,"DF,MF",34,1975.0,33.0,5.0,,13.0,,,0.39,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/573e5dd2/Jody-Craddock
+2009-2010,2010,Wolves,Premier League,Karl Henry,ENG,"DF,MF",26,1982.0,33.7,0.0,,4.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5eac3bb7/Karl-Henry
+2009-2010,2010,Wolves,Premier League,Kevin Doyle,IRL,FW,25,1983.0,32.1,9.0,,27.0,,,0.84,,0.3,,1.0,1.0,,,,,,,https://fbref.com/en/players/c4689de2/Kevin-Doyle
+2009-2010,2010,Wolves,Premier League,Kevin Foley,IRL,"DF,MF",24,1984.0,21.9,0.0,,5.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/11b3d067/Kevin-Foley
+2009-2010,2010,Wolves,Premier League,Marcus Hahnemann,USA,GK,37,1972.0,25.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6be3102/Marcus-Hahnemann
+2009-2010,2010,Wolves,Premier League,Matt Hill,ENG,DF,28,1981.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1151f6b/Matt-Hill
+2009-2010,2010,Wolves,Premier League,Matt Jarvis,ENG,MF,23,1986.0,29.3,3.0,,18.0,,,0.61,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/02d6d2b4/Matt-Jarvis
+2009-2010,2010,Wolves,Premier League,Michael Kightly,ENG,"FW,MF",23,1986.0,4.7,0.0,,1.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/26e5c484/Michael-Kightly
+2009-2010,2010,Wolves,Premier League,Michael Mancienne,SEY,"DF,MF",21,1988.0,22.1,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2db3ae0a/Michael-Mancienne
+2009-2010,2010,Wolves,Premier League,Nenad Milijaš,SRB,MF,26,1983.0,10.9,2.0,,9.0,,,0.83,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/10206347/Nenad-Milijas
+2009-2010,2010,Wolves,Premier League,Richard Stearman,ENG,DF,21,1987.0,12.5,1.0,,3.0,,,0.24,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a3a436e/Richard-Stearman
+2009-2010,2010,Wolves,Premier League,Ronald Zubar,FRA,DF,23,1985.0,22.9,1.0,,4.0,,,0.17,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/57935ba0/Ronald-Zubar
+2009-2010,2010,Wolves,Premier League,Sam Vokes,WAL,FW,19,1989.0,0.5,0.0,,1.0,,,1.87,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d6ac165/Sam-Vokes
+2009-2010,2010,Wolves,Premier League,Segundo Castillo,ECU,"DF,MF",27,1982.0,5.6,0.0,,1.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ebf1afff/Segundo-Castillo
+2009-2010,2010,Wolves,Premier League,Stefan Maierhofer,AUT,FW,26,1982.0,2.0,1.0,,3.0,,,1.47,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6dfec8d4/Stefan-Maierhofer
+2009-2010,2010,Wolves,Premier League,Stephen Ward,IRL,"DF,FW",23,1985.0,17.5,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3831b9fe/Stephen-Ward
+2009-2010,2010,Wolves,Premier League,Sylvan Ebanks-Blake,ENG,FW,23,1986.0,13.0,2.0,,13.0,,,1.0,,0.08,,1.0,1.0,,,,,,,https://fbref.com/en/players/9dfe6a3f/Sylvan-Ebanks-Blake
+2009-2010,2010,Wolves,Premier League,Wayne Hennessey,WAL,GK,22,1987.0,13.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/76eca7e2/Wayne-Hennessey

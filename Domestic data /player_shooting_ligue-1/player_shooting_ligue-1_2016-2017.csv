@@ -1,0 +1,576 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2016-2017,2017,Angers,Ligue 1,Abdoulaye Bamba,CIV,DF,26,1990.0,6.6,0.0,2.0,0.0,0.0,0.3,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7fecbcdb/Abdoulaye-Bamba
+2016-2017,2017,Angers,Ligue 1,Alexandre Letellier,FRA,GK,25,1990.0,6.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/96fcd380/Alexandre-Letellier
+2016-2017,2017,Angers,Ligue 1,Baptiste Santamaria,FRA,MF,21,1995.0,34.1,0.0,34.0,9.0,26.5,1.0,0.26,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e22e2a4/Baptiste-Santamaria
+2016-2017,2017,Angers,Ligue 1,Billy Ketkeophomphone,LAO,"FW,MF",26,1990.0,3.2,1.0,12.0,6.0,50.0,3.7,1.85,0.08,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/06f46837/Billy-Ketkeophomphone
+2016-2017,2017,Angers,Ligue 1,Cheikh N'Doye,SEN,MF,30,1986.0,32.4,5.0,88.0,31.0,35.2,2.72,0.96,0.06,0.16,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1b2365a/Cheikh-NDoye
+2016-2017,2017,Angers,Ligue 1,Denis Petrić,SRB,GK,28,1988.0,9.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dab1b8dc/Denis-Petric
+2016-2017,2017,Angers,Ligue 1,Dickson Nwakaeme,NGA,FW,30,1986.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/75d77a75/Dickson-Nwakaeme
+2016-2017,2017,Angers,Ligue 1,Famara Diedhiou,SEN,FW,23,1992.0,25.2,8.0,57.0,28.0,49.1,2.26,1.11,0.12,0.25,,1.0,2.0,,,,,,,https://fbref.com/en/players/e447352c/Famara-Diedhiou
+2016-2017,2017,Angers,Ligue 1,Flavien Tait,FRA,"FW,MF",23,1993.0,4.9,2.0,7.0,5.0,71.4,1.44,1.03,0.29,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0f9b535/Flavien-Tait
+2016-2017,2017,Angers,Ligue 1,Férébory Doré,CGO,FW,27,1989.0,2.0,0.0,6.0,2.0,33.3,3.0,1.0,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf91c5d6/Ferebory-Dore
+2016-2017,2017,Angers,Ligue 1,Gilles Sunu,TOG,FW,25,1991.0,9.0,0.0,27.0,3.0,11.1,2.99,0.33,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/beff5d14/Gilles-Sunu
+2016-2017,2017,Angers,Ligue 1,Grégory Bourillon,FRA,"DF,MF",32,1984.0,3.8,1.0,5.0,4.0,80.0,1.3,1.04,0.2,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e59a941/Gregory-Bourillon
+2016-2017,2017,Angers,Ligue 1,Ismaël Traoré,CIV,DF,29,1986.0,31.2,1.0,13.0,2.0,15.4,0.42,0.06,0.08,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/b666421b/Ismael-Traore
+2016-2017,2017,Angers,Ligue 1,Issa Cissokho,SEN,DF,31,1985.0,12.9,0.0,5.0,2.0,40.0,0.39,0.16,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1017967/Issa-Cissokho
+2016-2017,2017,Angers,Ligue 1,Jamel Saihi,TUN,MF,29,1987.0,2.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b29dd71/Jamel-Saihi
+2016-2017,2017,Angers,Ligue 1,Jonathan Bamba,FRA,FW,20,1996.0,9.3,3.0,20.0,8.0,40.0,2.16,0.86,0.15,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2bd0f6c/Jonathan-Bamba
+2016-2017,2017,Angers,Ligue 1,Karl Toko Ekambi,CMR,FW,23,1992.0,27.0,7.0,82.0,30.0,36.6,3.04,1.11,0.09,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ceba7fc/Karl-Toko-Ekambi
+2016-2017,2017,Angers,Ligue 1,Kévin Bérigaud,FRA,FW,28,1988.0,5.2,0.0,6.0,0.0,0.0,1.15,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3250c6cd/Kevin-Berigaud
+2016-2017,2017,Angers,Ligue 1,Mateo Pavlović,BIH,"DF,FW",26,1990.0,9.5,1.0,5.0,2.0,40.0,0.53,0.21,0.2,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/450e277f/Mateo-Pavlovic
+2016-2017,2017,Angers,Ligue 1,Mathieu Michel,FRA,GK,24,1991.0,23.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e39f8724/Mathieu-Michel
+2016-2017,2017,Angers,Ligue 1,Mehdi Tahrat,ALG,MF,26,1990.0,3.3,0.0,5.0,2.0,40.0,1.52,0.61,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ec1aa15e/Mehdi-Tahrat
+2016-2017,2017,Angers,Ligue 1,Nicolas Pépé,CIV,FW,21,1995.0,14.7,3.0,45.0,12.0,26.7,3.07,0.82,0.07,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/57e3f0c7/Nicolas-Pepe
+2016-2017,2017,Angers,Ligue 1,Pablo Martinez,FRA,DF,27,1989.0,6.9,0.0,4.0,1.0,25.0,0.58,0.14,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ad8cb67/Pablo-Martinez
+2016-2017,2017,Angers,Ligue 1,Pierrick Capelle,FRA,"FW,MF",29,1987.0,19.4,2.0,33.0,14.0,42.4,1.7,0.72,0.06,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/79b2399c/Pierrick-Capelle
+2016-2017,2017,Angers,Ligue 1,Romain Thomas,FRA,DF,28,1988.0,35.6,1.0,10.0,2.0,20.0,0.28,0.06,0.1,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/275e2c51/Romain-Thomas
+2016-2017,2017,Angers,Ligue 1,Thomas Mangani,FRA,MF,29,1987.0,31.6,3.0,40.0,17.0,42.5,1.27,0.54,0.03,0.06,,2.0,2.0,,,,,,,https://fbref.com/en/players/c801616a/Thomas-Mangani
+2016-2017,2017,Angers,Ligue 1,Vincent Manceau,FRA,DF,27,1989.0,31.8,1.0,19.0,2.0,10.5,0.6,0.06,0.05,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/c26a3918/Vincent-Manceau
+2016-2017,2017,Angers,Ligue 1,Yoane Wissa,COD,"FW,MF",19,1996.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2500cef9/Yoane-Wissa
+2016-2017,2017,Angers,Ligue 1,Yoann Andreu,FRA,DF,27,1989.0,15.2,0.0,6.0,1.0,16.7,0.4,0.07,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/872cd68c/Yoann-Andreu
+2016-2017,2017,Bastia,Ligue 1,Abdelhamid El Kaoutari,MAR,DF,26,1990.0,15.0,0.0,1.0,0.0,0.0,0.07,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/494a3a41/Abdelhamid-El-Kaoutari
+2016-2017,2017,Bastia,Ligue 1,Abdoulaye Keita,MLI,"DF,MF",22,1994.0,16.3,0.0,7.0,0.0,0.0,0.43,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae77ece0/Abdoulaye-Keita
+2016-2017,2017,Bastia,Ligue 1,Alexander Djiku,GHA,DF,21,1994.0,20.6,1.0,16.0,4.0,25.0,0.78,0.19,0.06,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/43e7a164/Alexander-Djiku
+2016-2017,2017,Bastia,Ligue 1,Alexis Thébaux,FRA,GK,31,1985.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e8abe105/Alexis-Thebaux
+2016-2017,2017,Bastia,Ligue 1,Allan Saint-Maximin,FRA,"MF,FW",19,1997.0,30.0,3.0,69.0,26.0,37.7,2.3,0.87,0.04,0.12,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b16cb1a/Allan-Saint-Maximin
+2016-2017,2017,Bastia,Ligue 1,Axel Ngando,FRA,"MF,FW",23,1993.0,10.1,0.0,11.0,1.0,9.1,1.09,0.1,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/954b2503/Axel-Ngando
+2016-2017,2017,Bastia,Ligue 1,Enzo Crivelli,FRA,FW,21,1995.0,23.0,10.0,31.0,17.0,54.8,1.35,0.74,0.32,0.59,,0.0,1.0,,,,,,,https://fbref.com/en/players/06f33dc8/Enzo-Crivelli
+2016-2017,2017,Bastia,Ligue 1,Farid Boulaya,ALG,FW,23,1993.0,0.2,0.0,1.0,0.0,0.0,5.29,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0791826/Farid-Boulaya
+2016-2017,2017,Bastia,Ligue 1,Florian Marange,FRA,DF,30,1986.0,16.1,0.0,7.0,1.0,14.3,0.43,0.06,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e8628cc/Florian-Marange
+2016-2017,2017,Bastia,Ligue 1,Florian Raspentino,FRA,FW,27,1989.0,3.1,0.0,3.0,2.0,66.7,0.96,0.64,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9448a3be/Florian-Raspentino
+2016-2017,2017,Bastia,Ligue 1,Gaël Danic,FRA,MF,34,1981.0,20.5,4.0,37.0,16.0,43.2,1.81,0.78,0.11,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a529d5a/Gael-Danic
+2016-2017,2017,Bastia,Ligue 1,Geoffrey Acheampong,GHA,MF,19,1997.0,0.1,0.0,1.0,0.0,0.0,7.5,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/57934e69/Geoffrey-Acheampong
+2016-2017,2017,Bastia,Ligue 1,Gilles Cioni,FRA,DF,32,1984.0,22.9,0.0,4.0,1.0,25.0,0.17,0.04,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2af93180/Gilles-Cioni
+2016-2017,2017,Bastia,Ligue 1,Jean-Louis Leca,FRA,GK,30,1985.0,33.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/edbe46dc/Jean-Louis-Leca
+2016-2017,2017,Bastia,Ligue 1,Jerson Cabral,NED,FW,25,1991.0,0.8,0.0,1.0,0.0,0.0,1.32,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/53d7c237/Jerson-Cabral
+2016-2017,2017,Bastia,Ligue 1,Lassana Coulibaly,MLI,MF,20,1996.0,25.3,0.0,35.0,8.0,22.9,1.38,0.32,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/85a44ecc/Lassana-Coulibaly
+2016-2017,2017,Bastia,Ligue 1,Lenny Nangis,FRA,"MF,FW",22,1994.0,15.4,0.0,19.0,6.0,31.6,1.24,0.39,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/74f3f15e/Lenny-Nangis
+2016-2017,2017,Bastia,Ligue 1,Lindsay Rose,MRI,DF,24,1992.0,7.7,0.0,4.0,0.0,0.0,0.52,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ee683f5/Lindsay-Rose
+2016-2017,2017,Bastia,Ligue 1,Mathieu Peybernes,FRA,DF,25,1990.0,18.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/34c872d2/Mathieu-Peybernes
+2016-2017,2017,Bastia,Ligue 1,Mehdi Mostefa,ALG,MF,32,1983.0,26.0,0.0,16.0,1.0,6.3,0.62,0.04,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2a138bc/Mehdi-Mostefa
+2016-2017,2017,Bastia,Ligue 1,Nicolas Saint-Ruf,GLP,DF,23,1992.0,3.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/35daab7a/Nicolas-Saint-Ruf
+2016-2017,2017,Bastia,Ligue 1,Paul Charruau,FRA,GK,23,1993.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2511c7aa/Paul-Charruau
+2016-2017,2017,Bastia,Ligue 1,Pierre Bengtsson,SWE,"DF,MF",28,1988.0,29.2,1.0,12.0,5.0,41.7,0.41,0.17,0.08,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/d1992a3b/Pierre-Bengtsson
+2016-2017,2017,Bastia,Ligue 1,Prince Oniangué,CGO,"MF,FW",27,1988.0,12.4,3.0,21.0,5.0,23.8,1.7,0.4,0.14,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/9e27e5de/Prince-Oniangue
+2016-2017,2017,Bastia,Ligue 1,Sadio Diallo,GUI,"MF,FW",25,1990.0,15.7,3.0,45.0,14.0,31.1,2.86,0.89,0.07,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/abfe37a2/Sadio-Diallo
+2016-2017,2017,Bastia,Ligue 1,Sébastien Squillaci,FRA,DF,35,1980.0,9.5,0.0,2.0,1.0,50.0,0.21,0.11,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7ec06db/Sebastien-Squillaci
+2016-2017,2017,Bastia,Ligue 1,Thievy Bifouma,CGO,"FW,MF",24,1992.0,7.9,2.0,20.0,8.0,40.0,2.55,1.02,0.1,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/5978dc3c/Thievy-Bifouma
+2016-2017,2017,Bastia,Ligue 1,Thomas Vincensini,FRA,GK,22,1993.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/249f9a4c/Thomas-Vincensini
+2016-2017,2017,Bastia,Ligue 1,Yannick Cahuzac,FRA,MF,31,1985.0,27.0,1.0,22.0,6.0,27.3,0.82,0.22,0.05,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/677ee102/Yannick-Cahuzac
+2016-2017,2017,Bordeaux,Ligue 1,Abdou Traoré,MLI,MF,28,1988.0,1.1,0.0,1.0,0.0,0.0,0.93,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb1e9544/Abdou-Traore
+2016-2017,2017,Bordeaux,Ligue 1,Adam Ounas,ALG,"MF,FW",19,1996.0,13.6,3.0,25.0,14.0,56.0,1.84,1.03,0.08,0.14,,1.0,1.0,,,,,,,https://fbref.com/en/players/ed90babd/Adam-Ounas
+2016-2017,2017,Bordeaux,Ligue 1,Cédric Carrasso,FRA,GK,34,1981.0,24.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/17f5a888/Cedric-Carrasso
+2016-2017,2017,Bordeaux,Ligue 1,Diego Contento,GER,DF,26,1990.0,23.4,0.0,13.0,4.0,30.8,0.56,0.17,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/15a21c79/Diego-Contento
+2016-2017,2017,Bordeaux,Ligue 1,Diego Rolán,URU,FW,23,1993.0,19.6,9.0,48.0,17.0,35.4,2.45,0.87,0.19,0.53,,0.0,1.0,,,,,,,https://fbref.com/en/players/d1491e00/Diego-Rolan
+2016-2017,2017,Bordeaux,Ligue 1,François Kamano,GUI,FW,20,1996.0,18.8,6.0,65.0,22.0,33.8,3.45,1.17,0.09,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/81d3318f/Francois-Kamano
+2016-2017,2017,Bordeaux,Ligue 1,Frederic Guilbert,FRA,DF,21,1994.0,2.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d8d7454/Frederic-Guilbert
+2016-2017,2017,Bordeaux,Ligue 1,Gaëtan Laborde,FRA,FW,22,1994.0,22.6,6.0,55.0,21.0,38.2,2.43,0.93,0.11,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cdda3bf/Gaetan-Laborde
+2016-2017,2017,Bordeaux,Ligue 1,Grégory Sertic,FRA,"MF,DF",26,1989.0,15.2,1.0,11.0,3.0,27.3,0.73,0.2,0.09,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4527123/Gregory-Sertic
+2016-2017,2017,Bordeaux,Ligue 1,Igor Lewczuk,POL,DF,31,1985.0,23.5,1.0,10.0,3.0,30.0,0.43,0.13,0.1,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b9f2f3e/Igor-Lewczuk
+2016-2017,2017,Bordeaux,Ligue 1,Isaac Kiese Thelin,SWE,FW,24,1992.0,2.6,2.0,6.0,3.0,50.0,2.27,1.13,0.17,0.33,,1.0,1.0,,,,,,,https://fbref.com/en/players/b956af7d/Isaac-Kiese-Thelin
+2016-2017,2017,Bordeaux,Ligue 1,Jaroslav Plašil,CZE,MF,34,1982.0,26.7,1.0,23.0,5.0,21.7,0.86,0.19,0.04,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/516dc25b/Jaroslav-Plasil
+2016-2017,2017,Bordeaux,Ligue 1,Jérémy Ménez,FRA,FW,29,1987.0,16.4,3.0,27.0,10.0,37.0,1.65,0.61,0.11,0.3,,0.0,1.0,,,,,,,https://fbref.com/en/players/41976af1/Jeremy-Menez
+2016-2017,2017,Bordeaux,Ligue 1,Jérémy Toulalan,FRA,MF,32,1983.0,28.9,0.0,5.0,0.0,0.0,0.17,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7adea561/Jeremy-Toulalan
+2016-2017,2017,Bordeaux,Ligue 1,Jérôme Prior,FRA,GK,20,1995.0,14.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1061c207/Jerome-Prior
+2016-2017,2017,Bordeaux,Ligue 1,Malcom,BRA,"FW,MF",19,1997.0,30.3,7.0,67.0,25.0,37.3,2.21,0.82,0.1,0.28,,0.0,1.0,,,,,,,https://fbref.com/en/players/6853490f/Malcom
+2016-2017,2017,Bordeaux,Ligue 1,Mauro Arambarri,URU,MF,20,1995.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/58afe001/Mauro-Arambarri
+2016-2017,2017,Bordeaux,Ligue 1,Maxime Poundjé,FRA,DF,23,1992.0,6.5,0.0,3.0,0.0,0.0,0.46,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b92edde2/Maxime-Poundje
+2016-2017,2017,Bordeaux,Ligue 1,Milan Gajić,SRB,DF,20,1996.0,12.6,0.0,3.0,0.0,0.0,0.24,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f6325f9/Milan-Gajic
+2016-2017,2017,Bordeaux,Ligue 1,Nicolas Pallois,FRA,DF,28,1987.0,31.0,2.0,13.0,3.0,23.1,0.42,0.1,0.15,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/779847d6/Nicolas-Pallois
+2016-2017,2017,Bordeaux,Ligue 1,Thomas Touré,CIV,MF,22,1993.0,4.1,0.0,6.0,2.0,33.3,1.48,0.49,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d72db2f5/Thomas-Toure
+2016-2017,2017,Bordeaux,Ligue 1,Théo Pellenard,FRA,DF,22,1994.0,5.1,0.0,1.0,0.0,0.0,0.2,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/97fb4608/Theo-Pellenard
+2016-2017,2017,Bordeaux,Ligue 1,Valentín Vada,ARG,MF,20,1996.0,20.9,6.0,30.0,15.0,50.0,1.44,0.72,0.13,0.27,,2.0,2.0,,,,,,,https://fbref.com/en/players/dcf7cf44/Valentin-Vada
+2016-2017,2017,Bordeaux,Ligue 1,Vukašin Jovanović,SRB,DF,20,1996.0,7.8,0.0,3.0,0.0,0.0,0.38,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0eb03d5b/Vukasin-Jovanovic
+2016-2017,2017,Bordeaux,Ligue 1,Younousse Sankharé,SEN,MF,26,1989.0,15.5,4.0,30.0,9.0,30.0,1.94,0.58,0.13,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/c650629d/Younousse-Sankhare
+2016-2017,2017,Bordeaux,Ligue 1,Youssouf Sabaly,SEN,DF,23,1993.0,29.4,0.0,11.0,1.0,9.1,0.37,0.03,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbbb9269/Youssouf-Sabaly
+2016-2017,2017,Bordeaux,Ligue 1,Zaydou Youssouf,FRA,MF,17,1999.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e2f9bb5f/Zaydou-Youssouf
+2016-2017,2017,Caen,Ligue 1,Alaeddine Yahia,TUN,DF,34,1981.0,28.3,1.0,20.0,7.0,35.0,0.71,0.25,0.05,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/7e84cc61/Alaeddine-Yahia
+2016-2017,2017,Caen,Ligue 1,Damien Da Silva,FRA,DF,28,1988.0,35.2,0.0,17.0,6.0,35.3,0.48,0.17,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ec7e1c5/Damien-Da-Silva
+2016-2017,2017,Caen,Ligue 1,Emmanuel Imorou,BEN,DF,27,1988.0,7.8,0.0,3.0,0.0,0.0,0.39,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e87d087/Emmanuel-Imorou
+2016-2017,2017,Caen,Ligue 1,Exaucé Ngassaki,CGO,FW,19,1997.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4735310e/Exauce-Ngassaki
+2016-2017,2017,Caen,Ligue 1,Frederic Guilbert,FRA,"DF,MF",21,1994.0,22.6,0.0,15.0,4.0,26.7,0.66,0.18,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d8d7454/Frederic-Guilbert
+2016-2017,2017,Caen,Ligue 1,Hervé Bazile,HAI,"MF,FW",26,1990.0,8.1,2.0,27.0,9.0,33.3,3.32,1.11,0.07,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/7abfcbff/Herve-Bazile
+2016-2017,2017,Caen,Ligue 1,Ismaël Diomandé,CIV,"MF,DF",23,1992.0,8.8,0.0,12.0,1.0,8.3,1.36,0.11,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/10650926/Ismael-Diomande
+2016-2017,2017,Caen,Ligue 1,Ivan Santini,CRO,FW,27,1989.0,31.9,15.0,72.0,32.0,44.4,2.25,1.0,0.17,0.38,,3.0,4.0,,,,,,,https://fbref.com/en/players/086d7db3/Ivan-Santini
+2016-2017,2017,Caen,Ligue 1,Jean-Victor Makengo,FRA,MF,18,1998.0,9.7,0.0,9.0,1.0,11.1,0.92,0.1,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/22bfb57e/Jean-Victor-Makengo
+2016-2017,2017,Caen,Ligue 1,Jeff Louis,HAI,"MF,FW",23,1992.0,2.6,0.0,8.0,3.0,37.5,3.13,1.17,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ee7e082/Jeff-Louis
+2016-2017,2017,Caen,Ligue 1,Jonathan Delaplace,FRA,MF,30,1986.0,29.3,0.0,40.0,10.0,25.0,1.37,0.34,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/79685569/Jonathan-Delaplace
+2016-2017,2017,Caen,Ligue 1,Jordan Adéoti,BEN,DF,27,1989.0,23.6,0.0,10.0,1.0,10.0,0.42,0.04,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/508c8f3e/Jordan-Adeoti
+2016-2017,2017,Caen,Ligue 1,Jordan Leborgne,GLP,DF,20,1995.0,2.8,0.0,2.0,0.0,0.0,0.73,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f0d05fd/Jordan-Leborgne
+2016-2017,2017,Caen,Ligue 1,Jordan Tell,FRA,FW,19,1997.0,0.7,0.0,2.0,0.0,0.0,2.95,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f093689/Jordan-Tell
+2016-2017,2017,Caen,Ligue 1,Julien Féret,FRA,MF,34,1982.0,34.6,2.0,25.0,6.0,24.0,0.72,0.17,0.08,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac62861c/Julien-Feret
+2016-2017,2017,Caen,Ligue 1,Matthieu Dreyer,FRA,GK,27,1989.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbf83734/Matthieu-Dreyer
+2016-2017,2017,Caen,Ligue 1,Mouhamadou Dabo,FRA,DF,29,1986.0,1.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/78853b7b/Mouhamadou-Dabo
+2016-2017,2017,Caen,Ligue 1,Nicolas Seube,FRA,MF,36,1979.0,11.5,0.0,7.0,0.0,0.0,0.61,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a2b5da1e/Nicolas-Seube
+2016-2017,2017,Caen,Ligue 1,Pape Sané,SEN,FW,24,1991.0,3.8,1.0,6.0,3.0,50.0,1.58,0.79,0.17,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b144c63/Pape-Sane
+2016-2017,2017,Caen,Ligue 1,Paul Reulet,FRA,GK,22,1994.0,2.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e643a62/Paul-Reulet
+2016-2017,2017,Caen,Ligue 1,Romain Genevois,HAI,DF,28,1987.0,9.6,0.0,3.0,0.0,0.0,0.31,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1040e783/Romain-Genevois
+2016-2017,2017,Caen,Ligue 1,Ronny Rodelin,FRA,"MF,FW",26,1989.0,32.8,9.0,95.0,37.0,38.9,2.89,1.13,0.08,0.22,,1.0,1.0,,,,,,,https://fbref.com/en/players/1f8c7aa9/Ronny-Rodelin
+2016-2017,2017,Caen,Ligue 1,Rémy Vercoutre,FRA,GK,36,1980.0,33.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d0900d4/Remy-Vercoutre
+2016-2017,2017,Caen,Ligue 1,Steed Malbranque,FRA,MF,36,1980.0,4.1,0.0,6.0,2.0,33.3,1.46,0.49,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e3df61bc/Steed-Malbranque
+2016-2017,2017,Caen,Ligue 1,Syam Ben Youssef,TUN,DF,27,1989.0,14.4,0.0,5.0,1.0,20.0,0.35,0.07,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2293f5df/Syam-Ben-Youssef
+2016-2017,2017,Caen,Ligue 1,Vincent Bessat,FRA,"DF,MF",30,1985.0,31.3,0.0,21.0,5.0,23.8,0.67,0.16,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e6342d4/Vincent-Bessat
+2016-2017,2017,Caen,Ligue 1,Yann Karamoh,FRA,"MF,FW",18,1998.0,24.5,5.0,60.0,21.0,35.0,2.45,0.86,0.08,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b66d9cc/Yann-Karamoh
+2016-2017,2017,Dijon,Ligue 1,Anthony Belmonte,FRA,MF,20,1995.0,2.9,0.0,2.0,1.0,50.0,0.69,0.34,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d5013e2/Anthony-Belmonte
+2016-2017,2017,Dijon,Ligue 1,Arnold Bouka Moutou,CGO,DF,27,1988.0,8.4,0.0,1.0,1.0,100.0,0.12,0.12,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3085377/Arnold-Bouka-Moutou
+2016-2017,2017,Dijon,Ligue 1,Baptiste Reynet,FRA,GK,25,1990.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bcf1b2e9/Baptiste-Reynet
+2016-2017,2017,Dijon,Ligue 1,Benjamin Leroy,FRA,GK,27,1989.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e7aea56/Benjamin-Leroy
+2016-2017,2017,Dijon,Ligue 1,Cédric Varrault,FRA,DF,36,1980.0,31.0,3.0,22.0,9.0,40.9,0.71,0.29,0.14,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cb8dc58/Cedric-Varrault
+2016-2017,2017,Dijon,Ligue 1,Dylan Bahamboula,CGO,FW,21,1995.0,5.8,1.0,14.0,7.0,50.0,2.4,1.2,0.07,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/7844c810/Dylan-Bahamboula
+2016-2017,2017,Dijon,Ligue 1,Florent Balmont,FRA,MF,36,1980.0,19.0,0.0,12.0,3.0,25.0,0.63,0.16,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e7bfc23/Florent-Balmont
+2016-2017,2017,Dijon,Ligue 1,Fouad Chafik,MAR,DF,29,1986.0,26.6,0.0,5.0,2.0,40.0,0.19,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/edd1466a/Fouad-Chafik
+2016-2017,2017,Dijon,Ligue 1,Frédéric Sammaritano,FRA,"MF,FW",30,1986.0,21.8,4.0,49.0,21.0,42.9,2.24,0.96,0.06,0.14,,1.0,2.0,,,,,,,https://fbref.com/en/players/8802c1d5/Frederic-Sammaritano
+2016-2017,2017,Dijon,Ligue 1,Johan Gastien,FRA,MF,28,1988.0,9.9,0.0,4.0,1.0,25.0,0.4,0.1,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/868eaba0/Johan-Gastien
+2016-2017,2017,Dijon,Ligue 1,Jordan Lotiès,FRA,DF,31,1984.0,22.7,2.0,18.0,7.0,38.9,0.79,0.31,0.11,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/64864d05/Jordan-Loties
+2016-2017,2017,Dijon,Ligue 1,Jordan Marié,FRA,MF,24,1991.0,16.0,1.0,15.0,2.0,13.3,0.94,0.13,0.07,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d2158d5/Jordan-Marie
+2016-2017,2017,Dijon,Ligue 1,Jérémie Bela,ANG,"MF,FW",23,1993.0,4.2,0.0,12.0,1.0,8.3,2.88,0.24,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5680bf3f/Jeremie-Bela
+2016-2017,2017,Dijon,Ligue 1,Júlio Tavares,CPV,FW,27,1988.0,30.7,9.0,55.0,25.0,45.5,1.79,0.82,0.13,0.28,,2.0,2.0,,,,,,,https://fbref.com/en/players/d520120b/Julio-Tavares
+2016-2017,2017,Dijon,Ligue 1,Kwon Chang-hoon,KOR,FW,22,1994.0,2.5,0.0,8.0,4.0,50.0,3.21,1.61,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7961f7aa/Kwon-Chang-hoon
+2016-2017,2017,Dijon,Ligue 1,Lois Diony,FRA,FW,23,1992.0,31.2,11.0,59.0,27.0,45.8,1.89,0.87,0.19,0.41,,0.0,0.0,,,,,,,https://fbref.com/en/players/4be0b467/Lois-Diony
+2016-2017,2017,Dijon,Ligue 1,Marvin Martin,FRA,"FW,MF",28,1988.0,5.5,0.0,7.0,1.0,14.3,1.26,0.18,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4319ee8/Marvin-Martin
+2016-2017,2017,Dijon,Ligue 1,Mehdi Abeid,ALG,MF,23,1992.0,26.4,3.0,44.0,13.0,29.5,1.67,0.49,0.07,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/a4c3f7af/Mehdi-Abeid
+2016-2017,2017,Dijon,Ligue 1,Oussama Haddadi,TUN,DF,24,1992.0,12.0,0.0,4.0,3.0,75.0,0.33,0.25,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ec400194/Oussama-Haddadi
+2016-2017,2017,Dijon,Ligue 1,Pierre Lees-Melou,FRA,"MF,FW",23,1993.0,27.6,7.0,49.0,20.0,40.8,1.78,0.72,0.14,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5044e54/Pierre-Lees-Melou
+2016-2017,2017,Dijon,Ligue 1,Quentin Bernard,FRA,DF,27,1989.0,6.2,0.0,1.0,0.0,0.0,0.16,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3916b09c/Quentin-Bernard
+2016-2017,2017,Dijon,Ligue 1,Romain Amalfitano,FRA,MF,26,1989.0,15.8,0.0,17.0,5.0,29.4,1.08,0.32,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7bf3d19/Romain-Amalfitano
+2016-2017,2017,Dijon,Ligue 1,Valentin Rosier,FRA,DF,19,1996.0,3.0,0.0,1.0,0.0,0.0,0.33,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b6d9b53/Valentin-Rosier
+2016-2017,2017,Dijon,Ligue 1,Vincent Rüfli,SUI,"DF,MF",28,1988.0,16.4,0.0,10.0,2.0,20.0,0.61,0.12,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a87e9eb6/Vincent-Rufli
+2016-2017,2017,Dijon,Ligue 1,Yohann Rivière,FRA,FW,31,1984.0,1.7,1.0,7.0,1.0,14.3,4.14,0.59,0.14,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e75a59ac/Yohann-Riviere
+2016-2017,2017,Dijon,Ligue 1,Yunis Abdelhamid,MAR,DF,28,1987.0,14.6,0.0,8.0,2.0,25.0,0.55,0.14,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/32c2d95f/Yunis-Abdelhamid
+2016-2017,2017,Dijon,Ligue 1,Ádám Lang,HUN,DF,23,1993.0,18.1,0.0,6.0,0.0,0.0,0.33,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8614496d/Adam-Lang
+2016-2017,2017,Guingamp,Ligue 1,Alexandre Mendy,GNB,FW,22,1994.0,9.0,3.0,34.0,13.0,38.2,3.76,1.44,0.09,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/e067808c/Alexandre-Mendy
+2016-2017,2017,Guingamp,Ligue 1,Alexis Mané,SEN,MF,19,1997.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/31314ae2/Alexis-Mane
+2016-2017,2017,Guingamp,Ligue 1,Baissama Sankoh,GUI,"MF,DF",24,1992.0,11.6,0.0,1.0,0.0,0.0,0.09,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a8b4a643/Baissama-Sankoh
+2016-2017,2017,Guingamp,Ligue 1,Benjamin Angoua,CIV,DF,29,1986.0,6.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/de715534/Benjamin-Angoua
+2016-2017,2017,Guingamp,Ligue 1,Christophe Kerbrat,FRA,DF,29,1986.0,34.8,0.0,6.0,1.0,16.7,0.17,0.03,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0515a4cb/Christophe-Kerbrat
+2016-2017,2017,Guingamp,Ligue 1,Dorian Lévêque,FRA,DF,26,1989.0,1.8,0.0,1.0,0.0,0.0,0.55,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1263fecd/Dorian-Leveque
+2016-2017,2017,Guingamp,Ligue 1,Fernando Marçal,BRA,DF,27,1989.0,29.9,0.0,14.0,6.0,42.9,0.47,0.2,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9ae9eaea/Fernando-Marcal
+2016-2017,2017,Guingamp,Ligue 1,Jimmy Briand,FRA,FW,30,1985.0,32.0,12.0,72.0,27.0,37.5,2.25,0.84,0.13,0.33,,3.0,3.0,,,,,,,https://fbref.com/en/players/f83c8d6c/Jimmy-Briand
+2016-2017,2017,Guingamp,Ligue 1,Jonathan Martins Pereira,FRA,DF,30,1986.0,11.2,0.0,4.0,0.0,0.0,0.36,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b51242ef/Jonathan-Martins-Pereira
+2016-2017,2017,Guingamp,Ligue 1,Jordan Ikoko,COD,DF,22,1994.0,25.8,0.0,6.0,3.0,50.0,0.23,0.12,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ff4872e/Jordan-Ikoko
+2016-2017,2017,Guingamp,Ligue 1,Jérémy Sorbon,FRA,DF,32,1983.0,32.7,1.0,12.0,3.0,25.0,0.37,0.09,0.08,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/7768df30/Jeremy-Sorbon
+2016-2017,2017,Guingamp,Ligue 1,Karl-Johan Johnsson,SWE,GK,26,1990.0,36.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a56bd2ee/Karl-Johan-Johnsson
+2016-2017,2017,Guingamp,Ligue 1,Lucas Deaux,FRA,MF,27,1988.0,34.2,2.0,20.0,7.0,35.0,0.59,0.2,0.1,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/44f8c299/Lucas-Deaux
+2016-2017,2017,Guingamp,Ligue 1,Ludovic Blas,FRA,MF,18,1997.0,12.9,1.0,29.0,14.0,48.3,2.25,1.09,0.03,0.07,,0.0,0.0,,,,,,,https://fbref.com/en/players/6191093d/Ludovic-Blas
+2016-2017,2017,Guingamp,Ligue 1,Marcus Coco,FRA,"MF,FW",20,1996.0,29.0,4.0,36.0,13.0,36.1,1.24,0.45,0.11,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/3010aefb/Marcus-Coco
+2016-2017,2017,Guingamp,Ligue 1,Mathieu Bodmer,FRA,"MF,DF",33,1982.0,7.5,0.0,2.0,1.0,50.0,0.27,0.13,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3642ba8/Mathieu-Bodmer
+2016-2017,2017,Guingamp,Ligue 1,Mustapha Diallo,SEN,MF,30,1986.0,19.4,5.0,47.0,16.0,34.0,2.43,0.83,0.11,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/6c6ecdd4/Mustapha-Diallo
+2016-2017,2017,Guingamp,Ligue 1,Nicolas Benezet,FRA,FW,25,1991.0,1.9,1.0,3.0,2.0,66.7,1.6,1.07,0.33,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/30395d3b/Nicolas-Benezet
+2016-2017,2017,Guingamp,Ligue 1,Nill De Pauw,COD,"FW,MF",26,1990.0,8.5,4.0,23.0,9.0,39.1,2.72,1.06,0.17,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/518738b4/Nill-De-Pauw
+2016-2017,2017,Guingamp,Ligue 1,Romain Salin,FRA,GK,32,1984.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/74733221/Romain-Salin
+2016-2017,2017,Guingamp,Ligue 1,Sloan Privat,FRA,FW,27,1989.0,9.8,3.0,28.0,11.0,39.3,2.86,1.12,0.11,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/4df04a86/Sloan-Privat
+2016-2017,2017,Guingamp,Ligue 1,Thibault Giresse,FRA,MF,35,1981.0,4.8,1.0,10.0,2.0,20.0,2.08,0.42,0.1,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/81d9a76b/Thibault-Giresse
+2016-2017,2017,Guingamp,Ligue 1,Théo Guivarch,FRA,GK,20,1995.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/abddecab/Theo-Guivarch
+2016-2017,2017,Guingamp,Ligue 1,Yannis Salibur,FRA,"MF,FW",25,1991.0,31.2,8.0,91.0,36.0,39.6,2.92,1.15,0.08,0.19,,1.0,1.0,,,,,,,https://fbref.com/en/players/bb4a42be/Yannis-Salibur
+2016-2017,2017,Guingamp,Ligue 1,Étienne Didot,FRA,MF,33,1983.0,23.8,1.0,7.0,3.0,42.9,0.29,0.13,0.14,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2aa8ac0/Etienne-Didot
+2016-2017,2017,Lille,Ligue 1,Adama Soumaoro,FRA,DF,24,1992.0,25.8,0.0,11.0,4.0,36.4,0.43,0.15,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b075c75/Adama-Soumaoro
+2016-2017,2017,Lille,Ligue 1,Anwar El Ghazi,NED,"MF,FW",21,1995.0,7.8,1.0,19.0,4.0,21.1,2.43,0.51,0.05,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/ffa90327/Anwar-El-Ghazi
+2016-2017,2017,Lille,Ligue 1,Farès Bahlouli,FRA,MF,21,1995.0,1.1,0.0,4.0,2.0,50.0,3.67,1.84,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/776972d5/Fares-Bahlouli
+2016-2017,2017,Lille,Ligue 1,Franck Béria,FRA,DF,33,1983.0,25.8,1.0,13.0,2.0,15.4,0.5,0.08,0.08,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4d64855/Franck-Beria
+2016-2017,2017,Lille,Ligue 1,Gabriel Dos Santos,BRA,DF,18,1997.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/67ac5bb8/Gabriel-Dos-Santos
+2016-2017,2017,Lille,Ligue 1,Hamza Mendyl,MAR,DF,18,1997.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f99fe221/Hamza-Mendyl
+2016-2017,2017,Lille,Ligue 1,Ibrahim Amadou,FRA,MF,23,1993.0,32.8,1.0,16.0,5.0,31.3,0.49,0.15,0.06,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/9260926b/Ibrahim-Amadou
+2016-2017,2017,Lille,Ligue 1,Julian Palmieri,FRA,"DF,MF",29,1986.0,16.9,1.0,3.0,1.0,33.3,0.18,0.06,0.33,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/25444898/Julian-Palmieri
+2016-2017,2017,Lille,Ligue 1,Júnior Alonso,PAR,DF,23,1993.0,10.7,0.0,2.0,0.0,0.0,0.19,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b18a3023/Junior-Alonso
+2016-2017,2017,Lille,Ligue 1,Marko Baša,MNE,DF,33,1982.0,21.7,1.0,7.0,1.0,14.3,0.32,0.05,0.14,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f170b78c/Marko-Basa
+2016-2017,2017,Lille,Ligue 1,Martin Terrier,FRA,MF,19,1997.0,2.8,1.0,11.0,5.0,45.5,3.87,1.76,0.09,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/5148dcc5/Martin-Terrier
+2016-2017,2017,Lille,Ligue 1,Mike Maignan,FRA,GK,21,1995.0,6.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fcb38f57/Mike-Maignan
+2016-2017,2017,Lille,Ligue 1,Morgan Amalfitano,FRA,"MF,FW",31,1985.0,8.1,0.0,8.0,3.0,37.5,0.98,0.37,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab914649/Morgan-Amalfitano
+2016-2017,2017,Lille,Ligue 1,Mounir Obbadi,MAR,MF,33,1983.0,3.7,0.0,4.0,0.0,0.0,1.07,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd504946/Mounir-Obbadi
+2016-2017,2017,Lille,Ligue 1,Naïm Sliti,TUN,"MF,FW",24,1992.0,10.6,1.0,23.0,6.0,26.1,2.17,0.57,0.04,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e0367a6/Naim-Sliti
+2016-2017,2017,Lille,Ligue 1,Nicolas de Préville,FRA,"MF,FW",25,1991.0,22.9,14.0,62.0,26.0,41.9,2.71,1.14,0.16,0.38,,4.0,4.0,,,,,,,https://fbref.com/en/players/b0547a87/Nicolas-de-Preville
+2016-2017,2017,Lille,Ligue 1,Renato Civelli,ARG,DF,32,1983.0,12.2,1.0,10.0,3.0,30.0,0.82,0.25,0.1,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/71bc7742/Renato-Civelli
+2016-2017,2017,Lille,Ligue 1,Ricardo Kishna,NED,"MF,FW",21,1995.0,5.6,0.0,6.0,2.0,33.3,1.07,0.36,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/84e947d6/Ricardo-Kishna
+2016-2017,2017,Lille,Ligue 1,Rio Mavuba,FRA,MF,32,1984.0,12.4,0.0,4.0,1.0,25.0,0.32,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/48c16bf5/Rio-Mavuba
+2016-2017,2017,Lille,Ligue 1,Rony Lopes,POR,"MF,FW",20,1995.0,20.7,4.0,67.0,25.0,37.3,3.24,1.21,0.06,0.16,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c2965bb/Rony-Lopes
+2016-2017,2017,Lille,Ligue 1,Ryan Mendes,CPV,"MF,FW",26,1990.0,2.6,0.0,2.0,1.0,50.0,0.76,0.38,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba6e01ab/Ryan-Mendes
+2016-2017,2017,Lille,Ligue 1,Stoppila Sunzu,ZAM,DF,27,1989.0,2.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1bab7b66/Stoppila-Sunzu
+2016-2017,2017,Lille,Ligue 1,Sébastien Corchia,FRA,"DF,MF",25,1990.0,38.0,1.0,38.0,9.0,23.7,1.0,0.24,0.03,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e7ccfc4/Sebastien-Corchia
+2016-2017,2017,Lille,Ligue 1,Vincent Enyeama,NGA,GK,33,1982.0,31.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/62156b6a/Vincent-Enyeama
+2016-2017,2017,Lille,Ligue 1,Xeka,POR,MF,21,1994.0,12.4,1.0,18.0,8.0,44.4,1.45,0.65,0.06,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3600c02/Xeka
+2016-2017,2017,Lille,Ligue 1,Yassine Benzia,ALG,MF,21,1994.0,18.1,3.0,36.0,13.0,36.1,1.99,0.72,0.06,0.15,,1.0,1.0,,,,,,,https://fbref.com/en/players/6fbde63a/Yassine-Benzia
+2016-2017,2017,Lille,Ligue 1,Younousse Sankharé,SEN,MF,26,1989.0,17.5,2.0,20.0,7.0,35.0,1.14,0.4,0.1,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/c650629d/Younousse-Sankhare
+2016-2017,2017,Lille,Ligue 1,Youssouf Koné,MLI,DF,21,1995.0,2.0,0.0,1.0,1.0,100.0,0.5,0.5,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6eadfb8/Youssouf-Kone
+2016-2017,2017,Lille,Ligue 1,Yves Bissouma,MLI,"MF,FW",19,1996.0,8.5,1.0,19.0,3.0,15.8,2.23,0.35,0.05,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6c203af0/Yves-Bissouma
+2016-2017,2017,Lille,Ligue 1,Éder,POR,FW,28,1987.0,27.4,6.0,67.0,21.0,31.3,2.44,0.77,0.07,0.24,,1.0,2.0,,,,,,,https://fbref.com/en/players/f0fc9d0e/Eder
+2016-2017,2017,Lille,Ligue 1,Éric Bauthéac,FRA,"MF,FW",28,1987.0,8.1,0.0,17.0,4.0,23.5,2.11,0.5,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/af859ca4/Eric-Bautheac
+2016-2017,2017,Lorient,Ligue 1,Abdul Majeed Waris,GHA,"FW,MF",24,1991.0,31.6,9.0,80.0,30.0,37.5,2.54,0.95,0.1,0.27,,1.0,3.0,,,,,,,https://fbref.com/en/players/46907171/Abdul-Majeed-Waris
+2016-2017,2017,Lorient,Ligue 1,Alhassan Wakaso,GHA,MF,24,1992.0,7.6,0.0,12.0,1.0,8.3,1.58,0.13,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/41afd8cf/Alhassan-Wakaso
+2016-2017,2017,Lorient,Ligue 1,Arnold Mvuemba,COD,MF,31,1985.0,30.8,1.0,30.0,8.0,26.7,0.97,0.26,0.03,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/50fd977e/Arnold-Mvuemba
+2016-2017,2017,Lorient,Ligue 1,Benjamin Jeannot,FRA,FW,24,1992.0,5.8,0.0,15.0,4.0,26.7,2.6,0.69,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e52206e/Benjamin-Jeannot
+2016-2017,2017,Lorient,Ligue 1,Benjamin Lecomte,FRA,GK,25,1991.0,31.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2fa2a875/Benjamin-Lecomte
+2016-2017,2017,Lorient,Ligue 1,Benjamin Moukandjo,CMR,"FW,MF",27,1988.0,22.2,13.0,48.0,22.0,45.8,2.16,0.99,0.21,0.45,,3.0,3.0,,,,,,,https://fbref.com/en/players/e0312377/Benjamin-Moukandjo
+2016-2017,2017,Lorient,Ligue 1,Cafú,POR,MF,23,1993.0,13.1,0.0,17.0,6.0,35.3,1.29,0.46,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/85322440/Cafu
+2016-2017,2017,Lorient,Ligue 1,Didier Ibrahim Ndong,GAB,MF,22,1994.0,1.3,0.0,1.0,1.0,100.0,0.75,0.75,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/885b7aa7/Didier-Ibrahim-Ndong
+2016-2017,2017,Lorient,Ligue 1,Erwin Koffi,FRA,DF,21,1995.0,11.1,0.0,6.0,2.0,33.3,0.54,0.18,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b4d4fc0d/Erwin-Koffi
+2016-2017,2017,Lorient,Ligue 1,Faïz Selemani,COM,"FW,MF",22,1993.0,0.7,0.0,2.0,0.0,0.0,2.69,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3e587ec/Faiz-Selemani
+2016-2017,2017,Lorient,Ligue 1,François Bellugou,FRA,"MF,DF",29,1987.0,15.8,0.0,3.0,2.0,66.7,0.19,0.13,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2174bc8d/Francois-Bellugou
+2016-2017,2017,Lorient,Ligue 1,Issam Ben Khémis,TUN,MF,20,1996.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe44c055/Issam-Ben-Khemis
+2016-2017,2017,Lorient,Ligue 1,Jimmy Cabot,FRA,"MF,FW",22,1994.0,14.2,5.0,25.0,12.0,48.0,1.76,0.84,0.2,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/46359159/Jimmy-Cabot
+2016-2017,2017,Lorient,Ligue 1,Jérémie Aliadière,FRA,FW,33,1983.0,5.4,1.0,14.0,4.0,28.6,2.59,0.74,0.07,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/68ef3d96/Jeremie-Aliadiere
+2016-2017,2017,Lorient,Ligue 1,Lindsay Rose,MRI,DF,24,1992.0,3.0,0.0,1.0,1.0,100.0,0.33,0.33,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ee683f5/Lindsay-Rose
+2016-2017,2017,Lorient,Ligue 1,Mathieu Peybernes,FRA,DF,25,1990.0,17.0,0.0,3.0,0.0,0.0,0.18,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/34c872d2/Mathieu-Peybernes
+2016-2017,2017,Lorient,Ligue 1,Mattéo Guendouzi,FRA,MF,17,1999.0,4.7,0.0,6.0,2.0,33.3,1.29,0.43,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ea8ef20/Matteo-Guendouzi
+2016-2017,2017,Lorient,Ligue 1,Maxime Barthelmé,FRA,"FW,MF",27,1988.0,3.6,0.0,7.0,1.0,14.3,1.93,0.28,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b8b52d3/Maxime-Barthelme
+2016-2017,2017,Lorient,Ligue 1,Michaël Ciani,FRA,DF,32,1984.0,24.1,3.0,23.0,10.0,43.5,0.96,0.42,0.13,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ce3dc98/Michael-Ciani
+2016-2017,2017,Lorient,Ligue 1,Mohamed Mara,GUI,"MF,FW",19,1996.0,7.0,0.0,12.0,3.0,25.0,1.73,0.43,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb342ac0/Mohamed-Mara
+2016-2017,2017,Lorient,Ligue 1,Moryké Fofana,CIV,MF,24,1991.0,3.9,0.0,2.0,0.0,0.0,0.51,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4f8f243/Moryke-Fofana
+2016-2017,2017,Lorient,Ligue 1,Paul Delecroix,GNB,GK,27,1988.0,7.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ee1b96b/Paul-Delecroix
+2016-2017,2017,Lorient,Ligue 1,Pierre-Yves Hamel,FRA,FW,22,1994.0,0.4,1.0,2.0,1.0,50.0,5.0,2.5,0.5,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a99da9ec/Pierre-Yves-Hamel
+2016-2017,2017,Lorient,Ligue 1,Romain Philippoteaux,FRA,MF,28,1988.0,17.3,2.0,25.0,6.0,24.0,1.45,0.35,0.08,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f98b15f0/Romain-Philippoteaux
+2016-2017,2017,Lorient,Ligue 1,Steven Moreira,FRA,DF,21,1994.0,27.9,0.0,8.0,0.0,0.0,0.29,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f10983ae/Steven-Moreira
+2016-2017,2017,Lorient,Ligue 1,Sylvain Marveaux,FRA,"MF,FW",30,1986.0,21.2,5.0,33.0,19.0,57.6,1.56,0.9,0.15,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ef705ab/Sylvain-Marveaux
+2016-2017,2017,Lorient,Ligue 1,Vincent Le Goff,FRA,DF,26,1989.0,37.1,1.0,10.0,5.0,50.0,0.27,0.13,0.1,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/2321ea6e/Vincent-Le-Goff
+2016-2017,2017,Lorient,Ligue 1,Walid Mesloub,ALG,MF,30,1985.0,13.1,0.0,23.0,5.0,21.7,1.75,0.38,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6565c9ef/Walid-Mesloub
+2016-2017,2017,Lorient,Ligue 1,Wesley Lautoa,NCL,"MF,DF",28,1987.0,16.7,1.0,6.0,2.0,33.3,0.36,0.12,0.17,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e5b5a45/Wesley-Lautoa
+2016-2017,2017,Lorient,Ligue 1,Zargo Touré,SEN,DF,26,1989.0,20.9,1.0,15.0,3.0,20.0,0.72,0.14,0.07,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/a32d6732/Zargo-Toure
+2016-2017,2017,Lyon,Ligue 1,Aldo Kalulu,FRA,FW,20,1996.0,0.9,1.0,1.0,2.0,200.0,1.15,2.31,1.0,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d75098c2/Aldo-Kalulu
+2016-2017,2017,Lyon,Ligue 1,Alexandre Lacazette,FRA,FW,25,1991.0,26.7,28.0,85.0,48.0,56.5,3.18,1.8,0.21,0.38,,10.0,12.0,,,,,,,https://fbref.com/en/players/9dbb75ca/Alexandre-Lacazette
+2016-2017,2017,Lyon,Ligue 1,Anthony Lopes,POR,GK,25,1990.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f00de885/Anthony-Lopes
+2016-2017,2017,Lyon,Ligue 1,Christophe Jallet,FRA,DF,32,1983.0,12.2,1.0,9.0,1.0,11.1,0.74,0.08,0.11,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/46d50339/Christophe-Jallet
+2016-2017,2017,Lyon,Ligue 1,Clément Grenier,FRA,MF,25,1991.0,0.4,0.0,3.0,0.0,0.0,7.71,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b298f56/Clement-Grenier
+2016-2017,2017,Lyon,Ligue 1,Corentin Tolisso,FRA,MF,21,1994.0,28.6,8.0,66.0,28.0,42.4,2.31,0.98,0.12,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/652d4c37/Corentin-Tolisso
+2016-2017,2017,Lyon,Ligue 1,Emanuel Mammana,ARG,DF,20,1996.0,16.8,1.0,11.0,2.0,18.2,0.65,0.12,0.09,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/7e927fda/Emanuel-Mammana
+2016-2017,2017,Lyon,Ligue 1,Houssem Aouar,FRA,FW,18,1998.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5db0bec/Houssem-Aouar
+2016-2017,2017,Lyon,Ligue 1,Jean-Philippe Mateta,FRA,FW,19,1997.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/50e6dc35/Jean-Philippe-Mateta
+2016-2017,2017,Lyon,Ligue 1,Jordan Ferri,FRA,MF,24,1992.0,11.7,1.0,12.0,3.0,25.0,1.03,0.26,0.08,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/375622c5/Jordan-Ferri
+2016-2017,2017,Lyon,Ligue 1,Jordy Gaspar,FRA,"MF,DF",19,1997.0,1.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5fc8a115/Jordy-Gaspar
+2016-2017,2017,Lyon,Ligue 1,Jérémy Morel,MAD,DF,32,1984.0,28.2,0.0,5.0,0.0,0.0,0.18,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e97150c0/Jeremy-Morel
+2016-2017,2017,Lyon,Ligue 1,Lucas Tousart,FRA,MF,19,1997.0,18.2,1.0,18.0,2.0,11.1,0.99,0.11,0.06,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/71ec39ef/Lucas-Tousart
+2016-2017,2017,Lyon,Ligue 1,Maciej Rybus,POL,"DF,MF",26,1989.0,13.7,0.0,13.0,2.0,15.4,0.95,0.15,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/86dd16a8/Maciej-Rybus
+2016-2017,2017,Lyon,Ligue 1,Mapou Yanga-Mbiwa,FRA,DF,27,1989.0,23.7,0.0,6.0,1.0,16.7,0.25,0.04,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/20573d10/Mapou-Yanga-Mbiwa
+2016-2017,2017,Lyon,Ligue 1,Mathieu Gorgelin,FRA,GK,25,1990.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d3e9033/Mathieu-Gorgelin
+2016-2017,2017,Lyon,Ligue 1,Mathieu Valbuena,FRA,"MF,FW",31,1984.0,17.3,8.0,45.0,18.0,40.0,2.6,1.04,0.18,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/7a4cea18/Mathieu-Valbuena
+2016-2017,2017,Lyon,Ligue 1,Maxime Gonalons,FRA,MF,27,1989.0,28.0,1.0,21.0,4.0,19.0,0.75,0.14,0.05,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8c1de25/Maxime-Gonalons
+2016-2017,2017,Lyon,Ligue 1,Maxwel Cornet,CIV,"FW,MF",19,1996.0,21.1,6.0,50.0,18.0,36.0,2.37,0.85,0.12,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/beb391dd/Maxwel-Cornet
+2016-2017,2017,Lyon,Ligue 1,Memphis,NED,"MF,FW",22,1994.0,13.2,5.0,47.0,19.0,40.4,3.56,1.44,0.11,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f696594/Memphis
+2016-2017,2017,Lyon,Ligue 1,Mouctar Diakhaby,GUI,DF,19,1996.0,21.4,1.0,22.0,5.0,22.7,1.03,0.23,0.05,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2110326/Mouctar-Diakhaby
+2016-2017,2017,Lyon,Ligue 1,Nabil Fekir,FRA,"MF,FW",23,1993.0,24.5,9.0,71.0,30.0,42.3,2.89,1.22,0.1,0.23,,2.0,2.0,,,,,,,https://fbref.com/en/players/bece776f/Nabil-Fekir
+2016-2017,2017,Lyon,Ligue 1,Nicolas Nkoulou,CMR,DF,26,1990.0,13.0,0.0,4.0,1.0,25.0,0.31,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/93cf32a8/Nicolas-Nkoulou
+2016-2017,2017,Lyon,Ligue 1,Olivier Kemen,FRA,MF,20,1996.0,0.7,0.0,1.0,0.0,0.0,1.5,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/22f1de6c/Olivier-Kemen
+2016-2017,2017,Lyon,Ligue 1,Rachid Ghezzal,ALG,"MF,FW",24,1992.0,15.3,2.0,40.0,15.0,37.5,2.62,0.98,0.05,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc3a9a0d/Rachid-Ghezzal
+2016-2017,2017,Lyon,Ligue 1,Rafael,BRA,"DF,MF",26,1990.0,23.9,0.0,17.0,4.0,23.5,0.71,0.17,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a1f2e1c/Rafael
+2016-2017,2017,Lyon,Ligue 1,Sergi Darder,ESP,MF,22,1993.0,15.7,1.0,28.0,14.0,50.0,1.78,0.89,0.04,0.07,,0.0,0.0,,,,,,,https://fbref.com/en/players/070a3904/Sergi-Darder
+2016-2017,2017,Marseille,Ligue 1,Aaron Leya Iseka,BEL,"MF,FW",18,1997.0,2.9,0.0,6.0,0.0,0.0,2.08,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/29ef0f49/Aaron-Leya-Iseka
+2016-2017,2017,Marseille,Ligue 1,Abou Diaby,FRA,MF,30,1986.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c8b5071/Abou-Diaby
+2016-2017,2017,Marseille,Ligue 1,Andre-Frank Zambo Anguissa,CMR,MF,20,1995.0,21.9,0.0,19.0,3.0,15.8,0.87,0.14,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6bb2c084/Andre-Frank-Zambo-Anguissa
+2016-2017,2017,Marseille,Ligue 1,Antoine Rabillard,FRA,FW,20,1995.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/93c37339/Antoine-Rabillard
+2016-2017,2017,Marseille,Ligue 1,Bafétimbi Gomis,FRA,FW,30,1985.0,28.9,20.0,92.0,49.0,53.3,3.19,1.7,0.18,0.35,,3.0,3.0,,,,,,,https://fbref.com/en/players/3d6686f9/Bafetimbi-Gomis
+2016-2017,2017,Marseille,Ligue 1,Bouna Sarr,SEN,"MF,FW",24,1992.0,10.5,0.0,22.0,11.0,50.0,2.1,1.05,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a4b9094/Bouna-Sarr
+2016-2017,2017,Marseille,Ligue 1,Clinton N'Jie,CMR,"FW,MF",22,1993.0,11.4,4.0,27.0,11.0,40.7,2.37,0.96,0.15,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/77f278a0/Clinton-NJie
+2016-2017,2017,Marseille,Ligue 1,Dimitri Payet,FRA,FW,29,1987.0,13.8,4.0,40.0,13.0,32.5,2.89,0.94,0.1,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/58ae47b2/Dimitri-Payet
+2016-2017,2017,Marseille,Ligue 1,Dória,BRA,DF,21,1994.0,15.2,1.0,8.0,2.0,25.0,0.52,0.13,0.13,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d28b4a9d/Doria
+2016-2017,2017,Marseille,Ligue 1,Florian Thauvin,FRA,"FW,MF",23,1993.0,32.8,15.0,95.0,41.0,43.2,2.89,1.25,0.15,0.34,,1.0,1.0,,,,,,,https://fbref.com/en/players/2b9fdeea/Florian-Thauvin
+2016-2017,2017,Marseille,Ligue 1,Grégory Sertic,FRA,"DF,MF",26,1989.0,7.3,0.0,3.0,0.0,0.0,0.41,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4527123/Gregory-Sertic
+2016-2017,2017,Marseille,Ligue 1,Henri Bedimo,CMR,DF,32,1984.0,13.0,0.0,2.0,0.0,0.0,0.15,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d57f1c1/Henri-Bedimo
+2016-2017,2017,Marseille,Ligue 1,Hiroki Sakai,JPN,DF,26,1990.0,33.5,0.0,3.0,1.0,33.3,0.09,0.03,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d63e2912/Hiroki-Sakai
+2016-2017,2017,Marseille,Ligue 1,Karim Rekik,NED,DF,21,1994.0,8.5,0.0,2.0,0.0,0.0,0.24,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3376a776/Karim-Rekik
+2016-2017,2017,Marseille,Ligue 1,Lassana Diarra,FRA,MF,31,1985.0,8.1,0.0,3.0,1.0,33.3,0.37,0.12,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/79584585/Lassana-Diarra
+2016-2017,2017,Marseille,Ligue 1,Maxime Lopez,FRA,MF,18,1997.0,24.1,3.0,25.0,7.0,28.0,1.04,0.29,0.12,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/20094685/Maxime-Lopez
+2016-2017,2017,Marseille,Ligue 1,Morgan Sanson,FRA,MF,21,1994.0,15.1,1.0,24.0,5.0,20.8,1.59,0.33,0.04,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e7f1353/Morgan-Sanson
+2016-2017,2017,Marseille,Ligue 1,Patrice Evra,FRA,DF,35,1981.0,9.6,1.0,4.0,2.0,50.0,0.41,0.21,0.25,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/51a3caf1/Patrice-Evra
+2016-2017,2017,Marseille,Ligue 1,Rod Fanni,FRA,DF,34,1981.0,26.6,1.0,3.0,1.0,33.3,0.11,0.04,0.33,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/28c4631c/Rod-Fanni
+2016-2017,2017,Marseille,Ligue 1,Rolando,POR,DF,30,1985.0,29.1,4.0,15.0,5.0,33.3,0.52,0.17,0.27,0.8,,0.0,0.0,,,,,,,https://fbref.com/en/players/0eeafda5/Rolando
+2016-2017,2017,Marseille,Ligue 1,Romain Alessandrini,FRA,"FW,MF",27,1989.0,2.7,0.0,6.0,0.0,0.0,2.24,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7a7610d2/Romain-Alessandrini
+2016-2017,2017,Marseille,Ligue 1,Rémy Cabella,FRA,"FW,MF",26,1990.0,17.6,2.0,27.0,13.0,48.1,1.53,0.74,0.07,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/148e136f/Remy-Cabella
+2016-2017,2017,Marseille,Ligue 1,Saîf-Eddine Khaoui,TUN,MF,21,1995.0,1.7,0.0,4.0,1.0,25.0,2.42,0.6,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/796b1c41/Saif-Eddine-Khaoui
+2016-2017,2017,Marseille,Ligue 1,Tomáš Hubočan,SVK,DF,30,1985.0,11.1,0.0,4.0,1.0,25.0,0.36,0.09,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/97b87472/Tomas-Hubocan
+2016-2017,2017,Marseille,Ligue 1,William Vainqueur,FRA,MF,27,1988.0,28.3,0.0,29.0,6.0,20.7,1.03,0.21,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/92cd4bef/William-Vainqueur
+2016-2017,2017,Marseille,Ligue 1,Yohann Pelé,FRA,GK,33,1982.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/76806215/Yohann-Pele
+2016-2017,2017,Marseille,Ligue 1,Zinédine Machach,FRA,MF,20,1996.0,4.6,0.0,6.0,0.0,0.0,1.29,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/31377e38/Zinedine-Machach
+2016-2017,2017,Metz,Ligue 1,Benoît Assou-Ekotto,CMR,DF,32,1984.0,16.4,0.0,7.0,2.0,28.6,0.43,0.12,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a557e6b0/Benoit-Assou-Ekotto
+2016-2017,2017,Metz,Ligue 1,Boris Mathis,FRA,FW,18,1997.0,0.2,0.0,1.0,0.0,0.0,4.09,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b008fab/Boris-Mathis
+2016-2017,2017,Metz,Ligue 1,Cheick Diabaté,MLI,FW,28,1988.0,11.7,8.0,27.0,13.0,48.1,2.3,1.11,0.19,0.38,,3.0,3.0,,,,,,,https://fbref.com/en/players/95cfe655/Cheick-Diabate
+2016-2017,2017,Metz,Ligue 1,Cheick Doukouré,CIV,MF,23,1992.0,25.1,0.0,35.0,5.0,14.3,1.4,0.2,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e208bcc8/Cheick-Doukoure
+2016-2017,2017,Metz,Ligue 1,Chris Philipps,LUX,"MF,DF",22,1994.0,9.1,0.0,3.0,0.0,0.0,0.33,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e2d5426/Chris-Philipps
+2016-2017,2017,Metz,Ligue 1,David Oberhauser,FRA,GK,25,1990.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/34d3a32e/David-Oberhauser
+2016-2017,2017,Metz,Ligue 1,Eiji Kawashima,JPN,GK,33,1983.0,5.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a4527d33/Eiji-Kawashima
+2016-2017,2017,Metz,Ligue 1,Fallou Diagne,SEN,MF,26,1989.0,11.1,0.0,10.0,2.0,20.0,0.9,0.18,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd387ff4/Fallou-Diagne
+2016-2017,2017,Metz,Ligue 1,Florent Mollet,FRA,MF,24,1991.0,9.9,0.0,25.0,6.0,24.0,2.52,0.61,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7e82a78f/Florent-Mollet
+2016-2017,2017,Metz,Ligue 1,Franck Signorino,FRA,DF,34,1981.0,16.4,0.0,1.0,0.0,0.0,0.06,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/88f4ddd2/Franck-Signorino
+2016-2017,2017,Metz,Ligue 1,Gauthier Hein,FRA,MF,19,1996.0,5.8,1.0,7.0,2.0,28.6,1.22,0.35,0.14,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/563fcd6b/Gauthier-Hein
+2016-2017,2017,Metz,Ligue 1,Georges Mandjeck,CMR,MF,27,1988.0,26.0,3.0,18.0,5.0,27.8,0.69,0.19,0.17,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/de343d38/Georges-Mandjeck
+2016-2017,2017,Metz,Ligue 1,Guido Milán,ARG,DF,29,1987.0,19.3,1.0,5.0,1.0,20.0,0.26,0.05,0.2,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb9f3f10/Guido-Milan
+2016-2017,2017,Metz,Ligue 1,Habib Diallo,SEN,"FW,MF",21,1995.0,9.2,1.0,21.0,7.0,33.3,2.27,0.76,0.05,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/6605d143/Habib-Diallo
+2016-2017,2017,Metz,Ligue 1,Ismaila Sarr,SEN,MF,18,1998.0,21.6,5.0,28.0,11.0,39.3,1.3,0.51,0.18,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/bfdb33aa/Ismaila-Sarr
+2016-2017,2017,Metz,Ligue 1,Iván Balliu,ALB,DF,24,1992.0,25.9,0.0,4.0,0.0,0.0,0.15,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cee88597/Ivan-Balliu
+2016-2017,2017,Metz,Ligue 1,Jonathan Rivierez,MTQ,DF,27,1989.0,13.9,0.0,1.0,0.0,0.0,0.07,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7af0e1f8/Jonathan-Rivierez
+2016-2017,2017,Metz,Ligue 1,Kevin Lejeune,FRA,MF,31,1985.0,7.1,0.0,3.0,0.0,0.0,0.42,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b90b6b66/Kevin-Lejeune
+2016-2017,2017,Metz,Ligue 1,Matthieu Udol,FRA,DF,20,1996.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc41f558/Matthieu-Udol
+2016-2017,2017,Metz,Ligue 1,Mevlüt Erdinç,TUR,FW,29,1987.0,15.6,6.0,46.0,14.0,30.4,2.95,0.9,0.07,0.21,,3.0,4.0,,,,,,,https://fbref.com/en/players/3b99b9e1/Mevlut-Erdinc
+2016-2017,2017,Metz,Ligue 1,Milan Biševac,SRB,DF,32,1983.0,20.4,0.0,6.0,2.0,33.3,0.29,0.1,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a51728e3/Milan-Bisevac
+2016-2017,2017,Metz,Ligue 1,Moussa Seydi,SEN,FW,19,1996.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/79d0b7f4/Moussa-Seydi
+2016-2017,2017,Metz,Ligue 1,Nicolas Basin,FRA,DF,18,1998.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/67d251a2/Nicolas-Basin
+2016-2017,2017,Metz,Ligue 1,Opa Nguette,SEN,"MF,FW",22,1994.0,24.7,2.0,20.0,13.0,65.0,0.81,0.53,0.1,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/75a63397/Opa-Nguette
+2016-2017,2017,Metz,Ligue 1,Renaud Cohade,FRA,MF,31,1984.0,30.9,1.0,34.0,12.0,35.3,1.1,0.39,0.03,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e7d66f8/Renaud-Cohade
+2016-2017,2017,Metz,Ligue 1,Simon Falette,GUI,DF,24,1992.0,34.3,3.0,23.0,8.0,34.8,0.67,0.23,0.13,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/b82880c6/Simon-Falette
+2016-2017,2017,Metz,Ligue 1,Thibaut Vion,FRA,"FW,MF",22,1993.0,5.9,2.0,12.0,5.0,41.7,2.03,0.85,0.17,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/a07cac95/Thibaut-Vion
+2016-2017,2017,Metz,Ligue 1,Thomas Didillon,FRA,GK,20,1995.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a3d524cb/Thomas-Didillon
+2016-2017,2017,Metz,Ligue 1,Vincent Thill,LUX,MF,16,2000.0,0.1,0.0,1.0,0.0,0.0,10.0,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7de29631/Vincent-Thill
+2016-2017,2017,Metz,Ligue 1,Yann Jouffre,FRA,MF,32,1984.0,14.3,4.0,17.0,7.0,41.2,1.19,0.49,0.12,0.29,,2.0,2.0,,,,,,,https://fbref.com/en/players/5d66c10d/Yann-Jouffre
+2016-2017,2017,Metz,Ligue 1,Youssef Maziz,FRA,MF,18,1998.0,0.2,0.0,1.0,0.0,0.0,6.0,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/514270e8/Youssef-Maziz
+2016-2017,2017,Monaco,Ligue 1,Abdou Diallo,SEN,DF,20,1996.0,4.3,0.0,2.0,0.0,0.0,0.46,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc62f087/Abdou-Diallo
+2016-2017,2017,Monaco,Ligue 1,Adama Traoré,MLI,MF,21,1995.0,3.1,2.0,6.0,4.0,66.7,1.94,1.29,0.33,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a6f2a66/Adama-Traore
+2016-2017,2017,Monaco,Ligue 1,Almamy Touré,MLI,DF,20,1996.0,12.0,0.0,6.0,4.0,66.7,0.5,0.33,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c8c60119/Almamy-Toure
+2016-2017,2017,Monaco,Ligue 1,Andrea Raggi,ITA,DF,32,1984.0,10.7,0.0,4.0,2.0,50.0,0.37,0.19,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd4f5f94/Andrea-Raggi
+2016-2017,2017,Monaco,Ligue 1,Benjamin Mendy,FRA,DF,22,1994.0,22.8,0.0,15.0,4.0,26.7,0.66,0.18,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5271c8f1/Benjamin-Mendy
+2016-2017,2017,Monaco,Ligue 1,Bernardo Silva,POR,MF,21,1994.0,30.9,8.0,60.0,21.0,35.0,1.94,0.68,0.13,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/3eb22ec9/Bernardo-Silva
+2016-2017,2017,Monaco,Ligue 1,Corentin Jean,FRA,FW,21,1995.0,1.1,0.0,1.0,0.0,0.0,0.89,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7d9b37bf/Corentin-Jean
+2016-2017,2017,Monaco,Ligue 1,Danijel Subašić,CRO,GK,31,1984.0,36.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6db3bd5/Danijel-Subasic
+2016-2017,2017,Monaco,Ligue 1,Djibril Sidibé,FRA,DF,24,1992.0,25.8,2.0,23.0,7.0,30.4,0.89,0.27,0.09,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c5b714f/Djibril-Sidibe
+2016-2017,2017,Monaco,Ligue 1,Fabinho,BRA,MF,22,1993.0,34.1,9.0,31.0,19.0,61.3,0.91,0.56,0.06,0.11,,7.0,7.0,,,,,,,https://fbref.com/en/players/7f3b388c/Fabinho
+2016-2017,2017,Monaco,Ligue 1,Gabriel Boschilia,BRA,"MF,FW",20,1996.0,4.9,6.0,20.0,12.0,60.0,4.12,2.47,0.3,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e90af77c/Gabriel-Boschilia
+2016-2017,2017,Monaco,Ligue 1,Guido Carrillo,ARG,FW,25,1991.0,6.6,7.0,20.0,9.0,45.0,3.01,1.35,0.35,0.78,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f898ba8/Guido-Carrillo
+2016-2017,2017,Monaco,Ligue 1,Irvin Cardona,FRA,"FW,MF",18,1997.0,0.2,0.0,4.0,4.0,100.0,18.95,18.95,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e080f73/Irvin-Cardona
+2016-2017,2017,Monaco,Ligue 1,Ivan Cavaleiro,POR,FW,22,1993.0,1.1,0.0,2.0,0.0,0.0,1.84,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/979b811d/Ivan-Cavaleiro
+2016-2017,2017,Monaco,Ligue 1,Jemerson,BRA,DF,23,1992.0,34.0,2.0,15.0,3.0,20.0,0.44,0.09,0.13,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cab69b5/Jemerson
+2016-2017,2017,Monaco,Ligue 1,Jorge,BRA,DF,20,1996.0,1.0,1.0,4.0,3.0,75.0,3.96,2.97,0.25,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/13c44fc5/Jorge
+2016-2017,2017,Monaco,Ligue 1,João Moutinho,POR,MF,29,1986.0,19.8,2.0,18.0,5.0,27.8,0.91,0.25,0.11,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5a00fa4/Joao-Moutinho
+2016-2017,2017,Monaco,Ligue 1,Kamil Glik,POL,DF,28,1988.0,36.0,6.0,25.0,12.0,48.0,0.69,0.33,0.24,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6056d58/Kamil-Glik
+2016-2017,2017,Monaco,Ligue 1,Kylian Mbappé,FRA,"FW,MF",17,1998.0,16.6,15.0,52.0,36.0,69.2,3.12,2.16,0.29,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/42fd9c7f/Kylian-Mbappe
+2016-2017,2017,Monaco,Ligue 1,Kévin N'Doram,FRA,MF,20,1996.0,3.6,0.0,1.0,0.0,0.0,0.28,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e50623a0/Kevin-NDoram
+2016-2017,2017,Monaco,Ligue 1,Loic Badiashile,FRA,GK,18,1998.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/34e38ddf/Loic-Badiashile
+2016-2017,2017,Monaco,Ligue 1,Marcel Tisserand,COD,DF,23,1993.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/45954ec7/Marcel-Tisserand
+2016-2017,2017,Monaco,Ligue 1,Morgan De Sanctis,ITA,GK,39,1977.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/83228343/Morgan-De-Sanctis
+2016-2017,2017,Monaco,Ligue 1,Nabil Dirar,MAR,"MF,DF",30,1986.0,9.7,1.0,13.0,5.0,38.5,1.34,0.51,0.08,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/a2b0d521/Nabil-Dirar
+2016-2017,2017,Monaco,Ligue 1,Radamel Falcao,COL,FW,30,1986.0,21.4,21.0,80.0,38.0,47.5,3.74,1.77,0.21,0.45,,4.0,4.0,,,,,,,https://fbref.com/en/players/66116290/Radamel-Falcao
+2016-2017,2017,Monaco,Ligue 1,Seydou Sy,SEN,GK,20,1995.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8417953b/Seydou-Sy
+2016-2017,2017,Monaco,Ligue 1,Thomas Lemar,FRA,MF,20,1995.0,29.0,9.0,58.0,21.0,36.2,2.0,0.72,0.16,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/4dbd0916/Thomas-Lemar
+2016-2017,2017,Monaco,Ligue 1,Tiemoué Bakayoko,FRA,MF,21,1994.0,24.7,2.0,28.0,9.0,32.1,1.13,0.36,0.07,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/59bf127b/Tiemoue-Bakayoko
+2016-2017,2017,Monaco,Ligue 1,Valère Germain,FRA,FW,26,1990.0,24.7,10.0,67.0,31.0,46.3,2.71,1.25,0.15,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea0ff634/Valere-Germain
+2016-2017,2017,Montpellier,Ligue 1,Alexandre Llovet,FRA,FW,18,1997.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/104ed625/Alexandre-Llovet
+2016-2017,2017,Montpellier,Ligue 1,Anthony Vanden Borre,BEL,DF,28,1987.0,8.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d31e0c1/Anthony-Vanden-Borre
+2016-2017,2017,Montpellier,Ligue 1,Bryan Passi,CGO,DF,18,1997.0,1.6,0.0,3.0,0.0,0.0,1.86,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef4b7c60/Bryan-Passi
+2016-2017,2017,Montpellier,Ligue 1,Casimir Ninga,CHA,"MF,FW",23,1993.0,5.7,5.0,18.0,8.0,44.4,3.15,1.4,0.28,0.63,,0.0,0.0,,,,,,,https://fbref.com/en/players/91f2da4c/Casimir-Ninga
+2016-2017,2017,Montpellier,Ligue 1,Cédric Mongongu,COD,DF,27,1989.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/13f4ca73/Cedric-Mongongu
+2016-2017,2017,Montpellier,Ligue 1,Daniel Congré,FRA,DF,31,1985.0,20.2,1.0,9.0,2.0,22.2,0.45,0.1,0.11,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f5b4635/Daniel-Congre
+2016-2017,2017,Montpellier,Ligue 1,Ellyes Skhiri,TUN,MF,21,1995.0,36.5,1.0,33.0,6.0,18.2,0.91,0.16,0.03,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2211709/Ellyes-Skhiri
+2016-2017,2017,Montpellier,Ligue 1,Geoffrey Jourdren,FRA,GK,30,1986.0,13.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/aaa7b6bf/Geoffrey-Jourdren
+2016-2017,2017,Montpellier,Ligue 1,Isaac Mbenza,BEL,MF,20,1996.0,10.5,3.0,20.0,11.0,55.0,1.9,1.05,0.15,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa1a8c7e/Isaac-Mbenza
+2016-2017,2017,Montpellier,Ligue 1,Jamel Saihi,TUN,MF,29,1987.0,0.7,0.0,2.0,0.0,0.0,2.95,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b29dd71/Jamel-Saihi
+2016-2017,2017,Montpellier,Ligue 1,Jonathan Ikone,FRA,"MF,FW",18,1998.0,7.4,1.0,25.0,14.0,56.0,3.36,1.88,0.04,0.07,,0.0,0.0,,,,,,,https://fbref.com/en/players/42eaa028/Jonathan-Ikone
+2016-2017,2017,Montpellier,Ligue 1,Joris Marveaux,MTQ,MF,33,1982.0,4.1,0.0,2.0,0.0,0.0,0.49,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/df8795f4/Joris-Marveaux
+2016-2017,2017,Montpellier,Ligue 1,Jérôme Roussillon,FRA,DF,23,1993.0,30.4,1.0,17.0,2.0,11.8,0.56,0.07,0.06,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/13203c45/Jerome-Roussillon
+2016-2017,2017,Montpellier,Ligue 1,Keagan Dolly,RSA,MF,23,1993.0,5.0,0.0,8.0,2.0,25.0,1.61,0.4,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ccb1c3af/Keagan-Dolly
+2016-2017,2017,Montpellier,Ligue 1,Killian Sanson,FRA,MF,19,1997.0,0.2,0.0,1.0,0.0,0.0,6.0,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/063544f2/Killian-Sanson
+2016-2017,2017,Montpellier,Ligue 1,Kévin Bérigaud,FRA,"MF,FW",28,1988.0,6.9,0.0,8.0,2.0,25.0,1.15,0.29,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3250c6cd/Kevin-Berigaud
+2016-2017,2017,Montpellier,Ligue 1,Laurent Pionnier,FRA,GK,34,1982.0,25.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/05856228/Laurent-Pionnier
+2016-2017,2017,Montpellier,Ligue 1,Lukáš Pokorný,CZE,DF,23,1993.0,12.1,0.0,3.0,0.0,0.0,0.25,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d831f06f/Lukas-Pokorny
+2016-2017,2017,Montpellier,Ligue 1,Mamadou N'Diaye,SEN,MF,21,1995.0,1.0,0.0,1.0,0.0,0.0,1.02,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/261d5529/Mamadou-NDiaye
+2016-2017,2017,Montpellier,Ligue 1,Mathieu Deplagne,FRA,DF,24,1991.0,12.5,0.0,4.0,1.0,25.0,0.32,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff16ecad/Mathieu-Deplagne
+2016-2017,2017,Montpellier,Ligue 1,Morgan Poaty,CGO,DF,19,1997.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7add56e1/Morgan-Poaty
+2016-2017,2017,Montpellier,Ligue 1,Morgan Sanson,FRA,MF,21,1994.0,19.4,3.0,38.0,16.0,42.1,1.96,0.83,0.08,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e7f1353/Morgan-Sanson
+2016-2017,2017,Montpellier,Ligue 1,Nicolas Saint-Ruf,GLP,DF,23,1992.0,6.9,0.0,1.0,0.0,0.0,0.15,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/35daab7a/Nicolas-Saint-Ruf
+2016-2017,2017,Montpellier,Ligue 1,Nordi Mukiele,FRA,DF,18,1997.0,16.0,0.0,9.0,1.0,11.1,0.56,0.06,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac73ec79/Nordi-Mukiele
+2016-2017,2017,Montpellier,Ligue 1,Paul Lasne,FRA,MF,27,1989.0,16.5,3.0,32.0,11.0,34.4,1.94,0.67,0.09,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/542cc80f/Paul-Lasne
+2016-2017,2017,Montpellier,Ligue 1,Ryad Boudebouz,ALG,"MF,FW",26,1990.0,32.5,11.0,60.0,24.0,40.0,1.85,0.74,0.13,0.33,,3.0,3.0,,,,,,,https://fbref.com/en/players/1001ae82/Ryad-Boudebouz
+2016-2017,2017,Montpellier,Ligue 1,Souleymane Camara,SEN,"MF,FW",33,1982.0,12.1,1.0,25.0,5.0,20.0,2.07,0.41,0.04,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/c58270f8/Souleymane-Camara
+2016-2017,2017,Montpellier,Ligue 1,Steve Mounié,BEN,FW,21,1994.0,31.4,14.0,105.0,40.0,38.1,3.35,1.27,0.13,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/19ba6c6d/Steve-Mounie
+2016-2017,2017,Montpellier,Ligue 1,Stéphane Sessègnon,BEN,MF,32,1984.0,25.7,2.0,46.0,9.0,19.6,1.79,0.35,0.04,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/35c5f9b1/Stephane-Sessegnon
+2016-2017,2017,Montpellier,Ligue 1,Vitorino Hilton,BRA,DF,38,1977.0,31.1,1.0,23.0,5.0,21.7,0.74,0.16,0.04,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4bbea9f/Vitorino-Hilton
+2016-2017,2017,Montpellier,Ligue 1,William Rémy,FRA,"DF,MF",25,1991.0,10.5,0.0,7.0,2.0,28.6,0.67,0.19,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/40ff763c/William-Remy
+2016-2017,2017,Montpellier,Ligue 1,Yacouba Sylla,MLI,MF,25,1990.0,12.0,1.0,6.0,3.0,50.0,0.5,0.25,0.17,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f121f4b7/Yacouba-Sylla
+2016-2017,2017,Nancy,Ligue 1,Alexis Busin,FRA,"MF,FW",20,1995.0,2.7,1.0,6.0,2.0,33.3,2.22,0.74,0.17,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/247fb715/Alexis-Busin
+2016-2017,2017,Nancy,Ligue 1,Alou Diarra,FRA,MF,35,1981.0,14.3,2.0,4.0,2.0,50.0,0.28,0.14,0.5,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b74ce00/Alou-Diarra
+2016-2017,2017,Nancy,Ligue 1,Amine Bassi,FRA,MF,18,1997.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ced1d98f/Amine-Bassi
+2016-2017,2017,Nancy,Ligue 1,Anthony Koura,BFA,"FW,MF",23,1993.0,8.5,1.0,14.0,4.0,28.6,1.64,0.47,0.07,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7618cc9/Anthony-Koura
+2016-2017,2017,Nancy,Ligue 1,Antony Robic,FRA,"FW,MF",30,1986.0,12.9,0.0,24.0,6.0,25.0,1.86,0.46,0.0,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/b3ac06d7/Antony-Robic
+2016-2017,2017,Nancy,Ligue 1,Benoît Pedretti,FRA,MF,35,1980.0,20.8,1.0,21.0,8.0,38.1,1.01,0.39,0.05,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1c8eff9/Benoit-Pedretti
+2016-2017,2017,Nancy,Ligue 1,Christophe Mandanne,FRA,FW,31,1985.0,10.4,1.0,11.0,2.0,18.2,1.06,0.19,0.09,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/45d08d38/Christophe-Mandanne
+2016-2017,2017,Nancy,Ligue 1,Clément Lenglet,FRA,DF,21,1995.0,18.0,0.0,6.0,0.0,0.0,0.33,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f28a6ff/Clement-Lenglet
+2016-2017,2017,Nancy,Ligue 1,Diallo Guidileye,MTN,MF,26,1989.0,19.4,0.0,11.0,0.0,0.0,0.57,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6c4ae57c/Diallo-Guidileye
+2016-2017,2017,Nancy,Ligue 1,Erick Cabaco,URU,DF,21,1995.0,17.9,0.0,10.0,4.0,40.0,0.56,0.22,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e7ab4179/Erick-Cabaco
+2016-2017,2017,Nancy,Ligue 1,Faitout Maouassa,FRA,"MF,FW",18,1998.0,11.5,3.0,26.0,12.0,46.2,2.25,1.04,0.12,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/e54a9890/Faitout-Maouassa
+2016-2017,2017,Nancy,Ligue 1,Guy N'dy Assembé,CMR,GK,30,1986.0,22.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b41e280e/Guy-Ndy-Assembe
+2016-2017,2017,Nancy,Ligue 1,Issiar Dia,SEN,FW,29,1987.0,22.2,8.0,31.0,14.0,45.2,1.4,0.63,0.23,0.5,,1.0,1.0,,,,,,,https://fbref.com/en/players/32d787c2/Issiar-Dia
+2016-2017,2017,Nancy,Ligue 1,Joffrey Cuffaut,FRA,DF,28,1988.0,28.5,1.0,19.0,3.0,15.8,0.67,0.11,0.05,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f71e34b2/Joffrey-Cuffaut
+2016-2017,2017,Nancy,Ligue 1,Julien Cétout,FRA,"MF,DF",28,1988.0,25.9,1.0,19.0,5.0,26.3,0.73,0.19,0.05,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/c05557bc/Julien-Cetout
+2016-2017,2017,Nancy,Ligue 1,Karim Coulibaly,FRA,"FW,MF",23,1993.0,6.2,0.0,11.0,4.0,36.4,1.77,0.64,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9761a8c3/Karim-Coulibaly
+2016-2017,2017,Nancy,Ligue 1,Loïc Puyo,FRA,FW,27,1988.0,15.9,2.0,23.0,3.0,13.0,1.44,0.19,0.09,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/bcb98316/Loic-Puyo
+2016-2017,2017,Nancy,Ligue 1,Maurice Dalé,FRA,FW,31,1985.0,16.2,3.0,32.0,10.0,31.3,1.97,0.62,0.09,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/7e916030/Maurice-Dale
+2016-2017,2017,Nancy,Ligue 1,Michaël Chrétien,MAR,DF,32,1984.0,12.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/28375a19/Michael-Chretien
+2016-2017,2017,Nancy,Ligue 1,Modou Diagne,SEN,DF,22,1994.0,20.5,1.0,12.0,3.0,25.0,0.59,0.15,0.08,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/faf5b61a/Modou-Diagne
+2016-2017,2017,Nancy,Ligue 1,Serge N'Guessan,CIV,MF,22,1994.0,6.2,0.0,7.0,2.0,28.6,1.13,0.32,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a2b08fb3/Serge-NGuessan
+2016-2017,2017,Nancy,Ligue 1,Sergei Chernik,BLR,GK,28,1988.0,15.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a66ec2d0/Sergei-Chernik
+2016-2017,2017,Nancy,Ligue 1,Tobias Badila,CGO,DF,23,1993.0,25.0,1.0,12.0,3.0,25.0,0.48,0.12,0.08,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0dddddd/Tobias-Badila
+2016-2017,2017,Nancy,Ligue 1,Vincent Marchetti,FRA,MF,19,1997.0,10.9,0.0,16.0,1.0,6.3,1.47,0.09,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/740f00ac/Vincent-Marchetti
+2016-2017,2017,Nancy,Ligue 1,Vincent Muratori,FRA,DF,28,1987.0,15.5,0.0,4.0,3.0,75.0,0.26,0.19,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/66673812/Vincent-Muratori
+2016-2017,2017,Nancy,Ligue 1,Youssef Aït Bennasser,MAR,MF,20,1996.0,21.4,3.0,24.0,7.0,29.2,1.12,0.33,0.13,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/c46fa34c/Youssef-Ait-Bennasser
+2016-2017,2017,Nancy,Ligue 1,Youssouf Hadji,MAR,FW,36,1980.0,14.4,0.0,34.0,15.0,44.1,2.36,1.04,0.0,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/6ae62163/Youssouf-Hadji
+2016-2017,2017,Nantes,Ligue 1,Abdoulaye Touré,FRA,MF,22,1994.0,4.2,0.0,3.0,1.0,33.3,0.72,0.24,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef7cd87a/Abdoulaye-Toure
+2016-2017,2017,Nantes,Ligue 1,Adrien Thomasson,FRA,MF,22,1993.0,21.5,2.0,34.0,11.0,32.4,1.58,0.51,0.06,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/c76b7567/Adrien-Thomasson
+2016-2017,2017,Nantes,Ligue 1,Alexander Kačaniklić,SWE,"MF,FW",24,1991.0,7.8,0.0,12.0,1.0,8.3,1.54,0.13,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ba3a754/Alexander-Kacaniklic
+2016-2017,2017,Nantes,Ligue 1,Alexis Alegue,FRA,FW,19,1996.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f4c0bad/Alexis-Alegue
+2016-2017,2017,Nantes,Ligue 1,Amine Harit,MAR,MF,19,1997.0,24.3,1.0,30.0,4.0,13.3,1.24,0.16,0.03,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/e7d59f4f/Amine-Harit
+2016-2017,2017,Nantes,Ligue 1,Anthony Walongwa,COD,DF,22,1993.0,2.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb78322b/Anthony-Walongwa
+2016-2017,2017,Nantes,Ligue 1,Diego Carlos,BRA,DF,23,1993.0,32.8,2.0,24.0,3.0,12.5,0.73,0.09,0.08,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/b4a014b1/Diego-Carlos
+2016-2017,2017,Nantes,Ligue 1,Emiliano Sala,ARG,FW,25,1990.0,28.5,12.0,67.0,33.0,49.3,2.35,1.16,0.16,0.33,,1.0,2.0,,,,,,,https://fbref.com/en/players/5d59e0df/Emiliano-Sala
+2016-2017,2017,Nantes,Ligue 1,Enock Kwateng,FRA,DF,19,1997.0,4.8,0.0,1.0,0.0,0.0,0.21,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4bf69118/Enock-Kwateng
+2016-2017,2017,Nantes,Ligue 1,Felipe Pardo,COL,MF,25,1990.0,6.5,1.0,11.0,4.0,36.4,1.69,0.62,0.09,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f956fcf/Felipe-Pardo
+2016-2017,2017,Nantes,Ligue 1,Fernando Aristeguieta,VEN,FW,24,1992.0,0.6,0.0,3.0,1.0,33.3,5.19,1.73,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0c403511/Fernando-Aristeguieta
+2016-2017,2017,Nantes,Ligue 1,Guillaume Gillet,BEL,MF,32,1984.0,37.4,3.0,47.0,11.0,23.4,1.26,0.29,0.06,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f944dad/Guillaume-Gillet
+2016-2017,2017,Nantes,Ligue 1,Jules Iloki,FRA,"MF,FW",24,1992.0,13.5,1.0,20.0,6.0,30.0,1.48,0.44,0.05,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/f352a2db/Jules-Iloki
+2016-2017,2017,Nantes,Ligue 1,Koffi Djidji,CIV,"DF,MF",23,1992.0,27.7,0.0,7.0,0.0,0.0,0.25,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/933d3b51/Koffi-Djidji
+2016-2017,2017,Nantes,Ligue 1,Kolbeinn Sigþórsson,ISL,FW,26,1990.0,1.7,0.0,2.0,1.0,50.0,1.16,0.58,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/adf825b9/Kolbeinn-Sigthorsson
+2016-2017,2017,Nantes,Ligue 1,Leo Dubois,FRA,DF,21,1994.0,34.8,0.0,27.0,6.0,22.2,0.78,0.17,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff0ab48c/Leo-Dubois
+2016-2017,2017,Nantes,Ligue 1,Lucas Lima,BRA,DF,24,1991.0,37.6,1.0,22.0,8.0,36.4,0.59,0.21,0.0,0.0,,1.0,2.0,,,,,,,https://fbref.com/en/players/0f52f925/Lucas-Lima
+2016-2017,2017,Nantes,Ligue 1,Mariusz Stępiński,POL,FW,21,1995.0,13.0,4.0,32.0,11.0,34.4,2.45,0.84,0.13,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b536033/Mariusz-Stepinski
+2016-2017,2017,Nantes,Ligue 1,Maxime Dupé,FRA,GK,23,1993.0,16.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e12089d/Maxime-Dupe
+2016-2017,2017,Nantes,Ligue 1,Nicolaj Thomsen,DEN,"MF,FW",23,1993.0,8.3,1.0,9.0,2.0,22.2,1.09,0.24,0.11,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e2bf2abc/Nicolaj-Thomsen
+2016-2017,2017,Nantes,Ligue 1,Oswaldo Vizcarrondo,VEN,DF,32,1984.0,15.7,0.0,6.0,1.0,16.7,0.38,0.06,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/446aa6e1/Oswaldo-Vizcarrondo
+2016-2017,2017,Nantes,Ligue 1,Préjuce Nakoulma,BFA,"FW,MF",29,1987.0,9.0,6.0,24.0,9.0,37.5,2.65,1.0,0.25,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e87af42/Prejuce-Nakoulma
+2016-2017,2017,Nantes,Ligue 1,Rémy Riou,FRA,GK,28,1987.0,22.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f41ee30/Remy-Riou
+2016-2017,2017,Nantes,Ligue 1,Sérgio Oliveira,POR,MF,24,1992.0,1.3,0.0,2.0,2.0,100.0,1.58,1.58,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/947e036f/Sergio-Oliveira
+2016-2017,2017,Nantes,Ligue 1,Valentin Rongier,FRA,MF,21,1994.0,24.0,2.0,29.0,10.0,34.5,1.21,0.42,0.07,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed45c4a5/Valentin-Rongier
+2016-2017,2017,Nantes,Ligue 1,Wilfried Moimbé,FRA,MF,27,1988.0,1.9,0.0,1.0,0.0,0.0,0.52,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/65c25d8f/Wilfried-Moimbe
+2016-2017,2017,Nantes,Ligue 1,Yacine Bammou,MAR,"FW,MF",24,1991.0,19.8,4.0,46.0,16.0,34.8,2.33,0.81,0.09,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1d04509/Yacine-Bammou
+2016-2017,2017,Nice,Ligue 1,Alassane Pléa,FRA,FW,23,1993.0,20.4,11.0,72.0,28.0,38.9,3.52,1.37,0.14,0.36,,1.0,2.0,,,,,,,https://fbref.com/en/players/bc6bd723/Alassane-Plea
+2016-2017,2017,Nice,Ligue 1,Anastasios Donis,GRE,"FW,MF",19,1996.0,5.1,5.0,19.0,10.0,52.6,3.76,1.98,0.26,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f26fd24/Anastasios-Donis
+2016-2017,2017,Nice,Ligue 1,Arnaud Lusamba,COD,"FW,MF",19,1997.0,2.8,0.0,2.0,0.0,0.0,0.71,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/54131505/Arnaud-Lusamba
+2016-2017,2017,Nice,Ligue 1,Arnaud Souquet,FRA,"DF,MF",24,1992.0,26.0,1.0,17.0,2.0,11.8,0.65,0.08,0.06,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e0afc5d/Arnaud-Souquet
+2016-2017,2017,Nice,Ligue 1,Bassem Srarfi,TUN,"FW,MF",19,1997.0,0.5,0.0,4.0,2.0,50.0,8.78,4.39,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/84549a07/Bassem-Srarfi
+2016-2017,2017,Nice,Ligue 1,Dalbert Henrique,BRA,"DF,MF",22,1993.0,31.9,0.0,18.0,3.0,16.7,0.57,0.09,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f45f9427/Dalbert-Henrique
+2016-2017,2017,Nice,Ligue 1,Dante,BRA,DF,32,1983.0,33.0,0.0,5.0,0.0,0.0,0.15,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd2bc67d/Dante
+2016-2017,2017,Nice,Ligue 1,Hicham Mahou,FRA,"FW,MF",17,1999.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f329ec76/Hicham-Mahou
+2016-2017,2017,Nice,Ligue 1,Jean Seri,CIV,MF,25,1991.0,33.1,7.0,31.0,14.0,45.2,0.94,0.42,0.16,0.36,,2.0,2.0,,,,,,,https://fbref.com/en/players/10efd0e1/Jean-Seri
+2016-2017,2017,Nice,Ligue 1,Malang Sarr,FRA,DF,17,1999.0,24.5,1.0,5.0,3.0,60.0,0.2,0.12,0.2,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/4315f30d/Malang-Sarr
+2016-2017,2017,Nice,Ligue 1,Mario Balotelli,ITA,FW,25,1990.0,19.3,15.0,75.0,41.0,54.7,3.88,2.12,0.16,0.29,,3.0,4.0,,,,,,,https://fbref.com/en/players/8ff07990/Mario-Balotelli
+2016-2017,2017,Nice,Ligue 1,Mathieu Bodmer,FRA,MF,33,1982.0,6.5,0.0,2.0,1.0,50.0,0.31,0.15,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3642ba8/Mathieu-Bodmer
+2016-2017,2017,Nice,Ligue 1,Maxime Le Marchand,FRA,DF,26,1989.0,7.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/321a71a7/Maxime-Le-Marchand
+2016-2017,2017,Nice,Ligue 1,Mickaël Le Bihan,FRA,FW,26,1990.0,3.4,3.0,9.0,4.0,44.4,2.65,1.18,0.33,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/d512db65/Mickael-Le-Bihan
+2016-2017,2017,Nice,Ligue 1,Mounir Obbadi,MAR,MF,33,1983.0,3.4,0.0,2.0,0.0,0.0,0.59,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd504946/Mounir-Obbadi
+2016-2017,2017,Nice,Ligue 1,Olivier Boscagli,FRA,DF,18,1997.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/403f5d20/Olivier-Boscagli
+2016-2017,2017,Nice,Ligue 1,Patrick Burner,MTQ,"MF,DF",20,1996.0,2.8,0.0,3.0,1.0,33.3,1.09,0.36,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8746d5d0/Patrick-Burner
+2016-2017,2017,Nice,Ligue 1,Paul Baysse,FRA,DF,28,1988.0,20.6,2.0,11.0,4.0,36.4,0.53,0.19,0.18,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/2515040a/Paul-Baysse
+2016-2017,2017,Nice,Ligue 1,Ricardo Pereira,POR,"MF,DF",22,1993.0,22.8,2.0,19.0,7.0,36.8,0.83,0.31,0.11,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/75a72a99/Ricardo-Pereira
+2016-2017,2017,Nice,Ligue 1,Rémi Walter,FRA,MF,21,1995.0,15.7,0.0,6.0,2.0,33.3,0.38,0.13,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0984c5d5/Remi-Walter
+2016-2017,2017,Nice,Ligue 1,Valentin Eysseric,FRA,"FW,MF",24,1992.0,23.1,4.0,41.0,12.0,29.3,1.78,0.52,0.1,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae82fa48/Valentin-Eysseric
+2016-2017,2017,Nice,Ligue 1,Vincent Koziello,FRA,MF,20,1995.0,18.5,1.0,5.0,1.0,20.0,0.27,0.05,0.2,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a493fb7/Vincent-Koziello
+2016-2017,2017,Nice,Ligue 1,Vincent Marcel,FRA,"FW,MF",19,1997.0,2.6,0.0,2.0,0.0,0.0,0.78,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/51fa3fed/Vincent-Marcel
+2016-2017,2017,Nice,Ligue 1,Walter Benítez,ARG,GK,23,1993.0,2.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a2248b4/Walter-Benitez
+2016-2017,2017,Nice,Ligue 1,Wylan Cyprien,FRA,MF,21,1995.0,27.0,8.0,52.0,23.0,44.2,1.93,0.85,0.15,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e092724/Wylan-Cyprien
+2016-2017,2017,Nice,Ligue 1,Yoan Cardinale,FRA,GK,22,1994.0,35.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/950ff24d/Yoan-Cardinale
+2016-2017,2017,Nice,Ligue 1,Younès Belhanda,MAR,"FW,MF",26,1990.0,28.2,3.0,34.0,13.0,38.2,1.2,0.46,0.09,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/e204ec12/Younes-Belhanda
+2016-2017,2017,Paris S-G,Ligue 1,Adrien Rabiot,FRA,MF,21,1995.0,21.5,3.0,21.0,6.0,28.6,0.98,0.28,0.14,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/8794e251/Adrien-Rabiot
+2016-2017,2017,Paris S-G,Ligue 1,Alphonse Areola,FRA,GK,23,1993.0,14.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f965a72/Alphonse-Areola
+2016-2017,2017,Paris S-G,Ligue 1,Blaise Matuidi,FRA,MF,29,1987.0,26.8,4.0,42.0,14.0,33.3,1.57,0.52,0.1,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0cddebe/Blaise-Matuidi
+2016-2017,2017,Paris S-G,Ligue 1,Christopher Nkunku,FRA,"MF,FW",18,1997.0,4.4,1.0,7.0,2.0,28.6,1.58,0.45,0.14,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c56da38/Christopher-Nkunku
+2016-2017,2017,Paris S-G,Ligue 1,David Luiz,BRA,DF,29,1987.0,2.7,0.0,3.0,1.0,33.3,1.12,0.37,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0e27d1a/David-Luiz
+2016-2017,2017,Paris S-G,Ligue 1,Edinson Cavani,URU,FW,29,1987.0,32.9,35.0,142.0,68.0,47.9,4.31,2.06,0.2,0.41,,7.0,8.0,,,,,,,https://fbref.com/en/players/527f063d/Edinson-Cavani
+2016-2017,2017,Paris S-G,Ligue 1,Giovani Lo Celso,ARG,MF,20,1996.0,0.9,0.0,3.0,1.0,33.3,3.29,1.1,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7553721/Giovani-Lo-Celso
+2016-2017,2017,Paris S-G,Ligue 1,Gonçalo Guedes,POR,FW,19,1996.0,1.6,0.0,5.0,2.0,40.0,3.15,1.26,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6bc67d7/Goncalo-Guedes
+2016-2017,2017,Paris S-G,Ligue 1,Grzegorz Krychowiak,POL,MF,26,1990.0,7.3,0.0,5.0,1.0,20.0,0.68,0.14,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/580d52dd/Grzegorz-Krychowiak
+2016-2017,2017,Paris S-G,Ligue 1,Hatem Ben Arfa,FRA,"MF,FW",29,1987.0,7.1,0.0,15.0,2.0,13.3,2.1,0.28,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/74dc806c/Hatem-Ben-Arfa
+2016-2017,2017,Paris S-G,Ligue 1,Javier Pastore,ARG,"MF,FW",27,1989.0,9.6,0.0,11.0,4.0,36.4,1.15,0.42,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/881ef58c/Javier-Pastore
+2016-2017,2017,Paris S-G,Ligue 1,Jean-Kévin Augustin,FRA,FW,19,1997.0,2.2,1.0,11.0,3.0,27.3,5.05,1.38,0.09,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/97bfa797/Jean-Kevin-Augustin
+2016-2017,2017,Paris S-G,Ligue 1,Jesé,ESP,FW,23,1993.0,3.0,1.0,8.0,2.0,25.0,2.69,0.67,0.0,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/4a537185/Jese
+2016-2017,2017,Paris S-G,Ligue 1,Jonathan Ikone,FRA,"MF,FW",18,1998.0,1.5,0.0,2.0,0.0,0.0,1.3,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/42eaa028/Jonathan-Ikone
+2016-2017,2017,Paris S-G,Ligue 1,Julian Draxler,GER,FW,22,1993.0,11.2,4.0,24.0,11.0,45.8,2.13,0.98,0.17,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a992676/Julian-Draxler
+2016-2017,2017,Paris S-G,Ligue 1,Kevin Trapp,GER,GK,26,1990.0,23.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce17b5eb/Kevin-Trapp
+2016-2017,2017,Paris S-G,Ligue 1,Layvin Kurzawa,FRA,DF,23,1992.0,17.0,2.0,22.0,10.0,45.5,1.3,0.59,0.09,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/41e7ef1c/Layvin-Kurzawa
+2016-2017,2017,Paris S-G,Ligue 1,Lorenzo Callegari,FRA,MF,18,1998.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5aa537a/Lorenzo-Callegari
+2016-2017,2017,Paris S-G,Ligue 1,Lucas Moura,BRA,"FW,MF",23,1992.0,26.9,12.0,67.0,30.0,44.8,2.49,1.12,0.16,0.37,,1.0,1.0,,,,,,,https://fbref.com/en/players/2b622f01/Lucas-Moura
+2016-2017,2017,Paris S-G,Ligue 1,Marco Verratti,ITA,MF,23,1992.0,23.9,3.0,12.0,5.0,41.7,0.5,0.21,0.25,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/1467af0d/Marco-Verratti
+2016-2017,2017,Paris S-G,Ligue 1,Marquinhos,BRA,DF,22,1994.0,27.8,3.0,15.0,5.0,33.3,0.54,0.18,0.2,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/d5f2f82b/Marquinhos
+2016-2017,2017,Paris S-G,Ligue 1,Maxwell,BRA,DF,34,1981.0,19.0,0.0,4.0,1.0,25.0,0.21,0.05,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f08cece/Maxwell
+2016-2017,2017,Paris S-G,Ligue 1,Presnel Kimpembe,FRA,DF,20,1995.0,19.0,0.0,5.0,3.0,60.0,0.26,0.16,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/aef6e670/Presnel-Kimpembe
+2016-2017,2017,Paris S-G,Ligue 1,Serge Aurier,CIV,DF,23,1992.0,20.3,0.0,23.0,5.0,21.7,1.13,0.25,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c2b4f07/Serge-Aurier
+2016-2017,2017,Paris S-G,Ligue 1,Thiago Motta,ITA,MF,33,1982.0,24.8,0.0,12.0,1.0,8.3,0.48,0.04,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/57ef0d97/Thiago-Motta
+2016-2017,2017,Paris S-G,Ligue 1,Thiago Silva,BRA,DF,31,1984.0,26.5,3.0,21.0,10.0,47.6,0.79,0.38,0.14,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/86e7deaf/Thiago-Silva
+2016-2017,2017,Paris S-G,Ligue 1,Thomas Meunier,BEL,DF,24,1991.0,18.8,1.0,21.0,6.0,28.6,1.12,0.32,0.05,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/e162b013/Thomas-Meunier
+2016-2017,2017,Paris S-G,Ligue 1,Ángel Di María,ARG,FW,28,1988.0,22.6,6.0,84.0,35.0,41.7,3.71,1.55,0.07,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/19cda00b/Angel-Di-Maria
+2016-2017,2017,Rennes,Ligue 1,Adama Diakhaby,FRA,MF,20,1996.0,8.1,4.0,25.0,6.0,24.0,3.09,0.74,0.12,0.5,,1.0,1.0,,,,,,,https://fbref.com/en/players/65585e3a/Adama-Diakhaby
+2016-2017,2017,Rennes,Ligue 1,Adrien Hunou,FRA,MF,22,1994.0,12.7,1.0,27.0,6.0,22.2,2.13,0.47,0.04,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/d14229f3/Adrien-Hunou
+2016-2017,2017,Rennes,Ligue 1,Afonso Figueiredo,POR,DF,23,1993.0,2.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f51edbf3/Afonso-Figueiredo
+2016-2017,2017,Rennes,Ligue 1,Aldo Kalulu,FRA,"FW,MF",20,1996.0,4.7,0.0,4.0,3.0,75.0,0.86,0.64,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d75098c2/Aldo-Kalulu
+2016-2017,2017,Rennes,Ligue 1,Benjamin André,FRA,MF,25,1990.0,35.7,0.0,25.0,5.0,20.0,0.7,0.14,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef9c1c95/Benjamin-Andre
+2016-2017,2017,Rennes,Ligue 1,Benoît Costil,FRA,GK,29,1987.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2434f24a/Benoit-Costil
+2016-2017,2017,Rennes,Ligue 1,Clément Chantôme,FRA,MF,28,1987.0,3.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1df248c/Clement-Chantome
+2016-2017,2017,Rennes,Ligue 1,Dimitri Cavaré,FRA,DF,21,1995.0,1.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a8f8fa54/Dimitri-Cavare
+2016-2017,2017,Rennes,Ligue 1,Ermir Lenjani,ALB,"DF,FW",26,1989.0,0.3,0.0,1.0,0.0,0.0,3.46,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/780ec14d/Ermir-Lenjani
+2016-2017,2017,Rennes,Ligue 1,Gelson Fernandes,SUI,MF,29,1986.0,20.4,0.0,3.0,1.0,33.3,0.15,0.05,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e58987d/Gelson-Fernandes
+2016-2017,2017,Rennes,Ligue 1,Giovanni Sio,CIV,FW,27,1989.0,29.8,9.0,78.0,33.0,42.3,2.62,1.11,0.12,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/0fe7f7bc/Giovanni-Sio
+2016-2017,2017,Rennes,Ligue 1,James Lea Siliki,CMR,"FW,MF",20,1996.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cf431a5/James-Lea-Siliki
+2016-2017,2017,Rennes,Ligue 1,Joris Gnagnon,FRA,DF,19,1997.0,25.9,1.0,21.0,6.0,28.6,0.81,0.23,0.05,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/1232e1dc/Joris-Gnagnon
+2016-2017,2017,Rennes,Ligue 1,Kamil Grosicki,POL,MF,28,1988.0,11.0,4.0,32.0,11.0,34.4,2.9,1.0,0.09,0.27,,1.0,2.0,,,,,,,https://fbref.com/en/players/81d8091f/Kamil-Grosicki
+2016-2017,2017,Rennes,Ligue 1,Kermit Erasmus,RSA,FW,26,1990.0,1.9,0.0,4.0,0.0,0.0,2.13,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4faf6bb6/Kermit-Erasmus
+2016-2017,2017,Rennes,Ligue 1,Ludovic Baal,GUF,"DF,MF",30,1986.0,32.0,0.0,6.0,1.0,16.7,0.19,0.03,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3ce9f1f/Ludovic-Baal
+2016-2017,2017,Rennes,Ligue 1,Mehdi Zeffane,ALG,MF,24,1992.0,0.8,0.0,1.0,1.0,100.0,1.22,1.22,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c8c02ac7/Mehdi-Zeffane
+2016-2017,2017,Rennes,Ligue 1,Mexer,MOZ,DF,27,1988.0,20.2,1.0,3.0,2.0,66.7,0.15,0.1,0.33,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce492295/Mexer
+2016-2017,2017,Rennes,Ligue 1,Morgan Amalfitano,FRA,MF,31,1985.0,4.5,1.0,6.0,3.0,50.0,1.35,0.67,0.17,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab914649/Morgan-Amalfitano
+2016-2017,2017,Rennes,Ligue 1,Ndombe Mubele,COD,"MF,FW",22,1994.0,12.9,3.0,28.0,13.0,46.4,2.17,1.01,0.11,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/176674ab/Ndombe-Mubele
+2016-2017,2017,Rennes,Ligue 1,Nicolas Janvier,FRA,MF,17,1998.0,1.0,0.0,1.0,0.0,0.0,0.97,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/22a62523/Nicolas-Janvier
+2016-2017,2017,Rennes,Ligue 1,Paul-Georges Ntep,CMR,MF,24,1992.0,12.5,2.0,32.0,11.0,34.4,2.56,0.88,0.06,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/81aeb1dd/Paul-Georges-Ntep
+2016-2017,2017,Rennes,Ligue 1,Pedro Henrique,BRA,MF,26,1990.0,3.7,0.0,8.0,4.0,50.0,2.18,1.09,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/460976a2/Pedro-Henrique
+2016-2017,2017,Rennes,Ligue 1,Pedro Mendes,POR,DF,25,1990.0,18.5,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6690ef25/Pedro-Mendes
+2016-2017,2017,Rennes,Ligue 1,Ramy Bensebaini,ALG,DF,21,1995.0,20.4,0.0,16.0,3.0,18.8,0.78,0.15,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/378825c7/Ramy-Bensebaini
+2016-2017,2017,Rennes,Ligue 1,Romain Danzé,FRA,DF,30,1986.0,34.4,0.0,7.0,1.0,14.3,0.2,0.03,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5876fca/Romain-Danze
+2016-2017,2017,Rennes,Ligue 1,Sanjin Prcić,BIH,MF,22,1993.0,20.6,1.0,29.0,9.0,31.0,1.41,0.44,0.03,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/51c30111/Sanjin-Prcic
+2016-2017,2017,Rennes,Ligue 1,Steven Moreira,FRA,DF,21,1994.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f10983ae/Steven-Moreira
+2016-2017,2017,Rennes,Ligue 1,Sylvain Armand,FRA,DF,35,1980.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfa036c3/Sylvain-Armand
+2016-2017,2017,Rennes,Ligue 1,Wesley Saïd,FRA,"MF,FW",21,1995.0,11.5,4.0,33.0,15.0,45.5,2.88,1.31,0.12,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/90fcf472/Wesley-Said
+2016-2017,2017,Rennes,Ligue 1,Yoann Gourcuff,FRA,"MF,FW",30,1986.0,25.4,4.0,39.0,9.0,23.1,1.53,0.35,0.1,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/3acddfdd/Yoann-Gourcuff
+2016-2017,2017,Saint-Étienne,Ligue 1,Alexander Søderlund,NOR,FW,28,1987.0,10.0,1.0,12.0,2.0,16.7,1.2,0.2,0.08,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e61d33f1/Alexander-Soderlund
+2016-2017,2017,Saint-Étienne,Ligue 1,Anthony Maisonnial,FRA,GK,18,1998.0,1.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/108bb1e1/Anthony-Maisonnial
+2016-2017,2017,Saint-Étienne,Ligue 1,Arnaud Nordin,FRA,"MF,FW",18,1998.0,6.8,2.0,9.0,4.0,44.4,1.33,0.59,0.22,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b9a9e25/Arnaud-Nordin
+2016-2017,2017,Saint-Étienne,Ligue 1,Benjamin Corgnet,FRA,"FW,MF",29,1987.0,4.4,1.0,12.0,4.0,33.3,2.72,0.91,0.08,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfd8dde3/Benjamin-Corgnet
+2016-2017,2017,Saint-Étienne,Ligue 1,Benjamin Karamoko,MLI,DF,21,1995.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/acb9db1b/Benjamin-Karamoko
+2016-2017,2017,Saint-Étienne,Ligue 1,Bryan Dabo,BFA,"MF,DF",24,1992.0,7.1,0.0,8.0,0.0,0.0,1.12,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c53083ad/Bryan-Dabo
+2016-2017,2017,Saint-Étienne,Ligue 1,Cheikh M'Bengue,SEN,"DF,MF",28,1988.0,13.1,0.0,3.0,1.0,33.3,0.23,0.08,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/88fdac8b/Cheikh-MBengue
+2016-2017,2017,Saint-Étienne,Ligue 1,Dylan Saint-Louis,CGO,MF,21,1995.0,0.9,1.0,2.0,1.0,50.0,2.17,1.08,0.5,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/94622837/Dylan-Saint-Louis
+2016-2017,2017,Saint-Étienne,Ligue 1,Fabien Lemoine,FRA,MF,29,1987.0,8.7,0.0,8.0,1.0,12.5,0.92,0.12,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/54d51e22/Fabien-Lemoine
+2016-2017,2017,Saint-Étienne,Ligue 1,Florentin Pogba,GUI,DF,25,1990.0,15.1,1.0,9.0,2.0,22.2,0.59,0.13,0.11,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e23a224/Florentin-Pogba
+2016-2017,2017,Saint-Étienne,Ligue 1,Habib Maïga,CIV,"DF,MF",20,1996.0,3.3,0.0,4.0,1.0,25.0,1.22,0.31,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e768de1f/Habib-Maiga
+2016-2017,2017,Saint-Étienne,Ligue 1,Hamidou Keyta,FRA,"MF,FW",21,1994.0,1.8,0.0,5.0,1.0,20.0,2.76,0.55,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a396ae9/Hamidou-Keyta
+2016-2017,2017,Saint-Étienne,Ligue 1,Henri Saivet,SEN,MF,25,1990.0,19.6,1.0,34.0,12.0,35.3,1.73,0.61,0.03,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3709655/Henri-Saivet
+2016-2017,2017,Saint-Étienne,Ligue 1,Jessy Moulin,FRA,GK,30,1986.0,5.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/28a65a2c/Jessy-Moulin
+2016-2017,2017,Saint-Étienne,Ligue 1,Jordan Veretout,FRA,MF,23,1993.0,32.7,3.0,36.0,13.0,36.1,1.1,0.4,0.08,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a56052c/Jordan-Veretout
+2016-2017,2017,Saint-Étienne,Ligue 1,Jorginho,GNB,MF,20,1995.0,2.9,1.0,2.0,1.0,50.0,0.69,0.35,0.5,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6f6aad2/Jorginho
+2016-2017,2017,Saint-Étienne,Ligue 1,Jérémy Clément,FRA,MF,31,1984.0,3.7,0.0,1.0,0.0,0.0,0.27,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/06cb3efe/Jeremy-Clement
+2016-2017,2017,Saint-Étienne,Ligue 1,Kenny Rocha Santos,CPV,MF,16,2000.0,0.7,0.0,2.0,0.0,0.0,2.95,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/86df8ac0/Kenny-Rocha-Santos
+2016-2017,2017,Saint-Étienne,Ligue 1,Kévin Malcuit,MAR,"DF,MF",25,1991.0,23.2,0.0,10.0,1.0,10.0,0.43,0.04,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6a889ea/Kevin-Malcuit
+2016-2017,2017,Saint-Étienne,Ligue 1,Kévin Monnet-Paquet,FRA,"MF,FW",27,1988.0,26.3,4.0,45.0,14.0,31.1,1.71,0.53,0.09,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a57580c/Kevin-Monnet-Paquet
+2016-2017,2017,Saint-Étienne,Ligue 1,Kévin Théophile-Catherine,FRA,DF,26,1989.0,30.3,0.0,5.0,1.0,20.0,0.16,0.03,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b994195/Kevin-Theophile-Catherine
+2016-2017,2017,Saint-Étienne,Ligue 1,Lamine Ghezali,FRA,MF,17,1999.0,0.0,0.0,1.0,0.0,0.0,45.0,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce84946a/Lamine-Ghezali
+2016-2017,2017,Saint-Étienne,Ligue 1,Loïc Perrin,FRA,DF,30,1985.0,24.9,4.0,22.0,8.0,36.4,0.88,0.32,0.18,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b200d45/Loic-Perrin
+2016-2017,2017,Saint-Étienne,Ligue 1,Léo Lacroix,SUI,DF,24,1992.0,18.7,0.0,9.0,0.0,0.0,0.48,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5984e9f9/Leo-Lacroix
+2016-2017,2017,Saint-Étienne,Ligue 1,Mickael Nade,FRA,DF,17,1999.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6b6fa6e/Mickael-Nade
+2016-2017,2017,Saint-Étienne,Ligue 1,Nolan Roux,FRA,FW,28,1988.0,13.6,4.0,33.0,13.0,39.4,2.42,0.95,0.03,0.08,,3.0,3.0,,,,,,,https://fbref.com/en/players/3071a619/Nolan-Roux
+2016-2017,2017,Saint-Étienne,Ligue 1,Ole Selnæs,NOR,MF,22,1994.0,23.0,0.0,12.0,2.0,16.7,0.52,0.09,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4db2157a/Ole-Selnaes
+2016-2017,2017,Saint-Étienne,Ligue 1,Oussama Tannane,MAR,"FW,MF",22,1994.0,14.2,1.0,30.0,11.0,36.7,2.11,0.77,0.03,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/730bd100/Oussama-Tannane
+2016-2017,2017,Saint-Étienne,Ligue 1,Pierre-Yves Polomat,FRA,"DF,MF",22,1993.0,7.2,0.0,3.0,0.0,0.0,0.42,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ef637bd/Pierre-Yves-Polomat
+2016-2017,2017,Saint-Étienne,Ligue 1,Robert Berić,SVN,FW,25,1991.0,16.0,6.0,20.0,13.0,65.0,1.25,0.81,0.3,0.46,,0.0,1.0,,,,,,,https://fbref.com/en/players/9001138b/Robert-Beric
+2016-2017,2017,Saint-Étienne,Ligue 1,Romain Hamouma,FRA,"MF,FW",29,1987.0,21.9,7.0,47.0,20.0,42.6,2.15,0.91,0.11,0.25,,2.0,2.0,,,,,,,https://fbref.com/en/players/0b4d8274/Romain-Hamouma
+2016-2017,2017,Saint-Étienne,Ligue 1,Ronaël Pierre-Gabriel,FRA,DF,18,1998.0,10.7,0.0,4.0,1.0,25.0,0.37,0.09,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/64ba07c0/Ronael-Pierre-Gabriel
+2016-2017,2017,Saint-Étienne,Ligue 1,Stéphane Ruffier,FRA,GK,29,1986.0,31.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cac76a72/Stephane-Ruffier
+2016-2017,2017,Saint-Étienne,Ligue 1,Vincent Pajot,FRA,MF,25,1990.0,15.2,3.0,17.0,6.0,35.3,1.12,0.4,0.18,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f86ca403/Vincent-Pajot
+2016-2017,2017,Toulouse,Ligue 1,Alban Lafont,FRA,GK,17,1999.0,36.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e7db402/Alban-Lafont
+2016-2017,2017,Toulouse,Ligue 1,Alexis Blin,FRA,MF,19,1996.0,23.9,0.0,13.0,3.0,23.1,0.54,0.13,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c69ef855/Alexis-Blin
+2016-2017,2017,Toulouse,Ligue 1,Andy Delort,ALG,FW,24,1991.0,13.5,5.0,38.0,16.0,42.1,2.81,1.18,0.11,0.25,,1.0,2.0,,,,,,,https://fbref.com/en/players/d33c706e/Andy-Delort
+2016-2017,2017,Toulouse,Ligue 1,Christopher Jullien,FRA,DF,23,1993.0,35.0,4.0,33.0,10.0,30.3,0.94,0.29,0.12,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/f323d995/Christopher-Jullien
+2016-2017,2017,Toulouse,Ligue 1,Clément Michelin,FRA,"MF,DF",19,1997.0,5.3,0.0,3.0,1.0,33.3,0.56,0.19,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cb9ec45d/Clement-Michelin
+2016-2017,2017,Toulouse,Ligue 1,Corentin Jean,FRA,MF,21,1995.0,14.0,1.0,22.0,9.0,40.9,1.57,0.64,0.05,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/7d9b37bf/Corentin-Jean
+2016-2017,2017,Toulouse,Ligue 1,Dodi Lukebakio,BEL,"FW,MF",18,1997.0,1.0,0.0,3.0,0.0,0.0,2.93,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0c61c77c/Dodi-Lukebakio
+2016-2017,2017,Toulouse,Ligue 1,Dušan Veškovac,SRB,DF,30,1986.0,1.0,0.0,0.0,2.0,,0.0,2.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bc070090/Dusan-Veskovac
+2016-2017,2017,Toulouse,Ligue 1,François Moubandje,SUI,DF,26,1990.0,33.7,0.0,7.0,0.0,0.0,0.21,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ca88b2a/Francois-Moubandje
+2016-2017,2017,Toulouse,Ligue 1,Ibrahim Sangaré,CIV,MF,18,1997.0,2.9,0.0,2.0,1.0,50.0,0.69,0.34,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bced0375/Ibrahim-Sangare
+2016-2017,2017,Toulouse,Ligue 1,Issa Diop,FRA,DF,19,1997.0,30.0,2.0,10.0,4.0,40.0,0.33,0.13,0.2,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/a712ca2b/Issa-Diop
+2016-2017,2017,Toulouse,Ligue 1,Issiaga Sylla,GUI,"MF,DF",22,1994.0,18.6,1.0,16.0,3.0,18.8,0.86,0.16,0.06,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/b99bec05/Issiaga-Sylla
+2016-2017,2017,Toulouse,Ligue 1,Jean-Daniel Akpa-Akpro,CIV,"DF,MF",23,1992.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fdf4b948/Jean-Daniel-Akpa-Akpro
+2016-2017,2017,Toulouse,Ligue 1,Jessy Pi,FRA,MF,22,1993.0,4.8,0.0,6.0,2.0,33.3,1.26,0.42,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f1d26d9/Jessy-Pi
+2016-2017,2017,Toulouse,Ligue 1,Jimmy Durmaz,SWE,MF,27,1989.0,16.9,2.0,30.0,8.0,26.7,1.78,0.47,0.07,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/f09a8b75/Jimmy-Durmaz
+2016-2017,2017,Toulouse,Ligue 1,Kelvin Amian,FRA,DF,18,1998.0,19.7,0.0,7.0,0.0,0.0,0.35,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bcc81786/Kelvin-Amian
+2016-2017,2017,Toulouse,Ligue 1,Martin Braithwaite,DEN,"FW,MF",25,1991.0,32.7,11.0,97.0,41.0,42.3,2.96,1.25,0.07,0.17,,4.0,6.0,,,,,,,https://fbref.com/en/players/fd771f95/Martin-Braithwaite
+2016-2017,2017,Toulouse,Ligue 1,Mathieu Cafaro,FRA,"FW,MF",19,1997.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2a657da0/Mathieu-Cafaro
+2016-2017,2017,Toulouse,Ligue 1,Mauro Goicoechea,URU,GK,28,1988.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/132bb875/Mauro-Goicoechea
+2016-2017,2017,Toulouse,Ligue 1,Odsonne Édouard,FRA,"FW,MF",18,1998.0,6.4,1.0,11.0,4.0,36.4,1.73,0.63,0.09,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/0562b7f1/Odsonne-Edouard
+2016-2017,2017,Toulouse,Ligue 1,Ola Toivonen,SWE,"MF,FW",30,1986.0,20.1,7.0,20.0,11.0,55.0,1.0,0.55,0.35,0.64,,0.0,0.0,,,,,,,https://fbref.com/en/players/de4fe7a2/Ola-Toivonen
+2016-2017,2017,Toulouse,Ligue 1,Pantxi Sirieix,FRA,MF,35,1980.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6dd61a7/Pantxi-Sirieix
+2016-2017,2017,Toulouse,Ligue 1,Pavle Ninkov,SRB,DF,31,1985.0,2.2,0.0,2.0,0.0,0.0,0.92,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/01b63256/Pavle-Ninkov
+2016-2017,2017,Toulouse,Ligue 1,Quentin Depehi,FRA,FW,19,1997.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/840c5765/Quentin-Depehi
+2016-2017,2017,Toulouse,Ligue 1,Somália,BRA,"MF,DF",27,1988.0,20.1,0.0,12.0,2.0,16.7,0.6,0.1,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1febb46/Somalia
+2016-2017,2017,Toulouse,Ligue 1,Steeve Yago,BFA,DF,23,1992.0,20.7,0.0,1.0,0.0,0.0,0.05,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f9111ea/Steeve-Yago
+2016-2017,2017,Toulouse,Ligue 1,Tongo Doumbia,MLI,MF,26,1989.0,5.3,0.0,2.0,1.0,50.0,0.38,0.19,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/29a506e1/Tongo-Doumbia
+2016-2017,2017,Toulouse,Ligue 1,Yann Bodiger,FRA,MF,21,1995.0,20.4,1.0,19.0,3.0,15.8,0.93,0.15,0.0,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/8c2c48a9/Yann-Bodiger
+2016-2017,2017,Toulouse,Ligue 1,Yrondu Musavu-King,GAB,DF,24,1992.0,3.0,0.0,1.0,0.0,0.0,0.33,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c9cfd7e8/Yrondu-Musavu-King
+2016-2017,2017,Toulouse,Ligue 1,Óscar Trejo,ARG,MF,28,1988.0,25.6,2.0,26.0,10.0,38.5,1.01,0.39,0.08,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc647b34/Oscar-Trejo

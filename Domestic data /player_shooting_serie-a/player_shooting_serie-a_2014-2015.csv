@@ -1,0 +1,610 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2014-2015,2015,Atalanta,Serie A,Alberto Grassi,ITA,MF,19,1995.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cc97b6a/Alberto-Grassi
+2014-2015,2015,Atalanta,Serie A,Andrea Masiello,ITA,DF,28,1986.0,12.3,0.0,,2.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0314d87/Andrea-Masiello
+2014-2015,2015,Atalanta,Serie A,Boukary Dramé,SEN,"DF,MF",29,1985.0,26.9,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5cd894b/Boukary-Drame
+2014-2015,2015,Atalanta,Serie A,Carlos Carmona,CHI,MF,27,1987.0,31.2,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/12b9753e/Carlos-Carmona
+2014-2015,2015,Atalanta,Serie A,Cristian Raimondi,ITA,"DF,MF",33,1981.0,3.5,0.0,,1.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6909989/Cristian-Raimondi
+2014-2015,2015,Atalanta,Serie A,Cristiano Del Grosso,ITA,DF,31,1983.0,8.0,0.0,,2.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b0603a52/Cristiano-Del-Grosso
+2014-2015,2015,Atalanta,Serie A,Daniele Baselli,ITA,MF,22,1992.0,14.2,2.0,,6.0,,,0.42,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea06dd97/Daniele-Baselli
+2014-2015,2015,Atalanta,Serie A,Davide Zappacosta,ITA,"DF,MF",22,1992.0,25.0,3.0,,11.0,,,0.44,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/7fe90ccd/Davide-Zappacosta
+2014-2015,2015,Atalanta,Serie A,Germán Denis,ARG,FW,32,1981.0,25.6,8.0,,19.0,,,0.74,,0.26,,3.0,4.0,,,,,,,https://fbref.com/en/players/3b64f69d/German-Denis
+2014-2015,2015,Atalanta,Serie A,Giacomo Bonaventura,ITA,MF,24,1989.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d995ed27/Giacomo-Bonaventura
+2014-2015,2015,Atalanta,Serie A,Gianpaolo Bellini,ITA,DF,34,1980.0,14.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/77b818ea/Gianpaolo-Bellini
+2014-2015,2015,Atalanta,Serie A,Giorgio Frezzolini,ITA,GK,38,1976.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b969bc1/Giorgio-Frezzolini
+2014-2015,2015,Atalanta,Serie A,Giulio Migliaccio,ITA,"DF,MF",33,1981.0,12.9,1.0,,3.0,,,0.23,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0d0587c/Giulio-Migliaccio
+2014-2015,2015,Atalanta,Serie A,Giuseppe Biava,ITA,DF,37,1977.0,17.1,2.0,,2.0,,,0.12,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b799ee6/Giuseppe-Biava
+2014-2015,2015,Atalanta,Serie A,Guglielmo Stendardo,ITA,DF,33,1981.0,23.3,2.0,,4.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/333a9ae7/Guglielmo-Stendardo
+2014-2015,2015,Atalanta,Serie A,Leonardo Spinazzola,ITA,"DF,MF",21,1993.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3626daea/Leonardo-Spinazzola
+2014-2015,2015,Atalanta,Serie A,Lionel Scaloni,ARG,"DF,MF",36,1978.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cc4990c/Lionel-Scaloni
+2014-2015,2015,Atalanta,Serie A,Lorenzo Rosseti,ITA,FW,19,1994.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/41fac491/Lorenzo-Rosseti
+2014-2015,2015,Atalanta,Serie A,Luca Cigarini,ITA,MF,28,1986.0,29.8,0.0,,11.0,,,0.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae64d449/Luca-Cigarini
+2014-2015,2015,Atalanta,Serie A,Marcelo Estigarribia,PAR,"DF,MF",26,1987.0,7.0,1.0,,5.0,,,0.72,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/188a2362/Marcelo-Estigarribia
+2014-2015,2015,Atalanta,Serie A,Marco D'Alessandro,ITA,"DF,FW",23,1991.0,10.9,0.0,,2.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/060606ec/Marco-DAlessandro
+2014-2015,2015,Atalanta,Serie A,Marco Sportiello,ITA,GK,22,1992.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac4003af/Marco-Sportiello
+2014-2015,2015,Atalanta,Serie A,Mauricio Pinilla,CHI,FW,30,1984.0,11.4,6.0,,16.0,,,1.4,,0.31,,1.0,1.0,,,,,,,https://fbref.com/en/players/33bd231e/Mauricio-Pinilla
+2014-2015,2015,Atalanta,Serie A,Maximiliano Moralez,ARG,"FW,MF",27,1987.0,24.9,5.0,,15.0,,,0.6,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f99f37fc/Maximiliano-Moralez
+2014-2015,2015,Atalanta,Serie A,Nicolò Cherubin,ITA,DF,27,1986.0,11.2,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/88189b42/Nicolo-Cherubin
+2014-2015,2015,Atalanta,Serie A,Papu Gómez,ARG,"FW,MF",26,1988.0,16.6,3.0,,23.0,,,1.38,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e4df551/Papu-Gomez
+2014-2015,2015,Atalanta,Serie A,Richmond Boakye,GHA,FW,21,1993.0,8.7,3.0,,5.0,,,0.57,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/27f0fcda/Richmond-Boakye
+2014-2015,2015,Atalanta,Serie A,Rolando Bianchi,ITA,FW,31,1983.0,6.7,0.0,,6.0,,,0.9,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/11fcbfe7/Rolando-Bianchi
+2014-2015,2015,Atalanta,Serie A,Salvatore Molina,ITA,MF,22,1992.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/54ab971f/Salvatore-Molina
+2014-2015,2015,Atalanta,Serie A,Urby Emanuelson,NED,"DF,FW",28,1986.0,5.0,0.0,,1.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/66e83563/Urby-Emanuelson
+2014-2015,2015,Atalanta,Serie A,Vlada Avramov,SRB,GK,35,1979.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/baf76a08/Vlada-Avramov
+2014-2015,2015,Atalanta,Serie A,Yohan Benalouane,TUN,DF,27,1987.0,24.3,1.0,,5.0,,,0.21,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/8309b068/Yohan-Benalouane
+2014-2015,2015,Cagliari,Serie A,Albin Ekdal,SWE,MF,25,1989.0,29.8,5.0,,11.0,,,0.37,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/f503ea63/Albin-Ekdal
+2014-2015,2015,Cagliari,Serie A,Alejandro González,URU,DF,26,1988.0,5.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b40b3a9/Alejandro-Gonzalez
+2014-2015,2015,Cagliari,Serie A,Alessio Cragno,ITA,GK,20,1994.0,14.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f554e29b/Alessio-Cragno
+2014-2015,2015,Cagliari,Serie A,Andrea Cossu,ITA,MF,34,1980.0,17.7,2.0,,12.0,,,0.68,,0.08,,1.0,2.0,,,,,,,https://fbref.com/en/players/70fd593e/Andrea-Cossu
+2014-2015,2015,Cagliari,Serie A,Antonio Balzano,ITA,DF,28,1986.0,22.2,0.0,,6.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5a44641/Antonio-Balzano
+2014-2015,2015,Cagliari,Serie A,Caio Rangel,BRA,"FW,MF",18,1996.0,1.1,0.0,,2.0,,,1.75,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff0ffa5c/Caio-Rangel
+2014-2015,2015,Cagliari,Serie A,Daniele Conti,ITA,MF,35,1979.0,16.6,1.0,,7.0,,,0.42,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/25df5a0d/Daniele-Conti
+2014-2015,2015,Cagliari,Serie A,Daniele Dessena,ITA,MF,27,1987.0,21.2,1.0,,6.0,,,0.28,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/02b2937c/Daniele-Dessena
+2014-2015,2015,Cagliari,Serie A,Danilo Avelar,BRA,"DF,MF",25,1989.0,29.3,4.0,,12.0,,,0.41,,0.08,,3.0,4.0,,,,,,,https://fbref.com/en/players/eacb45fd/Danilo-Avelar
+2014-2015,2015,Cagliari,Serie A,Diego Farias,BRA,FW,24,1990.0,19.8,6.0,,27.0,,,1.36,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/157d29b6/Diego-Farias
+2014-2015,2015,Cagliari,Serie A,Duje Čop,CRO,FW,24,1990.0,9.0,4.0,,16.0,,,1.77,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b0b02c9/Duje-Cop
+2014-2015,2015,Cagliari,Serie A,Francesco Pisano,ITA,DF,28,1986.0,9.6,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d76a53f3/Francesco-Pisano
+2014-2015,2015,Cagliari,Serie A,Godfred Donsah,GHA,MF,18,1996.0,12.8,2.0,,8.0,,,0.62,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/384dd218/Godfred-Donsah
+2014-2015,2015,Cagliari,Serie A,Josef Hušbauer,CZE,MF,24,1990.0,0.3,0.0,,1.0,,,3.91,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d68d631/Josef-Husbauer
+2014-2015,2015,Cagliari,Serie A,João Pedro,ITA,"FW,MF",22,1992.0,16.7,5.0,,17.0,,,1.02,,0.29,,0.0,1.0,,,,,,,https://fbref.com/en/players/81255c03/Joao-Pedro
+2014-2015,2015,Cagliari,Serie A,Lorenzo Crisetig,ITA,MF,21,1993.0,24.7,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f54dfca8/Lorenzo-Crisetig
+2014-2015,2015,Cagliari,Serie A,Luca Ceppitelli,ITA,DF,24,1989.0,21.9,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7d50454d/Luca-Ceppitelli
+2014-2015,2015,Cagliari,Serie A,Luca Rossettini,ITA,DF,29,1985.0,31.5,3.0,,11.0,,,0.35,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/47a500ae/Luca-Rossettini
+2014-2015,2015,Cagliari,Serie A,Marco Capuano,ITA,DF,22,1991.0,12.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/616aea37/Marco-Capuano
+2014-2015,2015,Cagliari,Serie A,Marco Sau,ITA,"FW,MF",26,1987.0,19.9,7.0,,18.0,,,0.9,,0.39,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ad1f50d/Marco-Sau
+2014-2015,2015,Cagliari,Serie A,Modibo Diakité,FRA,DF,27,1987.0,8.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e5eb4ab4/Modibo-Diakite
+2014-2015,2015,Cagliari,Serie A,Nicola Murru,ITA,DF,19,1994.0,6.3,0.0,,1.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d183e9d6/Nicola-Murru
+2014-2015,2015,Cagliari,Serie A,Nicolò Barella,ITA,MF,17,1997.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6928979a/Nicolo-Barella
+2014-2015,2015,Cagliari,Serie A,Paul-Jose M'Poku,COD,MF,22,1992.0,13.8,3.0,,12.0,,,0.87,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ec1ddf1/Paul-Jose-MPoku
+2014-2015,2015,Cagliari,Serie A,Samuele Longo,ITA,FW,22,1992.0,12.0,0.0,,12.0,,,1.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1163de29/Samuele-Longo
+2014-2015,2015,Cagliari,Serie A,Simone Benedetti,ITA,DF,22,1992.0,3.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a064b7d/Simone-Benedetti
+2014-2015,2015,Cagliari,Serie A,Simone Colombi,ITA,GK,23,1991.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/72be9309/Simone-Colombi
+2014-2015,2015,Cagliari,Serie A,Víctor Ibarbo,COL,"FW,MF",24,1990.0,11.7,2.0,,10.0,,,0.85,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/552d1e41/Victor-Ibarbo
+2014-2015,2015,Cagliari,Serie A,Željko Brkić,SRB,GK,28,1986.0,21.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b8e51a8/Zeljko-Brkic
+2014-2015,2015,Cesena,Serie A,Alejandro Rodríguez,ESP,FW,23,1991.0,9.2,5.0,,13.0,,,1.42,,0.31,,1.0,1.0,,,,,,,https://fbref.com/en/players/7602ddf6/Alejandro-Rodriguez
+2014-2015,2015,Cesena,Serie A,Andrea Tabanelli,ITA,MF,24,1990.0,3.4,0.0,,5.0,,,1.49,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b59e02da/Andrea-Tabanelli
+2014-2015,2015,Cesena,Serie A,Antonio Mazzotta,ITA,"DF,MF",24,1989.0,8.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4366d5e9/Antonio-Mazzotta
+2014-2015,2015,Cesena,Serie A,Carlos Carbonero,COL,MF,24,1990.0,15.6,3.0,,6.0,,,0.38,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/11af1c57/Carlos-Carbonero
+2014-2015,2015,Cesena,Serie A,Constantin Nica,ROU,DF,21,1993.0,4.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5666db53/Constantin-Nica
+2014-2015,2015,Cesena,Serie A,Daniele Capelli,ITA,DF,28,1986.0,27.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac58c6a7/Daniele-Capelli
+2014-2015,2015,Cesena,Serie A,Davide Succi,ITA,FW,32,1981.0,3.7,2.0,,4.0,,,1.08,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc8f7e20/Davide-Succi
+2014-2015,2015,Cesena,Serie A,Emmanuel Cascione,ITA,MF,30,1983.0,24.3,1.0,,8.0,,,0.33,,0.0,,1.0,2.0,,,,,,,https://fbref.com/en/players/b206fa4d/Emmanuel-Cascione
+2014-2015,2015,Cesena,Serie A,Federico Agliardi,ITA,GK,31,1983.0,9.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/18b0ad94/Federico-Agliardi
+2014-2015,2015,Cesena,Serie A,Francesco Renzetti,ITA,DF,26,1988.0,21.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4441506/Francesco-Renzetti
+2014-2015,2015,Cesena,Serie A,Franco Brienza,ITA,"FW,MF",35,1979.0,27.8,8.0,,21.0,,,0.76,,0.24,,3.0,3.0,,,,,,,https://fbref.com/en/players/aff058a4/Franco-Brienza
+2014-2015,2015,Cesena,Serie A,Gabriele Moncini,ITA,FW,18,1996.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4efe2b4/Gabriele-Moncini
+2014-2015,2015,Cesena,Serie A,Gabriele Perico,ITA,DF,30,1984.0,17.1,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/afaccb74/Gabriele-Perico
+2014-2015,2015,Cesena,Serie A,Gaby Mudingayi,BEL,MF,32,1981.0,7.9,0.0,,1.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4a01bb2/Gaby-Mudingayi
+2014-2015,2015,Cesena,Serie A,Giuseppe De Feudis,ITA,MF,31,1983.0,21.2,0.0,,4.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/430208da/Giuseppe-De-Feudis
+2014-2015,2015,Cesena,Serie A,Grégoire Defrel,MTQ,FW,23,1991.0,29.9,9.0,,24.0,,,0.8,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/854ee61a/Gregoire-Defrel
+2014-2015,2015,Cesena,Serie A,Guido Marilungo,ITA,FW,24,1989.0,8.0,1.0,,7.0,,,0.87,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/d575bcaf/Guido-Marilungo
+2014-2015,2015,Cesena,Serie A,Hugo Almeida,POR,FW,30,1984.0,7.6,0.0,,5.0,,,0.66,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/740acaf8/Hugo-Almeida
+2014-2015,2015,Cesena,Serie A,Hörður Magnússon,ISL,DF,21,1993.0,11.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/526541e5/Hordur-Magnusson
+2014-2015,2015,Cesena,Serie A,Luca Garritano,ITA,"FW,MF",20,1994.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ceeae3e/Luca-Garritano
+2014-2015,2015,Cesena,Serie A,Luca Valzania,ITA,MF,18,1996.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b28ba9f/Luca-Valzania
+2014-2015,2015,Cesena,Serie A,Luigi Giorgi,ITA,MF,27,1987.0,23.0,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2aa89f5/Luigi-Giorgi
+2014-2015,2015,Cesena,Serie A,Luka Krajnc,SVN,DF,19,1994.0,20.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b71b88a/Luka-Krajnc
+2014-2015,2015,Cesena,Serie A,Manuel Coppola,ITA,MF,32,1982.0,9.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/829d5d0d/Manuel-Coppola
+2014-2015,2015,Cesena,Serie A,Massimo Volta,ITA,DF,27,1987.0,20.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/23edef95/Massimo-Volta
+2014-2015,2015,Cesena,Serie A,Milan Đurić,BIH,FW,24,1990.0,17.7,2.0,,11.0,,,0.62,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/405f6586/Milan-Djuric
+2014-2015,2015,Cesena,Serie A,Nico Pulzetti,ITA,MF,30,1984.0,4.1,1.0,,5.0,,,1.23,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3b19afe/Nico-Pulzetti
+2014-2015,2015,Cesena,Serie A,Nicola Dalmonte,ITA,"FW,MF",16,1997.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/59a3efba/Nicola-Dalmonte
+2014-2015,2015,Cesena,Serie A,Nicola Leali,ITA,GK,21,1993.0,27.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f9970a0/Nicola-Leali
+2014-2015,2015,Cesena,Serie A,Riccardo Cazzola,ITA,MF,28,1985.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1960e24a/Riccardo-Cazzola
+2014-2015,2015,Cesena,Serie A,Stefano Lucchini,ITA,DF,33,1980.0,24.4,1.0,,2.0,,,0.08,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/a324ef67/Stefano-Lucchini
+2014-2015,2015,Cesena,Serie A,Walter Bressan,ITA,GK,33,1981.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/305dae6e/Walter-Bressan
+2014-2015,2015,Cesena,Serie A,Zé Eduardo,BRA,MF,22,1991.0,7.1,1.0,,2.0,,,0.28,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/cb2d343d/Ze-Eduardo
+2014-2015,2015,Chievo,Serie A,Albano Bizzarri,ARG,GK,36,1977.0,28.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/32b9b5fa/Albano-Bizzarri
+2014-2015,2015,Chievo,Serie A,Alberto Paloschi,ITA,FW,24,1990.0,29.2,9.0,,34.0,,,1.17,,0.26,,0.0,1.0,,,,,,,https://fbref.com/en/players/b5cae4e6/Alberto-Paloschi
+2014-2015,2015,Chievo,Serie A,Alessandro Gamberini,ITA,DF,32,1981.0,15.6,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ec95452/Alessandro-Gamberini
+2014-2015,2015,Chievo,Serie A,Anders Christiansen,DEN,MF,24,1990.0,2.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/770ebf00/Anders-Christiansen
+2014-2015,2015,Chievo,Serie A,Boštjan Cesar,SVN,DF,32,1982.0,27.1,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1d18f10/Bostjan-Cesar
+2014-2015,2015,Chievo,Serie A,Cristiano Biraghi,ITA,"DF,MF",21,1992.0,14.5,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9e1577aa/Cristiano-Biraghi
+2014-2015,2015,Chievo,Serie A,Dario Dainelli,ITA,DF,35,1979.0,27.1,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3858e611/Dario-Dainelli
+2014-2015,2015,Chievo,Serie A,Dejan Lazarević,SVN,MF,24,1990.0,2.9,1.0,,3.0,,,1.04,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/0aac0c4c/Dejan-Lazarevic
+2014-2015,2015,Chievo,Serie A,Edimar Fraga,BRA,"DF,MF",28,1986.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1bcce4c/Edimar-Fraga
+2014-2015,2015,Chievo,Serie A,Ervin Zukanović,BIH,DF,27,1987.0,27.1,2.0,,12.0,,,0.44,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/1253a12e/Ervin-Zukanovic
+2014-2015,2015,Chievo,Serie A,Ezequiel Schelotto,ITA,"DF,MF",25,1989.0,23.5,0.0,,11.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6e316c1/Ezequiel-Schelotto
+2014-2015,2015,Chievo,Serie A,Federico Mattiello,ITA,"DF,MF",19,1995.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fba81826/Federico-Mattiello
+2014-2015,2015,Chievo,Serie A,Francesco Bardi,ITA,GK,22,1992.0,10.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0acda699/Francesco-Bardi
+2014-2015,2015,Chievo,Serie A,Gennaro Sardo,ITA,DF,35,1979.0,5.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/efffc3d5/Gennaro-Sardo
+2014-2015,2015,Chievo,Serie A,Giannis Fetfatzidis,GRE,MF,23,1990.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d04d34c4/Giannis-Fetfatzidis
+2014-2015,2015,Chievo,Serie A,Isaac Cofie,GHA,MF,22,1991.0,10.3,0.0,,2.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6dda86e/Isaac-Cofie
+2014-2015,2015,Chievo,Serie A,Ivan Radovanović,SRB,"DF,MF",25,1988.0,27.5,1.0,,11.0,,,0.4,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/023937a9/Ivan-Radovanovic
+2014-2015,2015,Chievo,Serie A,Mariano Julio Izco,ARG,MF,31,1983.0,27.7,2.0,,4.0,,,0.14,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d2bdb4b/Mariano-Julio-Izco
+2014-2015,2015,Chievo,Serie A,Maxi López,ARG,FW,30,1984.0,7.3,1.0,,3.0,,,0.41,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad469944/Maxi-Lopez
+2014-2015,2015,Chievo,Serie A,Nicola Bellomo,ITA,MF,23,1991.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e69a103f/Nicola-Bellomo
+2014-2015,2015,Chievo,Serie A,Nicolas Frey,FRA,DF,30,1984.0,29.4,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6378443d/Nicolas-Frey
+2014-2015,2015,Chievo,Serie A,Përparim Hetemaj,FIN,MF,27,1986.0,29.3,0.0,,9.0,,,0.31,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/90b70194/Perparim-Hetemaj
+2014-2015,2015,Chievo,Serie A,Riccardo Meggiorini,ITA,FW,28,1985.0,21.1,4.0,,21.0,,,1.0,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ec0f902/Riccardo-Meggiorini
+2014-2015,2015,Chievo,Serie A,Rubén Botta,ARG,MF,24,1990.0,9.6,0.0,,10.0,,,1.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b11fd1e7/Ruben-Botta
+2014-2015,2015,Chievo,Serie A,Sergio Pellissier,ITA,FW,35,1979.0,12.5,7.0,,16.0,,,1.28,,0.38,,1.0,1.0,,,,,,,https://fbref.com/en/players/878ee034/Sergio-Pellissier
+2014-2015,2015,Chievo,Serie A,Thomas Mangani,FRA,MF,27,1987.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c801616a/Thomas-Mangani
+2014-2015,2015,Chievo,Serie A,Valter Birsa,SVN,"FW,MF",27,1986.0,25.2,0.0,,10.0,,,0.4,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/455a2b79/Valter-Birsa
+2014-2015,2015,Empoli,Serie A,Daniele Croce,ITA,MF,31,1982.0,32.9,1.0,,5.0,,,0.15,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/e931f5da/Daniele-Croce
+2014-2015,2015,Empoli,Serie A,Daniele Rugani,ITA,DF,20,1994.0,38.0,3.0,,9.0,,,0.24,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/14b8fcdf/Daniele-Rugani
+2014-2015,2015,Empoli,Serie A,Davide Bassi,ITA,GK,29,1985.0,7.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b260a8e3/Davide-Bassi
+2014-2015,2015,Empoli,Serie A,Davide Moro,ITA,MF,32,1982.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/235d7b4d/Davide-Moro
+2014-2015,2015,Empoli,Serie A,Diego Laxalt,URU,"DF,MF",21,1993.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f26e3c59/Diego-Laxalt
+2014-2015,2015,Empoli,Serie A,Elseid Hysaj,ALB,DF,20,1994.0,33.6,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f3452eb/Elseid-Hysaj
+2014-2015,2015,Empoli,Serie A,Federico Barba,ITA,DF,20,1993.0,14.2,2.0,,3.0,,,0.21,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/c010b898/Federico-Barba
+2014-2015,2015,Empoli,Serie A,Francesco Tavano,ITA,FW,35,1979.0,14.8,2.0,,16.0,,,1.08,,0.06,,1.0,1.0,,,,,,,https://fbref.com/en/players/d4a26b3a/Francesco-Tavano
+2014-2015,2015,Empoli,Serie A,Franco Signorelli,VEN,MF,23,1991.0,5.8,1.0,,2.0,,,0.35,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f1f4ae9/Franco-Signorelli
+2014-2015,2015,Empoli,Serie A,Joshua Brillante,AUS,"DF,MF",21,1993.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/84abfa03/Joshua-Brillante
+2014-2015,2015,Empoli,Serie A,Levan Mchedlidze,GEO,"FW,MF",24,1990.0,8.6,4.0,,10.0,,,1.17,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/54ab361e/Levan-Mchedlidze
+2014-2015,2015,Empoli,Serie A,Lorenzo Tonelli,ITA,DF,24,1990.0,25.5,5.0,,6.0,,,0.24,,0.83,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cc29864/Lorenzo-Tonelli
+2014-2015,2015,Empoli,Serie A,Luigi Sepe,ITA,GK,23,1991.0,31.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/343f753a/Luigi-Sepe
+2014-2015,2015,Empoli,Serie A,Manuel Pucciarelli,ITA,"FW,MF",23,1991.0,25.1,5.0,,21.0,,,0.84,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1c7b425/Manuel-Pucciarelli
+2014-2015,2015,Empoli,Serie A,Massimo Maccarone,ITA,FW,34,1979.0,27.5,10.0,,39.0,,,1.42,,0.23,,1.0,1.0,,,,,,,https://fbref.com/en/players/1586379d/Massimo-Maccarone
+2014-2015,2015,Empoli,Serie A,Matteo Bianchetti,ITA,DF,21,1993.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b3a20f18/Matteo-Bianchetti
+2014-2015,2015,Empoli,Serie A,Matías Vecino,URU,"FW,MF",22,1991.0,33.2,2.0,,14.0,,,0.42,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/44ac04e9/Matias-Vecino
+2014-2015,2015,Empoli,Serie A,Michele Somma,ITA,DF,19,1995.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c6e1296/Michele-Somma
+2014-2015,2015,Empoli,Serie A,Mirko Valdifiori,ITA,MF,28,1986.0,35.6,0.0,,8.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c710f7d5/Mirko-Valdifiori
+2014-2015,2015,Empoli,Serie A,Mário Rui,POR,"DF,MF",23,1991.0,28.9,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b5a292a/Mario-Rui
+2014-2015,2015,Empoli,Serie A,Piotr Zieliński,POL,MF,20,1994.0,11.7,0.0,,8.0,,,0.69,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5296e55/Piotr-Zielinski
+2014-2015,2015,Empoli,Serie A,Riccardo Saponara,ITA,"FW,MF",22,1991.0,13.5,7.0,,22.0,,,1.63,,0.27,,1.0,1.0,,,,,,,https://fbref.com/en/players/3bb7af3b/Riccardo-Saponara
+2014-2015,2015,Empoli,Serie A,Rodrigo Aguirre,URU,FW,19,1994.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b5691f5d/Rodrigo-Aguirre
+2014-2015,2015,Empoli,Serie A,Simone Verdi,ITA,"FW,MF",22,1992.0,15.9,1.0,,17.0,,,1.07,,0.06,,0.0,0.0,,,,,,,https://fbref.com/en/players/0375723e/Simone-Verdi
+2014-2015,2015,Empoli,Serie A,Tiberio Guarente,ITA,MF,28,1985.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5b9b859/Tiberio-Guarente
+2014-2015,2015,Empoli,Serie A,Vincent Laurini,FRA,DF,25,1989.0,11.7,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3535098b/Vincent-Laurini
+2014-2015,2015,Fiorentina,Serie A,Alberto Aquilani,ITA,MF,30,1984.0,17.9,0.0,,9.0,,,0.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad340e17/Alberto-Aquilani
+2014-2015,2015,Fiorentina,Serie A,Alberto Gilardino,ITA,FW,32,1982.0,8.9,4.0,,10.0,,,1.12,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/45aa5d13/Alberto-Gilardino
+2014-2015,2015,Fiorentina,Serie A,Aleandro Rosi,ITA,"DF,MF",27,1987.0,2.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b729ba2/Aleandro-Rosi
+2014-2015,2015,Fiorentina,Serie A,Alessandro Diamanti,ITA,"FW,MF",31,1983.0,7.4,2.0,,12.0,,,1.61,,0.17,,0.0,1.0,,,,,,,https://fbref.com/en/players/cb5af1af/Alessandro-Diamanti
+2014-2015,2015,Fiorentina,Serie A,Andrea Lazzari,ITA,MF,29,1984.0,0.9,0.0,,1.0,,,1.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2d6caaa7/Andrea-Lazzari
+2014-2015,2015,Fiorentina,Serie A,Borja Valero,ESP,MF,29,1985.0,24.0,2.0,,16.0,,,0.67,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e21fc3c/Borja-Valero
+2014-2015,2015,Fiorentina,Serie A,Ciprian Tătărușanu,ROU,GK,28,1986.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b056e3da/Ciprian-Tatarusanu
+2014-2015,2015,Fiorentina,Serie A,David Pizarro,CHI,MF,34,1979.0,20.0,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b92c119/David-Pizarro
+2014-2015,2015,Fiorentina,Serie A,Federico Bernardeschi,ITA,"FW,MF",20,1994.0,2.4,1.0,,4.0,,,1.66,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee93c1a9/Federico-Bernardeschi
+2014-2015,2015,Fiorentina,Serie A,Gonzalo Rodríguez,ARG,DF,30,1984.0,29.7,7.0,,11.0,,,0.37,,0.55,,1.0,3.0,,,,,,,https://fbref.com/en/players/46e6fea3/Gonzalo-Rodriguez
+2014-2015,2015,Fiorentina,Serie A,Jasmin Kurtić,SVN,MF,25,1989.0,14.9,1.0,,5.0,,,0.33,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/144607cc/Jasmin-Kurtic
+2014-2015,2015,Fiorentina,Serie A,Joaquín,ESP,"FW,MF",33,1981.0,15.8,2.0,,4.0,,,0.25,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c5b14d2/Joaquin
+2014-2015,2015,Fiorentina,Serie A,Joshua Brillante,AUS,"DF,MF",21,1993.0,0.4,0.0,,2.0,,,4.62,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/84abfa03/Joshua-Brillante
+2014-2015,2015,Fiorentina,Serie A,Josip Iličić,SVN,"FW,MF",26,1988.0,16.9,8.0,,25.0,,,1.48,,0.28,,1.0,1.0,,,,,,,https://fbref.com/en/players/68252d6d/Josip-Ilicic
+2014-2015,2015,Fiorentina,Serie A,José María Basanta,ARG,DF,30,1984.0,23.1,2.0,,5.0,,,0.22,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6696790/Jose-Maria-Basanta
+2014-2015,2015,Fiorentina,Serie A,Juan Cuadrado,COL,"DF,FW",26,1988.0,16.0,4.0,,18.0,,,1.12,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ab1f153/Juan-Cuadrado
+2014-2015,2015,Fiorentina,Serie A,Juan Manuel Vargas,PER,"DF,MF",30,1983.0,9.2,1.0,,6.0,,,0.66,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6804f6a/Juan-Manuel-Vargas
+2014-2015,2015,Fiorentina,Serie A,Khouma Babacar,SEN,FW,21,1993.0,12.7,7.0,,23.0,,,1.81,,0.3,,0.0,1.0,,,,,,,https://fbref.com/en/players/422ec08a/Khouma-Babacar
+2014-2015,2015,Fiorentina,Serie A,Manuel Pasqual,ITA,"DF,MF",32,1982.0,15.5,2.0,,9.0,,,0.58,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/548902cc/Manuel-Pasqual
+2014-2015,2015,Fiorentina,Serie A,Marcos Alonso,ESP,"DF,MF",23,1990.0,18.7,1.0,,5.0,,,0.27,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4290206/Marcos-Alonso
+2014-2015,2015,Fiorentina,Serie A,Mario Gómez,GER,FW,29,1985.0,15.5,4.0,,16.0,,,1.03,,0.25,,0.0,1.0,,,,,,,https://fbref.com/en/players/71a20ce8/Mario-Gomez
+2014-2015,2015,Fiorentina,Serie A,Matías Fernández,CHI,MF,28,1986.0,22.8,2.0,,16.0,,,0.7,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a250399/Matias-Fernandez
+2014-2015,2015,Fiorentina,Serie A,Micah Richards,ENG,DF,26,1988.0,6.3,0.0,,1.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff87875a/Micah-Richards
+2014-2015,2015,Fiorentina,Serie A,Milan Badelj,CRO,MF,25,1989.0,17.2,1.0,,2.0,,,0.12,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e8c930bb/Milan-Badelj
+2014-2015,2015,Fiorentina,Serie A,Mohamed Salah,EGY,"FW,MF",22,1992.0,10.1,6.0,,13.0,,,1.29,,0.46,,0.0,0.0,,,,,,,https://fbref.com/en/players/e342ad68/Mohamed-Salah
+2014-2015,2015,Fiorentina,Serie A,Mounir El Hamdaoui,MAR,FW,30,1984.0,0.5,1.0,,1.0,,,2.2,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d23e085d/Mounir-El-Hamdaoui
+2014-2015,2015,Fiorentina,Serie A,Nenad Tomović,SRB,DF,26,1987.0,22.4,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6aafdc27/Nenad-Tomovic
+2014-2015,2015,Fiorentina,Serie A,Neto,BRA,GK,25,1989.0,29.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a9dc785c/Neto
+2014-2015,2015,Fiorentina,Serie A,Ricardo Bagadur,CRO,DF,18,1995.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f8b23c3/Ricardo-Bagadur
+2014-2015,2015,Fiorentina,Serie A,Stefan Savić,MNE,"DF,MF",23,1991.0,27.9,2.0,,4.0,,,0.14,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6ac68c1/Stefan-Savic
+2014-2015,2015,Genoa,Serie A,Alassane També,MLI,DF,22,1992.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfc7304d/Alassane-Tambe
+2014-2015,2015,Genoa,Serie A,Aleandro Rosi,ITA,"DF,MF",27,1987.0,3.4,0.0,,2.0,,,0.59,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b729ba2/Aleandro-Rosi
+2014-2015,2015,Genoa,Serie A,Alessandro Matri,ITA,FW,29,1984.0,11.4,7.0,,17.0,,,1.49,,0.41,,0.0,1.0,,,,,,,https://fbref.com/en/players/58d97e77/Alessandro-Matri
+2014-2015,2015,Genoa,Serie A,Andrea Bertolacci,ITA,MF,23,1991.0,29.6,6.0,,22.0,,,0.74,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/c75b6a02/Andrea-Bertolacci
+2014-2015,2015,Genoa,Serie A,Antonino Ragusa,ITA,"FW,MF",24,1990.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e967e202/Antonino-Ragusa
+2014-2015,2015,Genoa,Serie A,Armando Izzo,ITA,DF,22,1992.0,12.1,1.0,,2.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/89976232/Armando-Izzo
+2014-2015,2015,Genoa,Serie A,Diego Laxalt,URU,"DF,MF",21,1993.0,2.4,0.0,,2.0,,,0.83,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f26e3c59/Diego-Laxalt
+2014-2015,2015,Genoa,Serie A,Diego Perotti,ARG,"FW,MF",26,1988.0,25.5,4.0,,16.0,,,0.63,,0.13,,2.0,2.0,,,,,,,https://fbref.com/en/players/a40d5a0c/Diego-Perotti
+2014-2015,2015,Genoa,Serie A,Edenílson,BRA,MF,24,1989.0,27.4,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e50f20e/Edenilson
+2014-2015,2015,Genoa,Serie A,Eugenio Lamanna,ITA,GK,24,1989.0,7.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/349601c3/Eugenio-Lamanna
+2014-2015,2015,Genoa,Serie A,Facundo Roncaglia,ARG,DF,27,1987.0,30.6,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/51e3954c/Facundo-Roncaglia
+2014-2015,2015,Genoa,Serie A,Franco Mussis,ARG,MF,22,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/472ff3a8/Franco-Mussis
+2014-2015,2015,Genoa,Serie A,Giannis Fetfatzidis,GRE,MF,23,1990.0,2.4,2.0,,3.0,,,1.24,,0.33,,1.0,1.0,,,,,,,https://fbref.com/en/players/d04d34c4/Giannis-Fetfatzidis
+2014-2015,2015,Genoa,Serie A,Giovanni Marchese,ITA,DF,29,1984.0,9.4,1.0,,2.0,,,0.21,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/55142846/Giovanni-Marchese
+2014-2015,2015,Genoa,Serie A,Giuseppe Panico,ITA,FW,17,1997.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb30083b/Giuseppe-Panico
+2014-2015,2015,Genoa,Serie A,Iago Falque,ESP,"FW,MF",24,1990.0,25.9,13.0,,25.0,,,0.96,,0.44,,2.0,2.0,,,,,,,https://fbref.com/en/players/440c84ed/Iago-Falque
+2014-2015,2015,Genoa,Serie A,Juraj Kucka,SVK,MF,27,1987.0,20.8,2.0,,16.0,,,0.77,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/5aaef9ef/Juraj-Kucka
+2014-2015,2015,Genoa,Serie A,Leandro Greco,ITA,MF,28,1986.0,4.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d9b99a4/Leandro-Greco
+2014-2015,2015,Genoa,Serie A,Leonardo Pavoletti,ITA,FW,25,1988.0,5.8,6.0,,8.0,,,1.38,,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/d37b0350/Leonardo-Pavoletti
+2014-2015,2015,Genoa,Serie A,Luca Antonelli,ITA,"DF,MF",27,1987.0,18.2,3.0,,7.0,,,0.38,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/40f0ed6c/Luca-Antonelli
+2014-2015,2015,Genoa,Serie A,Luca Antonini,ITA,"DF,MF",31,1982.0,3.9,1.0,,2.0,,,0.52,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/09952eb7/Luca-Antonini
+2014-2015,2015,Genoa,Serie A,M'Baye Niang,SEN,"FW,MF",19,1994.0,10.7,5.0,,16.0,,,1.5,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/2054d037/MBaye-Niang
+2014-2015,2015,Genoa,Serie A,Marco Borriello,ITA,FW,32,1982.0,2.9,0.0,,1.0,,,0.34,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a889ffc7/Marco-Borriello
+2014-2015,2015,Genoa,Serie A,Mattia Perin,ITA,GK,21,1992.0,30.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c62d0c8/Mattia-Perin
+2014-2015,2015,Genoa,Serie A,Mauricio Pinilla,CHI,FW,30,1984.0,6.9,3.0,,13.0,,,1.89,,0.23,,0.0,1.0,,,,,,,https://fbref.com/en/players/33bd231e/Mauricio-Pinilla
+2014-2015,2015,Genoa,Serie A,Maxime Lestienne,BEL,"FW,MF",22,1992.0,11.0,1.0,,10.0,,,0.91,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac290817/Maxime-Lestienne
+2014-2015,2015,Genoa,Serie A,Nicolás Burdisso,ARG,DF,33,1981.0,29.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9417f322/Nicolas-Burdisso
+2014-2015,2015,Genoa,Serie A,Rolando Mandragora,ITA,MF,17,1997.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7259b83/Rolando-Mandragora
+2014-2015,2015,Genoa,Serie A,Sebastien De Maio,FRA,DF,27,1987.0,31.0,1.0,,1.0,,,0.03,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/952a03fe/Sebastien-De-Maio
+2014-2015,2015,Genoa,Serie A,Stefano Sturaro,ITA,MF,21,1993.0,11.8,0.0,,2.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2334478a/Stefano-Sturaro
+2014-2015,2015,Genoa,Serie A,Tino Costa,ARG,MF,29,1985.0,2.6,2.0,,7.0,,,2.73,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f747a86/Tino-Costa
+2014-2015,2015,Genoa,Serie A,Tomás Rincón,VEN,MF,26,1988.0,26.9,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1cfc209/Tomas-Rincon
+2014-2015,2015,Genoa,Serie A,Zakarya Bergdich,MAR,"DF,MF",25,1989.0,8.3,0.0,,2.0,,,0.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/833676b4/Zakarya-Bergdich
+2014-2015,2015,Hellas Verona,Serie A,Alejandro González,URU,DF,26,1988.0,3.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b40b3a9/Alejandro-Gonzalez
+2014-2015,2015,Hellas Verona,Serie A,Alessandro Agostini,ITA,DF,35,1979.0,21.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9549f66d/Alessandro-Agostini
+2014-2015,2015,Hellas Verona,Serie A,Artur Ioniță,MDA,MF,23,1990.0,12.8,2.0,,8.0,,,0.63,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/cedb3e36/Artur-Ionita
+2014-2015,2015,Hellas Verona,Serie A,Boško Janković,SRB,MF,30,1984.0,13.9,1.0,,8.0,,,0.58,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b17d906/Bosko-Jankovic
+2014-2015,2015,Hellas Verona,Serie A,Davide Brivio,ITA,DF,26,1988.0,12.3,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/32e0c69e/Davide-Brivio
+2014-2015,2015,Hellas Verona,Serie A,Emil Hallfreðsson,ISL,"FW,MF",30,1984.0,23.3,1.0,,6.0,,,0.26,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/86015b20/Emil-Hallfredsson
+2014-2015,2015,Hellas Verona,Serie A,Eros Pisano,ITA,DF,27,1987.0,14.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/81515841/Eros-Pisano
+2014-2015,2015,Hellas Verona,Serie A,Fernandinho,BRA,"FW,MF",28,1985.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2fdf41ef/Fernandinho
+2014-2015,2015,Hellas Verona,Serie A,Francesco Benussi,ITA,GK,32,1981.0,15.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/42bcb825/Francesco-Benussi
+2014-2015,2015,Hellas Verona,Serie A,Frederik Sørensen,DEN,DF,22,1992.0,7.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/68635c10/Frederik-Sorensen
+2014-2015,2015,Hellas Verona,Serie A,Guillermo Daniel Rodríguez,URU,DF,30,1984.0,11.6,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6094fc83/Guillermo-Daniel-Rodriguez
+2014-2015,2015,Hellas Verona,Serie A,Gustavo Campanharo,BRA,MF,22,1992.0,6.9,0.0,,2.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/96f2d977/Gustavo-Campanharo
+2014-2015,2015,Hellas Verona,Serie A,Ivan Martić,CRO,"DF,MF",23,1990.0,11.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd9eed3f/Ivan-Martic
+2014-2015,2015,Hellas Verona,Serie A,Jacopo Sala,ITA,"DF,FW",22,1991.0,13.1,2.0,,4.0,,,0.3,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/da5a981b/Jacopo-Sala
+2014-2015,2015,Hellas Verona,Serie A,Javier Saviola,ARG,FW,32,1981.0,5.2,1.0,,6.0,,,1.16,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/de544fdb/Javier-Saviola
+2014-2015,2015,Hellas Verona,Serie A,Juanito,ARG,FW,29,1985.0,19.8,6.0,,18.0,,,0.91,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/07df1b90/Juanito
+2014-2015,2015,Hellas Verona,Serie A,Lazaros Christodoulopoulos,GRE,"FW,MF",27,1986.0,14.0,1.0,,11.0,,,0.79,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/f73abe54/Lazaros-Christodoulopoulos
+2014-2015,2015,Hellas Verona,Serie A,Leandro Greco,ITA,MF,28,1986.0,13.7,0.0,,2.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d9b99a4/Leandro-Greco
+2014-2015,2015,Hellas Verona,Serie A,Luca Toni,ITA,FW,37,1977.0,35.9,22.0,,54.0,,,1.5,,0.33,,4.0,6.0,,,,,,,https://fbref.com/en/players/dd74033b/Luca-Toni
+2014-2015,2015,Hellas Verona,Serie A,Mattia Valoti,ITA,"FW,MF",20,1993.0,2.1,1.0,,1.0,,,0.48,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c414df9d/Mattia-Valoti
+2014-2015,2015,Hellas Verona,Serie A,Mohamed Fares,ALG,"DF,FW",18,1996.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7a5bc86/Mohamed-Fares
+2014-2015,2015,Hellas Verona,Serie A,Mounir Obbadi,MAR,MF,31,1983.0,13.6,1.0,,2.0,,,0.15,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd504946/Mounir-Obbadi
+2014-2015,2015,Hellas Verona,Serie A,Nenê,BRA,FW,31,1983.0,3.6,0.0,,5.0,,,1.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbd40d07/Nene
+2014-2015,2015,Hellas Verona,Serie A,Nicolás López,URU,"FW,MF",20,1993.0,10.9,5.0,,18.0,,,1.65,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d2ee5e2/Nicolas-Lopez
+2014-2015,2015,Hellas Verona,Serie A,Panagiotis Tachtsidis,GRE,MF,23,1991.0,32.9,3.0,,13.0,,,0.39,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/e26bd2f4/Panagiotis-Tachtsidis
+2014-2015,2015,Hellas Verona,Serie A,Pierluigi Gollini,ITA,GK,19,1995.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0f7f62f/Pierluigi-Gollini
+2014-2015,2015,Hellas Verona,Serie A,Rafael,BRA,GK,32,1982.0,19.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dd06d56c/Rafael
+2014-2015,2015,Hellas Verona,Serie A,Rafael Marques,BRA,DF,30,1983.0,14.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a59d3f80/Rafael-Marques
+2014-2015,2015,Hellas Verona,Serie A,Rafael Márquez,MEX,"DF,MF",35,1979.0,24.6,0.0,,5.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce067ffe/Rafael-Marquez
+2014-2015,2015,Hellas Verona,Serie A,Vangelis Moras,GRE,DF,32,1981.0,33.8,2.0,,5.0,,,0.15,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/bffec2a8/Vangelis-Moras
+2014-2015,2015,Inter,Serie A,Andrea Ranocchia,ITA,DF,26,1988.0,31.7,2.0,,3.0,,,0.09,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/539230cf/Andrea-Ranocchia
+2014-2015,2015,Inter,Serie A,Assane Gnoukouri,CIV,MF,17,1996.0,1.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e2e72d5/Assane-Gnoukouri
+2014-2015,2015,Inter,Serie A,Dani Osvaldo,ITA,FW,28,1986.0,6.4,5.0,,8.0,,,1.25,,0.63,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f0eba4f/Dani-Osvaldo
+2014-2015,2015,Inter,Serie A,Danilo D'Ambrosio,ITA,DF,25,1988.0,18.7,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/44eb9093/Danilo-DAmbrosio
+2014-2015,2015,Inter,Serie A,Davide Santon,ITA,DF,23,1991.0,8.0,0.0,,3.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/88c89891/Davide-Santon
+2014-2015,2015,Inter,Serie A,Dodô,BRA,DF,22,1992.0,15.3,0.0,,5.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/99931185/Dodo
+2014-2015,2015,Inter,Serie A,Federico Bonazzoli,ITA,FW,17,1997.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bf57eaab/Federico-Bonazzoli
+2014-2015,2015,Inter,Serie A,Federico Dimarco,ITA,"DF,MF",16,1997.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/970b8574/Federico-Dimarco
+2014-2015,2015,Inter,Serie A,Felipe dal Belo,BRA,DF,30,1984.0,2.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cea6319/Felipe-dal-Belo
+2014-2015,2015,Inter,Serie A,Fredy Guarín,COL,MF,28,1986.0,24.5,6.0,,25.0,,,1.02,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/c36ef7e9/Fredy-Guarin
+2014-2015,2015,Inter,Serie A,Gary Medel,CHI,"DF,MF",26,1987.0,33.1,0.0,,6.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/563a68ad/Gary-Medel
+2014-2015,2015,Inter,Serie A,Gaston Camara,GUI,"FW,MF",18,1996.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/754db077/Gaston-Camara
+2014-2015,2015,Inter,Serie A,George Pușcaș,ROU,FW,18,1996.0,0.8,0.0,,1.0,,,1.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c23c8e0d/George-Puscas
+2014-2015,2015,Inter,Serie A,Hernanes,BRA,MF,29,1985.0,18.1,5.0,,22.0,,,1.21,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfc2ee72/Hernanes
+2014-2015,2015,Inter,Serie A,Hugo Campagnaro,ARG,DF,34,1980.0,8.1,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ac01901/Hugo-Campagnaro
+2014-2015,2015,Inter,Serie A,Ibrahima Mbaye,SEN,"DF,MF",19,1994.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfbf9881/Ibrahima-Mbaye
+2014-2015,2015,Inter,Serie A,Isaac Donkor,GHA,DF,18,1995.0,1.3,0.0,,1.0,,,0.78,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c8ba028/Isaac-Donkor
+2014-2015,2015,Inter,Serie A,Joel Obi,NGA,MF,23,1991.0,5.4,1.0,,3.0,,,0.55,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/614c38fb/Joel-Obi
+2014-2015,2015,Inter,Serie A,Jonathan Moreira,BRA,DF,28,1986.0,1.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/90a2a72b/Jonathan-Moreira
+2014-2015,2015,Inter,Serie A,Juan Jesus,BRA,DF,23,1991.0,31.6,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/79083382/Juan-Jesus
+2014-2015,2015,Inter,Serie A,Juan Pablo Carrizo,ARG,GK,30,1984.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/04e6e152/Juan-Pablo-Carrizo
+2014-2015,2015,Inter,Serie A,Lukas Podolski,GER,"FW,MF",29,1985.0,9.2,1.0,,6.0,,,0.65,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/88f0a9a0/Lukas-Podolski
+2014-2015,2015,Inter,Serie A,Marcelo Brozović,CRO,MF,21,1992.0,11.7,1.0,,8.0,,,0.69,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/33b8d077/Marcelo-Brozovic
+2014-2015,2015,Inter,Serie A,Marco Andreolli,ITA,DF,28,1986.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/13d820de/Marco-Andreolli
+2014-2015,2015,Inter,Serie A,Mateo Kovačić,CRO,MF,20,1994.0,27.3,5.0,,6.0,,,0.22,,0.83,,0.0,0.0,,,,,,,https://fbref.com/en/players/79c0821a/Mateo-Kovacic
+2014-2015,2015,Inter,Serie A,Mauro Icardi,ARG,FW,21,1993.0,32.2,22.0,,47.0,,,1.46,,0.38,,4.0,5.0,,,,,,,https://fbref.com/en/players/43b78598/Mauro-Icardi
+2014-2015,2015,Inter,Serie A,Nemanja Vidić,SRB,DF,32,1981.0,22.8,1.0,,6.0,,,0.26,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b30b37e/Nemanja-Vidic
+2014-2015,2015,Inter,Serie A,Rene Krhin,SVN,"FW,MF",24,1990.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a506145/Rene-Krhin
+2014-2015,2015,Inter,Serie A,Rodrigo Palacio,ARG,"FW,MF",32,1982.0,29.2,8.0,,33.0,,,1.13,,0.24,,0.0,1.0,,,,,,,https://fbref.com/en/players/8d8178ac/Rodrigo-Palacio
+2014-2015,2015,Inter,Serie A,Samir Handanović,SVN,GK,30,1984.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/74419746/Samir-Handanovic
+2014-2015,2015,Inter,Serie A,Xherdan Shaqiri,SUI,"FW,MF",22,1991.0,8.3,1.0,,9.0,,,1.08,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/6421ec64/Xherdan-Shaqiri
+2014-2015,2015,Inter,Serie A,Yann M'Vila,FRA,MF,24,1990.0,2.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4133fa1/Yann-MVila
+2014-2015,2015,Inter,Serie A,Yuto Nagatomo,JPN,DF,27,1986.0,9.9,0.0,,4.0,,,0.4,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b6960d2/Yuto-Nagatomo
+2014-2015,2015,Inter,Serie A,Zdravko Kuzmanović,SRB,MF,26,1987.0,9.6,0.0,,4.0,,,0.42,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6df0dc74/Zdravko-Kuzmanovic
+2014-2015,2015,Juventus,Serie A,Alessandro Matri,ITA,FW,29,1984.0,3.6,0.0,,2.0,,,0.56,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/58d97e77/Alessandro-Matri
+2014-2015,2015,Juventus,Serie A,Andrea Barzagli,ITA,DF,33,1981.0,8.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c0000fd/Andrea-Barzagli
+2014-2015,2015,Juventus,Serie A,Andrea Pirlo,ITA,MF,35,1979.0,17.8,4.0,,10.0,,,0.56,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/71c5f16f/Andrea-Pirlo
+2014-2015,2015,Juventus,Serie A,Angelo Ogbonna,ITA,DF,26,1988.0,19.6,0.0,,3.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/74b2cd7e/Angelo-Ogbonna
+2014-2015,2015,Juventus,Serie A,Arturo Vidal,CHI,MF,27,1987.0,23.1,7.0,,19.0,,,0.82,,0.26,,2.0,3.0,,,,,,,https://fbref.com/en/players/67cdbc0e/Arturo-Vidal
+2014-2015,2015,Juventus,Serie A,Carlos Tevez,ARG,"FW,MF",30,1984.0,28.7,20.0,,51.0,,,1.78,,0.35,,2.0,4.0,,,,,,,https://fbref.com/en/players/c1a26d43/Carlos-Tevez
+2014-2015,2015,Juventus,Serie A,Claudio Marchisio,ITA,MF,28,1986.0,31.8,3.0,,9.0,,,0.28,,0.22,,1.0,1.0,,,,,,,https://fbref.com/en/players/e304acd5/Claudio-Marchisio
+2014-2015,2015,Juventus,Serie A,Federico Mattiello,ITA,"DF,MF",19,1995.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fba81826/Federico-Mattiello
+2014-2015,2015,Juventus,Serie A,Fernando Llorente,ESP,FW,29,1985.0,21.6,7.0,,22.0,,,1.02,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/82dbf623/Fernando-Llorente
+2014-2015,2015,Juventus,Serie A,Gianluigi Buffon,ITA,GK,36,1978.0,33.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e40d028b/Gianluigi-Buffon
+2014-2015,2015,Juventus,Serie A,Giorgio Chiellini,ITA,DF,29,1984.0,27.2,0.0,,4.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e85fb9b8/Giorgio-Chiellini
+2014-2015,2015,Juventus,Serie A,Kingsley Coman,FRA,"FW,MF",18,1996.0,5.5,0.0,,2.0,,,0.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/042e8a49/Kingsley-Coman
+2014-2015,2015,Juventus,Serie A,Kwadwo Asamoah,GHA,"DF,MF",25,1988.0,6.9,0.0,,3.0,,,0.44,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/089550f5/Kwadwo-Asamoah
+2014-2015,2015,Juventus,Serie A,Leonardo Bonucci,ITA,DF,27,1987.0,33.5,3.0,,10.0,,,0.3,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/52ec54d0/Leonardo-Bonucci
+2014-2015,2015,Juventus,Serie A,Marco Storari,ITA,GK,37,1977.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fb5eb6e0/Marco-Storari
+2014-2015,2015,Juventus,Serie A,Martín Cáceres,URU,DF,27,1987.0,8.7,1.0,,4.0,,,0.46,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/e94d79e3/Martin-Caceres
+2014-2015,2015,Juventus,Serie A,Mattia Vitale,ITA,MF,16,1997.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e4b894b/Mattia-Vitale
+2014-2015,2015,Juventus,Serie A,Paolo De Ceglie,ITA,DF,27,1986.0,1.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bdc1a432/Paolo-De-Ceglie
+2014-2015,2015,Juventus,Serie A,Patrice Evra,FRA,DF,33,1981.0,19.9,1.0,,4.0,,,0.2,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/51a3caf1/Patrice-Evra
+2014-2015,2015,Juventus,Serie A,Paul Pogba,FRA,MF,21,1993.0,23.4,8.0,,25.0,,,1.07,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/867239d3/Paul-Pogba
+2014-2015,2015,Juventus,Serie A,Roberto Pereyra,ARG,"FW,MF",23,1991.0,25.2,4.0,,11.0,,,0.44,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/75f2c59f/Roberto-Pereyra
+2014-2015,2015,Juventus,Serie A,Rômulo,ITA,"DF,MF",27,1987.0,3.1,0.0,,1.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/07abb358/Romulo
+2014-2015,2015,Juventus,Serie A,Sebastian Giovinco,ITA,"FW,MF",27,1987.0,2.1,0.0,,9.0,,,4.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b7c18ae/Sebastian-Giovinco
+2014-2015,2015,Juventus,Serie A,Simone Padoin,ITA,"DF,MF",30,1984.0,15.0,0.0,,3.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5eb72339/Simone-Padoin
+2014-2015,2015,Juventus,Serie A,Simone Pepe,ITA,"FW,MF",30,1983.0,2.6,1.0,,1.0,,,0.38,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/1f3674c2/Simone-Pepe
+2014-2015,2015,Juventus,Serie A,Stefano Sturaro,ITA,MF,21,1993.0,7.9,1.0,,3.0,,,0.38,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/2334478a/Stefano-Sturaro
+2014-2015,2015,Juventus,Serie A,Stephan Lichtsteiner,SUI,"DF,MF",30,1984.0,27.2,3.0,,5.0,,,0.18,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/99b1d0e6/Stephan-Lichtsteiner
+2014-2015,2015,Juventus,Serie A,Álvaro Morata,ESP,FW,21,1992.0,14.8,8.0,,20.0,,,1.35,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/129af0db/Alvaro-Morata
+2014-2015,2015,Lazio,Serie A,Abdoulay Konko,FRA,"DF,MF",30,1984.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/43857861/Abdoulay-Konko
+2014-2015,2015,Lazio,Serie A,Antonio Candreva,ITA,"DF,FW",27,1987.0,29.4,10.0,,53.0,,,1.81,,0.15,,2.0,3.0,,,,,,,https://fbref.com/en/players/356c9002/Antonio-Candreva
+2014-2015,2015,Lazio,Serie A,Brayan Perea,COL,FW,21,1993.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a499b56d/Brayan-Perea
+2014-2015,2015,Lazio,Serie A,Bruno Pereirinha,POR,"DF,MF",26,1988.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/02e7fa4f/Bruno-Pereirinha
+2014-2015,2015,Lazio,Serie A,Cristian Ledesma,ITA,MF,31,1982.0,7.1,0.0,,1.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ebb9eaa9/Cristian-Ledesma
+2014-2015,2015,Lazio,Serie A,Danilo Cataldi,ITA,MF,19,1994.0,11.1,0.0,,4.0,,,0.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba3d3bea/Danilo-Cataldi
+2014-2015,2015,Lazio,Serie A,Diego Novaretti,ARG,DF,29,1985.0,2.9,0.0,,2.0,,,0.68,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7d1536c/Diego-Novaretti
+2014-2015,2015,Lazio,Serie A,Dušan Basta,SRB,"DF,MF",29,1984.0,26.5,0.0,,4.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b57f7f8/Dusan-Basta
+2014-2015,2015,Lazio,Serie A,Ederson,BRA,MF,28,1986.0,0.8,1.0,,2.0,,,2.5,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/14bf51f0/Ederson
+2014-2015,2015,Lazio,Serie A,Edson Braafheid,NED,DF,31,1983.0,11.4,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f8e3660d/Edson-Braafheid
+2014-2015,2015,Lazio,Serie A,Etrit Berisha,ALB,GK,25,1989.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee833569/Etrit-Berisha
+2014-2015,2015,Lazio,Serie A,Federico Marchetti,ITA,GK,31,1983.0,29.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f794b426/Federico-Marchetti
+2014-2015,2015,Lazio,Serie A,Felipe Anderson,BRA,"FW,MF",21,1993.0,23.3,10.0,,28.0,,,1.2,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f1893b9/Felipe-Anderson
+2014-2015,2015,Lazio,Serie A,Filip Đorđević,SRB,FW,26,1987.0,16.4,8.0,,19.0,,,1.16,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/dfb933e0/Filip-Djordjevic
+2014-2015,2015,Lazio,Serie A,Keita Baldé,SEN,"FW,MF",19,1995.0,8.9,1.0,,16.0,,,1.81,,0.06,,0.0,0.0,,,,,,,https://fbref.com/en/players/509a4ccb/Keita-Balde
+2014-2015,2015,Lazio,Serie A,Lorik Cana,ALB,"DF,MF",31,1983.0,14.9,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/01ceeb0f/Lorik-Cana
+2014-2015,2015,Lazio,Serie A,Lucas Biglia,ARG,MF,28,1986.0,25.8,3.0,,9.0,,,0.35,,0.22,,1.0,2.0,,,,,,,https://fbref.com/en/players/5710a281/Lucas-Biglia
+2014-2015,2015,Lazio,Serie A,Luis Pedro Cavanda,BEL,"DF,MF",23,1991.0,11.2,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8a6bf56/Luis-Pedro-Cavanda
+2014-2015,2015,Lazio,Serie A,Marco Parolo,ITA,MF,29,1985.0,33.3,10.0,,28.0,,,0.84,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed5886d2/Marco-Parolo
+2014-2015,2015,Lazio,Serie A,Maurício,BRA,DF,25,1988.0,13.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d5bd1abc/Mauricio
+2014-2015,2015,Lazio,Serie A,Michaël Ciani,FRA,DF,30,1984.0,9.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ce3dc98/Michael-Ciani
+2014-2015,2015,Lazio,Serie A,Miroslav Klose,GER,FW,36,1978.0,20.4,13.0,,23.0,,,1.13,,0.57,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e36a0dd/Miroslav-Klose
+2014-2015,2015,Lazio,Serie A,Ogenyi Onazi,NGA,MF,21,1992.0,7.4,1.0,,3.0,,,0.4,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/17310a6c/Ogenyi-Onazi
+2014-2015,2015,Lazio,Serie A,Santiago Gentiletti,ARG,DF,29,1985.0,4.6,1.0,,1.0,,,0.22,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ac07e1b/Santiago-Gentiletti
+2014-2015,2015,Lazio,Serie A,Senad Lulić,BIH,"DF,MF",28,1986.0,20.5,3.0,,11.0,,,0.54,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/7fd58fe3/Senad-Lulic
+2014-2015,2015,Lazio,Serie A,Stefan de Vrij,NED,DF,22,1992.0,28.1,0.0,,4.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0d8dd44/Stefan-de-Vrij
+2014-2015,2015,Lazio,Serie A,Stefano Mauri,ITA,"FW,MF",34,1980.0,20.6,9.0,,19.0,,,0.92,,0.47,,0.0,0.0,,,,,,,https://fbref.com/en/players/e3bb6738/Stefano-Mauri
+2014-2015,2015,Lazio,Serie A,Álvaro González,URU,MF,29,1984.0,2.5,0.0,,1.0,,,0.41,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/873b892d/Alvaro-Gonzalez
+2014-2015,2015,Lazio,Serie A,Ștefan Radu,ROU,DF,27,1986.0,23.5,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/53de807a/Stefan-Radu
+2014-2015,2015,Milan,Serie A,Adil Rami,FRA,DF,28,1985.0,18.5,1.0,,5.0,,,0.27,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/8dbff17c/Adil-Rami
+2014-2015,2015,Milan,Serie A,Alessandro Mastalli,ITA,MF,18,1996.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/17e173f6/Alessandro-Mastalli
+2014-2015,2015,Milan,Serie A,Alessio Cerci,ITA,"FW,MF",27,1987.0,7.5,1.0,,12.0,,,1.59,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/5370cba7/Alessio-Cerci
+2014-2015,2015,Milan,Serie A,Alex,BRA,DF,32,1982.0,15.5,1.0,,6.0,,,0.39,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/58721835/Alex
+2014-2015,2015,Milan,Serie A,Andrea Poli,ITA,MF,24,1989.0,23.0,1.0,,3.0,,,0.13,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/b3fd7075/Andrea-Poli
+2014-2015,2015,Milan,Serie A,Christian Abbiati,ITA,GK,37,1977.0,10.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/322421c2/Christian-Abbiati
+2014-2015,2015,Milan,Serie A,Cristian Zaccardo,ITA,DF,32,1981.0,2.3,1.0,,1.0,,,0.43,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae2a7988/Cristian-Zaccardo
+2014-2015,2015,Milan,Serie A,Cristián Zapata,COL,DF,27,1986.0,9.6,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b1deecf8/Cristian-Zapata
+2014-2015,2015,Milan,Serie A,Daniele Bonera,ITA,DF,33,1981.0,12.4,0.0,,2.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/13b0c150/Daniele-Bonera
+2014-2015,2015,Milan,Serie A,Davide Calabria,ITA,"DF,MF",17,1996.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2146785a/Davide-Calabria
+2014-2015,2015,Milan,Serie A,Davide Di Molfetta,ITA,FW,18,1996.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/18df0b30/Davide-Di-Molfetta
+2014-2015,2015,Milan,Serie A,Diego López,ESP,GK,32,1981.0,27.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/73683fa9/Diego-Lopez
+2014-2015,2015,Milan,Serie A,Fernando Torres,ESP,FW,30,1984.0,6.5,1.0,,6.0,,,0.92,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/bdf7b97d/Fernando-Torres
+2014-2015,2015,Milan,Serie A,Gabriel Paletta,ITA,DF,28,1986.0,12.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc3477f4/Gabriel-Paletta
+2014-2015,2015,Milan,Serie A,Giacomo Bonaventura,ITA,MF,24,1989.0,28.6,7.0,,19.0,,,0.66,,0.37,,0.0,0.0,,,,,,,https://fbref.com/en/players/d995ed27/Giacomo-Bonaventura
+2014-2015,2015,Milan,Serie A,Giampaolo Pazzini,ITA,FW,29,1984.0,9.2,4.0,,12.0,,,1.3,,0.08,,3.0,3.0,,,,,,,https://fbref.com/en/players/6ca663b4/Giampaolo-Pazzini
+2014-2015,2015,Milan,Serie A,Gian Filippo Felicioli,ITA,"DF,MF",16,1997.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff219f73/Gian-Filippo-Felicioli
+2014-2015,2015,Milan,Serie A,Ignazio Abate,ITA,"DF,MF",27,1986.0,20.9,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c529186/Ignazio-Abate
+2014-2015,2015,Milan,Serie A,Jérémy Ménez,FRA,"FW,MF",27,1987.0,29.9,16.0,,24.0,,,0.8,,0.33,,8.0,8.0,,,,,,,https://fbref.com/en/players/41976af1/Jeremy-Menez
+2014-2015,2015,Milan,Serie A,Keisuke Honda,JPN,"FW,MF",28,1986.0,23.9,6.0,,18.0,,,0.75,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/5cfc82a1/Keisuke-Honda
+2014-2015,2015,Milan,Serie A,Luca Antonelli,ITA,"DF,MF",27,1987.0,11.7,1.0,,3.0,,,0.26,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/40f0ed6c/Luca-Antonelli
+2014-2015,2015,Milan,Serie A,M'Baye Niang,SEN,"FW,MF",19,1994.0,1.0,0.0,,1.0,,,1.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2054d037/MBaye-Niang
+2014-2015,2015,Milan,Serie A,Marco van Ginkel,NED,MF,21,1992.0,14.5,1.0,,3.0,,,0.21,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/47681787/Marco-van-Ginkel
+2014-2015,2015,Milan,Serie A,Mattia De Sciglio,ITA,DF,21,1992.0,14.5,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae4e2852/Mattia-De-Sciglio
+2014-2015,2015,Milan,Serie A,Mattia Destro,ITA,FW,23,1991.0,9.3,3.0,,11.0,,,1.18,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7d32194/Mattia-Destro
+2014-2015,2015,Milan,Serie A,Michael Essien,GHA,"DF,MF",31,1982.0,7.6,0.0,,1.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6577282/Michael-Essien
+2014-2015,2015,Milan,Serie A,Nigel de Jong,NED,MF,29,1984.0,28.8,3.0,,5.0,,,0.17,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0e209bc/Nigel-de-Jong
+2014-2015,2015,Milan,Serie A,Pablo Armero,COL,"DF,MF",27,1986.0,6.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/afabf74e/Pablo-Armero
+2014-2015,2015,Milan,Serie A,Philippe Mexès,FRA,DF,32,1982.0,18.6,2.0,,7.0,,,0.38,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5eb25eb/Philippe-Mexes
+2014-2015,2015,Milan,Serie A,Riccardo Montolivo,ITA,MF,29,1985.0,7.9,0.0,,2.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b746d309/Riccardo-Montolivo
+2014-2015,2015,Milan,Serie A,Riccardo Saponara,ITA,"FW,MF",22,1991.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3bb7af3b/Riccardo-Saponara
+2014-2015,2015,Milan,Serie A,Salvatore Bocchetti,ITA,DF,27,1986.0,7.0,0.0,,1.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/faa1b07d/Salvatore-Bocchetti
+2014-2015,2015,Milan,Serie A,Stephan El Shaarawy,ITA,"FW,MF",21,1992.0,13.3,3.0,,10.0,,,0.75,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3aaad90/Stephan-El-Shaarawy
+2014-2015,2015,Milan,Serie A,Sulley Muntari,GHA,MF,29,1984.0,11.0,2.0,,3.0,,,0.27,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/e185aa52/Sulley-Muntari
+2014-2015,2015,Milan,Serie A,Suso,ESP,"FW,MF",20,1993.0,2.5,0.0,,3.0,,,1.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e219ad2/Suso
+2014-2015,2015,Napoli,Serie A,Christian Maggio,ITA,"DF,MF",32,1982.0,28.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/31d7f557/Christian-Maggio
+2014-2015,2015,Napoli,Serie A,David López,ESP,"DF,MF",24,1989.0,28.8,1.0,,9.0,,,0.31,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/f03f284b/David-Lopez
+2014-2015,2015,Napoli,Serie A,Dries Mertens,BEL,"FW,MF",27,1987.0,18.6,6.0,,21.0,,,1.13,,0.24,,1.0,1.0,,,,,,,https://fbref.com/en/players/89b2c8a9/Dries-Mertens
+2014-2015,2015,Napoli,Serie A,Duván Zapata,COL,FW,23,1991.0,6.9,6.0,,16.0,,,2.31,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3de9af0/Duvan-Zapata
+2014-2015,2015,Napoli,Serie A,Faouzi Ghoulam,ALG,DF,23,1991.0,19.5,0.0,,5.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5adc293/Faouzi-Ghoulam
+2014-2015,2015,Napoli,Serie A,Giandomenico Mesto,ITA,"DF,MF",32,1982.0,3.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6447938e/Giandomenico-Mesto
+2014-2015,2015,Napoli,Serie A,Gonzalo Higuaín,ARG,"FW,MF",26,1987.0,30.8,18.0,,54.0,,,1.75,,0.28,,3.0,7.0,,,,,,,https://fbref.com/en/players/8a08491a/Gonzalo-Higuain
+2014-2015,2015,Napoli,Serie A,Gökhan Inler,SUI,MF,30,1984.0,15.1,1.0,,9.0,,,0.6,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/3200c583/Gokhan-Inler
+2014-2015,2015,Napoli,Serie A,Henrique,BRA,DF,27,1986.0,9.1,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/429163de/Henrique
+2014-2015,2015,Napoli,Serie A,Ivan Strinić,CRO,DF,27,1987.0,8.9,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/52e2ef8f/Ivan-Strinic
+2014-2015,2015,Napoli,Serie A,Jonathan de Guzmán,NED,MF,26,1987.0,13.2,3.0,,10.0,,,0.76,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/1bcca8b8/Jonathan-de-Guzman
+2014-2015,2015,Napoli,Serie A,Jorginho,ITA,MF,22,1991.0,14.3,0.0,,3.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/45db685d/Jorginho
+2014-2015,2015,Napoli,Serie A,Josip Radošević,CRO,MF,20,1994.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6afcaaa3/Josip-Radosevic
+2014-2015,2015,Napoli,Serie A,José Callejón,ESP,"FW,MF",27,1987.0,33.0,11.0,,32.0,,,0.97,,0.34,,0.0,0.0,,,,,,,https://fbref.com/en/players/78841da9/Jose-Callejon
+2014-2015,2015,Napoli,Serie A,Juan Zúñiga,COL,"DF,MF",28,1985.0,5.8,0.0,,3.0,,,0.52,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/06b34f37/Juan-Zuniga
+2014-2015,2015,Napoli,Serie A,Kalidou Koulibaly,SEN,DF,23,1991.0,26.9,1.0,,2.0,,,0.07,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/da974c7b/Kalidou-Koulibaly
+2014-2015,2015,Napoli,Serie A,Lorenzo Insigne,ITA,"FW,MF",23,1991.0,11.8,2.0,,18.0,,,1.52,,0.11,,0.0,1.0,,,,,,,https://fbref.com/en/players/2f557579/Lorenzo-Insigne
+2014-2015,2015,Napoli,Serie A,Manolo Gabbiadini,ITA,FW,22,1991.0,9.6,8.0,,22.0,,,2.3,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f866fe8/Manolo-Gabbiadini
+2014-2015,2015,Napoli,Serie A,Marek Hamšík,SVK,MF,27,1987.0,25.6,7.0,,41.0,,,1.6,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6ad16b2/Marek-Hamsik
+2014-2015,2015,Napoli,Serie A,Mariano Andújar,ARG,GK,31,1983.0,15.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/609cd867/Mariano-Andujar
+2014-2015,2015,Napoli,Serie A,Michu,ESP,"FW,MF",28,1986.0,1.6,0.0,,2.0,,,1.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/98429b7b/Michu
+2014-2015,2015,Napoli,Serie A,Miguel Britos,URU,DF,29,1985.0,16.6,1.0,,3.0,,,0.18,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/356a9a62/Miguel-Britos
+2014-2015,2015,Napoli,Serie A,Rafael Cabral,BRA,GK,24,1990.0,23.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/806f7a26/Rafael-Cabral
+2014-2015,2015,Napoli,Serie A,Raúl Albiol,ESP,DF,28,1985.0,34.4,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4bd414c1/Raul-Albiol
+2014-2015,2015,Napoli,Serie A,Sebastiano Luperto,ITA,DF,17,1996.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/997fff07/Sebastiano-Luperto
+2014-2015,2015,Napoli,Serie A,Walter Gargano,URU,MF,30,1984.0,16.6,0.0,,3.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7cb73ec/Walter-Gargano
+2014-2015,2015,Palermo,Serie A,Accursio Bentivegna,ITA,FW,18,1996.0,0.1,0.0,,1.0,,,11.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2130bea6/Accursio-Bentivegna
+2014-2015,2015,Palermo,Serie A,Achraf Lazaar,MAR,"DF,MF",22,1992.0,24.1,2.0,,9.0,,,0.37,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/957d41d2/Achraf-Lazaar
+2014-2015,2015,Palermo,Serie A,Andrea Belotti,ITA,FW,20,1993.0,15.1,6.0,,20.0,,,1.32,,0.25,,1.0,2.0,,,,,,,https://fbref.com/en/players/d705ba44/Andrea-Belotti
+2014-2015,2015,Palermo,Serie A,Andrea Rispoli,ITA,"DF,MF",25,1988.0,9.9,0.0,,4.0,,,0.4,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/39ee6cb6/Andrea-Rispoli
+2014-2015,2015,Palermo,Serie A,Antonino La Gumina,ITA,FW,18,1996.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/822a7761/Antonino-La-Gumina
+2014-2015,2015,Palermo,Serie A,Claudio Terzi,ITA,DF,30,1984.0,14.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5570e6fb/Claudio-Terzi
+2014-2015,2015,Palermo,Serie A,Emerson Palmieri,ITA,"DF,MF",19,1994.0,2.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0bc6fdc/Emerson-Palmieri
+2014-2015,2015,Palermo,Serie A,Enzo Maresca,ITA,MF,34,1980.0,13.1,0.0,,2.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a899d99/Enzo-Maresca
+2014-2015,2015,Palermo,Serie A,Eros Pisano,ITA,DF,27,1987.0,3.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/81515841/Eros-Pisano
+2014-2015,2015,Palermo,Serie A,Ezequiel Muñoz,ARG,DF,23,1990.0,12.9,1.0,,1.0,,,0.08,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4b8c5b6/Ezequiel-Munoz
+2014-2015,2015,Palermo,Serie A,Fabio Daprelà,SUI,"DF,MF",23,1991.0,11.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6bff8a73/Fabio-Daprela
+2014-2015,2015,Palermo,Serie A,Francesco Bolzoni,ITA,MF,25,1989.0,12.1,0.0,,2.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/96819ccd/Francesco-Bolzoni
+2014-2015,2015,Palermo,Serie A,Francesco Della Rocca,ITA,MF,26,1987.0,1.7,0.0,,1.0,,,0.57,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9fcd780/Francesco-Della-Rocca
+2014-2015,2015,Palermo,Serie A,Franco Vázquez,ARG,"FW,MF",25,1989.0,35.7,10.0,,35.0,,,0.98,,0.26,,1.0,2.0,,,,,,,https://fbref.com/en/players/467bae22/Franco-Vazquez
+2014-2015,2015,Palermo,Serie A,Giancarlo González,CRC,DF,26,1988.0,27.7,1.0,,4.0,,,0.14,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/117beb8f/Giancarlo-Gonzalez
+2014-2015,2015,Palermo,Serie A,Granddi Ngoyi,COD,MF,26,1988.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/570b6a34/Granddi-Ngoyi
+2014-2015,2015,Palermo,Serie A,Ivaylo Chochev,BUL,MF,21,1993.0,12.2,3.0,,7.0,,,0.58,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/39c53a23/Ivaylo-Chochev
+2014-2015,2015,Palermo,Serie A,João Silva,POR,FW,24,1990.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3eb8f912/Joao-Silva
+2014-2015,2015,Palermo,Serie A,Luca Rigoni,ITA,MF,29,1984.0,29.9,9.0,,14.0,,,0.47,,0.64,,0.0,0.0,,,,,,,https://fbref.com/en/players/4dba2a97/Luca-Rigoni
+2014-2015,2015,Palermo,Serie A,Mato Jajalo,BIH,MF,26,1988.0,12.4,1.0,,1.0,,,0.08,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c65eb5f/Mato-Jajalo
+2014-2015,2015,Palermo,Serie A,Michel Morganella,SUI,"DF,MF",25,1989.0,19.1,1.0,,2.0,,,0.1,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/02728546/Michel-Morganella
+2014-2015,2015,Palermo,Serie A,Paulo Dybala,ARG,"FW,MF",20,1993.0,32.8,13.0,,41.0,,,1.25,,0.24,,3.0,3.0,,,,,,,https://fbref.com/en/players/e0921a4f/Paulo-Dybala
+2014-2015,2015,Palermo,Serie A,Roberto Vitiello,ITA,DF,31,1983.0,16.7,1.0,,1.0,,,0.06,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f918e2fb/Roberto-Vitiello
+2014-2015,2015,Palermo,Serie A,Robin Quaison,SWE,"FW,MF",20,1993.0,8.7,2.0,,8.0,,,0.92,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/74c7c2db/Robin-Quaison
+2014-2015,2015,Palermo,Serie A,Samir Ujkani,KVX,GK,26,1988.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/96640846/Samir-Ujkani
+2014-2015,2015,Palermo,Serie A,Simon Makienok,DEN,FW,23,1990.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c9e21ca/Simon-Makienok
+2014-2015,2015,Palermo,Serie A,Siniša Anđelković,SVN,DF,28,1986.0,31.3,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f978a28b/Sinisa-Andjelkovic
+2014-2015,2015,Palermo,Serie A,Sol Bamba,CIV,DF,29,1985.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5534217d/Sol-Bamba
+2014-2015,2015,Palermo,Serie A,Stefano Sorrentino,ITA,GK,35,1979.0,35.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/048877f5/Stefano-Sorrentino
+2014-2015,2015,Palermo,Serie A,Zouhair Feddal,MAR,"DF,MF",25,1989.0,6.9,0.0,,1.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/89151b16/Zouhair-Feddal
+2014-2015,2015,Palermo,Serie A,Édgar Barreto,PAR,MF,30,1984.0,22.5,2.0,,13.0,,,0.58,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/43a1bea5/Edgar-Barreto
+2014-2015,2015,Parma,Serie A,Abdelkader Ghezzal,ALG,FW,29,1984.0,12.0,0.0,,5.0,,,0.42,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9152a181/Abdelkader-Ghezzal
+2014-2015,2015,Parma,Serie A,Afriyie Acquah,GHA,MF,22,1992.0,12.4,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7403bd5/Afriyie-Acquah
+2014-2015,2015,Parma,Serie A,Alessandro Iacobucci,ITA,GK,23,1991.0,5.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f662bdf/Alessandro-Iacobucci
+2014-2015,2015,Parma,Serie A,Alessandro Lucarelli,ITA,DF,37,1977.0,27.4,1.0,,4.0,,,0.15,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/25f438ad/Alessandro-Lucarelli
+2014-2015,2015,Parma,Serie A,Amauri,ITA,FW,34,1980.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6d4bf9d/Amauri
+2014-2015,2015,Parma,Serie A,Andi Lila,ALB,"DF,MF",28,1986.0,8.0,2.0,,2.0,,,0.25,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/dd96e9b7/Andi-Lila
+2014-2015,2015,Parma,Serie A,Andrea Costa,ITA,"DF,MF",28,1986.0,19.9,1.0,,2.0,,,0.1,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5e9a8bd/Andrea-Costa
+2014-2015,2015,Parma,Serie A,Andrea Rispoli,ITA,"DF,MF",25,1988.0,9.0,0.0,,3.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/39ee6cb6/Andrea-Rispoli
+2014-2015,2015,Parma,Serie A,Antonio Cassano,ITA,FW,32,1982.0,18.2,5.0,,11.0,,,0.6,,0.36,,1.0,1.0,,,,,,,https://fbref.com/en/players/d0ed4d32/Antonio-Cassano
+2014-2015,2015,Parma,Serie A,Antonio Mirante,ITA,GK,31,1983.0,32.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/30223b33/Antonio-Mirante
+2014-2015,2015,Parma,Serie A,Antonio Nocerino,ITA,MF,29,1985.0,18.3,3.0,,10.0,,,0.55,,0.2,,1.0,1.0,,,,,,,https://fbref.com/en/players/07cf67f3/Antonio-Nocerino
+2014-2015,2015,Parma,Serie A,Cristian Rodríguez,URU,MF,28,1985.0,5.0,0.0,,4.0,,,0.81,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/dcd67568/Cristian-Rodriguez
+2014-2015,2015,Parma,Serie A,Cristóbal Jorquera,CHI,"FW,MF",25,1988.0,13.3,1.0,,3.0,,,0.23,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f50ace0/Cristobal-Jorquera
+2014-2015,2015,Parma,Serie A,Daniele Galloppa,ITA,MF,29,1985.0,7.9,0.0,,1.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/370983a9/Daniele-Galloppa
+2014-2015,2015,Parma,Serie A,Fabiano Santacroce,ITA,DF,27,1986.0,11.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/99036505/Fabiano-Santacroce
+2014-2015,2015,Parma,Serie A,Felipe dal Belo,BRA,DF,30,1984.0,10.3,1.0,,2.0,,,0.19,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cea6319/Felipe-dal-Belo
+2014-2015,2015,Parma,Serie A,Francesco Lodi,ITA,MF,30,1984.0,18.2,2.0,,7.0,,,0.39,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ddc8b87/Francesco-Lodi
+2014-2015,2015,Parma,Serie A,Gabriel Paletta,ITA,DF,28,1986.0,6.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc3477f4/Gabriel-Paletta
+2014-2015,2015,Parma,Serie A,Geremy Broh,,,,,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players//Geremy-Broh
+2014-2015,2015,Parma,Serie A,Giuseppe Prestia,ITA,DF,20,1993.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f012e730/Giuseppe-Prestia
+2014-2015,2015,Parma,Serie A,Ishak Belfodil,ALG,"FW,MF",22,1992.0,15.2,1.0,,12.0,,,0.79,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff182fdc/Ishak-Belfodil
+2014-2015,2015,Parma,Serie A,Jonathan Biabiany,FRA,"FW,MF",26,1988.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b99d135/Jonathan-Biabiany
+2014-2015,2015,Parma,Serie A,José Mauri,ITA,MF,18,1996.0,28.3,2.0,,13.0,,,0.46,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/644faf10/Jose-Mauri
+2014-2015,2015,Parma,Serie A,Lucas Souza,BRA,MF,24,1990.0,2.1,0.0,,1.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/be4e7e47/Lucas-Souza
+2014-2015,2015,Parma,Serie A,Lukáš Haraslín,SVK,"FW,MF",18,1996.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c397195/Lukas-Haraslin
+2014-2015,2015,Parma,Serie A,Massimo Coda,ITA,FW,25,1988.0,9.6,2.0,,14.0,,,1.46,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c7940d6/Massimo-Coda
+2014-2015,2015,Parma,Serie A,Massimo Gobbi,ITA,"DF,MF",33,1980.0,30.5,0.0,,5.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/635b0bae/Massimo-Gobbi
+2014-2015,2015,Parma,Serie A,Mattia Cassani,ITA,DF,30,1983.0,12.6,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3d0d85e/Mattia-Cassani
+2014-2015,2015,Parma,Serie A,McDonald Mariga,KEN,MF,27,1987.0,4.4,0.0,,2.0,,,0.46,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e88e5e34/McDonald-Mariga
+2014-2015,2015,Parma,Serie A,Mirko Esposito,,,,,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players//Mirko-Esposito
+2014-2015,2015,Parma,Serie A,Nicola Pozzi,ITA,FW,28,1986.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a594bbdd/Nicola-Pozzi
+2014-2015,2015,Parma,Serie A,Paolo De Ceglie,ITA,DF,27,1986.0,8.3,3.0,,5.0,,,0.6,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/bdc1a432/Paolo-De-Ceglie
+2014-2015,2015,Parma,Serie A,Pedro Mendes,POR,DF,23,1990.0,16.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6690ef25/Pedro-Mendes
+2014-2015,2015,Parma,Serie A,Raffaele Palladino,ITA,"FW,MF",30,1984.0,16.2,4.0,,14.0,,,0.86,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/961a4174/Raffaele-Palladino
+2014-2015,2015,Parma,Serie A,Silvestre Varela,POR,"FW,MF",29,1985.0,17.9,3.0,,7.0,,,0.39,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/9dffef9e/Silvestre-Varela
+2014-2015,2015,Parma,Serie A,Soufiane Bidaoui,MAR,"FW,MF",24,1990.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d877dd6/Soufiane-Bidaoui
+2014-2015,2015,Parma,Serie A,Stefan Ristovski,MKD,"DF,MF",22,1992.0,3.2,0.0,,1.0,,,0.31,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7e56d3db/Stefan-Ristovski
+2014-2015,2015,Parma,Serie A,Zouhair Feddal,MAR,"DF,MF",25,1989.0,12.0,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/89151b16/Zouhair-Feddal
+2014-2015,2015,Roma,Serie A,Adem Ljajić,SRB,"FW,MF",22,1991.0,22.4,8.0,,22.0,,,0.98,,0.32,,1.0,2.0,,,,,,,https://fbref.com/en/players/2648e18f/Adem-Ljajic
+2014-2015,2015,Roma,Serie A,Alessandro Florenzi,ITA,"DF,FW",23,1991.0,25.5,5.0,,21.0,,,0.82,,0.19,,1.0,1.0,,,,,,,https://fbref.com/en/players/e288d4b3/Alessandro-Florenzi
+2014-2015,2015,Roma,Serie A,Antonio Sanabria,PAR,FW,18,1996.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0a447501/Antonio-Sanabria
+2014-2015,2015,Roma,Serie A,Ashley Cole,ENG,DF,33,1980.0,11.0,0.0,,2.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/be091289/Ashley-Cole
+2014-2015,2015,Roma,Serie A,Daniele De Rossi,ITA,"DF,MF",31,1983.0,23.9,2.0,,9.0,,,0.38,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/532d2690/Daniele-De-Rossi
+2014-2015,2015,Roma,Serie A,Daniele Verde,ITA,"FW,MF",18,1996.0,2.4,0.0,,4.0,,,1.67,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3298c99/Daniele-Verde
+2014-2015,2015,Roma,Serie A,Davide Astori,ITA,DF,27,1987.0,22.7,1.0,,3.0,,,0.13,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1522dab2/Davide-Astori
+2014-2015,2015,Roma,Serie A,Federico Balzaretti,ITA,DF,32,1981.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbef4f9f/Federico-Balzaretti
+2014-2015,2015,Roma,Serie A,Francesco Totti,ITA,"FW,MF",37,1976.0,19.2,8.0,,18.0,,,0.94,,0.22,,4.0,4.0,,,,,,,https://fbref.com/en/players/ed75b6c7/Francesco-Totti
+2014-2015,2015,Roma,Serie A,Gervinho,CIV,"FW,MF",27,1987.0,21.1,2.0,,14.0,,,0.66,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/e468c053/Gervinho
+2014-2015,2015,Roma,Serie A,José Holebas,GRE,"DF,MF",30,1984.0,22.8,1.0,,5.0,,,0.22,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/12aa7661/Jose-Holebas
+2014-2015,2015,Roma,Serie A,Juan Iturbe,PAR,"FW,MF",21,1993.0,15.3,2.0,,8.0,,,0.52,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c0fbaf5/Juan-Iturbe
+2014-2015,2015,Roma,Serie A,Kevin Strootman,NED,MF,24,1990.0,3.5,0.0,,1.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef2e5e1a/Kevin-Strootman
+2014-2015,2015,Roma,Serie A,Kostas Manolas,GRE,DF,23,1991.0,29.0,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c707411f/Kostas-Manolas
+2014-2015,2015,Roma,Serie A,Leandro Castán,BRA,DF,27,1986.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/019f4d0d/Leandro-Castan
+2014-2015,2015,Roma,Serie A,Leandro Paredes,ARG,MF,20,1994.0,3.6,1.0,,4.0,,,1.13,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/dff153a4/Leandro-Paredes
+2014-2015,2015,Roma,Serie A,Lorenzo Pellegrini,ITA,MF,18,1996.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a5a45c7/Lorenzo-Pellegrini
+2014-2015,2015,Roma,Serie A,Maicon Sisenando,BRA,DF,33,1981.0,10.9,1.0,,3.0,,,0.27,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbc5d136/Maicon-Sisenando
+2014-2015,2015,Roma,Serie A,Mapou Yanga-Mbiwa,FRA,DF,25,1989.0,23.3,1.0,,1.0,,,0.04,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/20573d10/Mapou-Yanga-Mbiwa
+2014-2015,2015,Roma,Serie A,Mattia Destro,ITA,FW,23,1991.0,9.2,5.0,,10.0,,,1.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7d32194/Mattia-Destro
+2014-2015,2015,Roma,Serie A,Michele Somma,ITA,DF,19,1995.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c6e1296/Michele-Somma
+2014-2015,2015,Roma,Serie A,Miralem Pjanić,BIH,MF,24,1990.0,28.0,5.0,,16.0,,,0.57,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad6df2d5/Miralem-Pjanic
+2014-2015,2015,Roma,Serie A,Morgan De Sanctis,ITA,GK,37,1977.0,35.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/83228343/Morgan-De-Sanctis
+2014-2015,2015,Roma,Serie A,Nicolás Spolli,ARG,DF,31,1983.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a560ebe/Nicolas-Spolli
+2014-2015,2015,Roma,Serie A,Radja Nainggolan,BEL,MF,26,1988.0,30.9,5.0,,25.0,,,0.81,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f9328da/Radja-Nainggolan
+2014-2015,2015,Roma,Serie A,Salih Uçan,TUR,MF,20,1994.0,1.8,0.0,,1.0,,,0.55,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe154b26/Salih-Ucan
+2014-2015,2015,Roma,Serie A,Seydou Doumbia,CIV,FW,26,1987.0,6.1,2.0,,2.0,,,0.33,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c49afee6/Seydou-Doumbia
+2014-2015,2015,Roma,Serie A,Seydou Keita,MLI,MF,34,1980.0,19.2,2.0,,4.0,,,0.21,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/500c4e9b/Seydou-Keita
+2014-2015,2015,Roma,Serie A,Urby Emanuelson,NED,"DF,FW",28,1986.0,0.2,0.0,,1.0,,,5.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/66e83563/Urby-Emanuelson
+2014-2015,2015,Roma,Serie A,Vasilis Torosidis,GRE,"DF,MF",29,1985.0,16.5,2.0,,6.0,,,0.36,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ea2c099/Vasilis-Torosidis
+2014-2015,2015,Roma,Serie A,Víctor Ibarbo,COL,"FW,MF",24,1990.0,6.4,0.0,,2.0,,,0.31,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/552d1e41/Victor-Ibarbo
+2014-2015,2015,Roma,Serie A,Łukasz Skorupski,POL,GK,23,1991.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab4449d6/Lukasz-Skorupski
+2014-2015,2015,Sampdoria,Serie A,Afriyie Acquah,GHA,MF,22,1992.0,7.9,1.0,,4.0,,,0.5,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7403bd5/Afriyie-Acquah
+2014-2015,2015,Sampdoria,Serie A,Alessio Romagnoli,ITA,DF,19,1995.0,28.2,2.0,,3.0,,,0.11,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ead85f9/Alessio-Romagnoli
+2014-2015,2015,Sampdoria,Serie A,Alfred Duncan,GHA,MF,21,1993.0,14.9,1.0,,6.0,,,0.4,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/528492ea/Alfred-Duncan
+2014-2015,2015,Sampdoria,Serie A,Andrea Coda,ITA,DF,29,1985.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e110b50/Andrea-Coda
+2014-2015,2015,Sampdoria,Serie A,Angelo Palombo,ITA,MF,32,1981.0,32.5,1.0,,3.0,,,0.09,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/d0bd8589/Angelo-Palombo
+2014-2015,2015,Sampdoria,Serie A,Daniele Gastaldello,ITA,DF,31,1983.0,13.2,2.0,,3.0,,,0.23,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/13f89eaa/Daniele-Gastaldello
+2014-2015,2015,Sampdoria,Serie A,Djamel Mesbah,ALG,"DF,MF",29,1984.0,12.9,0.0,,4.0,,,0.31,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/72158162/Djamel-Mesbah
+2014-2015,2015,Sampdoria,Serie A,Emiliano Viviano,ITA,GK,28,1985.0,28.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/03760df0/Emiliano-Viviano
+2014-2015,2015,Sampdoria,Serie A,Ezequiel Muñoz,ARG,DF,23,1990.0,2.5,0.0,,1.0,,,0.39,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4b8c5b6/Ezequiel-Munoz
+2014-2015,2015,Sampdoria,Serie A,Fabrizio Cacciatore,ITA,DF,27,1986.0,8.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/00b0bb87/Fabrizio-Cacciatore
+2014-2015,2015,Sampdoria,Serie A,Francesco Fedato,ITA,FW,21,1992.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/645e7e69/Francesco-Fedato
+2014-2015,2015,Sampdoria,Serie A,Gianluca Sansone,ITA,FW,27,1987.0,1.0,0.0,,1.0,,,1.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/838a54e7/Gianluca-Sansone
+2014-2015,2015,Sampdoria,Serie A,Gonzalo Bergessio,ARG,FW,30,1984.0,8.4,1.0,,7.0,,,0.84,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/da001952/Gonzalo-Bergessio
+2014-2015,2015,Sampdoria,Serie A,Joaquín Correa,ARG,"FW,MF",19,1994.0,2.1,0.0,,2.0,,,0.94,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/45b9b619/Joaquin-Correa
+2014-2015,2015,Sampdoria,Serie A,Lorenzo De Silvestri,ITA,"DF,MF",26,1988.0,32.5,4.0,,7.0,,,0.22,,0.57,,0.0,0.0,,,,,,,https://fbref.com/en/players/e74f0e59/Lorenzo-De-Silvestri
+2014-2015,2015,Sampdoria,Serie A,Luca Rizzo,ITA,MF,22,1992.0,6.9,1.0,,1.0,,,0.14,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a3e4b724/Luca-Rizzo
+2014-2015,2015,Sampdoria,Serie A,Luis Muriel,COL,FW,23,1991.0,11.2,4.0,,11.0,,,0.98,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb2fe5b6/Luis-Muriel
+2014-2015,2015,Sampdoria,Serie A,Luka Đorđević,MNE,FW,20,1994.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea0cc5c5/Luka-Djordjevic
+2014-2015,2015,Sampdoria,Serie A,Manolo Gabbiadini,ITA,FW,22,1991.0,10.8,7.0,,21.0,,,1.94,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f866fe8/Manolo-Gabbiadini
+2014-2015,2015,Sampdoria,Serie A,Marco Marchionni,ITA,MF,34,1980.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ebe475fc/Marco-Marchionni
+2014-2015,2015,Sampdoria,Serie A,Matías Silvestre,ARG,DF,29,1984.0,27.9,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6ca47a2/Matias-Silvestre
+2014-2015,2015,Sampdoria,Serie A,Nenad Krstičić,SRB,MF,24,1990.0,3.1,0.0,,1.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5631b735/Nenad-Krsticic
+2014-2015,2015,Sampdoria,Serie A,Paweł Wszołek,POL,MF,22,1992.0,2.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/21b03d15/Pawel-Wszolek
+2014-2015,2015,Sampdoria,Serie A,Pedro Obiang,EQG,MF,22,1992.0,30.6,3.0,,13.0,,,0.43,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba1e04b3/Pedro-Obiang
+2014-2015,2015,Sampdoria,Serie A,Roberto Soriano,ITA,MF,23,1991.0,28.1,4.0,,17.0,,,0.61,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d4c45d6/Roberto-Soriano
+2014-2015,2015,Sampdoria,Serie A,Samuel Eto'o,CMR,FW,33,1981.0,13.6,2.0,,10.0,,,0.73,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/06420c93/Samuel-Etoo
+2014-2015,2015,Sampdoria,Serie A,Sergio Romero,ARG,GK,27,1987.0,9.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e26e376/Sergio-Romero
+2014-2015,2015,Sampdoria,Serie A,Stefano Okaka,ITA,FW,24,1989.0,26.5,4.0,,18.0,,,0.68,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/601ef102/Stefano-Okaka
+2014-2015,2015,Sampdoria,Serie A,Vasco Regini,ITA,DF,23,1990.0,24.2,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/339c6ed4/Vasco-Regini
+2014-2015,2015,Sampdoria,Serie A,Éder,ITA,FW,27,1986.0,26.2,9.0,,25.0,,,0.95,,0.32,,1.0,1.0,,,,,,,https://fbref.com/en/players/5a325298/Eder
+2014-2015,2015,Sassuolo,Serie A,Alberto Pomini,ITA,GK,33,1981.0,3.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/71c08e99/Alberto-Pomini
+2014-2015,2015,Sassuolo,Serie A,Alessandro Longhi,ITA,DF,25,1989.0,16.1,0.0,,2.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1544319d/Alessandro-Longhi
+2014-2015,2015,Sassuolo,Serie A,Andrea Consigli,ITA,GK,27,1987.0,34.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cabdc1e/Andrea-Consigli
+2014-2015,2015,Sassuolo,Serie A,Antonio Floro Flores,ITA,FW,31,1983.0,12.3,2.0,,13.0,,,1.05,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6846501/Antonio-Floro-Flores
+2014-2015,2015,Sassuolo,Serie A,Cesare Natali,ITA,DF,35,1979.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fcfbceaf/Cesare-Natali
+2014-2015,2015,Sassuolo,Serie A,Davide Biondini,ITA,MF,31,1983.0,19.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b4c3070a/Davide-Biondini
+2014-2015,2015,Sassuolo,Serie A,Dejan Lazarević,SVN,MF,24,1990.0,4.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0aac0c4c/Dejan-Lazarevic
+2014-2015,2015,Sassuolo,Serie A,Domenico Berardi,ITA,"FW,MF",19,1994.0,29.6,15.0,,39.0,,,1.32,,0.23,,6.0,7.0,,,,,,,https://fbref.com/en/players/53a0e358/Domenico-Berardi
+2014-2015,2015,Sassuolo,Serie A,Emanuele Terranova,ITA,DF,27,1987.0,8.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d408687/Emanuele-Terranova
+2014-2015,2015,Sassuolo,Serie A,Federico Peluso,ITA,DF,30,1984.0,26.0,0.0,,3.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f2908e5/Federico-Peluso
+2014-2015,2015,Sassuolo,Serie A,Francesco Acerbi,ITA,DF,26,1988.0,32.0,3.0,,6.0,,,0.19,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/b96b595c/Francesco-Acerbi
+2014-2015,2015,Sassuolo,Serie A,Francesco Magnanelli,ITA,MF,29,1984.0,27.7,1.0,,5.0,,,0.18,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/07767f42/Francesco-Magnanelli
+2014-2015,2015,Sassuolo,Serie A,Leonardo Fontanesi,ITA,DF,18,1996.0,2.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d19664fc/Leonardo-Fontanesi
+2014-2015,2015,Sassuolo,Serie A,Leonardo Pavoletti,ITA,FW,25,1988.0,1.6,1.0,,2.0,,,1.27,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d37b0350/Leonardo-Pavoletti
+2014-2015,2015,Sassuolo,Serie A,Lorenzo Ariaudo,ITA,DF,25,1989.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/68b78c2a/Lorenzo-Ariaudo
+2014-2015,2015,Sassuolo,Serie A,Luca Antei,ITA,DF,22,1992.0,5.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/97c9bce3/Luca-Antei
+2014-2015,2015,Sassuolo,Serie A,Marcello Gazzola,ITA,DF,29,1985.0,16.2,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/93390969/Marcello-Gazzola
+2014-2015,2015,Sassuolo,Serie A,Matteo Brighi,ITA,MF,33,1981.0,13.7,0.0,,2.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d417b306/Matteo-Brighi
+2014-2015,2015,Sassuolo,Serie A,Nicola Sansone,ITA,"FW,MF",22,1991.0,27.7,5.0,,25.0,,,0.9,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/7eb97a8e/Nicola-Sansone
+2014-2015,2015,Sassuolo,Serie A,Paolo Bianco,ITA,DF,36,1977.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e4c8171/Paolo-Bianco
+2014-2015,2015,Sassuolo,Serie A,Paolo Cannavaro,ITA,DF,33,1981.0,23.3,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/46ed55b6/Paolo-Cannavaro
+2014-2015,2015,Sassuolo,Serie A,Raman Chibsah,GHA,MF,21,1993.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa5a409a/Raman-Chibsah
+2014-2015,2015,Sassuolo,Serie A,Saphir Taïder,ALG,MF,22,1992.0,18.7,3.0,,8.0,,,0.43,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/a12d0c05/Saphir-Taider
+2014-2015,2015,Sassuolo,Serie A,Sergio Floccari,ITA,FW,32,1981.0,11.1,2.0,,9.0,,,0.81,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/df301450/Sergio-Floccari
+2014-2015,2015,Sassuolo,Serie A,Simone Missiroli,ITA,MF,28,1986.0,29.4,4.0,,9.0,,,0.31,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/331c0a43/Simone-Missiroli
+2014-2015,2015,Sassuolo,Serie A,Simone Zaza,ITA,FW,23,1991.0,28.7,11.0,,38.0,,,1.32,,0.26,,1.0,2.0,,,,,,,https://fbref.com/en/players/9592289a/Simone-Zaza
+2014-2015,2015,Sassuolo,Serie A,Šime Vrsaljko,CRO,"DF,MF",22,1992.0,17.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/46a8347f/Sime-Vrsaljko
+2014-2015,2015,Torino,Serie A,Alessandro Gazzi,ITA,MF,31,1983.0,26.7,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/63d2a792/Alessandro-Gazzi
+2014-2015,2015,Torino,Serie A,Alexander Farnerud,SWE,MF,30,1984.0,14.2,1.0,,9.0,,,0.64,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/93b21179/Alexander-Farnerud
+2014-2015,2015,Torino,Serie A,Amauri,ITA,FW,34,1980.0,9.6,1.0,,6.0,,,0.62,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6d4bf9d/Amauri
+2014-2015,2015,Torino,Serie A,Antonio Nocerino,ITA,MF,29,1985.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/07cf67f3/Antonio-Nocerino
+2014-2015,2015,Torino,Serie A,Bruno Peres,BRA,"DF,MF",24,1990.0,28.8,3.0,,12.0,,,0.42,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/852351df/Bruno-Peres
+2014-2015,2015,Torino,Serie A,Cesare Bovo,ITA,DF,31,1983.0,14.1,0.0,,4.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d584b34/Cesare-Bovo
+2014-2015,2015,Torino,Serie A,Cristian Molinaro,ITA,"DF,MF",31,1983.0,15.2,0.0,,2.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c8c5aed/Cristian-Molinaro
+2014-2015,2015,Torino,Serie A,Daniele Padelli,ITA,GK,28,1985.0,25.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf1c23d8/Daniele-Padelli
+2014-2015,2015,Torino,Serie A,Emiliano Moretti,ITA,DF,33,1981.0,35.0,2.0,,6.0,,,0.17,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/55667895/Emiliano-Moretti
+2014-2015,2015,Torino,Serie A,Fabio Quagliarella,ITA,FW,31,1983.0,31.0,13.0,,51.0,,,1.64,,0.2,,3.0,3.0,,,,,,,https://fbref.com/en/players/ee4f2f3b/Fabio-Quagliarella
+2014-2015,2015,Torino,Serie A,Facundo Lescano,ARG,FW,17,1996.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/85a907b4/Facundo-Lescano
+2014-2015,2015,Torino,Serie A,Gastón Silva,URU,DF,20,1994.0,3.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/47d493c3/Gaston-Silva
+2014-2015,2015,Torino,Serie A,Giuseppe Vives,ITA,MF,34,1980.0,23.3,1.0,,11.0,,,0.47,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/095867aa/Giuseppe-Vives
+2014-2015,2015,Torino,Serie A,Jean-François Gillet,BEL,GK,35,1979.0,12.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee013fa5/Jean-Francois-Gillet
+2014-2015,2015,Torino,Serie A,Josef Martínez,VEN,FW,21,1993.0,17.1,3.0,,13.0,,,0.76,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/e73f0aa1/Josef-Martinez
+2014-2015,2015,Torino,Serie A,Juan Sánchez Miño,ARG,"DF,MF",24,1990.0,5.3,0.0,,3.0,,,0.56,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ae7e4ea/Juan-Sanchez-Mino
+2014-2015,2015,Torino,Serie A,Kamil Glik,POL,"DF,MF",26,1988.0,31.0,7.0,,9.0,,,0.29,,0.78,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6056d58/Kamil-Glik
+2014-2015,2015,Torino,Serie A,Marcelo Larrondo,CHI,FW,25,1988.0,3.1,0.0,,0.0,,,0.0,,,,0.0,1.0,,,,,,,https://fbref.com/en/players/6c18f2a0/Marcelo-Larrondo
+2014-2015,2015,Torino,Serie A,Marco Benassi,ITA,MF,19,1994.0,15.1,3.0,,6.0,,,0.4,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/0000acda/Marco-Benassi
+2014-2015,2015,Torino,Serie A,Matteo Darmian,ITA,"DF,MF",24,1989.0,28.5,2.0,,8.0,,,0.28,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/96e0490d/Matteo-Darmian
+2014-2015,2015,Torino,Serie A,Maxi López,ARG,FW,30,1984.0,10.4,8.0,,16.0,,,1.54,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad469944/Maxi-Lopez
+2014-2015,2015,Torino,Serie A,Migjen Basha,ALB,MF,27,1987.0,1.7,1.0,,1.0,,,0.58,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/81367f83/Migjen-Basha
+2014-2015,2015,Torino,Serie A,Nikola Maksimović,SRB,DF,22,1991.0,26.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/16b9d5cf/Nikola-Maksimovic
+2014-2015,2015,Torino,Serie A,Omar El Kaddouri,MAR,MF,23,1990.0,25.6,3.0,,15.0,,,0.59,,0.2,,0.0,1.0,,,,,,,https://fbref.com/en/players/92b17b2a/Omar-El-Kaddouri
+2014-2015,2015,Torino,Serie A,Paulo Vitor Barreto,BRA,FW,29,1985.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ecdd4a7e/Paulo-Vitor-Barreto
+2014-2015,2015,Torino,Serie A,Pontus Jansson,SWE,DF,23,1991.0,7.0,0.0,,0.0,,,0.0,,,,0.0,1.0,,,,,,,https://fbref.com/en/players/172e52d8/Pontus-Jansson
+2014-2015,2015,Torino,Serie A,Rubén Pérez,ESP,MF,25,1989.0,1.1,0.0,,2.0,,,1.89,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c7bc9bd/Ruben-Perez
+2014-2015,2015,Torino,Serie A,Salvador Ichazo,URU,GK,22,1992.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/514f0896/Salvador-Ichazo
+2014-2015,2015,Torino,Serie A,Salvatore Masiello,ITA,"DF,MF",32,1982.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f864c2a/Salvatore-Masiello
+2014-2015,2015,Torino,Serie A,Simone Rosso,ITA,MF,18,1995.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b6242ab/Simone-Rosso
+2014-2015,2015,Torino,Serie A,Álvaro González,URU,MF,29,1984.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/873b892d/Alvaro-Gonzalez
+2014-2015,2015,Udinese,Serie A,Alexandre Geijo,ESP,FW,32,1982.0,4.4,1.0,,3.0,,,0.69,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0787e61/Alexandre-Geijo
+2014-2015,2015,Udinese,Serie A,Alexis Zapata,COL,MF,19,1995.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae8f76c6/Alexis-Zapata
+2014-2015,2015,Udinese,Serie A,Allan,BRA,"DF,MF",23,1991.0,33.3,1.0,,10.0,,,0.3,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc700722/Allan
+2014-2015,2015,Udinese,Serie A,Antonio Di Natale,ITA,FW,36,1977.0,26.4,14.0,,29.0,,,1.1,,0.45,,1.0,1.0,,,,,,,https://fbref.com/en/players/45f26945/Antonio-Di-Natale
+2014-2015,2015,Udinese,Serie A,Bruno Fernandes,POR,"FW,MF",19,1994.0,17.9,3.0,,12.0,,,0.67,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/507c7bdf/Bruno-Fernandes
+2014-2015,2015,Udinese,Serie A,Cyril Théréau,FRA,FW,31,1983.0,27.5,10.0,,21.0,,,0.76,,0.48,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d3ab428/Cyril-Thereau
+2014-2015,2015,Udinese,Serie A,Danilo Larangeira,BRA,DF,30,1984.0,37.0,2.0,,6.0,,,0.16,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/fed5f993/Danilo-Larangeira
+2014-2015,2015,Udinese,Serie A,Emmanuel Agyemang-Badu,GHA,MF,23,1990.0,20.8,1.0,,7.0,,,0.34,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe0b8f0e/Emmanuel-Agyemang-Badu
+2014-2015,2015,Udinese,Serie A,Gabriel Silva,BRA,"DF,MF",23,1991.0,6.9,0.0,,1.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4914ed4a/Gabriel-Silva
+2014-2015,2015,Udinese,Serie A,Giampiero Pinzi,ITA,MF,33,1981.0,14.3,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8857991f/Giampiero-Pinzi
+2014-2015,2015,Udinese,Serie A,Giovanni Pasquale,ITA,DF,32,1982.0,15.3,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9366f242/Giovanni-Pasquale
+2014-2015,2015,Udinese,Serie A,Guilherme,BRA,MF,23,1991.0,30.2,0.0,,9.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8754c7ca/Guilherme
+2014-2015,2015,Udinese,Serie A,Igor Bubnjić,CRO,DF,22,1992.0,4.3,0.0,,1.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/aea881d3/Igor-Bubnjic
+2014-2015,2015,Udinese,Serie A,Iván Piris,PAR,DF,25,1989.0,30.3,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/95ced740/Ivan-Piris
+2014-2015,2015,Udinese,Serie A,Lucas Evangelista,BRA,MF,19,1995.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f4ce4b6/Lucas-Evangelista
+2014-2015,2015,Udinese,Serie A,Luis Muriel,COL,FW,23,1991.0,4.1,0.0,,3.0,,,0.73,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb2fe5b6/Luis-Muriel
+2014-2015,2015,Udinese,Serie A,Maurizio Domizzi,ITA,DF,34,1980.0,8.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/822aad0c/Maurizio-Domizzi
+2014-2015,2015,Udinese,Serie A,Melker Hallberg,SWE,MF,18,1995.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5114ff8a/Melker-Hallberg
+2014-2015,2015,Udinese,Serie A,Molla Wagué,MLI,DF,23,1991.0,9.9,2.0,,4.0,,,0.4,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/a440d8ca/Molla-Wague
+2014-2015,2015,Udinese,Serie A,Nicola Belmonte,ITA,DF,27,1987.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/279857a1/Nicola-Belmonte
+2014-2015,2015,Udinese,Serie A,Orestis Karnezis,GRE,GK,29,1985.0,36.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/85b011bb/Orestis-Karnezis
+2014-2015,2015,Udinese,Serie A,Panagiotis Kone,GRE,MF,27,1987.0,18.6,1.0,,4.0,,,0.22,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/27d34558/Panagiotis-Kone
+2014-2015,2015,Udinese,Serie A,Rodrigo Aguirre,URU,FW,19,1994.0,2.5,1.0,,3.0,,,1.22,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/b5691f5d/Rodrigo-Aguirre
+2014-2015,2015,Udinese,Serie A,Silvan Widmer,SUI,"DF,MF",21,1993.0,33.4,2.0,,9.0,,,0.27,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/f68b64fc/Silvan-Widmer
+2014-2015,2015,Udinese,Serie A,Simone Pontisso,ITA,MF,17,1997.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a2d3fdb/Simone-Pontisso
+2014-2015,2015,Udinese,Serie A,Simone Scuffet,ITA,GK,18,1996.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/41bd99ea/Simone-Scuffet
+2014-2015,2015,Udinese,Serie A,Stipe Perica,CRO,FW,19,1995.0,3.9,1.0,,3.0,,,0.76,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/269b4638/Stipe-Perica
+2014-2015,2015,Udinese,Serie A,Thomas Heurtaux,FRA,DF,26,1988.0,24.0,1.0,,4.0,,,0.17,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/32d1c24f/Thomas-Heurtaux

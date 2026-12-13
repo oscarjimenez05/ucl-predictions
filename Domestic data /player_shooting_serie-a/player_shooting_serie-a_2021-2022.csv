@@ -1,0 +1,633 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2021-2022,2022,Atalanta,Serie A,Alassane Sidibe,CIV,MF,19,2002.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f944979d/Alassane-Sidibe
+2021-2022,2022,Atalanta,Serie A,Aleksei Miranchuk,RUS,"MF,FW",25,1995.0,8.6,2.0,14.0,4.0,28.6,1.63,0.47,0.14,0.5,18.1,0.0,0.0,0.0,1.4,1.4,0.1,0.6,0.6,https://fbref.com/en/players/a9aa0d1d/Aleksei-Miranchuk
+2021-2022,2022,Atalanta,Serie A,Berat Djimsiti,ALB,DF,28,1993.0,25.1,1.0,18.0,3.0,16.7,0.72,0.12,0.06,0.33,13.6,0.0,0.0,0.0,1.9,1.9,0.1,-0.9,-0.9,https://fbref.com/en/players/6eee05f1/Berat-Djimsiti
+2021-2022,2022,Atalanta,Serie A,Davide Zappacosta,ITA,DF,29,1992.0,26.1,1.0,37.0,5.0,13.5,1.42,0.19,0.03,0.2,18.2,0.0,0.0,0.0,2.1,2.1,0.06,-1.1,-1.1,https://fbref.com/en/players/7fe90ccd/Davide-Zappacosta
+2021-2022,2022,Atalanta,Serie A,Duván Zapata,COL,FW,30,1991.0,19.1,10.0,78.0,31.0,39.7,4.08,1.62,0.09,0.23,13.3,3.0,3.0,0.0,13.5,11.2,0.14,-3.5,-4.2,https://fbref.com/en/players/d3de9af0/Duvan-Zapata
+2021-2022,2022,Atalanta,Serie A,Francesco Rossi,ITA,GK,30,1991.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7b5f516f/Francesco-Rossi
+2021-2022,2022,Atalanta,Serie A,Giorgio Cittadini,ITA,DF,19,2002.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e4ba67f2/Giorgio-Cittadini
+2021-2022,2022,Atalanta,Serie A,Giorgio Scalvini,ITA,"DF,MF",17,2003.0,8.5,1.0,16.0,3.0,18.8,1.89,0.35,0.06,0.33,11.5,0.0,0.0,0.0,1.3,1.3,0.08,-0.3,-0.3,https://fbref.com/en/players/1e9aa637/Giorgio-Scalvini
+2021-2022,2022,Atalanta,Serie A,Giuseppe Pezzella,ITA,"DF,MF",23,1997.0,11.9,0.0,9.0,1.0,11.1,0.76,0.08,0.0,0.0,16.6,0.0,0.0,0.0,0.6,0.6,0.07,-0.6,-0.6,https://fbref.com/en/players/149c5f5d/Giuseppe-Pezzella
+2021-2022,2022,Atalanta,Serie A,Hans Hateboer,NED,"DF,MF",27,1994.0,15.4,0.0,17.0,2.0,11.8,1.1,0.13,0.0,0.0,12.9,0.0,0.0,0.0,1.4,1.4,0.08,-1.4,-1.4,https://fbref.com/en/players/3b333ac3/Hans-Hateboer
+2021-2022,2022,Atalanta,Serie A,Jeremie Boga,CIV,"FW,MF",24,1997.0,8.5,0.0,21.0,5.0,23.8,2.47,0.59,0.0,0.0,18.5,0.0,0.0,0.0,1.0,1.0,0.05,-1.0,-1.0,https://fbref.com/en/players/fe012aca/Jeremie-Boga
+2021-2022,2022,Atalanta,Serie A,Joakim Mæhle,DEN,"DF,MF",24,1997.0,16.3,1.0,21.0,4.0,19.0,1.28,0.24,0.05,0.25,18.8,0.0,0.0,0.0,2.0,2.0,0.1,-1.0,-1.0,https://fbref.com/en/players/c459a650/Joakim-Maehle
+2021-2022,2022,Atalanta,Serie A,Josip Iličić,SVN,"MF,FW",33,1988.0,9.3,3.0,31.0,7.0,22.6,3.32,0.75,0.1,0.43,19.1,0.0,1.0,1.0,3.1,2.4,0.08,-0.1,0.6,https://fbref.com/en/players/68252d6d/Josip-Ilicic
+2021-2022,2022,Atalanta,Serie A,José Luis Palomino,ARG,DF,31,1990.0,29.7,1.0,14.0,3.0,21.4,0.47,0.1,0.07,0.33,8.5,0.0,0.0,0.0,2.1,2.1,0.15,-1.1,-1.1,https://fbref.com/en/players/921f6058/Jose-Luis-Palomino
+2021-2022,2022,Atalanta,Serie A,Juan Musso,ARG,GK,27,1994.0,32.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a111cf41/Juan-Musso
+2021-2022,2022,Atalanta,Serie A,Luis Muriel,COL,"FW,MF",30,1991.0,17.1,9.0,55.0,16.0,29.1,3.22,0.94,0.13,0.44,18.8,2.0,2.0,5.0,7.1,5.6,0.1,1.9,1.4,https://fbref.com/en/players/eb2fe5b6/Luis-Muriel
+2021-2022,2022,Atalanta,Serie A,Marco Sportiello,ITA,GK,29,1992.0,5.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ac4003af/Marco-Sportiello
+2021-2022,2022,Atalanta,Serie A,Mario Pašalić,CRO,"MF,FW",26,1995.0,22.2,13.0,49.0,20.0,40.8,2.2,0.9,0.27,0.65,11.9,0.0,0.0,0.0,8.7,8.7,0.18,4.3,4.3,https://fbref.com/en/players/e599253a/Mario-Pasalic
+2021-2022,2022,Atalanta,Serie A,Marten de Roon,NED,"MF,DF",30,1991.0,28.3,3.0,23.0,5.0,21.7,0.81,0.18,0.13,0.6,19.7,0.0,0.0,0.0,2.0,2.0,0.09,1.0,1.0,https://fbref.com/en/players/2a1beb34/Marten-de-Roon
+2021-2022,2022,Atalanta,Serie A,Matteo Lovato,ITA,DF,21,2000.0,3.4,0.0,1.0,0.0,0.0,0.3,0.0,0.0,,6.7,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/5fa57166/Matteo-Lovato
+2021-2022,2022,Atalanta,Serie A,Matteo Pessina,ITA,"MF,FW",24,1997.0,16.0,1.0,28.0,9.0,32.1,1.75,0.56,0.04,0.11,16.3,0.0,0.0,0.0,2.4,2.4,0.09,-1.4,-1.4,https://fbref.com/en/players/780e3631/Matteo-Pessina
+2021-2022,2022,Atalanta,Serie A,Merih Demiral,TUR,DF,23,1998.0,21.3,1.0,25.0,6.0,24.0,1.17,0.28,0.04,0.17,10.2,0.0,0.0,0.0,2.5,2.5,0.1,-1.5,-1.5,https://fbref.com/en/players/e3cceee6/Merih-Demiral
+2021-2022,2022,Atalanta,Serie A,Moustapha Cissé,GUI,FW,17,2003.0,0.4,1.0,3.0,1.0,33.3,7.11,2.37,0.33,1.0,12.4,0.0,0.0,0.0,0.6,0.6,0.2,0.4,0.4,https://fbref.com/en/players/ee3c4b3f/Moustapha-Cisse
+2021-2022,2022,Atalanta,Serie A,Rafael Tolói,ITA,DF,30,1990.0,16.0,1.0,12.0,2.0,16.7,0.75,0.13,0.08,0.5,12.3,0.0,0.0,0.0,1.1,1.1,0.09,-0.1,-0.1,https://fbref.com/en/players/c56dc39e/Rafael-Toloi
+2021-2022,2022,Atalanta,Serie A,Remo Freuler,SUI,MF,29,1992.0,26.3,1.0,20.0,6.0,30.0,0.76,0.23,0.05,0.17,21.4,0.0,0.0,0.0,1.4,1.4,0.07,-0.4,-0.4,https://fbref.com/en/players/98d2c2c4/Remo-Freuler
+2021-2022,2022,Atalanta,Serie A,Roberto Piccoli,ITA,FW,20,2001.0,2.2,1.0,5.0,3.0,60.0,2.3,1.38,0.2,0.33,12.3,0.0,0.0,0.0,0.8,0.8,0.17,0.2,0.2,https://fbref.com/en/players/1cadaf34/Roberto-Piccoli
+2021-2022,2022,Atalanta,Serie A,Robin Gosens,GER,DF,27,1994.0,5.1,1.0,15.0,4.0,26.7,2.93,0.78,0.07,0.25,13.2,0.0,0.0,0.0,1.7,1.7,0.11,-0.7,-0.7,https://fbref.com/en/players/2d970560/Robin-Gosens
+2021-2022,2022,Atalanta,Serie A,Ruslan Malinovskyi,UKR,"MF,FW",28,1993.0,17.7,6.0,57.0,17.0,29.8,3.22,0.96,0.11,0.35,22.0,0.0,0.0,7.0,3.3,3.3,0.06,2.7,2.7,https://fbref.com/en/players/48d5bd33/Ruslan-Malinovskyi
+2021-2022,2022,Atalanta,Serie A,Sam Lammers,NED,"FW,MF",24,1997.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c283ddef/Sam-Lammers
+2021-2022,2022,Atalanta,Serie A,Teun Koopmeiners,NED,MF,23,1998.0,23.6,4.0,28.0,9.0,32.1,1.19,0.38,0.14,0.44,23.9,0.0,0.0,3.0,1.7,1.7,0.06,2.3,2.3,https://fbref.com/en/players/a26fb8aa/Teun-Koopmeiners
+2021-2022,2022,Atalanta,Serie A,Tommaso De Nipoti,ITA,FW,18,2003.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7f9d956a/Tommaso-De-Nipoti
+2021-2022,2022,Atalanta,Serie A,Valentin Mihaila,ROU,"MF,FW",21,2000.0,0.8,0.0,1.0,1.0,100.0,1.18,1.18,0.0,0.0,20.2,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/81a4c239/Valentin-Mihaila
+2021-2022,2022,Bologna,Serie A,Aaron Hickey,SCO,DF,19,2002.0,31.3,5.0,21.0,13.0,61.9,0.67,0.41,0.24,0.38,21.3,0.0,0.0,0.0,0.9,0.9,0.04,4.1,4.1,https://fbref.com/en/players/1780bb4a/Aaron-Hickey
+2021-2022,2022,Bologna,Serie A,Adama Soumaoro,FRA,DF,29,1992.0,25.2,0.0,8.0,2.0,25.0,0.32,0.08,0.0,0.0,8.3,0.0,0.0,0.0,0.9,0.9,0.11,-0.9,-0.9,https://fbref.com/en/players/7b075c75/Adama-Soumaoro
+2021-2022,2022,Bologna,Serie A,Andreas Skov Olsen,DEN,"FW,DF",21,1999.0,8.3,0.0,7.0,2.0,28.6,0.84,0.24,0.0,0.0,14.3,0.0,0.0,0.0,0.9,0.9,0.12,-0.9,-0.9,https://fbref.com/en/players/c50cee19/Andreas-Skov-Olsen
+2021-2022,2022,Bologna,Serie A,Antonio Raimondo,ITA,FW,17,2004.0,0.8,0.0,2.0,1.0,50.0,2.43,1.22,0.0,0.0,16.2,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/ce1a6c7e/Antonio-Raimondo
+2021-2022,2022,Bologna,Serie A,Arthur Theate,BEL,DF,21,2000.0,26.9,2.0,21.0,6.0,28.6,0.78,0.22,0.1,0.33,16.7,0.0,0.0,0.0,1.5,1.5,0.07,0.5,0.5,https://fbref.com/en/players/df8d6029/Arthur-Theate
+2021-2022,2022,Bologna,Serie A,Denso Kasius,NED,"DF,FW",18,2002.0,2.0,0.0,2.0,1.0,50.0,1.0,0.5,0.0,0.0,22.2,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/7ae36711/Denso-Kasius
+2021-2022,2022,Bologna,Serie A,Diego Falcinelli,ITA,FW,30,1991.0,0.7,0.0,5.0,0.0,0.0,6.82,0.0,0.0,,15.6,0.0,0.0,0.0,0.6,0.6,0.11,-0.6,-0.6,https://fbref.com/en/players/a39b9ef6/Diego-Falcinelli
+2021-2022,2022,Bologna,Serie A,Ebenezer Annan,GHA,DF,18,2002.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/39aa05a7/Ebenezer-Annan
+2021-2022,2022,Bologna,Serie A,Emanuel Vignato,ITA,"MF,DF",20,2000.0,6.6,0.0,5.0,1.0,20.0,0.76,0.15,0.0,0.0,22.7,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/ec5dae45/Emanuel-Vignato
+2021-2022,2022,Bologna,Serie A,Federico Santander,PAR,"FW,DF",30,1991.0,0.7,1.0,2.0,1.0,50.0,2.69,1.34,0.5,1.0,13.3,0.0,0.0,0.0,0.6,0.6,0.31,0.4,0.4,https://fbref.com/en/players/df85d472/Federico-Santander
+2021-2022,2022,Bologna,Serie A,Francesco Bardi,ITA,GK,29,1992.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0acda699/Francesco-Bardi
+2021-2022,2022,Bologna,Serie A,Gary Medel,CHI,DF,33,1987.0,31.4,0.0,2.0,0.0,0.0,0.06,0.0,0.0,,11.6,0.0,0.0,0.0,0.3,0.3,0.13,-0.3,-0.3,https://fbref.com/en/players/563a68ad/Gary-Medel
+2021-2022,2022,Bologna,Serie A,Ibrahima Mbaye,SEN,DF,26,1994.0,1.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cfbf9881/Ibrahima-Mbaye
+2021-2022,2022,Bologna,Serie A,Jerdy Schouten,NED,MF,24,1997.0,15.5,1.0,6.0,1.0,16.7,0.39,0.06,0.17,1.0,24.2,0.0,0.0,0.0,0.2,0.2,0.03,0.8,0.8,https://fbref.com/en/players/2cfae697/Jerdy-Schouten
+2021-2022,2022,Bologna,Serie A,Kacper Urbanski,POL,MF,16,2004.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2d9d9e42/Kacper-Urbanski
+2021-2022,2022,Bologna,Serie A,Kevin Bonifazi,ITA,DF,25,1996.0,13.4,0.0,9.0,0.0,0.0,0.67,0.0,0.0,,14.5,0.0,0.0,0.0,0.7,0.7,0.08,-0.7,-0.7,https://fbref.com/en/players/fb77bfef/Kevin-Bonifazi
+2021-2022,2022,Bologna,Serie A,Kingsley Michael,NGA,MF,21,1999.0,0.8,0.0,1.0,1.0,100.0,1.18,1.18,0.0,0.0,35.6,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/e63e122d/Kingsley-Michael
+2021-2022,2022,Bologna,Serie A,Lorenzo De Silvestri,ITA,DF,33,1988.0,25.5,3.0,16.0,7.0,43.8,0.63,0.27,0.19,0.43,11.2,0.0,0.0,0.0,1.8,1.8,0.11,1.2,1.2,https://fbref.com/en/players/e74f0e59/Lorenzo-De-Silvestri
+2021-2022,2022,Bologna,Serie A,Luis Binks,ENG,DF,19,2001.0,7.2,0.0,2.0,0.0,0.0,0.28,0.0,0.0,,21.7,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/36e88fbc/Luis-Binks
+2021-2022,2022,Bologna,Serie A,Marko Arnautović,AUT,FW,32,1989.0,29.9,14.0,89.0,32.0,36.0,2.97,1.07,0.13,0.38,15.2,2.0,3.0,3.0,14.7,12.5,0.14,-0.7,-0.5,https://fbref.com/en/players/00459419/Marko-Arnautovic
+2021-2022,2022,Bologna,Serie A,Mattias Svanberg,SWE,MF,22,1999.0,28.5,3.0,39.0,13.0,33.3,1.37,0.46,0.08,0.23,21.0,0.0,0.0,2.0,2.1,2.1,0.05,0.9,0.9,https://fbref.com/en/players/92d83c27/Mattias-Svanberg
+2021-2022,2022,Bologna,Serie A,Michel Aebischer,SUI,MF,24,1997.0,4.9,0.0,2.0,2.0,100.0,0.41,0.41,0.0,0.0,22.7,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/f9c927de/Michel-Aebischer
+2021-2022,2022,Bologna,Serie A,Mitchell Dijks,NED,"DF,FW",28,1993.0,7.7,0.0,4.0,0.0,0.0,0.52,0.0,0.0,,13.7,0.0,0.0,0.0,0.7,0.7,0.16,-0.7,-0.7,https://fbref.com/en/players/0a3065c8/Mitchell-Dijks
+2021-2022,2022,Bologna,Serie A,Musa Barrow,GAM,"FW,MF",22,1998.0,23.7,6.0,71.0,27.0,38.0,2.99,1.14,0.08,0.22,21.4,0.0,0.0,3.0,5.9,5.9,0.08,0.1,0.1,https://fbref.com/en/players/e5bf73f3/Musa-Barrow
+2021-2022,2022,Bologna,Serie A,Nicola Bagnolini,ITA,GK,17,2004.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ad263695/Nicola-Bagnolini
+2021-2022,2022,Bologna,Serie A,Nicola Sansone,ITA,"FW,MF",29,1991.0,10.0,2.0,24.0,6.0,25.0,2.41,0.6,0.08,0.33,20.5,0.0,0.0,1.0,3.5,3.5,0.14,-1.5,-1.5,https://fbref.com/en/players/7eb97a8e/Nicola-Sansone
+2021-2022,2022,Bologna,Serie A,Nicolas Viola,ITA,MF,31,1989.0,1.1,0.0,1.0,0.0,0.0,0.88,0.0,0.0,,29.2,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/45392b06/Nicolas-Viola
+2021-2022,2022,Bologna,Serie A,Nicolás Domínguez,ARG,MF,23,1998.0,22.4,0.0,21.0,3.0,14.3,0.94,0.13,0.0,0.0,16.3,0.0,0.0,0.0,1.2,1.2,0.06,-1.2,-1.2,https://fbref.com/en/players/20b3a502/Nicolas-Dominguez
+2021-2022,2022,Bologna,Serie A,Niklas Pyyhtiä,FIN,MF,17,2003.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/88f53b75/Niklas-Pyyhtia
+2021-2022,2022,Bologna,Serie A,Riccardo Orsolini,ITA,"FW,MF",24,1997.0,19.8,6.0,51.0,16.0,31.4,2.57,0.81,0.08,0.25,18.8,2.0,2.0,5.0,6.4,4.8,0.09,-0.4,-0.8,https://fbref.com/en/players/e14ec482/Riccardo-Orsolini
+2021-2022,2022,Bologna,Serie A,Riccardo Stivanello,ITA,DF,17,2004.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/90e1d9dc/Riccardo-Stivanello
+2021-2022,2022,Bologna,Serie A,Roberto Soriano,ITA,MF,30,1991.0,29.1,0.0,23.0,8.0,34.8,0.79,0.27,0.0,0.0,18.9,0.0,0.0,0.0,2.1,2.1,0.09,-2.1,-2.1,https://fbref.com/en/players/9d4c45d6/Roberto-Soriano
+2021-2022,2022,Bologna,Serie A,Sydney van Hooijdonk,NED,"FW,MF",21,2000.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5b418e15/Sydney-van-Hooijdonk
+2021-2022,2022,Bologna,Serie A,Takehiro Tomiyasu,JPN,DF,22,1998.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b3af9be1/Takehiro-Tomiyasu
+2021-2022,2022,Bologna,Serie A,Wisdom Amey,ITA,DF,15,2005.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/35b4bc62/Wisdom-Amey
+2021-2022,2022,Bologna,Serie A,Łukasz Skorupski,POL,GK,30,1991.0,36.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ab4449d6/Lukasz-Skorupski
+2021-2022,2022,Cagliari,Serie A,Adam Obert,SVK,"DF,MF",18,2002.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/aa25ce92/Adam-Obert
+2021-2022,2022,Cagliari,Serie A,Alberto Grassi,ITA,MF,26,1995.0,24.2,0.0,24.0,2.0,8.3,0.99,0.08,0.0,0.0,19.8,0.0,0.0,0.0,1.1,1.1,0.05,-1.1,-1.1,https://fbref.com/en/players/6cc97b6a/Alberto-Grassi
+2021-2022,2022,Cagliari,Serie A,Alessandro Deiola,ITA,MF,25,1995.0,23.7,4.0,26.0,12.0,46.2,1.1,0.51,0.15,0.33,20.1,0.0,0.0,0.0,2.5,2.5,0.1,1.5,1.5,https://fbref.com/en/players/7f267d66/Alessandro-Deiola
+2021-2022,2022,Cagliari,Serie A,Alessio Cragno,ITA,GK,27,1994.0,35.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f554e29b/Alessio-Cragno
+2021-2022,2022,Cagliari,Serie A,Andrea Carboni,ITA,DF,20,2001.0,24.6,0.0,10.0,1.0,10.0,0.41,0.04,0.0,0.0,13.1,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/f7e2af2c/Andrea-Carboni
+2021-2022,2022,Cagliari,Serie A,Boris Radunović,SRB,GK,25,1996.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0dfce079/Boris-Radunovic
+2021-2022,2022,Cagliari,Serie A,Charalambos Lykogiannis,GRE,"DF,FW",27,1993.0,20.2,1.0,22.0,7.0,31.8,1.09,0.35,0.05,0.14,22.9,0.0,0.0,6.0,1.1,1.1,0.05,-0.1,-0.1,https://fbref.com/en/players/5efc5389/Charalambos-Lykogiannis
+2021-2022,2022,Cagliari,Serie A,Christian Oliva,URU,MF,25,1996.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d3b888e3/Christian-Oliva
+2021-2022,2022,Cagliari,Serie A,Christos Kourfalidis,GRE,"MF,FW",18,2002.0,0.2,0.0,1.0,1.0,100.0,5.0,5.0,0.0,0.0,8.6,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/5c522c88/Christos-Kourfalidis
+2021-2022,2022,Cagliari,Serie A,Dalbert Henrique,BRA,"DF,MF",27,1993.0,23.1,0.0,10.0,1.0,10.0,0.43,0.04,0.0,0.0,17.3,0.0,0.0,0.0,1.5,1.5,0.15,-1.5,-1.5,https://fbref.com/en/players/f45f9427/Dalbert-Henrique
+2021-2022,2022,Cagliari,Serie A,Damir Ceter,COL,FW,23,1997.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/eade5337/Damir-Ceter
+2021-2022,2022,Cagliari,Serie A,Daniele Baselli,ITA,MF,29,1992.0,3.2,0.0,5.0,0.0,0.0,1.55,0.0,0.0,,19.0,0.0,0.0,0.0,0.5,0.5,0.1,-0.5,-0.5,https://fbref.com/en/players/ea06dd97/Daniele-Baselli
+2021-2022,2022,Cagliari,Serie A,Diego Farias,BRA,"MF,FW",31,1990.0,0.7,0.0,1.0,0.0,0.0,1.36,0.0,0.0,,23.4,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/157d29b6/Diego-Farias
+2021-2022,2022,Cagliari,Serie A,Diego Godín,URU,DF,35,1986.0,9.1,0.0,7.0,0.0,0.0,0.77,0.0,0.0,,11.2,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/fc4f85b1/Diego-Godin
+2021-2022,2022,Cagliari,Serie A,Edoardo Goldaniga,ITA,DF,27,1993.0,10.4,0.0,5.0,1.0,20.0,0.48,0.1,0.0,0.0,15.3,0.0,0.0,0.0,0.3,0.3,0.07,-0.3,-0.3,https://fbref.com/en/players/4b029b31/Edoardo-Goldaniga
+2021-2022,2022,Cagliari,Serie A,Gabriele Zappa,ITA,DF,21,1999.0,12.7,0.0,6.0,2.0,33.3,0.47,0.16,0.0,0.0,18.6,0.0,0.0,0.0,0.6,0.6,0.1,-0.6,-0.6,https://fbref.com/en/players/ca3db240/Gabriele-Zappa
+2021-2022,2022,Cagliari,Serie A,Gastón Pereiro,URU,"FW,MF",26,1995.0,10.8,4.0,21.0,9.0,42.9,1.94,0.83,0.19,0.44,21.6,0.0,0.0,0.0,1.3,1.3,0.06,2.7,2.7,https://fbref.com/en/players/7ec7738e/Gaston-Pereiro
+2021-2022,2022,Cagliari,Serie A,Giorgio Altare,ITA,DF,22,1998.0,16.3,1.0,18.0,6.0,33.3,1.11,0.37,0.06,0.17,13.7,0.0,0.0,0.0,1.0,1.0,0.06,0.0,0.0,https://fbref.com/en/players/aa5322d5/Giorgio-Altare
+2021-2022,2022,Cagliari,Serie A,Giovanni Simeone,ARG,FW,26,1995.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/343c0d52/Giovanni-Simeone
+2021-2022,2022,Cagliari,Serie A,João Pedro,ITA,FW,29,1992.0,36.9,13.0,87.0,34.0,39.1,2.36,0.92,0.11,0.29,15.4,3.0,4.0,2.0,12.3,9.3,0.11,0.7,0.7,https://fbref.com/en/players/81255c03/Joao-Pedro
+2021-2022,2022,Cagliari,Serie A,Keita Baldé,SEN,FW,26,1995.0,13.7,3.0,27.0,11.0,40.7,1.98,0.81,0.11,0.27,13.3,0.0,0.0,0.0,3.5,3.5,0.13,-0.5,-0.5,https://fbref.com/en/players/509a4ccb/Keita-Balde
+2021-2022,2022,Cagliari,Serie A,Kevin Strootman,NED,MF,31,1990.0,7.1,0.0,1.0,0.0,0.0,0.14,0.0,0.0,,14.0,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/ef2e5e1a/Kevin-Strootman
+2021-2022,2022,Cagliari,Serie A,Leonardo Pavoletti,ITA,FW,32,1988.0,16.9,5.0,36.0,11.0,30.6,2.13,0.65,0.14,0.45,10.6,0.0,0.0,0.0,6.6,6.6,0.18,-1.6,-1.6,https://fbref.com/en/players/d37b0350/Leonardo-Pavoletti
+2021-2022,2022,Cagliari,Serie A,Luca Ceppitelli,ITA,DF,31,1989.0,16.1,1.0,6.0,1.0,16.7,0.37,0.06,0.17,1.0,11.0,0.0,0.0,0.0,0.4,0.4,0.07,0.6,0.6,https://fbref.com/en/players/7d50454d/Luca-Ceppitelli
+2021-2022,2022,Cagliari,Serie A,Luca Gagliano,ITA,"FW,DF",21,2000.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1d00a56c/Luca-Gagliano
+2021-2022,2022,Cagliari,Serie A,Marko Rog,CRO,MF,26,1995.0,3.5,0.0,7.0,1.0,14.3,2.03,0.29,0.0,0.0,22.7,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/b6b2b820/Marko-Rog
+2021-2022,2022,Cagliari,Serie A,Martín Cáceres,URU,DF,34,1987.0,9.2,1.0,7.0,1.0,14.3,0.76,0.11,0.14,1.0,19.5,0.0,0.0,0.0,0.2,0.2,0.03,0.8,0.8,https://fbref.com/en/players/e94d79e3/Martin-Caceres
+2021-2022,2022,Cagliari,Serie A,Matteo Lovato,ITA,DF,21,2000.0,13.8,0.0,6.0,1.0,16.7,0.44,0.07,0.0,0.0,14.4,0.0,0.0,0.0,0.5,0.5,0.08,-0.5,-0.5,https://fbref.com/en/players/5fa57166/Matteo-Lovato
+2021-2022,2022,Cagliari,Serie A,Nahitan Nández,URU,"MF,DF",25,1995.0,16.9,0.0,20.0,2.0,10.0,1.18,0.12,0.0,0.0,20.5,0.0,0.0,0.0,0.8,0.8,0.04,-0.8,-0.8,https://fbref.com/en/players/95facda1/Nahitan-Nandez
+2021-2022,2022,Cagliari,Serie A,Paolo Faragò,ITA,MF,28,1993.0,0.2,0.0,2.0,1.0,50.0,11.25,5.63,0.0,0.0,13.6,0.0,0.0,0.0,0.4,0.4,0.22,-0.4,-0.4,https://fbref.com/en/players/9085dd7c/Paolo-Farago
+2021-2022,2022,Cagliari,Serie A,Raoul Bellanova,ITA,"DF,FW",21,2000.0,27.7,1.0,23.0,5.0,21.7,0.83,0.18,0.04,0.2,15.3,0.0,0.0,0.0,1.7,1.7,0.08,-0.7,-0.7,https://fbref.com/en/players/e3756e72/Raoul-Bellanova
+2021-2022,2022,Cagliari,Serie A,Răzvan Marin,ROU,MF,25,1996.0,31.3,0.0,41.0,7.0,17.1,1.31,0.22,0.0,0.0,24.8,0.0,0.0,9.0,1.8,1.8,0.04,-1.8,-1.8,https://fbref.com/en/players/7fac99d4/Razvan-Marin
+2021-2022,2022,Cagliari,Serie A,Sebastian Walukiewicz,POL,DF,21,2000.0,3.4,0.0,1.0,0.0,0.0,0.3,0.0,0.0,,4.2,0.0,0.0,0.0,0.4,0.4,0.45,-0.4,-0.4,https://fbref.com/en/players/217875a4/Sebastian-Walukiewicz
+2021-2022,2022,Empoli,Serie A,Andrea La Mantia,ITA,"FW,MF",30,1991.0,5.4,2.0,17.0,3.0,17.6,3.14,0.55,0.12,0.67,11.1,0.0,0.0,0.0,1.8,1.8,0.11,0.2,0.2,https://fbref.com/en/players/c375dfa5/Andrea-La-Mantia
+2021-2022,2022,Empoli,Serie A,Andrea Pinamonti,ITA,FW,22,1999.0,31.9,13.0,86.0,23.0,26.7,2.7,0.72,0.1,0.39,15.7,4.0,4.0,1.0,12.7,9.5,0.11,0.3,-0.5,https://fbref.com/en/players/08aa9cd1/Andrea-Pinamonti
+2021-2022,2022,Empoli,Serie A,Ardian Ismajli,ALB,DF,24,1996.0,14.1,0.0,5.0,1.0,20.0,0.35,0.07,0.0,0.0,14.6,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/6b635f5c/Ardian-Ismajli
+2021-2022,2022,Empoli,Serie A,Fabiano Parisi,ITA,DF,20,2000.0,16.4,0.0,16.0,4.0,25.0,0.97,0.24,0.0,0.0,21.8,0.0,0.0,0.0,0.7,0.7,0.04,-0.7,-0.7,https://fbref.com/en/players/0967845b/Fabiano-Parisi
+2021-2022,2022,Empoli,Serie A,Federico Di Francesco,ITA,"FW,MF",27,1994.0,15.2,5.0,26.0,8.0,30.8,1.71,0.53,0.19,0.63,18.9,0.0,0.0,0.0,2.3,2.3,0.09,2.7,2.7,https://fbref.com/en/players/1fca9171/Federico-Di-Francesco
+2021-2022,2022,Empoli,Serie A,Filippo Bandinelli,ITA,MF,26,1995.0,21.7,2.0,35.0,11.0,31.4,1.61,0.51,0.06,0.18,19.9,0.0,0.0,0.0,2.2,2.2,0.06,-0.2,-0.2,https://fbref.com/en/players/d44360be/Filippo-Bandinelli
+2021-2022,2022,Empoli,Serie A,Giovanni Crociata,ITA,FW,23,1997.0,0.2,0.0,1.0,0.0,0.0,6.0,0.0,0.0,,10.8,0.0,0.0,0.0,0.1,0.1,0.15,-0.1,-0.1,https://fbref.com/en/players/8c964914/Giovanni-Crociata
+2021-2022,2022,Empoli,Serie A,Guglielmo Vicario,ITA,GK,24,1996.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/77d6fd4d/Guglielmo-Vicario
+2021-2022,2022,Empoli,Serie A,Kristjan Asllani,ALB,MF,19,2002.0,15.0,1.0,17.0,6.0,35.3,1.13,0.4,0.06,0.17,25.6,0.0,0.0,2.0,0.8,0.8,0.04,0.2,0.2,https://fbref.com/en/players/0fdcef0e/Kristjan-Asllani
+2021-2022,2022,Empoli,Serie A,Leo Štulac,SVN,MF,26,1994.0,9.3,2.0,9.0,3.0,33.3,0.97,0.32,0.22,0.67,27.1,0.0,0.0,2.0,0.2,0.2,0.03,1.8,1.8,https://fbref.com/en/players/92948398/Leo-Stulac
+2021-2022,2022,Empoli,Serie A,Leonardo Mancuso,ITA,FW,29,1992.0,4.7,1.0,12.0,5.0,41.7,2.54,1.06,0.08,0.2,14.3,0.0,0.0,0.0,1.9,1.9,0.16,-0.9,-0.9,https://fbref.com/en/players/311027cb/Leonardo-Mancuso
+2021-2022,2022,Empoli,Serie A,Liam Henderson,SCO,MF,25,1996.0,22.4,2.0,42.0,15.0,35.7,1.87,0.67,0.05,0.13,21.1,0.0,0.0,2.0,2.5,2.5,0.06,-0.5,-0.5,https://fbref.com/en/players/d7918b13/Liam-Henderson
+2021-2022,2022,Empoli,Serie A,Liberato Cacace,NZL,DF,20,2000.0,5.2,0.0,1.0,0.0,0.0,0.19,0.0,0.0,,15.9,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/dd86e8e4/Liberato-Cacace
+2021-2022,2022,Empoli,Serie A,Lorenzo Tonelli,ITA,DF,31,1990.0,9.7,0.0,7.0,3.0,42.9,0.72,0.31,0.0,0.0,11.8,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/8cc29864/Lorenzo-Tonelli
+2021-2022,2022,Empoli,Serie A,Marco Benassi,ITA,MF,26,1994.0,4.2,0.0,7.0,3.0,42.9,1.65,0.71,0.0,0.0,18.3,0.0,0.0,0.0,0.9,0.9,0.13,-0.9,-0.9,https://fbref.com/en/players/0000acda/Marco-Benassi
+2021-2022,2022,Empoli,Serie A,Mattia Viti,ITA,DF,19,2002.0,16.6,0.0,4.0,0.0,0.0,0.24,0.0,0.0,,14.2,0.0,0.0,0.0,0.4,0.4,0.1,-0.4,-0.4,https://fbref.com/en/players/75438a9a/Mattia-Viti
+2021-2022,2022,Empoli,Serie A,Nedim Bajrami,ALB,"MF,FW",22,1999.0,22.8,6.0,51.0,18.0,35.3,2.23,0.79,0.06,0.17,21.0,3.0,3.0,8.0,6.4,4.0,0.08,-0.4,-1.0,https://fbref.com/en/players/f42d6c13/Nedim-Bajrami
+2021-2022,2022,Empoli,Serie A,Nicolas Haas,SUI,MF,25,1996.0,11.1,0.0,7.0,2.0,28.6,0.63,0.18,0.0,0.0,16.7,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/fa449bba/Nicolas-Haas
+2021-2022,2022,Empoli,Serie A,Patrick Cutrone,ITA,FW,23,1998.0,15.6,3.0,50.0,14.0,28.0,3.21,0.9,0.06,0.21,15.8,0.0,0.0,0.0,3.7,3.7,0.07,-0.7,-0.7,https://fbref.com/en/players/a4fe8cda/Patrick-Cutrone
+2021-2022,2022,Empoli,Serie A,Petar Stojanović,SVN,DF,25,1995.0,30.4,1.0,11.0,4.0,36.4,0.36,0.13,0.09,0.25,21.4,0.0,0.0,0.0,0.6,0.6,0.05,0.4,0.4,https://fbref.com/en/players/13b44b02/Petar-Stojanovic
+2021-2022,2022,Empoli,Serie A,Riccardo Fiamozzi,ITA,DF,28,1993.0,6.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9f9b9269/Riccardo-Fiamozzi
+2021-2022,2022,Empoli,Serie A,Riccardo Marchizza,ITA,DF,23,1998.0,15.0,0.0,8.0,1.0,12.5,0.53,0.07,0.0,0.0,21.2,0.0,0.0,1.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/91d0fabf/Riccardo-Marchizza
+2021-2022,2022,Empoli,Serie A,Samuele Ricci,ITA,MF,19,2001.0,17.0,1.0,8.0,1.0,12.5,0.47,0.06,0.13,1.0,27.6,0.0,0.0,0.0,0.2,0.2,0.03,0.8,0.8,https://fbref.com/en/players/9823be92/Samuele-Ricci
+2021-2022,2022,Empoli,Serie A,Sebastiano Luperto,ITA,DF,24,1996.0,21.8,0.0,9.0,3.0,33.3,0.41,0.14,0.0,0.0,14.8,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/997fff07/Sebastiano-Luperto
+2021-2022,2022,Empoli,Serie A,Simone Romagnoli,ITA,DF,31,1990.0,16.6,2.0,5.0,2.0,40.0,0.3,0.12,0.4,1.0,6.5,0.0,0.0,0.0,1.5,1.5,0.3,0.5,0.5,https://fbref.com/en/players/09899de8/Simone-Romagnoli
+2021-2022,2022,Empoli,Serie A,Szymon Żurkowski,POL,MF,23,1997.0,25.6,6.0,47.0,17.0,36.2,1.83,0.66,0.13,0.35,19.2,0.0,0.0,0.0,3.7,3.7,0.08,2.3,2.3,https://fbref.com/en/players/4e1d5e59/Szymon-Zurkowski
+2021-2022,2022,Empoli,Serie A,Tommaso Baldanzi,ITA,FW,18,2003.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/102e2599/Tommaso-Baldanzi
+2021-2022,2022,Empoli,Serie A,Valerio Verre,ITA,MF,27,1994.0,3.4,0.0,9.0,4.0,44.4,2.61,1.16,0.0,0.0,22.2,0.0,0.0,0.0,0.6,0.6,0.07,-0.6,-0.6,https://fbref.com/en/players/33ecf462/Valerio-Verre
+2021-2022,2022,Fiorentina,Serie A,Aleksa Terzić,SRB,DF,21,1999.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3ef0a2d7/Aleksa-Terzic
+2021-2022,2022,Fiorentina,Serie A,Aleksandr Kokorin,RUS,"FW,MF",30,1991.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fec5accc/Aleksandr-Kokorin
+2021-2022,2022,Fiorentina,Serie A,Alfred Duncan,GHA,MF,28,1993.0,21.5,2.0,11.0,3.0,27.3,0.51,0.14,0.18,0.67,18.5,0.0,0.0,0.0,0.9,0.9,0.08,1.1,1.1,https://fbref.com/en/players/528492ea/Alfred-Duncan
+2021-2022,2022,Fiorentina,Serie A,Arthur,BRA,FW,23,1998.0,8.3,2.0,23.0,8.0,34.8,2.76,0.96,0.09,0.25,9.9,0.0,0.0,0.0,4.2,4.2,0.18,-2.2,-2.2,https://fbref.com/en/players/a820e429/Arthur
+2021-2022,2022,Fiorentina,Serie A,Bartłomiej Drągowski,POL,GK,23,1997.0,6.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/085e71a7/Bartlomiej-Dragowski
+2021-2022,2022,Fiorentina,Serie A,Cristiano Biraghi,ITA,DF,28,1992.0,35.0,4.0,36.0,16.0,44.4,1.03,0.46,0.08,0.19,25.4,1.0,2.0,14.0,3.1,1.5,0.04,0.9,1.5,https://fbref.com/en/players/9e1577aa/Cristiano-Biraghi
+2021-2022,2022,Fiorentina,Serie A,Dušan Vlahović,SRB,FW,21,2000.0,20.6,17.0,69.0,27.0,39.1,3.34,1.31,0.17,0.44,17.2,5.0,6.0,5.0,12.9,8.2,0.12,4.1,3.8,https://fbref.com/en/players/79443529/Dusan-Vlahovic
+2021-2022,2022,Fiorentina,Serie A,Erick Pulgar,CHI,MF,27,1994.0,3.8,0.0,3.0,2.0,66.7,0.79,0.53,0.0,0.0,26.5,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/4611e028/Erick-Pulgar
+2021-2022,2022,Fiorentina,Serie A,Filippo Distefano,ITA,FW,17,2003.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2110f96c/Filippo-Distefano
+2021-2022,2022,Fiorentina,Serie A,Gaetano Castrovilli,ITA,MF,24,1997.0,15.5,1.0,15.0,2.0,13.3,0.97,0.13,0.07,0.5,17.3,0.0,0.0,1.0,1.0,1.0,0.07,0.0,0.0,https://fbref.com/en/players/0728bebe/Gaetano-Castrovilli
+2021-2022,2022,Fiorentina,Serie A,Giacomo Bonaventura,ITA,MF,31,1989.0,25.2,4.0,46.0,14.0,30.4,1.83,0.56,0.09,0.29,17.9,0.0,0.0,1.0,4.7,4.7,0.11,-0.7,-0.7,https://fbref.com/en/players/d995ed27/Giacomo-Bonaventura
+2021-2022,2022,Fiorentina,Serie A,Igor,BRA,DF,23,1998.0,24.9,0.0,7.0,1.0,14.3,0.28,0.04,0.0,0.0,12.5,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/a4e85758/Igor
+2021-2022,2022,Fiorentina,Serie A,Jonathan Ikone,FRA,FW,23,1998.0,7.2,1.0,16.0,6.0,37.5,2.22,0.83,0.06,0.17,17.9,0.0,0.0,0.0,1.7,1.7,0.1,-0.7,-0.7,https://fbref.com/en/players/42eaa028/Jonathan-Ikone
+2021-2022,2022,Fiorentina,Serie A,José Callejón,ESP,FW,34,1987.0,14.4,1.0,17.0,5.0,29.4,1.18,0.35,0.06,0.2,14.8,0.0,0.0,1.0,1.8,1.8,0.11,-0.8,-0.8,https://fbref.com/en/players/78841da9/Jose-Callejon
+2021-2022,2022,Fiorentina,Serie A,Krzysztof Piątek,POL,FW,26,1995.0,8.1,3.0,22.0,7.0,31.8,2.7,0.86,0.14,0.43,13.8,0.0,1.0,0.0,3.6,2.8,0.13,-0.6,0.2,https://fbref.com/en/players/17f3620a/Krzysztof-Piatek
+2021-2022,2022,Fiorentina,Serie A,Lorenzo Venuti,ITA,DF,26,1995.0,17.5,0.0,7.0,1.0,14.3,0.4,0.06,0.0,0.0,23.1,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/983ff2c7/Lorenzo-Venuti
+2021-2022,2022,Fiorentina,Serie A,Lucas Martínez Quarta,ARG,DF,25,1996.0,15.9,1.0,16.0,4.0,25.0,1.01,0.25,0.06,0.25,12.1,0.0,0.0,0.0,1.2,1.2,0.07,-0.2,-0.2,https://fbref.com/en/players/3ec3c1c9/Lucas-Martinez-Quarta
+2021-2022,2022,Fiorentina,Serie A,Lucas Torreira,URU,MF,25,1996.0,24.4,5.0,29.0,13.0,44.8,1.19,0.53,0.17,0.38,14.2,0.0,0.0,2.0,5.3,5.0,0.19,-0.3,0.0,https://fbref.com/en/players/52611641/Lucas-Torreira
+2021-2022,2022,Fiorentina,Serie A,Marco Benassi,ITA,"DF,MF",26,1994.0,1.8,0.0,3.0,0.0,0.0,1.71,0.0,0.0,,21.5,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/0000acda/Marco-Benassi
+2021-2022,2022,Fiorentina,Serie A,Matija Nastasić,SRB,DF,28,1993.0,2.4,0.0,1.0,1.0,100.0,0.41,0.41,0.0,0.0,7.0,0.0,0.0,0.0,0.1,0.1,0.11,-0.1,-0.1,https://fbref.com/en/players/f35430a4/Matija-Nastasic
+2021-2022,2022,Fiorentina,Serie A,Nicolás González,ARG,FW,23,1998.0,26.2,7.0,69.0,19.0,27.5,2.63,0.73,0.06,0.21,16.3,3.0,3.0,0.0,10.1,7.7,0.11,-3.1,-3.7,https://fbref.com/en/players/2374aaca/Nicolas-Gonzalez
+2021-2022,2022,Fiorentina,Serie A,Nikola Milenković,SRB,DF,23,1997.0,32.5,1.0,23.0,9.0,39.1,0.71,0.28,0.04,0.11,16.3,0.0,0.0,0.0,2.1,2.1,0.09,-1.1,-1.1,https://fbref.com/en/players/bee704fc/Nikola-Milenkovic
+2021-2022,2022,Fiorentina,Serie A,Pietro Terracciano,ITA,GK,31,1990.0,31.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e1b0a70d/Pietro-Terracciano
+2021-2022,2022,Fiorentina,Serie A,Riccardo Saponara,ITA,FW,29,1991.0,14.3,3.0,37.0,14.0,37.8,2.59,0.98,0.08,0.21,20.1,0.0,0.0,0.0,2.2,2.2,0.06,0.8,0.8,https://fbref.com/en/players/3bb7af3b/Riccardo-Saponara
+2021-2022,2022,Fiorentina,Serie A,Riccardo Sottil,ITA,FW,22,1999.0,13.8,3.0,22.0,10.0,45.5,1.6,0.73,0.14,0.3,16.2,0.0,0.0,1.0,2.5,2.5,0.11,0.5,0.5,https://fbref.com/en/players/94816803/Riccardo-Sottil
+2021-2022,2022,Fiorentina,Serie A,Sofyan Amrabat,MAR,MF,24,1996.0,10.5,1.0,4.0,3.0,75.0,0.38,0.29,0.25,0.33,26.6,0.0,0.0,0.0,0.1,0.1,0.03,0.9,0.9,https://fbref.com/en/players/5a2cb25d/Sofyan-Amrabat
+2021-2022,2022,Fiorentina,Serie A,Youssef Maleh,ITA,MF,22,1998.0,11.3,2.0,21.0,5.0,23.8,1.85,0.44,0.1,0.4,18.5,0.0,0.0,0.0,2.3,2.3,0.11,-0.3,-0.3,https://fbref.com/en/players/4c8845f7/Youssef-Maleh
+2021-2022,2022,Fiorentina,Serie A,Álvaro Odriozola,ESP,DF,25,1995.0,19.3,1.0,4.0,2.0,50.0,0.21,0.1,0.25,0.5,11.9,0.0,0.0,0.0,1.3,1.3,0.32,-0.3,-0.3,https://fbref.com/en/players/1d1691ad/Alvaro-Odriozola
+2021-2022,2022,Genoa,Serie A,Abdoulaye Touré,FRA,MF,27,1994.0,4.8,0.0,4.0,0.0,0.0,0.84,0.0,0.0,,21.7,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/ef7cd87a/Abdoulaye-Toure
+2021-2022,2022,Genoa,Serie A,Adrian Šemper,CRO,GK,23,1998.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f02dde20/Adrian-Semper
+2021-2022,2022,Genoa,Serie A,Albert Guðmundsson,ISL,"FW,MF",24,1997.0,6.7,1.0,9.0,1.0,11.1,1.33,0.15,0.11,1.0,17.6,0.0,0.0,0.0,1.3,1.3,0.14,-0.3,-0.3,https://fbref.com/en/players/b79858d5/Albert-Gudmundsson
+2021-2022,2022,Genoa,Serie A,Aleksander Buksa,POL,FW,18,2003.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/59f2d958/Aleksander-Buksa
+2021-2022,2022,Genoa,Serie A,Andrea Cambiaso,ITA,DF,21,2000.0,19.9,1.0,13.0,5.0,38.5,0.65,0.25,0.08,0.2,21.1,0.0,0.0,0.0,0.7,0.7,0.05,0.3,0.3,https://fbref.com/en/players/247ed022/Andrea-Cambiaso
+2021-2022,2022,Genoa,Serie A,Andrea Favilli,ITA,FW,24,1997.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/44510fde/Andrea-Favilli
+2021-2022,2022,Genoa,Serie A,Andrea Masiello,ITA,DF,35,1986.0,5.7,0.0,2.0,0.0,0.0,0.35,0.0,0.0,,18.1,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/e0314d87/Andrea-Masiello
+2021-2022,2022,Genoa,Serie A,Caleb Ekuban,GHA,"FW,MF",27,1994.0,19.1,1.0,38.0,7.0,18.4,1.99,0.37,0.03,0.14,14.7,0.0,0.0,0.0,3.5,3.5,0.09,-2.5,-2.5,https://fbref.com/en/players/7afbd2c3/Caleb-Ekuban
+2021-2022,2022,Genoa,Serie A,Davide Biraschi,ITA,DF,27,1994.0,10.3,0.0,3.0,0.0,0.0,0.29,0.0,0.0,,24.0,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/64cd167d/Davide-Biraschi
+2021-2022,2022,Genoa,Serie A,Domenico Criscito,ITA,DF,34,1986.0,18.0,6.0,17.0,0.0,0.0,0.95,0.0,0.0,,32.5,6.0,7.0,0.0,5.8,0.3,0.02,0.2,-0.3,https://fbref.com/en/players/35dd6d80/Domenico-Criscito
+2021-2022,2022,Genoa,Serie A,Felipe Caicedo,ECU,FW,32,1988.0,3.2,1.0,12.0,3.0,25.0,3.8,0.95,0.08,0.33,14.0,0.0,0.0,0.0,1.4,1.4,0.12,-0.4,-0.4,https://fbref.com/en/players/93b891d1/Felipe-Caicedo
+2021-2022,2022,Genoa,Serie A,Filippo Melegoni,ITA,"MF,FW",22,1999.0,10.9,1.0,13.0,7.0,53.8,1.19,0.64,0.08,0.14,22.1,0.0,0.0,1.0,0.6,0.6,0.05,0.4,0.4,https://fbref.com/en/players/6604165d/Filippo-Melegoni
+2021-2022,2022,Genoa,Serie A,Flavio Junior Bianchi,ITA,"FW,MF",21,2000.0,3.5,1.0,10.0,3.0,30.0,2.87,0.86,0.1,0.33,18.2,0.0,0.0,0.0,0.8,0.8,0.08,0.2,0.2,https://fbref.com/en/players/3ef965c1/Flavio-Junior-Bianchi
+2021-2022,2022,Genoa,Serie A,Francesco Cassata,ITA,MF,24,1997.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/96960855/Francesco-Cassata
+2021-2022,2022,Genoa,Serie A,Goran Pandev,MKD,"FW,MF",38,1983.0,9.4,0.0,6.0,3.0,50.0,0.64,0.32,0.0,0.0,16.2,0.0,0.0,0.0,0.5,0.5,0.09,-0.5,-0.5,https://fbref.com/en/players/d711d04f/Goran-Pandev
+2021-2022,2022,Genoa,Serie A,Hernani,BRA,"MF,FW",27,1994.0,7.6,0.0,10.0,4.0,40.0,1.32,0.53,0.0,0.0,21.9,0.0,0.0,3.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/6f5ead86/Hernani
+2021-2022,2022,Genoa,Serie A,Johan Vásquez,MEX,DF,22,1998.0,25.3,1.0,14.0,3.0,21.4,0.55,0.12,0.07,0.33,14.4,0.0,0.0,0.0,0.8,0.8,0.06,0.2,0.2,https://fbref.com/en/players/5eaed77a/Johan-Vasquez
+2021-2022,2022,Genoa,Serie A,Kelvin Yeboah,ITA,"FW,MF",21,2000.0,9.4,0.0,16.0,4.0,25.0,1.69,0.42,0.0,0.0,18.2,0.0,0.0,0.0,1.1,1.1,0.07,-1.1,-1.1,https://fbref.com/en/players/ea0893d6/Kelvin-Yeboah
+2021-2022,2022,Genoa,Serie A,Laurens Serpe,ITA,DF,20,2001.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/79d60e74/Laurens-Serpe
+2021-2022,2022,Genoa,Serie A,Leo Skiri Østigård,NOR,DF,21,1999.0,13.0,0.0,7.0,1.0,14.3,0.54,0.08,0.0,0.0,18.7,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/b35a7399/Leo-Skiri-Ostigard
+2021-2022,2022,Genoa,Serie A,Manolo Portanova,ITA,"FW,MF",21,2000.0,14.7,1.0,29.0,12.0,41.4,1.97,0.82,0.03,0.08,20.9,0.0,0.0,1.0,2.9,2.9,0.1,-1.9,-1.9,https://fbref.com/en/players/c8c0dccd/Manolo-Portanova
+2021-2022,2022,Genoa,Serie A,Mattia Bani,ITA,DF,27,1993.0,13.5,0.0,9.0,1.0,11.1,0.67,0.07,0.0,0.0,10.5,0.0,0.0,0.0,1.1,1.1,0.12,-1.1,-1.1,https://fbref.com/en/players/0821331c/Mattia-Bani
+2021-2022,2022,Genoa,Serie A,Mattia Destro,ITA,FW,30,1991.0,19.4,9.0,54.0,20.0,37.0,2.79,1.03,0.17,0.45,13.7,0.0,0.0,0.0,7.7,7.7,0.14,1.3,1.3,https://fbref.com/en/players/d7d32194/Mattia-Destro
+2021-2022,2022,Genoa,Serie A,Milan Badelj,CRO,MF,32,1989.0,31.6,1.0,21.0,5.0,23.8,0.66,0.16,0.05,0.2,23.1,0.0,0.0,0.0,1.0,1.0,0.05,0.0,0.0,https://fbref.com/en/players/e8c930bb/Milan-Badelj
+2021-2022,2022,Genoa,Serie A,Mohamed Fares,ALG,"DF,FW",25,1996.0,6.5,2.0,13.0,3.0,23.1,1.99,0.46,0.15,0.67,14.2,0.0,0.0,0.0,1.1,1.1,0.08,0.9,0.9,https://fbref.com/en/players/b7a5bc86/Mohamed-Fares
+2021-2022,2022,Genoa,Serie A,Morten Frendrup,DEN,"DF,MF",20,2001.0,7.7,0.0,4.0,2.0,50.0,0.52,0.26,0.0,0.0,21.1,0.0,0.0,0.0,0.5,0.5,0.12,-0.5,-0.5,https://fbref.com/en/players/f4d60499/Morten-Frendrup
+2021-2022,2022,Genoa,Serie A,Nadiem Amiri,GER,"MF,FW",24,1996.0,7.6,0.0,16.0,6.0,37.5,2.11,0.79,0.0,0.0,23.8,0.0,0.0,1.0,0.9,0.9,0.06,-0.9,-0.9,https://fbref.com/en/players/555d5edd/Nadiem-Amiri
+2021-2022,2022,Genoa,Serie A,Nicolò Rovella,ITA,MF,19,2001.0,16.3,0.0,17.0,4.0,23.5,1.04,0.25,0.0,0.0,27.7,0.0,0.0,6.0,0.7,0.7,0.04,-0.7,-0.7,https://fbref.com/en/players/e58cbfd5/Nicolo-Rovella
+2021-2022,2022,Genoa,Serie A,Nikola Maksimović,SRB,DF,29,1991.0,12.4,0.0,3.0,0.0,0.0,0.24,0.0,0.0,,8.1,0.0,0.0,0.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/16b9d5cf/Nikola-Maksimovic
+2021-2022,2022,Genoa,Serie A,Pablo Galdames Millán,CHI,MF,24,1996.0,11.4,0.0,12.0,3.0,25.0,1.05,0.26,0.0,0.0,23.7,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/dd403465/Pablo-Galdames-Millan
+2021-2022,2022,Genoa,Serie A,Paolo Ghiglione,ITA,DF,24,1997.0,6.7,0.0,8.0,4.0,50.0,1.19,0.6,0.0,0.0,18.6,0.0,0.0,0.0,0.6,0.6,0.07,-0.6,-0.6,https://fbref.com/en/players/71dc23da/Paolo-Ghiglione
+2021-2022,2022,Genoa,Serie A,Riccardo Calafiori,ITA,DF,19,2002.0,0.9,0.0,1.0,0.0,0.0,1.1,0.0,0.0,,12.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/aded8e6f/Riccardo-Calafiori
+2021-2022,2022,Genoa,Serie A,Roberto Piccoli,ITA,FW,20,2001.0,2.4,0.0,2.0,0.0,0.0,0.83,0.0,0.0,,6.6,0.0,0.0,0.0,0.2,0.2,0.09,-0.2,-0.2,https://fbref.com/en/players/1cadaf34/Roberto-Piccoli
+2021-2022,2022,Genoa,Serie A,Salvatore Sirigu,ITA,GK,34,1987.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/10dc46f0/Salvatore-Sirigu
+2021-2022,2022,Genoa,Serie A,Silvan Hefti,SUI,DF,23,1997.0,14.3,0.0,5.0,1.0,20.0,0.35,0.07,0.0,0.0,16.9,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/f8342731/Silvan-Hefti
+2021-2022,2022,Genoa,Serie A,Stefano Sabelli,ITA,DF,28,1993.0,3.9,0.0,2.0,1.0,50.0,0.52,0.26,0.0,0.0,19.9,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/0ccac09c/Stefano-Sabelli
+2021-2022,2022,Genoa,Serie A,Stefano Sturaro,ITA,MF,28,1993.0,19.6,0.0,9.0,0.0,0.0,0.46,0.0,0.0,,19.9,0.0,0.0,0.0,0.5,0.5,0.06,-0.5,-0.5,https://fbref.com/en/players/2334478a/Stefano-Sturaro
+2021-2022,2022,Genoa,Serie A,Valon Behrami,SUI,"MF,FW",36,1985.0,3.5,0.0,1.0,0.0,0.0,0.29,0.0,0.0,,13.3,0.0,0.0,0.0,0.1,0.1,0.08,-0.1,-0.1,https://fbref.com/en/players/d3d758d8/Valon-Behrami
+2021-2022,2022,Genoa,Serie A,Yayah Kallon,SLE,"FW,MF",20,2001.0,7.1,0.0,11.0,1.0,9.1,1.56,0.14,0.0,0.0,17.2,0.0,0.0,0.0,1.5,1.5,0.13,-1.5,-1.5,https://fbref.com/en/players/f95f49d2/Yayah-Kallon
+2021-2022,2022,Genoa,Serie A,Zinho Vanheusden,BEL,DF,22,1999.0,11.0,0.0,6.0,2.0,33.3,0.55,0.18,0.0,0.0,18.6,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/afbf187b/Zinho-Vanheusden
+2021-2022,2022,Hellas Verona,Serie A,Adrien Tameze,CMR,"MF,DF",27,1994.0,28.6,4.0,23.0,7.0,30.4,0.8,0.24,0.17,0.57,21.5,0.0,0.0,0.0,1.2,1.2,0.05,2.8,2.8,https://fbref.com/en/players/8da74c05/Adrien-Tameze
+2021-2022,2022,Hellas Verona,Serie A,Alessandro Berardi,ITA,GK,30,1991.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ec1f737d/Alessandro-Berardi
+2021-2022,2022,Hellas Verona,Serie A,Antonín Barák,CZE,"MF,FW",26,1994.0,26.0,11.0,47.0,20.0,42.6,1.81,0.77,0.15,0.35,15.7,4.0,4.0,2.0,8.9,5.7,0.12,2.1,1.3,https://fbref.com/en/players/01efac19/Antonin-Barak
+2021-2022,2022,Hellas Verona,Serie A,Bosko Sutalo,CRO,DF,21,2000.0,10.2,0.0,5.0,1.0,20.0,0.49,0.1,0.0,0.0,18.5,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/1d0bb7e4/Bosko-Sutalo
+2021-2022,2022,Hellas Verona,Serie A,Daniel Bessa,ITA,MF,28,1993.0,8.5,1.0,10.0,2.0,20.0,1.17,0.23,0.1,0.5,25.7,0.0,0.0,0.0,0.4,0.4,0.04,0.6,0.6,https://fbref.com/en/players/88895312/Daniel-Bessa
+2021-2022,2022,Hellas Verona,Serie A,Darko Lazović,SRB,DF,30,1990.0,30.7,1.0,46.0,10.0,21.7,1.5,0.33,0.02,0.1,17.9,0.0,0.0,1.0,2.9,2.9,0.06,-1.9,-1.9,https://fbref.com/en/players/5128bde4/Darko-Lazovic
+2021-2022,2022,Hellas Verona,Serie A,Davide Faraoni,ITA,DF,29,1991.0,28.6,4.0,30.0,9.0,30.0,1.05,0.31,0.13,0.44,14.1,0.0,0.0,0.0,3.0,3.0,0.1,1.0,1.0,https://fbref.com/en/players/aae9d04a/Davide-Faraoni
+2021-2022,2022,Hellas Verona,Serie A,Diego Coppola,ITA,DF,17,2003.0,2.8,0.0,1.0,0.0,0.0,0.36,0.0,0.0,,9.7,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/22ae86f9/Diego-Coppola
+2021-2022,2022,Hellas Verona,Serie A,Fabio Depaoli,ITA,DF,24,1997.0,7.8,1.0,10.0,4.0,40.0,1.28,0.51,0.1,0.25,15.5,0.0,0.0,0.0,0.8,0.8,0.08,0.2,0.2,https://fbref.com/en/players/d97f2e8d/Fabio-Depaoli
+2021-2022,2022,Hellas Verona,Serie A,Federico Ceccherini,ITA,DF,29,1992.0,26.2,1.0,11.0,2.0,18.2,0.42,0.08,0.09,0.5,11.4,0.0,0.0,0.0,1.7,1.7,0.15,-0.7,-0.7,https://fbref.com/en/players/d9624b51/Federico-Ceccherini
+2021-2022,2022,Hellas Verona,Serie A,Filippo Terracciano,ITA,DF,18,2003.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5cbb5ad6/Filippo-Terracciano
+2021-2022,2022,Hellas Verona,Serie A,Giangiacomo Magnani,ITA,DF,25,1995.0,5.9,0.0,5.0,1.0,20.0,0.85,0.17,0.0,0.0,7.8,0.0,0.0,0.0,0.9,0.9,0.18,-0.9,-0.9,https://fbref.com/en/players/cce9f582/Giangiacomo-Magnani
+2021-2022,2022,Hellas Verona,Serie A,Gianluca Caprari,ITA,"MF,FW",28,1993.0,30.4,12.0,65.0,26.0,40.0,2.14,0.85,0.15,0.38,18.8,2.0,2.0,4.0,7.1,5.5,0.09,4.9,4.5,https://fbref.com/en/players/54e53b7e/Gianluca-Caprari
+2021-2022,2022,Hellas Verona,Serie A,Gianluca Frabotta,ITA,"DF,MF",22,1999.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d80b1835/Gianluca-Frabotta
+2021-2022,2022,Hellas Verona,Serie A,Giovanni Simeone,ARG,FW,26,1995.0,29.5,17.0,69.0,32.0,46.4,2.34,1.09,0.25,0.53,14.7,0.0,1.0,0.0,10.3,9.5,0.14,6.7,7.5,https://fbref.com/en/players/343c0d52/Giovanni-Simeone
+2021-2022,2022,Hellas Verona,Serie A,Ivan Ilić,SRB,MF,20,2001.0,28.1,1.0,22.0,5.0,22.7,0.78,0.18,0.05,0.2,19.3,0.0,0.0,2.0,2.4,2.4,0.11,-1.4,-1.4,https://fbref.com/en/players/bb376bed/Ivan-Ilic
+2021-2022,2022,Hellas Verona,Serie A,Ivor Pandur,CRO,GK,21,2000.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/457cb02f/Ivor-Pandur
+2021-2022,2022,Hellas Verona,Serie A,Kevin Lasagna,ITA,"MF,FW",28,1992.0,13.2,2.0,41.0,16.0,39.0,3.12,1.22,0.05,0.13,16.7,0.0,0.0,0.0,3.3,3.3,0.08,-1.3,-1.3,https://fbref.com/en/players/09538fdb/Kevin-Lasagna
+2021-2022,2022,Hellas Verona,Serie A,Koray Günter,GER,DF,26,1994.0,26.8,0.0,6.0,2.0,33.3,0.22,0.07,0.0,0.0,14.0,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/f1f1f238/Koray-Gunter
+2021-2022,2022,Hellas Verona,Serie A,Lorenzo Montipò,ITA,GK,25,1996.0,34.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c1d95617/Lorenzo-Montipo
+2021-2022,2022,Hellas Verona,Serie A,Martin Hongla,CMR,MF,23,1998.0,7.2,1.0,9.0,4.0,44.4,1.24,0.55,0.11,0.25,21.7,0.0,0.0,0.0,1.5,1.5,0.16,-0.5,-0.5,https://fbref.com/en/players/b85bf253/Martin-Hongla
+2021-2022,2022,Hellas Verona,Serie A,Mateusz Praszelik,POL,MF,20,2000.0,0.3,0.0,1.0,0.0,0.0,3.6,0.0,0.0,,24.7,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/ec6773f5/Mateusz-Praszelik
+2021-2022,2022,Hellas Verona,Serie A,Matteo Cancellieri,ITA,"MF,DF",19,2002.0,2.5,1.0,4.0,1.0,25.0,1.59,0.4,0.25,1.0,20.4,0.0,0.0,0.0,0.2,0.1,0.03,0.8,0.9,https://fbref.com/en/players/b6a1cdf9/Matteo-Cancellieri
+2021-2022,2022,Hellas Verona,Serie A,Mattia Zaccagni,ITA,MF,26,1995.0,2.0,2.0,3.0,2.0,66.7,1.5,1.0,0.33,0.5,16.6,1.0,1.0,0.0,1.1,0.3,0.11,0.9,0.7,https://fbref.com/en/players/d85c238b/Mattia-Zaccagni
+2021-2022,2022,Hellas Verona,Serie A,Miguel Veloso,POR,MF,35,1986.0,14.9,0.0,17.0,4.0,23.5,1.14,0.27,0.0,0.0,26.3,0.0,0.0,6.0,0.5,0.5,0.03,-0.5,-0.5,https://fbref.com/en/players/ab1ca213/Miguel-Veloso
+2021-2022,2022,Hellas Verona,Serie A,Nicolò Casale,ITA,DF,23,1998.0,28.7,0.0,10.0,0.0,0.0,0.35,0.0,0.0,,12.9,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/3f5f38fb/Nicolo-Casale
+2021-2022,2022,Hellas Verona,Serie A,Nikola Kalinić,CRO,FW,33,1988.0,4.5,4.0,13.0,4.0,30.8,2.88,0.89,0.31,1.0,9.2,0.0,0.0,0.0,3.2,3.2,0.25,0.8,0.8,https://fbref.com/en/players/d4931a5a/Nikola-Kalinic
+2021-2022,2022,Hellas Verona,Serie A,Panagiotis Retsos,GRE,DF,22,1998.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4bd00a50/Panagiotis-Retsos
+2021-2022,2022,Hellas Verona,Serie A,Paweł Dawidowicz,POL,DF,26,1995.0,13.3,0.0,6.0,0.0,0.0,0.45,0.0,0.0,,9.7,0.0,0.0,0.0,0.5,0.5,0.08,-0.5,-0.5,https://fbref.com/en/players/16bb656a/Pawel-Dawidowicz
+2021-2022,2022,Hellas Verona,Serie A,Samuel Di Carmine,ITA,FW,32,1988.0,0.4,0.0,1.0,0.0,0.0,2.5,0.0,0.0,,16.1,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/ef94dc2f/Samuel-Di-Carmine
+2021-2022,2022,Hellas Verona,Serie A,Yıldırım Mert Çetin,TUR,MF,24,1997.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c730da00/Yildirim-Mert-Cetin
+2021-2022,2022,Inter,Serie A,Aleksandar Kolarov,SRB,DF,35,1985.0,0.5,0.0,1.0,0.0,0.0,2.14,0.0,0.0,,37.8,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/eda40760/Aleksandar-Kolarov
+2021-2022,2022,Inter,Serie A,Alessandro Bastoni,ITA,DF,22,1999.0,25.7,1.0,9.0,2.0,22.2,0.35,0.08,0.11,0.5,20.5,0.0,0.0,0.0,0.3,0.3,0.04,0.7,0.7,https://fbref.com/en/players/75b86fb3/Alessandro-Bastoni
+2021-2022,2022,Inter,Serie A,Alexis Sánchez,CHI,FW,32,1988.0,9.8,5.0,33.0,13.0,39.4,3.37,1.33,0.15,0.38,16.0,0.0,0.0,1.0,4.3,4.3,0.13,0.7,0.7,https://fbref.com/en/players/2c0f8e9e/Alexis-Sanchez
+2021-2022,2022,Inter,Serie A,Andrea Ranocchia,ITA,DF,33,1988.0,3.8,0.0,2.0,1.0,50.0,0.53,0.26,0.0,0.0,7.3,0.0,0.0,0.0,0.5,0.5,0.23,-0.5,-0.5,https://fbref.com/en/players/539230cf/Andrea-Ranocchia
+2021-2022,2022,Inter,Serie A,Arturo Vidal,CHI,MF,34,1987.0,8.2,1.0,18.0,8.0,44.4,2.19,0.97,0.06,0.13,17.2,0.0,0.0,0.0,2.0,2.0,0.11,-1.0,-1.0,https://fbref.com/en/players/67cdbc0e/Arturo-Vidal
+2021-2022,2022,Inter,Serie A,Danilo D'Ambrosio,ITA,DF,32,1988.0,11.1,1.0,14.0,3.0,21.4,1.26,0.27,0.07,0.33,9.5,0.0,0.0,0.0,2.0,2.0,0.15,-1.0,-1.0,https://fbref.com/en/players/44eb9093/Danilo-DAmbrosio
+2021-2022,2022,Inter,Serie A,Denzel Dumfries,NED,DF,25,1996.0,22.5,5.0,38.0,17.0,44.7,1.69,0.75,0.13,0.29,11.3,0.0,0.0,0.0,5.2,5.2,0.14,-0.2,-0.2,https://fbref.com/en/players/481c9ece/Denzel-Dumfries
+2021-2022,2022,Inter,Serie A,Edin Džeko,BIH,FW,35,1986.0,27.4,13.0,87.0,37.0,42.5,3.17,1.35,0.15,0.35,11.2,0.0,0.0,0.0,14.8,14.8,0.17,-1.8,-1.8,https://fbref.com/en/players/3bb7f478/Edin-Dzeko
+2021-2022,2022,Inter,Serie A,Federico Dimarco,ITA,DF,23,1997.0,15.9,2.0,38.0,18.0,47.4,2.39,1.13,0.05,0.11,20.1,0.0,1.0,3.0,3.5,2.7,0.07,-1.5,-0.7,https://fbref.com/en/players/970b8574/Federico-Dimarco
+2021-2022,2022,Inter,Serie A,Felipe Caicedo,ECU,"FW,DF",32,1988.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/93b891d1/Felipe-Caicedo
+2021-2022,2022,Inter,Serie A,Hakan Çalhanoğlu,TUR,MF,27,1994.0,27.6,7.0,62.0,15.0,24.2,2.25,0.54,0.06,0.27,24.3,3.0,3.0,9.0,5.9,3.5,0.06,1.1,0.5,https://fbref.com/en/players/cd0fa27b/Hakan-Calhanoglu
+2021-2022,2022,Inter,Serie A,Ionuț Radu,ROU,GK,24,1997.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/67f649be/Ionut-Radu
+2021-2022,2022,Inter,Serie A,Ivan Perišić,CRO,DF,32,1989.0,31.3,8.0,43.0,16.0,37.2,1.37,0.51,0.16,0.44,15.7,1.0,1.0,0.0,4.3,3.5,0.08,3.7,3.5,https://fbref.com/en/players/6fe90922/Ivan-Perisic
+2021-2022,2022,Inter,Serie A,Joaquín Correa,ARG,FW,26,1994.0,11.4,6.0,35.0,16.0,45.7,3.07,1.4,0.17,0.38,13.0,0.0,0.0,0.0,4.6,4.6,0.13,1.4,1.4,https://fbref.com/en/players/45b9b619/Joaquin-Correa
+2021-2022,2022,Inter,Serie A,Lautaro Martínez,ARG,FW,23,1997.0,25.4,21.0,112.0,47.0,42.0,4.42,1.85,0.16,0.38,13.8,3.0,6.0,0.0,20.9,16.7,0.15,0.1,1.3,https://fbref.com/en/players/f7036e1c/Lautaro-Martinez
+2021-2022,2022,Inter,Serie A,Marcelo Brozović,CRO,MF,28,1992.0,32.6,2.0,32.0,13.0,40.6,0.98,0.4,0.06,0.15,22.3,0.0,0.0,0.0,1.3,1.3,0.04,0.7,0.7,https://fbref.com/en/players/33b8d077/Marcelo-Brozovic
+2021-2022,2022,Inter,Serie A,Martin Satriano,URU,"FW,MF",20,2001.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/86383d0e/Martin-Satriano
+2021-2022,2022,Inter,Serie A,Matteo Darmian,ITA,DF,31,1989.0,16.7,2.0,8.0,4.0,50.0,0.48,0.24,0.25,0.5,17.1,0.0,0.0,0.0,0.7,0.7,0.09,1.3,1.3,https://fbref.com/en/players/96e0490d/Matteo-Darmian
+2021-2022,2022,Inter,Serie A,Mattia Zanotti,ITA,DF,18,2003.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/875d65d1/Mattia-Zanotti
+2021-2022,2022,Inter,Serie A,Matías Vecino,URU,MF,29,1991.0,4.2,1.0,7.0,2.0,28.6,1.67,0.48,0.14,0.5,10.4,0.0,0.0,0.0,1.4,1.4,0.19,-0.4,-0.4,https://fbref.com/en/players/44ac04e9/Matias-Vecino
+2021-2022,2022,Inter,Serie A,Milan Škriniar,SVK,DF,26,1995.0,35.0,3.0,25.0,7.0,28.0,0.71,0.2,0.12,0.43,11.9,0.0,0.0,0.0,3.2,3.2,0.13,-0.2,-0.2,https://fbref.com/en/players/30f5ffa9/Milan-Skriniar
+2021-2022,2022,Inter,Serie A,Nicolò Barella,ITA,MF,24,1997.0,32.4,3.0,68.0,12.0,17.6,2.1,0.37,0.04,0.25,20.5,0.0,0.0,0.0,4.7,4.7,0.07,-1.7,-1.7,https://fbref.com/en/players/6928979a/Nicolo-Barella
+2021-2022,2022,Inter,Serie A,Roberto Gagliardini,ITA,MF,27,1994.0,7.2,2.0,8.0,4.0,50.0,1.11,0.55,0.25,0.5,17.7,0.0,0.0,0.0,0.9,0.9,0.12,1.1,1.1,https://fbref.com/en/players/ce30bfc8/Roberto-Gagliardini
+2021-2022,2022,Inter,Serie A,Robin Gosens,GER,DF,27,1994.0,1.9,0.0,4.0,1.0,25.0,2.13,0.53,0.0,0.0,17.6,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/2d970560/Robin-Gosens
+2021-2022,2022,Inter,Serie A,Samir Handanović,SVN,GK,37,1984.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/74419746/Samir-Handanovic
+2021-2022,2022,Inter,Serie A,Stefan de Vrij,NED,DF,29,1992.0,26.8,0.0,20.0,3.0,15.0,0.75,0.11,0.0,0.0,10.5,0.0,0.0,0.0,2.6,2.6,0.13,-2.6,-2.6,https://fbref.com/en/players/d0d8dd44/Stefan-de-Vrij
+2021-2022,2022,Inter,Serie A,Stefano Sensi,ITA,"MF,FW",25,1995.0,1.9,0.0,3.0,0.0,0.0,1.62,0.0,0.0,,12.3,0.0,0.0,0.0,0.4,0.4,0.13,-0.4,-0.4,https://fbref.com/en/players/b70bde8f/Stefano-Sensi
+2021-2022,2022,Juventus,Serie A,Aaron Ramsey,WAL,MF,30,1990.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ef619b0b/Aaron-Ramsey
+2021-2022,2022,Juventus,Serie A,Adrien Rabiot,FRA,MF,26,1995.0,25.4,0.0,26.0,7.0,26.9,1.02,0.28,0.0,0.0,17.2,0.0,0.0,0.0,2.1,2.1,0.08,-2.1,-2.1,https://fbref.com/en/players/8794e251/Adrien-Rabiot
+2021-2022,2022,Juventus,Serie A,Alex Sandro,BRA,DF,30,1991.0,19.8,0.0,9.0,2.0,22.2,0.46,0.1,0.0,0.0,13.0,0.0,0.0,0.0,0.9,0.9,0.1,-0.9,-0.9,https://fbref.com/en/players/0d82903c/Alex-Sandro
+2021-2022,2022,Juventus,Serie A,Arthur Melo,BRA,MF,24,1996.0,10.7,0.0,2.0,0.0,0.0,0.19,0.0,0.0,,19.5,0.0,0.0,0.0,0.2,0.2,0.1,-0.2,-0.2,https://fbref.com/en/players/48b3dd60/Arthur-Melo
+2021-2022,2022,Juventus,Serie A,Carlo Pinsoglio,ITA,GK,31,1990.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f6a06749/Carlo-Pinsoglio
+2021-2022,2022,Juventus,Serie A,Cristiano Ronaldo,POR,FW,36,1985.0,0.3,0.0,1.0,0.0,0.0,2.9,0.0,0.0,,11.1,0.0,0.0,0.0,0.2,0.2,0.15,-0.2,-0.2,https://fbref.com/en/players/dea698d9/Cristiano-Ronaldo
+2021-2022,2022,Juventus,Serie A,Daniele Rugani,ITA,DF,27,1994.0,9.8,0.0,2.0,0.0,0.0,0.2,0.0,0.0,,8.5,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/14b8fcdf/Daniele-Rugani
+2021-2022,2022,Juventus,Serie A,Danilo,BRA,"DF,MF",30,1991.0,21.0,1.0,13.0,3.0,23.1,0.62,0.14,0.08,0.33,21.1,0.0,0.0,0.0,0.6,0.6,0.05,0.4,0.4,https://fbref.com/en/players/94b2001f/Danilo
+2021-2022,2022,Juventus,Serie A,Dejan Kulusevski,SWE,"FW,MF",21,2000.0,8.6,1.0,18.0,6.0,33.3,2.1,0.7,0.06,0.17,15.1,0.0,0.0,0.0,1.7,1.7,0.1,-0.7,-0.7,https://fbref.com/en/players/df3cda47/Dejan-Kulusevski
+2021-2022,2022,Juventus,Serie A,Denis Zakaria,SUI,MF,24,1996.0,6.6,1.0,9.0,4.0,44.4,1.36,0.6,0.11,0.25,17.8,0.0,0.0,0.0,1.5,1.5,0.16,-0.5,-0.5,https://fbref.com/en/players/384d58d9/Denis-Zakaria
+2021-2022,2022,Juventus,Serie A,Dušan Vlahović,SRB,FW,21,2000.0,12.0,7.0,44.0,19.0,43.2,3.68,1.59,0.16,0.37,14.3,0.0,0.0,1.0,5.2,5.2,0.12,1.8,1.8,https://fbref.com/en/players/79443529/Dusan-Vlahovic
+2021-2022,2022,Juventus,Serie A,Fabio Miretti,ITA,MF,17,2003.0,3.6,0.0,2.0,0.0,0.0,0.56,0.0,0.0,,16.0,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/34693494/Fabio-Miretti
+2021-2022,2022,Juventus,Serie A,Federico Bernardeschi,ITA,"MF,FW",27,1994.0,16.4,1.0,33.0,7.0,21.2,2.01,0.43,0.03,0.14,19.9,0.0,0.0,0.0,1.5,1.5,0.05,-0.5,-0.5,https://fbref.com/en/players/ee93c1a9/Federico-Bernardeschi
+2021-2022,2022,Juventus,Serie A,Federico Chiesa,ITA,"MF,FW",23,1997.0,9.6,2.0,28.0,9.0,32.1,2.92,0.94,0.07,0.22,16.9,0.0,0.0,0.0,2.2,2.2,0.08,-0.2,-0.2,https://fbref.com/en/players/b0f7e36c/Federico-Chiesa
+2021-2022,2022,Juventus,Serie A,Giorgio Chiellini,ITA,DF,36,1984.0,15.0,0.0,4.0,0.0,0.0,0.27,0.0,0.0,,10.8,0.0,0.0,0.0,0.8,0.8,0.2,-0.8,-0.8,https://fbref.com/en/players/e85fb9b8/Giorgio-Chiellini
+2021-2022,2022,Juventus,Serie A,Juan Cuadrado,COL,"DF,MF",33,1988.0,27.6,4.0,36.0,13.0,36.1,1.3,0.47,0.11,0.31,21.4,0.0,0.0,5.0,1.7,1.7,0.05,2.3,2.3,https://fbref.com/en/players/0ab1f153/Juan-Cuadrado
+2021-2022,2022,Juventus,Serie A,Kaio Jorge,BRA,"MF,FW",19,2002.0,1.3,0.0,5.0,1.0,20.0,3.72,0.74,0.0,0.0,11.9,0.0,0.0,0.0,0.7,0.7,0.15,-0.7,-0.7,https://fbref.com/en/players/0cf465f2/Kaio-Jorge
+2021-2022,2022,Juventus,Serie A,Leonardo Bonucci,ITA,DF,34,1987.0,22.3,5.0,14.0,3.0,21.4,0.63,0.13,0.14,0.67,10.7,3.0,3.0,0.0,4.7,2.3,0.17,0.3,-0.3,https://fbref.com/en/players/52ec54d0/Leonardo-Bonucci
+2021-2022,2022,Juventus,Serie A,Luca Pellegrini,ITA,DF,22,1999.0,12.3,0.0,6.0,1.0,16.7,0.49,0.08,0.0,0.0,22.1,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/3b61c9ec/Luca-Pellegrini
+2021-2022,2022,Juventus,Serie A,Manuel Locatelli,ITA,MF,23,1998.0,24.0,3.0,21.0,3.0,14.3,0.87,0.12,0.14,1.0,19.0,0.0,0.0,0.0,2.2,2.2,0.1,0.8,0.8,https://fbref.com/en/players/a8a874f1/Manuel-Locatelli
+2021-2022,2022,Juventus,Serie A,Marley Aké,FRA,"FW,MF",20,2001.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/414e1f69/Marley-Ake
+2021-2022,2022,Juventus,Serie A,Martin Palumbo,NOR,FW,19,2002.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f8d41a8c/Martin-Palumbo
+2021-2022,2022,Juventus,Serie A,Matthijs de Ligt,NED,DF,21,1999.0,29.7,3.0,20.0,10.0,50.0,0.67,0.34,0.15,0.3,13.4,0.0,0.0,0.0,1.6,1.6,0.08,1.4,1.4,https://fbref.com/en/players/d6e53a3a/Matthijs-de-Ligt
+2021-2022,2022,Juventus,Serie A,Mattia De Sciglio,ITA,DF,28,1992.0,13.0,1.0,6.0,2.0,33.3,0.46,0.15,0.17,0.5,23.7,0.0,0.0,0.0,0.2,0.2,0.03,0.8,0.8,https://fbref.com/en/players/ae4e2852/Mattia-De-Sciglio
+2021-2022,2022,Juventus,Serie A,Mattia Perin,ITA,GK,28,1992.0,4.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4c62d0c8/Mattia-Perin
+2021-2022,2022,Juventus,Serie A,Matìas Soulé,ARG,FW,18,2003.0,0.1,0.0,2.0,0.0,0.0,36.0,0.0,0.0,,29.2,0.0,0.0,1.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/c13ddd3e/Matias-Soule
+2021-2022,2022,Juventus,Serie A,Moise Kean,ITA,FW,21,2000.0,12.2,5.0,28.0,10.0,35.7,2.3,0.82,0.18,0.5,11.3,0.0,0.0,0.0,4.9,4.9,0.17,0.1,0.1,https://fbref.com/en/players/3d50bcdb/Moise-Kean
+2021-2022,2022,Juventus,Serie A,Paulo Dybala,ARG,"FW,MF",27,1993.0,22.9,10.0,97.0,36.0,37.1,4.24,1.57,0.09,0.25,23.0,1.0,2.0,10.0,7.6,6.0,0.06,2.4,3.0,https://fbref.com/en/players/e0921a4f/Paulo-Dybala
+2021-2022,2022,Juventus,Serie A,Rodrigo Bentancur,URU,MF,24,1997.0,12.8,0.0,8.0,1.0,12.5,0.62,0.08,0.0,0.0,22.9,0.0,0.0,0.0,0.7,0.7,0.09,-0.7,-0.7,https://fbref.com/en/players/3b8674e6/Rodrigo-Bentancur
+2021-2022,2022,Juventus,Serie A,Weston McKennie,USA,MF,22,1998.0,15.2,3.0,23.0,5.0,21.7,1.51,0.33,0.13,0.6,16.5,0.0,0.0,0.0,2.1,2.1,0.09,0.9,0.9,https://fbref.com/en/players/01c3aff5/Weston-McKennie
+2021-2022,2022,Juventus,Serie A,Wojciech Szczęsny,POL,GK,31,1990.0,33.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/01b8a2b2/Wojciech-Szczesny
+2021-2022,2022,Juventus,Serie A,Álvaro Morata,ESP,FW,28,1992.0,25.6,9.0,60.0,24.0,40.0,2.35,0.94,0.13,0.33,13.1,1.0,1.0,1.0,8.8,8.1,0.13,0.2,-0.1,https://fbref.com/en/players/129af0db/Alvaro-Morata
+2021-2022,2022,Lazio,Serie A,Adam Marušić,MNE,DF,28,1992.0,30.2,1.0,8.0,3.0,37.5,0.26,0.1,0.13,0.33,25.5,0.0,0.0,0.0,0.2,0.2,0.02,0.8,0.8,https://fbref.com/en/players/d4535821/Adam-Marusic
+2021-2022,2022,Lazio,Serie A,Anderson Lima,BRA,MF,21,1999.0,0.7,0.0,1.0,0.0,0.0,1.38,0.0,0.0,,8.8,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/59be3a74/Anderson-Lima
+2021-2022,2022,Lazio,Serie A,Ciro Immobile,ITA,FW,31,1990.0,30.1,27.0,109.0,50.0,45.9,3.62,1.66,0.18,0.4,15.4,7.0,9.0,0.0,21.5,14.3,0.13,5.5,5.7,https://fbref.com/en/players/4431aed2/Ciro-Immobile
+2021-2022,2022,Lazio,Serie A,Danilo Cataldi,ITA,MF,26,1994.0,19.0,1.0,12.0,4.0,33.3,0.63,0.21,0.08,0.25,28.0,0.0,0.0,3.0,0.4,0.4,0.04,0.6,0.6,https://fbref.com/en/players/ba3d3bea/Danilo-Cataldi
+2021-2022,2022,Lazio,Serie A,Denis Vavro,SVK,DF,25,1996.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/08990838/Denis-Vavro
+2021-2022,2022,Lazio,Serie A,Dimitrije Kamenović,SRB,DF,21,2000.0,0.5,0.0,1.0,0.0,0.0,2.0,0.0,0.0,,3.9,0.0,0.0,0.0,0.7,0.7,0.66,-0.7,-0.7,https://fbref.com/en/players/d3e0c826/Dimitrije-Kamenovic
+2021-2022,2022,Lazio,Serie A,Elseid Hysaj,ALB,DF,27,1994.0,22.5,1.0,4.0,2.0,50.0,0.18,0.09,0.25,0.5,23.6,0.0,0.0,0.0,0.8,0.8,0.19,0.2,0.2,https://fbref.com/en/players/2f3452eb/Elseid-Hysaj
+2021-2022,2022,Lazio,Serie A,Felipe Anderson,BRA,FW,28,1993.0,32.1,6.0,44.0,16.0,36.4,1.37,0.5,0.14,0.38,16.4,0.0,0.0,0.0,6.2,6.2,0.14,-0.2,-0.2,https://fbref.com/en/players/9f1893b9/Felipe-Anderson
+2021-2022,2022,Lazio,Serie A,Francesco Acerbi,ITA,DF,33,1988.0,28.2,4.0,15.0,7.0,46.7,0.53,0.25,0.27,0.57,10.8,0.0,0.0,0.0,2.4,2.4,0.16,1.6,1.6,https://fbref.com/en/players/b96b595c/Francesco-Acerbi
+2021-2022,2022,Lazio,Serie A,Gonzalo Escalante,ARG,MF,28,1993.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3f79a1c8/Gonzalo-Escalante
+2021-2022,2022,Lazio,Serie A,Jean-Daniel Akpa-Akpro,CIV,MF,28,1992.0,3.5,0.0,3.0,0.0,0.0,0.86,0.0,0.0,,18.6,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/fdf4b948/Jean-Daniel-Akpa-Akpro
+2021-2022,2022,Lazio,Serie A,Jovane Cabral,CPV,FW,23,1998.0,2.1,1.0,6.0,1.0,16.7,2.84,0.47,0.17,1.0,14.0,0.0,0.0,0.0,1.0,1.0,0.17,0.0,0.0,https://fbref.com/en/players/e34e086c/Jovane-Cabral
+2021-2022,2022,Lazio,Serie A,Lucas Leiva,BRA,MF,34,1987.0,18.9,0.0,3.0,0.0,0.0,0.16,0.0,0.0,,23.8,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/4c78b5ed/Lucas-Leiva
+2021-2022,2022,Lazio,Serie A,Luis Alberto,ESP,MF,28,1992.0,26.1,5.0,47.0,16.0,34.0,1.8,0.61,0.11,0.31,21.0,0.0,0.0,2.0,3.3,3.3,0.07,1.7,1.7,https://fbref.com/en/players/5294a83f/Luis-Alberto
+2021-2022,2022,Lazio,Serie A,Luiz Felipe,ITA,DF,24,1997.0,27.7,0.0,5.0,1.0,20.0,0.18,0.04,0.0,0.0,13.6,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/15d0c248/Luiz-Felipe
+2021-2022,2022,Lazio,Serie A,Luka Romero,ARG,FW,16,2004.0,0.9,0.0,1.0,1.0,100.0,1.07,1.07,0.0,0.0,29.3,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/ca6edaa0/Luka-Romero
+2021-2022,2022,Lazio,Serie A,Manuel Lazzari,ITA,DF,27,1993.0,18.5,3.0,12.0,6.0,50.0,0.65,0.32,0.25,0.5,21.2,0.0,0.0,0.0,0.8,0.8,0.06,2.2,2.2,https://fbref.com/en/players/02caf6e0/Manuel-Lazzari
+2021-2022,2022,Lazio,Serie A,Mattia Zaccagni,ITA,FW,26,1995.0,20.8,4.0,33.0,10.0,30.3,1.58,0.48,0.12,0.4,15.3,0.0,0.0,0.0,3.2,3.2,0.1,0.8,0.8,https://fbref.com/en/players/d85c238b/Mattia-Zaccagni
+2021-2022,2022,Lazio,Serie A,Patric,ESP,DF,28,1993.0,18.3,1.0,6.0,2.0,33.3,0.33,0.11,0.17,0.5,9.2,0.0,0.0,0.0,0.9,0.9,0.14,0.1,0.1,https://fbref.com/en/players/f7223718/Patric
+2021-2022,2022,Lazio,Serie A,Pedro,ESP,FW,34,1987.0,22.6,9.0,36.0,20.0,55.6,1.59,0.89,0.25,0.45,17.1,0.0,0.0,0.0,4.7,4.7,0.13,4.3,4.3,https://fbref.com/en/players/3ca7254a/Pedro
+2021-2022,2022,Lazio,Serie A,Pepe Reina,ESP,GK,38,1982.0,15.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e358587b/Pepe-Reina
+2021-2022,2022,Lazio,Serie A,Raúl Moro,ESP,FW,18,2002.0,2.2,0.0,2.0,1.0,50.0,0.9,0.45,0.0,0.0,13.6,0.0,0.0,0.0,0.5,0.5,0.23,-0.5,-0.5,https://fbref.com/en/players/919dd4b1/Raul-Moro
+2021-2022,2022,Lazio,Serie A,Sergej Milinković-Savić,SRB,MF,26,1995.0,34.4,11.0,75.0,31.0,41.3,2.18,0.9,0.15,0.35,17.5,0.0,0.0,7.0,7.3,7.3,0.1,3.7,3.7,https://fbref.com/en/players/4e6dbac4/Sergej-Milinkovic-Savic
+2021-2022,2022,Lazio,Serie A,Thomas Strakosha,ALB,GK,26,1995.0,23.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/339fe0e8/Thomas-Strakosha
+2021-2022,2022,Lazio,Serie A,Toma Bašić,CRO,MF,24,1996.0,10.9,0.0,16.0,11.0,68.8,1.47,1.01,0.0,0.0,21.8,0.0,0.0,2.0,1.6,1.6,0.12,-1.6,-1.6,https://fbref.com/en/players/80556f08/Toma-Basic
+2021-2022,2022,Lazio,Serie A,Vedat Muriqi,KVX,FW,27,1994.0,2.4,0.0,4.0,2.0,50.0,1.67,0.84,0.0,0.0,15.5,0.0,0.0,0.0,0.4,0.4,0.1,-0.4,-0.4,https://fbref.com/en/players/0cadc46d/Vedat-Muriqi
+2021-2022,2022,Lazio,Serie A,Ștefan Radu,ROU,DF,34,1986.0,6.2,0.0,2.0,1.0,50.0,0.32,0.16,0.0,0.0,24.7,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/53de807a/Stefan-Radu
+2021-2022,2022,Milan,Serie A,Alessandro Florenzi,ITA,"DF,FW",30,1991.0,12.8,2.0,22.0,6.0,27.3,1.72,0.47,0.09,0.33,23.7,0.0,0.0,2.0,0.7,0.7,0.03,1.3,1.3,https://fbref.com/en/players/e288d4b3/Alessandro-Florenzi
+2021-2022,2022,Milan,Serie A,Alessio Romagnoli,ITA,DF,26,1995.0,15.7,1.0,12.0,5.0,41.7,0.77,0.32,0.08,0.2,14.2,0.0,0.0,0.0,0.6,0.6,0.05,0.4,0.4,https://fbref.com/en/players/3ead85f9/Alessio-Romagnoli
+2021-2022,2022,Milan,Serie A,Alexis Saelemaekers,BEL,FW,22,1999.0,20.7,1.0,39.0,12.0,30.8,1.88,0.58,0.03,0.08,20.7,0.0,0.0,0.0,2.9,2.9,0.07,-1.9,-1.9,https://fbref.com/en/players/ee251371/Alexis-Saelemaekers
+2021-2022,2022,Milan,Serie A,Andrea Conti,ITA,DF,27,1994.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8fef5412/Andrea-Conti
+2021-2022,2022,Milan,Serie A,Ante Rebić,CRO,FW,27,1993.0,9.9,2.0,30.0,6.0,20.0,3.03,0.61,0.07,0.33,16.4,0.0,0.0,0.0,2.4,2.4,0.08,-0.4,-0.4,https://fbref.com/en/players/536cebe5/Ante-Rebic
+2021-2022,2022,Milan,Serie A,Brahim Díaz,ESP,MF,21,1999.0,20.6,3.0,30.0,6.0,20.0,1.46,0.29,0.1,0.5,17.0,0.0,0.0,0.0,4.1,4.1,0.14,-1.1,-1.1,https://fbref.com/en/players/407feb71/Brahim-Diaz
+2021-2022,2022,Milan,Serie A,Ciprian Tătărușanu,ROU,GK,35,1986.0,6.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b056e3da/Ciprian-Tatarusanu
+2021-2022,2022,Milan,Serie A,Daniel Maldini,ITA,MF,19,2001.0,1.6,1.0,3.0,1.0,33.3,1.82,0.61,0.33,1.0,13.4,0.0,0.0,0.0,0.4,0.4,0.14,0.6,0.6,https://fbref.com/en/players/801831fe/Daniel-Maldini
+2021-2022,2022,Milan,Serie A,Davide Calabria,ITA,DF,24,1996.0,23.5,2.0,36.0,8.0,22.2,1.53,0.34,0.06,0.25,20.6,0.0,0.0,0.0,3.8,3.8,0.11,-1.8,-1.8,https://fbref.com/en/players/2146785a/Davide-Calabria
+2021-2022,2022,Milan,Serie A,Fikayo Tomori,ENG,DF,23,1997.0,30.2,0.0,12.0,3.0,25.0,0.4,0.1,0.0,0.0,11.7,0.0,0.0,0.0,1.1,1.1,0.1,-1.1,-1.1,https://fbref.com/en/players/7edfbb8a/Fikayo-Tomori
+2021-2022,2022,Milan,Serie A,Fodé Ballo-Touré,SEN,DF,24,1997.0,5.0,0.0,2.0,1.0,50.0,0.4,0.2,0.0,0.0,14.9,0.0,0.0,0.0,0.3,0.3,0.14,-0.3,-0.3,https://fbref.com/en/players/f449640d/Fode-Ballo-Toure
+2021-2022,2022,Milan,Serie A,Franck Kessié,CIV,MF,24,1996.0,25.6,6.0,31.0,8.0,25.8,1.21,0.31,0.13,0.5,19.2,2.0,3.0,0.0,4.4,2.0,0.07,1.6,2.0,https://fbref.com/en/players/05e19d6a/Franck-Kessie
+2021-2022,2022,Milan,Serie A,Ismaël Bennacer,ALG,MF,23,1997.0,16.9,2.0,16.0,6.0,37.5,0.94,0.35,0.13,0.33,23.9,0.0,0.0,2.0,0.7,0.7,0.04,1.3,1.3,https://fbref.com/en/players/db092d3b/Ismael-Bennacer
+2021-2022,2022,Milan,Serie A,Junior Messias,BRA,"FW,MF",30,1991.0,15.9,5.0,44.0,17.0,38.6,2.77,1.07,0.11,0.29,18.0,0.0,0.0,0.0,3.5,3.5,0.08,1.5,1.5,https://fbref.com/en/players/f49c4ae9/Junior-Messias
+2021-2022,2022,Milan,Serie A,Luca Stanga,ITA,DF,19,2002.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2967bcd0/Luca-Stanga
+2021-2022,2022,Milan,Serie A,Matteo Gabbia,ITA,DF,21,1999.0,6.0,0.0,1.0,0.0,0.0,0.17,0.0,0.0,,5.8,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/c235e803/Matteo-Gabbia
+2021-2022,2022,Milan,Serie A,Mike Maignan,FRA,GK,26,1995.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fcb38f57/Mike-Maignan
+2021-2022,2022,Milan,Serie A,Olivier Giroud,FRA,FW,34,1986.0,21.0,11.0,61.0,22.0,36.1,2.9,1.05,0.15,0.41,11.9,2.0,2.0,2.0,9.8,8.3,0.14,1.2,0.7,https://fbref.com/en/players/16ceb862/Olivier-Giroud
+2021-2022,2022,Milan,Serie A,Pierre Kalulu,FRA,DF,21,2000.0,21.6,1.0,5.0,2.0,40.0,0.23,0.09,0.2,0.5,21.8,0.0,0.0,0.0,0.3,0.3,0.07,0.7,0.7,https://fbref.com/en/players/85f7d1be/Pierre-Kalulu
+2021-2022,2022,Milan,Serie A,Pietro Pellegri,ITA,FW,20,2001.0,1.5,0.0,3.0,1.0,33.3,2.06,0.69,0.0,0.0,16.5,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/a44d3a3c/Pietro-Pellegri
+2021-2022,2022,Milan,Serie A,Rade Krunić,BIH,"MF,FW",27,1993.0,15.7,0.0,10.0,2.0,20.0,0.64,0.13,0.0,0.0,16.2,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/817c6964/Rade-Krunic
+2021-2022,2022,Milan,Serie A,Rafael Leão,POR,FW,22,1999.0,28.9,11.0,97.0,38.0,39.2,3.35,1.31,0.11,0.29,19.0,0.0,0.0,0.0,8.8,8.8,0.09,2.2,2.2,https://fbref.com/en/players/20730eae/Rafael-Leao
+2021-2022,2022,Milan,Serie A,Samu Castillejo,ESP,"FW,MF",26,1995.0,1.4,0.0,2.0,0.0,0.0,1.44,0.0,0.0,,14.4,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/130a7a3f/Samu-Castillejo
+2021-2022,2022,Milan,Serie A,Sandro Tonali,ITA,MF,21,2000.0,28.9,5.0,37.0,11.0,29.7,1.28,0.38,0.14,0.45,23.0,0.0,0.0,4.0,4.1,4.1,0.11,0.9,0.9,https://fbref.com/en/players/0db169ae/Sandro-Tonali
+2021-2022,2022,Milan,Serie A,Simon Kjær,DEN,DF,32,1989.0,8.9,0.0,5.0,1.0,20.0,0.56,0.11,0.0,0.0,9.2,0.0,0.0,0.0,0.5,0.5,0.09,-0.5,-0.5,https://fbref.com/en/players/8b8a56ce/Simon-Kjaer
+2021-2022,2022,Milan,Serie A,Theo Hernández,FRA,DF,23,1997.0,30.1,5.0,40.0,13.0,32.5,1.33,0.43,0.1,0.31,24.5,1.0,2.0,8.0,3.7,2.8,0.07,1.3,1.2,https://fbref.com/en/players/d4c9725f/Theo-Hernandez
+2021-2022,2022,Milan,Serie A,Tiemoué Bakayoko,FRA,MF,26,1994.0,5.6,0.0,4.0,0.0,0.0,0.72,0.0,0.0,,21.0,0.0,0.0,0.0,0.3,0.3,0.07,-0.3,-0.3,https://fbref.com/en/players/59bf127b/Tiemoue-Bakayoko
+2021-2022,2022,Milan,Serie A,Zlatan Ibrahimović,SWE,FW,39,1981.0,11.3,8.0,50.0,18.0,36.0,4.43,1.59,0.16,0.44,15.2,0.0,1.0,5.0,7.2,6.4,0.13,0.8,1.6,https://fbref.com/en/players/4cde5509/Zlatan-Ibrahimovic
+2021-2022,2022,Napoli,Serie A,Adam Ounas,ALG,"MF,FW",24,1996.0,3.6,0.0,13.0,2.0,15.4,3.59,0.55,0.0,0.0,18.7,0.0,0.0,0.0,0.7,0.7,0.05,-0.7,-0.7,https://fbref.com/en/players/ed90babd/Adam-Ounas
+2021-2022,2022,Napoli,Serie A,Alessandro Zanoli,ITA,DF,20,2000.0,5.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3b12b11f/Alessandro-Zanoli
+2021-2022,2022,Napoli,Serie A,Alex Meret,ITA,GK,24,1997.0,6.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9413b19f/Alex-Meret
+2021-2022,2022,Napoli,Serie A,Amir Rrahmani,KVX,DF,27,1994.0,32.5,4.0,22.0,9.0,40.9,0.68,0.28,0.18,0.44,9.4,0.0,0.0,0.0,4.0,4.0,0.18,0.0,0.0,https://fbref.com/en/players/4b3e1a38/Amir-Rrahmani
+2021-2022,2022,Napoli,Serie A,Andre-Frank Zambo Anguissa,CMR,MF,25,1995.0,21.4,0.0,20.0,3.0,15.0,0.93,0.14,0.0,0.0,21.1,0.0,0.0,0.0,1.1,1.1,0.06,-1.1,-1.1,https://fbref.com/en/players/6bb2c084/Andre-Frank-Zambo-Anguissa
+2021-2022,2022,Napoli,Serie A,Andrea Petagna,ITA,FW,26,1995.0,6.5,3.0,13.0,6.0,46.2,2.0,0.92,0.23,0.5,13.7,0.0,0.0,0.0,1.6,1.6,0.13,1.4,1.4,https://fbref.com/en/players/03f946ed/Andrea-Petagna
+2021-2022,2022,Napoli,Serie A,Axel Tuanzebe,ENG,DF,23,1997.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2baec6ce/Axel-Tuanzebe
+2021-2022,2022,Napoli,Serie A,David Ospina,COL,GK,32,1988.0,31.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/82b1198a/David-Ospina
+2021-2022,2022,Napoli,Serie A,Davide Marfella,ITA,GK,21,1999.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/880fcdbb/Davide-Marfella
+2021-2022,2022,Napoli,Serie A,Diego Demme,GER,MF,29,1991.0,7.7,1.0,2.0,1.0,50.0,0.26,0.13,0.5,1.0,13.3,0.0,0.0,0.0,0.7,0.7,0.34,0.3,0.3,https://fbref.com/en/players/dc3fa3b5/Diego-Demme
+2021-2022,2022,Napoli,Serie A,Dries Mertens,BEL,"FW,MF",34,1987.0,15.4,11.0,44.0,19.0,43.2,2.86,1.24,0.23,0.53,18.4,1.0,1.0,4.0,4.3,3.6,0.08,6.7,6.4,https://fbref.com/en/players/89b2c8a9/Dries-Mertens
+2021-2022,2022,Napoli,Serie A,Elif Elmas,MKD,"FW,MF",21,1999.0,18.0,3.0,33.0,11.0,33.3,1.83,0.61,0.09,0.27,18.3,0.0,0.0,0.0,2.3,2.3,0.07,0.7,0.7,https://fbref.com/en/players/cf007308/Elif-Elmas
+2021-2022,2022,Napoli,Serie A,Fabián Ruiz Peña,ESP,MF,25,1996.0,26.5,7.0,40.0,13.0,32.5,1.51,0.49,0.18,0.54,23.7,0.0,0.0,0.0,1.6,1.6,0.04,5.4,5.4,https://fbref.com/en/players/c0c7ff58/Fabian-Ruiz-Pena
+2021-2022,2022,Napoli,Serie A,Faouzi Ghoulam,ALG,DF,30,1991.0,3.7,0.0,3.0,1.0,33.3,0.81,0.27,0.0,0.0,28.2,0.0,0.0,2.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/c5adc293/Faouzi-Ghoulam
+2021-2022,2022,Napoli,Serie A,Gianluca Gaetano,ITA,MF,21,2000.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3b387cc7/Gianluca-Gaetano
+2021-2022,2022,Napoli,Serie A,Giovanni Di Lorenzo,ITA,DF,27,1993.0,31.9,1.0,19.0,4.0,21.1,0.6,0.13,0.05,0.25,11.9,0.0,0.0,0.0,1.1,1.1,0.06,-0.1,-0.1,https://fbref.com/en/players/230a2fac/Giovanni-Di-Lorenzo
+2021-2022,2022,Napoli,Serie A,Hirving Lozano,MEX,FW,26,1995.0,17.9,5.0,50.0,19.0,38.0,2.79,1.06,0.1,0.26,16.9,0.0,0.0,0.0,5.9,5.7,0.11,-0.9,-0.7,https://fbref.com/en/players/a69e4806/Hirving-Lozano
+2021-2022,2022,Napoli,Serie A,Juan Jesus,BRA,DF,30,1991.0,14.2,1.0,4.0,1.0,25.0,0.28,0.07,0.25,1.0,10.0,0.0,0.0,0.0,0.3,0.3,0.08,0.7,0.7,https://fbref.com/en/players/79083382/Juan-Jesus
+2021-2022,2022,Napoli,Serie A,Kalidou Koulibaly,SEN,DF,30,1991.0,26.7,3.0,10.0,7.0,70.0,0.37,0.26,0.3,0.43,14.9,0.0,0.0,0.0,1.3,1.3,0.13,1.7,1.7,https://fbref.com/en/players/da974c7b/Kalidou-Koulibaly
+2021-2022,2022,Napoli,Serie A,Kostas Manolas,GRE,DF,30,1991.0,3.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c707411f/Kostas-Manolas
+2021-2022,2022,Napoli,Serie A,Kévin Malcuit,MAR,"DF,MF",30,1991.0,3.2,0.0,1.0,0.0,0.0,0.31,0.0,0.0,,16.4,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/d6a889ea/Kevin-Malcuit
+2021-2022,2022,Napoli,Serie A,Lorenzo Insigne,ITA,FW,30,1991.0,25.4,11.0,81.0,24.0,29.6,3.18,0.94,0.02,0.08,22.8,9.0,13.0,12.0,15.3,4.9,0.06,-4.3,-2.9,https://fbref.com/en/players/2f557579/Lorenzo-Insigne
+2021-2022,2022,Napoli,Serie A,Matteo Politano,ITA,FW,27,1993.0,18.3,3.0,42.0,11.0,26.2,2.29,0.6,0.07,0.27,19.0,0.0,0.0,1.0,2.6,2.6,0.06,0.4,0.4,https://fbref.com/en/players/5e861944/Matteo-Politano
+2021-2022,2022,Napoli,Serie A,Mário Rui,POR,DF,30,1991.0,33.2,0.0,32.0,10.0,31.3,0.96,0.3,0.0,0.0,20.3,0.0,0.0,5.0,1.6,1.6,0.05,-1.6,-1.6,https://fbref.com/en/players/0b5a292a/Mario-Rui
+2021-2022,2022,Napoli,Serie A,Piotr Zieliński,POL,MF,27,1994.0,23.2,6.0,43.0,15.0,34.9,1.86,0.65,0.14,0.4,20.0,0.0,0.0,1.0,3.4,3.4,0.08,2.6,2.6,https://fbref.com/en/players/a5296e55/Piotr-Zielinski
+2021-2022,2022,Napoli,Serie A,Stanislav Lobotka,SVK,MF,26,1994.0,18.7,1.0,2.0,1.0,50.0,0.11,0.05,0.5,1.0,25.5,0.0,0.0,0.0,0.1,0.1,0.06,0.9,0.9,https://fbref.com/en/players/e1cbb531/Stanislav-Lobotka
+2021-2022,2022,Napoli,Serie A,Victor Osimhen,NGA,FW,22,1998.0,22.0,14.0,91.0,29.0,31.9,4.13,1.32,0.15,0.48,14.2,0.0,0.0,0.0,10.5,10.5,0.12,3.5,3.5,https://fbref.com/en/players/8c90fd7a/Victor-Osimhen
+2021-2022,2022,Roma,Serie A,Ainsley Maitland-Niles,ENG,DF,23,1997.0,5.4,0.0,3.0,2.0,66.7,0.55,0.37,0.0,0.0,18.5,0.0,0.0,0.0,0.3,0.3,0.09,-0.3,-0.3,https://fbref.com/en/players/e3a5814e/Ainsley-Maitland-Niles
+2021-2022,2022,Roma,Serie A,Amadou Diawara,GUI,MF,24,1997.0,1.9,0.0,1.0,0.0,0.0,0.53,0.0,0.0,,25.5,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/bf309d24/Amadou-Diawara
+2021-2022,2022,Roma,Serie A,Borja Mayoral,ESP,"FW,DF",24,1997.0,1.1,0.0,1.0,0.0,0.0,0.94,0.0,0.0,,14.3,0.0,0.0,0.0,0.3,0.3,0.31,-0.3,-0.3,https://fbref.com/en/players/64e8ed6d/Borja-Mayoral
+2021-2022,2022,Roma,Serie A,Bryan Cristante,ITA,MF,26,1995.0,29.8,2.0,40.0,5.0,12.5,1.34,0.17,0.05,0.4,17.0,0.0,0.0,0.0,2.2,2.2,0.06,-0.2,-0.2,https://fbref.com/en/players/16657b95/Bryan-Cristante
+2021-2022,2022,Roma,Serie A,Bryan Reynolds,USA,DF,20,2001.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2306bf5c/Bryan-Reynolds
+2021-2022,2022,Roma,Serie A,Carles Pérez,ESP,"MF,FW",23,1998.0,6.2,1.0,27.0,8.0,29.6,4.39,1.3,0.04,0.13,21.8,0.0,0.0,1.0,1.5,1.5,0.06,-0.5,-0.5,https://fbref.com/en/players/a8f21b9f/Carles-Perez
+2021-2022,2022,Roma,Serie A,Chris Smalling,ENG,DF,31,1989.0,23.2,3.0,10.0,3.0,30.0,0.43,0.13,0.3,1.0,8.1,0.0,0.0,0.0,2.4,2.4,0.24,0.6,0.6,https://fbref.com/en/players/b6964eb6/Chris-Smalling
+2021-2022,2022,Roma,Serie A,Cristian Volpato,ITA,"FW,MF",17,2003.0,0.4,1.0,1.0,1.0,100.0,2.37,2.37,1.0,1.0,16.2,0.0,0.0,0.0,0.1,0.1,0.1,0.9,0.9,https://fbref.com/en/players/72f87f25/Cristian-Volpato
+2021-2022,2022,Roma,Serie A,Dimitrios Keramitsis,GRE,MF,17,2004.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6f30a1d5/Dimitrios-Keramitsis
+2021-2022,2022,Roma,Serie A,Ebrima Darboe,GAM,MF,20,2001.0,0.7,0.0,1.0,0.0,0.0,1.43,0.0,0.0,,18.8,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/cf043a33/Ebrima-Darboe
+2021-2022,2022,Roma,Serie A,Edoardo Bove,ITA,"MF,DF",19,2002.0,0.8,1.0,1.0,1.0,100.0,1.32,1.32,1.0,1.0,16.4,0.0,0.0,0.0,0.0,0.0,0.02,1.0,1.0,https://fbref.com/en/players/ae94a6c5/Edoardo-Bove
+2021-2022,2022,Roma,Serie A,Eldor Shomurodov,UZB,"FW,MF",26,1995.0,8.7,3.0,31.0,11.0,35.5,3.56,1.26,0.1,0.27,12.3,0.0,0.0,0.0,4.3,4.3,0.14,-1.3,-1.3,https://fbref.com/en/players/57469b2d/Eldor-Shomurodov
+2021-2022,2022,Roma,Serie A,Felix Afena-Gyan,GHA,"FW,MF",18,2003.0,7.4,2.0,17.0,7.0,41.2,2.29,0.94,0.12,0.29,16.1,0.0,0.0,0.0,1.7,1.7,0.1,0.3,0.3,https://fbref.com/en/players/0154d290/Felix-Afena-Gyan
+2021-2022,2022,Roma,Serie A,Gianluca Mancini,ITA,DF,25,1996.0,32.0,0.0,24.0,6.0,25.0,0.75,0.19,0.0,0.0,11.2,0.0,0.0,0.0,2.4,2.3,0.1,-2.4,-2.3,https://fbref.com/en/players/5aa53281/Gianluca-Mancini
+2021-2022,2022,Roma,Serie A,Henrikh Mkhitaryan,ARM,"MF,FW",32,1989.0,27.7,5.0,55.0,16.0,29.1,1.98,0.58,0.09,0.31,21.5,0.0,0.0,0.0,3.9,3.9,0.07,1.1,1.1,https://fbref.com/en/players/dd0daf32/Henrikh-Mkhitaryan
+2021-2022,2022,Roma,Serie A,Jordan Veretout,FRA,MF,28,1993.0,25.8,4.0,27.0,8.0,29.6,1.05,0.31,0.11,0.38,22.0,1.0,2.0,3.0,4.6,3.1,0.11,-0.6,-0.1,https://fbref.com/en/players/4a56052c/Jordan-Veretout
+2021-2022,2022,Roma,Serie A,Leonardo Spinazzola,ITA,DF,28,1993.0,1.4,0.0,2.0,0.0,0.0,1.42,0.0,0.0,,25.0,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/3626daea/Leonardo-Spinazzola
+2021-2022,2022,Roma,Serie A,Lorenzo Pellegrini,ITA,MF,25,1996.0,25.4,9.0,89.0,28.0,31.5,3.5,1.1,0.08,0.25,19.8,2.0,3.0,11.0,8.9,6.4,0.07,0.1,0.6,https://fbref.com/en/players/4a5a45c7/Lorenzo-Pellegrini
+2021-2022,2022,Roma,Serie A,Marash Kumbulla,ALB,DF,21,2000.0,11.4,0.0,7.0,3.0,42.9,0.61,0.26,0.0,0.0,6.7,0.0,0.0,0.0,0.8,0.8,0.12,-0.8,-0.8,https://fbref.com/en/players/a40819d9/Marash-Kumbulla
+2021-2022,2022,Roma,Serie A,Matías Viña,URU,"DF,FW",23,1997.0,17.4,0.0,12.0,3.0,25.0,0.69,0.17,0.0,0.0,17.9,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/08eb3b58/Matias-Vina
+2021-2022,2022,Roma,Serie A,Nicola Zalewski,POL,DF,19,2002.0,8.8,0.0,9.0,4.0,44.4,1.02,0.45,0.0,0.0,23.5,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/45191c29/Nicola-Zalewski
+2021-2022,2022,Roma,Serie A,Nicolò Zaniolo,ITA,"FW,MF",22,1999.0,21.9,2.0,70.0,20.0,28.6,3.2,0.91,0.03,0.1,18.5,0.0,0.0,0.0,5.6,5.6,0.08,-3.6,-3.6,https://fbref.com/en/players/9907b1c8/Nicolo-Zaniolo
+2021-2022,2022,Roma,Serie A,Riccardo Calafiori,ITA,DF,19,2002.0,1.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/aded8e6f/Riccardo-Calafiori
+2021-2022,2022,Roma,Serie A,Rick Karsdorp,NED,"DF,FW",26,1995.0,32.0,0.0,2.0,1.0,50.0,0.06,0.03,0.0,0.0,25.7,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/9f84febe/Rick-Karsdorp
+2021-2022,2022,Roma,Serie A,Roger Ibanez,BRA,DF,22,1998.0,32.1,3.0,20.0,5.0,25.0,0.62,0.16,0.15,0.6,8.9,0.0,0.0,0.0,2.0,2.0,0.1,1.0,1.0,https://fbref.com/en/players/82efe6fa/Roger-Ibanez
+2021-2022,2022,Roma,Serie A,Rui Patrício,POR,GK,33,1988.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/79b0d6a0/Rui-Patricio
+2021-2022,2022,Roma,Serie A,Stephan El Shaarawy,ITA,"FW,DF",28,1992.0,11.7,3.0,39.0,12.0,30.8,3.33,1.02,0.08,0.25,19.3,0.0,0.0,1.0,2.7,2.7,0.07,0.3,0.3,https://fbref.com/en/players/d3aaad90/Stephan-El-Shaarawy
+2021-2022,2022,Roma,Serie A,Sérgio Oliveira,POR,MF,29,1992.0,9.9,2.0,11.0,5.0,45.5,1.11,0.5,0.09,0.2,25.2,1.0,1.0,2.0,1.3,0.5,0.05,0.7,0.5,https://fbref.com/en/players/947e036f/Sergio-Oliveira
+2021-2022,2022,Roma,Serie A,Tammy Abraham,ENG,FW,23,1997.0,34.3,17.0,92.0,35.0,38.0,2.68,1.02,0.15,0.4,12.9,3.0,3.0,3.0,20.7,18.4,0.2,-3.7,-4.4,https://fbref.com/en/players/f586779e/Tammy-Abraham
+2021-2022,2022,Salernitana,Serie A,Alessandro Russo,ITA,MF,17,2003.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7152082d/Alessandro-Russo
+2021-2022,2022,Salernitana,Serie A,Andrea Schiavone,ITA,MF,28,1993.0,6.3,1.0,2.0,1.0,50.0,0.32,0.16,0.5,1.0,12.4,0.0,0.0,0.0,0.2,0.2,0.08,0.8,0.8,https://fbref.com/en/players/4b55eb4d/Andrea-Schiavone
+2021-2022,2022,Salernitana,Serie A,Andrei Motoc,ROU,DF,19,2002.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,24.2,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/b64073a0/Andrei-Motoc
+2021-2022,2022,Salernitana,Serie A,Cedric Gondo,CIV,FW,24,1996.0,7.8,1.0,19.0,8.0,42.1,2.45,1.03,0.05,0.13,15.8,0.0,0.0,0.0,1.7,1.7,0.09,-0.7,-0.7,https://fbref.com/en/players/ff37d2ef/Cedric-Gondo
+2021-2022,2022,Salernitana,Serie A,Diego Perotti,ARG,"MF,FW",33,1988.0,3.2,0.0,9.0,2.0,22.2,2.82,0.63,0.0,0.0,17.7,0.0,1.0,1.0,1.4,0.6,0.07,-1.4,-0.6,https://fbref.com/en/players/a40d5a0c/Diego-Perotti
+2021-2022,2022,Salernitana,Serie A,Edoardo Vergani,ITA,"FW,MF",20,2001.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2873973b/Edoardo-Vergani
+2021-2022,2022,Salernitana,Serie A,Emil Bohinen,NOR,MF,22,1999.0,7.8,0.0,4.0,3.0,75.0,0.52,0.39,0.0,0.0,22.7,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/c83c203f/Emil-Bohinen
+2021-2022,2022,Salernitana,Serie A,Federico Bonazzoli,ITA,"FW,MF",24,1997.0,20.7,10.0,55.0,20.0,36.4,2.65,0.96,0.15,0.4,17.8,2.0,2.0,1.0,7.5,5.9,0.11,2.5,2.1,https://fbref.com/en/players/bf57eaab/Federico-Bonazzoli
+2021-2022,2022,Salernitana,Serie A,Federico Fazio,ARG,DF,34,1987.0,15.9,1.0,16.0,3.0,18.8,1.0,0.19,0.06,0.33,12.5,0.0,0.0,0.0,1.5,1.5,0.09,-0.5,-0.5,https://fbref.com/en/players/4e358a2d/Federico-Fazio
+2021-2022,2022,Salernitana,Serie A,Filippo Delli Carri,ITA,DF,22,1999.0,3.7,0.0,4.0,2.0,50.0,1.08,0.54,0.0,0.0,13.9,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/d2e8fd9b/Filippo-Delli-Carri
+2021-2022,2022,Salernitana,Serie A,Francesco Di Tacchio,ITA,MF,31,1990.0,13.9,0.0,14.0,1.0,7.1,1.0,0.07,0.0,0.0,25.1,0.0,0.0,1.0,0.4,0.4,0.03,-0.4,-0.4,https://fbref.com/en/players/b5c3ff9f/Francesco-Di-Tacchio
+2021-2022,2022,Salernitana,Serie A,Franck Ribéry,FRA,"MF,FW",38,1983.0,15.8,0.0,12.0,2.0,16.7,0.76,0.13,0.0,0.0,18.4,0.0,0.0,2.0,0.9,0.9,0.07,-0.9,-0.9,https://fbref.com/en/players/f61c7c4e/Franck-Ribery
+2021-2022,2022,Salernitana,Serie A,Freddie Veseli,ALB,DF,28,1992.0,6.6,0.0,1.0,0.0,0.0,0.15,0.0,0.0,,24.0,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/d541e703/Freddie-Veseli
+2021-2022,2022,Salernitana,Serie A,Grigoris Kastanos,CYP,"MF,FW",23,1998.0,15.0,1.0,28.0,8.0,28.6,1.87,0.53,0.04,0.13,22.7,0.0,0.0,3.0,1.2,1.2,0.04,-0.2,-0.2,https://fbref.com/en/players/2a82aa85/Grigoris-Kastanos
+2021-2022,2022,Salernitana,Serie A,Ivan Radovanović,SRB,"DF,MF",32,1988.0,11.7,1.0,18.0,5.0,27.8,1.54,0.43,0.06,0.2,23.3,0.0,0.0,1.0,1.0,1.0,0.05,0.0,0.0,https://fbref.com/en/players/023937a9/Ivan-Radovanovic
+2021-2022,2022,Salernitana,Serie A,Joel Obi,NGA,"MF,DF",30,1991.0,12.7,0.0,10.0,2.0,20.0,0.79,0.16,0.0,0.0,10.7,0.0,0.0,0.0,1.3,1.3,0.13,-1.3,-1.3,https://fbref.com/en/players/614c38fb/Joel-Obi
+2021-2022,2022,Salernitana,Serie A,Julian Kristoffersen,NOR,FW,24,1997.0,0.1,0.0,1.0,0.0,0.0,12.86,0.0,0.0,,12.6,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/b804c280/Julian-Kristoffersen
+2021-2022,2022,Salernitana,Serie A,Lassana Coulibaly,MLI,MF,25,1996.0,25.9,0.0,22.0,7.0,31.8,0.85,0.27,0.0,0.0,25.7,0.0,0.0,0.0,1.0,1.0,0.04,-1.0,-1.0,https://fbref.com/en/players/85a44ecc/Lassana-Coulibaly
+2021-2022,2022,Salernitana,Serie A,Leonardo Capezzi,ITA,MF,26,1995.0,1.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/07ea0ef2/Leonardo-Capezzi
+2021-2022,2022,Salernitana,Serie A,Luca Ranieri,ITA,DF,22,1999.0,23.4,1.0,9.0,4.0,44.4,0.39,0.17,0.11,0.25,16.6,0.0,0.0,0.0,0.6,0.6,0.07,0.4,0.4,https://fbref.com/en/players/8c63fae5/Luca-Ranieri
+2021-2022,2022,Salernitana,Serie A,Luigi Sepe,ITA,GK,30,1991.0,15.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/343f753a/Luigi-Sepe
+2021-2022,2022,Salernitana,Serie A,Luka Bogdan,CRO,DF,25,1996.0,4.4,0.0,2.0,0.0,0.0,0.45,0.0,0.0,,14.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/cb678320/Luka-Bogdan
+2021-2022,2022,Salernitana,Serie A,Lys Mousset,FRA,"MF,FW",25,1996.0,1.8,0.0,2.0,1.0,50.0,1.13,0.56,0.0,0.0,21.3,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/d9cfca3d/Lys-Mousset
+2021-2022,2022,Salernitana,Serie A,Mamadou Coulibaly,SEN,MF,22,1999.0,9.0,2.0,10.0,4.0,40.0,1.11,0.45,0.2,0.5,19.6,0.0,0.0,0.0,1.4,1.4,0.14,0.6,0.6,https://fbref.com/en/players/c976160c/Mamadou-Coulibaly
+2021-2022,2022,Salernitana,Serie A,Mario Perrone,ITA,DF,18,2003.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6cd33e2a/Mario-Perrone
+2021-2022,2022,Salernitana,Serie A,Matteo Ruggeri,ITA,DF,19,2002.0,7.5,0.0,3.0,0.0,0.0,0.4,0.0,0.0,,10.9,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/ae9898c5/Matteo-Ruggeri
+2021-2022,2022,Salernitana,Serie A,Mikael,BRA,"FW,MF",22,1999.0,1.0,0.0,3.0,0.0,0.0,3.1,0.0,0.0,,17.5,0.0,0.0,0.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/33502726/Mikael
+2021-2022,2022,Salernitana,Serie A,Milan Đurić,BIH,FW,31,1990.0,24.1,5.0,49.0,15.0,30.6,2.04,0.62,0.08,0.27,11.1,1.0,1.0,0.0,5.3,4.5,0.09,-0.3,-0.5,https://fbref.com/en/players/405f6586/Milan-Djuric
+2021-2022,2022,Salernitana,Serie A,Nadir Zortea,ITA,"DF,MF",22,1999.0,15.7,1.0,16.0,4.0,25.0,1.02,0.26,0.06,0.25,23.5,0.0,0.0,0.0,0.5,0.5,0.03,0.5,0.5,https://fbref.com/en/players/82598b71/Nadir-Zortea
+2021-2022,2022,Salernitana,Serie A,Norbert Gyömbér,SVK,DF,29,1992.0,28.5,0.0,9.0,2.0,22.2,0.32,0.07,0.0,0.0,13.6,0.0,0.0,0.0,0.6,0.6,0.07,-0.6,-0.6,https://fbref.com/en/players/0be276c6/Norbert-Gyomber
+2021-2022,2022,Salernitana,Serie A,Pasquale Mazzocchi,ITA,DF,26,1995.0,14.1,0.0,5.0,2.0,40.0,0.35,0.14,0.0,0.0,23.6,0.0,0.0,1.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/eb0ec070/Pasquale-Mazzocchi
+2021-2022,2022,Salernitana,Serie A,Paweł Jaroszyński,POL,DF,26,1994.0,5.7,0.0,2.0,1.0,50.0,0.35,0.17,0.0,0.0,19.4,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/958a601f/Pawel-Jaroszynski
+2021-2022,2022,Salernitana,Serie A,Radu Drăgușin,ROU,DF,19,2002.0,5.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/620922ed/Radu-Dragusin
+2021-2022,2022,Salernitana,Serie A,Ramzi Aya,ITA,DF,30,1990.0,1.5,0.0,1.0,0.0,0.0,0.67,0.0,0.0,,23.6,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/6a1f66a7/Ramzi-Aya
+2021-2022,2022,Salernitana,Serie A,Riccardo Gagliolo,SWE,DF,31,1990.0,12.6,0.0,8.0,1.0,12.5,0.63,0.08,0.0,0.0,18.4,0.0,0.0,0.0,0.5,0.5,0.06,-0.5,-0.5,https://fbref.com/en/players/173061c0/Riccardo-Gagliolo
+2021-2022,2022,Salernitana,Serie A,Simeon Nwankwo,NGA,FW,29,1992.0,9.4,1.0,20.0,6.0,30.0,2.14,0.64,0.05,0.17,10.9,0.0,0.0,0.0,3.2,3.2,0.16,-2.2,-2.2,https://fbref.com/en/players/80dbbd10/Simeon-Nwankwo
+2021-2022,2022,Salernitana,Serie A,Simone Verdi,ITA,"FW,MF",29,1992.0,9.2,5.0,35.0,14.0,40.0,3.8,1.52,0.11,0.29,23.1,1.0,1.0,9.0,3.4,2.6,0.07,1.6,1.4,https://fbref.com/en/players/0375723e/Simone-Verdi
+2021-2022,2022,Salernitana,Serie A,Stefan Strandberg,NOR,DF,31,1990.0,10.4,0.0,9.0,2.0,22.2,0.87,0.19,0.0,0.0,14.6,0.0,0.0,1.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/6d5e62b0/Stefan-Strandberg
+2021-2022,2022,Salernitana,Serie A,Vid Belec,SVN,GK,31,1990.0,21.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4f8ce0e1/Vid-Belec
+2021-2022,2022,Salernitana,Serie A,Vincenzo Fiorillo,ITA,GK,31,1990.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a2565f79/Vincenzo-Fiorillo
+2021-2022,2022,Salernitana,Serie A,Wajdi Kechrida,TUN,"DF,MF",25,1995.0,10.6,0.0,6.0,1.0,16.7,0.57,0.09,0.0,0.0,18.9,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/11962fe7/Wajdi-Kechrida
+2021-2022,2022,Salernitana,Serie A,Éderson,BRA,MF,22,1999.0,12.7,2.0,21.0,9.0,42.9,1.65,0.71,0.1,0.22,18.9,0.0,0.0,0.0,2.0,2.0,0.1,0.0,0.0,https://fbref.com/en/players/a9202def/Ederson
+2021-2022,2022,Sampdoria,Serie A,Abdelhamid Sabiri,MAR,"MF,FW",24,1996.0,9.9,3.0,16.0,9.0,56.3,1.61,0.91,0.19,0.33,23.6,0.0,0.0,3.0,1.4,1.4,0.09,1.6,1.6,https://fbref.com/en/players/4830e0af/Abdelhamid-Sabiri
+2021-2022,2022,Sampdoria,Serie A,Adrien Silva,POR,MF,32,1989.0,12.0,0.0,8.0,2.0,25.0,0.66,0.17,0.0,0.0,25.9,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/d6f88a1d/Adrien-Silva
+2021-2022,2022,Sampdoria,Serie A,Albin Ekdal,SWE,MF,32,1989.0,18.2,1.0,14.0,2.0,14.3,0.77,0.11,0.07,0.5,15.2,0.0,0.0,0.0,0.9,0.9,0.06,0.1,0.1,https://fbref.com/en/players/f503ea63/Albin-Ekdal
+2021-2022,2022,Sampdoria,Serie A,Alex Ferrari,ITA,DF,27,1994.0,18.3,1.0,4.0,1.0,25.0,0.22,0.05,0.25,1.0,18.5,0.0,0.0,0.0,0.6,0.6,0.14,0.4,0.4,https://fbref.com/en/players/d0dbca9f/Alex-Ferrari
+2021-2022,2022,Sampdoria,Serie A,Andrea Conti,ITA,"DF,MF",27,1994.0,2.6,1.0,4.0,1.0,25.0,1.54,0.38,0.25,1.0,12.4,0.0,0.0,0.0,0.4,0.4,0.09,0.6,0.6,https://fbref.com/en/players/8fef5412/Andrea-Conti
+2021-2022,2022,Sampdoria,Serie A,Antonio Candreva,ITA,"MF,FW",34,1987.0,34.7,7.0,72.0,19.0,26.4,2.08,0.55,0.08,0.32,21.9,1.0,2.0,4.0,5.8,4.2,0.06,1.2,1.8,https://fbref.com/en/players/356c9002/Antonio-Candreva
+2021-2022,2022,Sampdoria,Serie A,Bartosz Bereszyński,POL,DF,29,1992.0,32.7,0.0,6.0,0.0,0.0,0.18,0.0,0.0,,14.6,0.0,0.0,0.0,0.5,0.5,0.08,-0.5,-0.5,https://fbref.com/en/players/61b3978f/Bartosz-Bereszynski
+2021-2022,2022,Sampdoria,Serie A,Emil Audero,ITA,GK,24,1997.0,28.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/649b01d8/Emil-Audero
+2021-2022,2022,Sampdoria,Serie A,Ernesto Torregrossa,VEN,FW,29,1992.0,1.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bf39bdec/Ernesto-Torregrossa
+2021-2022,2022,Sampdoria,Serie A,Fabio Depaoli,ITA,"MF,DF",24,1997.0,1.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d97f2e8d/Fabio-Depaoli
+2021-2022,2022,Sampdoria,Serie A,Fabio Quagliarella,ITA,FW,38,1983.0,18.5,4.0,57.0,11.0,19.3,3.08,0.59,0.05,0.27,19.5,1.0,1.0,1.0,4.3,3.5,0.06,-0.3,-0.5,https://fbref.com/en/players/ee4f2f3b/Fabio-Quagliarella
+2021-2022,2022,Sampdoria,Serie A,Francesco Caputo,ITA,FW,33,1987.0,31.0,11.0,53.0,28.0,52.8,1.71,0.9,0.21,0.39,13.1,0.0,1.0,0.0,10.3,9.3,0.18,0.7,1.7,https://fbref.com/en/players/5bd72174/Francesco-Caputo
+2021-2022,2022,Sampdoria,Serie A,Gerard Yepes,ESP,"MF,DF",18,2002.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ee9040b4/Gerard-Yepes
+2021-2022,2022,Sampdoria,Serie A,Giangiacomo Magnani,ITA,DF,25,1995.0,2.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cce9f582/Giangiacomo-Magnani
+2021-2022,2022,Sampdoria,Serie A,Julian Chabot,GER,DF,23,1998.0,5.4,0.0,3.0,1.0,33.3,0.55,0.18,0.0,0.0,13.1,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/ae7058f9/Julian-Chabot
+2021-2022,2022,Sampdoria,Serie A,Kristoffer Askildsen,NOR,MF,20,2001.0,8.4,0.0,7.0,0.0,0.0,0.84,0.0,0.0,,18.9,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/a69cc629/Kristoffer-Askildsen
+2021-2022,2022,Sampdoria,Serie A,Manolo Gabbiadini,ITA,"FW,MF",29,1991.0,12.7,6.0,44.0,20.0,45.5,3.47,1.58,0.14,0.3,19.3,0.0,0.0,3.0,3.9,3.9,0.09,2.1,2.1,https://fbref.com/en/players/8f866fe8/Manolo-Gabbiadini
+2021-2022,2022,Sampdoria,Serie A,Maya Yoshida,JPN,DF,32,1988.0,20.3,2.0,9.0,4.0,44.4,0.44,0.2,0.22,0.5,8.7,0.0,0.0,0.0,1.0,1.0,0.11,1.0,1.0,https://fbref.com/en/players/caffaf5a/Maya-Yoshida
+2021-2022,2022,Sampdoria,Serie A,Mikkel Damsgaard,DEN,"MF,FW",21,2000.0,6.4,0.0,11.0,2.0,18.2,1.71,0.31,0.0,0.0,21.2,0.0,0.0,1.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/215f3907/Mikkel-Damsgaard
+2021-2022,2022,Sampdoria,Serie A,Morten Thorsby,NOR,MF,25,1996.0,32.7,3.0,26.0,7.0,26.9,0.8,0.21,0.12,0.43,13.3,0.0,0.0,0.0,3.2,3.2,0.12,-0.2,-0.2,https://fbref.com/en/players/d1b49282/Morten-Thorsby
+2021-2022,2022,Sampdoria,Serie A,Nicola Murru,ITA,DF,26,1994.0,10.9,1.0,3.0,1.0,33.3,0.27,0.09,0.33,1.0,16.4,0.0,0.0,0.0,0.1,0.1,0.03,0.9,0.9,https://fbref.com/en/players/d183e9d6/Nicola-Murru
+2021-2022,2022,Sampdoria,Serie A,Nicola Ravaglia,ITA,GK,32,1988.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d7a35008/Nicola-Ravaglia
+2021-2022,2022,Sampdoria,Serie A,Omar Colley,GAM,DF,28,1992.0,30.5,0.0,11.0,1.0,9.1,0.36,0.03,0.0,0.0,10.4,0.0,0.0,0.0,1.2,1.2,0.11,-1.2,-1.2,https://fbref.com/en/players/8b95acda/Omar-Colley
+2021-2022,2022,Sampdoria,Serie A,Radu Drăgușin,ROU,DF,19,2002.0,6.9,0.0,3.0,0.0,0.0,0.44,0.0,0.0,,16.1,0.0,0.0,0.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/620922ed/Radu-Dragusin
+2021-2022,2022,Sampdoria,Serie A,Riccardo Ciervo,ITA,"MF,DF",19,2002.0,2.5,0.0,3.0,1.0,33.3,1.19,0.4,0.0,0.0,22.8,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/da77b60b/Riccardo-Ciervo
+2021-2022,2022,Sampdoria,Serie A,Ronaldo Vieira,GNB,MF,23,1998.0,5.5,0.0,1.0,0.0,0.0,0.18,0.0,0.0,,,0.0,0.0,,,,,,,https://fbref.com/en/players/75e60d75/Ronaldo-Vieira
+2021-2022,2022,Sampdoria,Serie A,Sebastian Giovinco,ITA,MF,34,1987.0,0.4,0.0,1.0,0.0,0.0,2.31,0.0,0.0,,19.3,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/2b7c18ae/Sebastian-Giovinco
+2021-2022,2022,Sampdoria,Serie A,Simone Trimboli,ITA,MF,19,2002.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f5f21026/Simone-Trimboli
+2021-2022,2022,Sampdoria,Serie A,Stefano Sensi,ITA,"MF,FW",25,1995.0,8.4,1.0,10.0,4.0,40.0,1.19,0.48,0.1,0.25,22.1,0.0,0.0,0.0,1.1,1.1,0.11,-0.1,-0.1,https://fbref.com/en/players/b70bde8f/Stefano-Sensi
+2021-2022,2022,Sampdoria,Serie A,Tommaso Augello,ITA,DF,26,1994.0,26.6,1.0,7.0,2.0,28.6,0.26,0.08,0.14,0.5,18.3,0.0,0.0,0.0,0.4,0.4,0.06,0.6,0.6,https://fbref.com/en/players/3cd3b384/Tommaso-Augello
+2021-2022,2022,Sampdoria,Serie A,Tomás Rincón,VEN,MF,33,1988.0,13.0,0.0,2.0,1.0,50.0,0.15,0.08,0.0,0.0,8.9,0.0,0.0,0.0,0.3,0.3,0.14,-0.3,-0.3,https://fbref.com/en/players/f1cfc209/Tomas-Rincon
+2021-2022,2022,Sampdoria,Serie A,Valerio Verre,ITA,"MF,FW",27,1994.0,4.7,0.0,11.0,1.0,9.1,2.36,0.21,0.0,0.0,22.5,0.0,0.0,0.0,0.8,0.8,0.08,-0.8,-0.8,https://fbref.com/en/players/33ecf462/Valerio-Verre
+2021-2022,2022,Sampdoria,Serie A,Vladyslav Supriaha,UKR,FW,21,2000.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/73affbb6/Vladyslav-Supriaha
+2021-2022,2022,Sampdoria,Serie A,Wladimiro Falcone,ITA,GK,26,1995.0,9.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9f5a610b/Wladimiro-Falcone
+2021-2022,2022,Sassuolo,Serie A,Abdou Harroui,NED,MF,23,1998.0,5.0,0.0,13.0,2.0,15.4,2.59,0.4,0.0,0.0,21.6,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/65fd099c/Abdou-Harroui
+2021-2022,2022,Sassuolo,Serie A,Andrea Consigli,ITA,GK,34,1987.0,36.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8cabdc1e/Andrea-Consigli
+2021-2022,2022,Sassuolo,Serie A,Brian Oddei,ITA,FW,18,2002.0,0.1,0.0,1.0,0.0,0.0,11.25,0.0,0.0,,12.5,0.0,0.0,0.0,0.1,0.1,0.15,-0.1,-0.1,https://fbref.com/en/players/97e8ea97/Brian-Oddei
+2021-2022,2022,Sassuolo,Serie A,Davide Frattesi,ITA,MF,21,1999.0,31.7,4.0,67.0,20.0,29.9,2.11,0.63,0.06,0.2,17.3,0.0,0.0,0.0,5.9,5.9,0.09,-1.9,-1.9,https://fbref.com/en/players/2a7d27c1/Davide-Frattesi
+2021-2022,2022,Sassuolo,Serie A,Domenico Berardi,ITA,FW,26,1994.0,31.3,15.0,104.0,40.0,38.5,3.32,1.28,0.09,0.23,21.6,6.0,6.0,8.0,11.3,6.5,0.06,3.7,2.5,https://fbref.com/en/players/53a0e358/Domenico-Berardi
+2021-2022,2022,Sassuolo,Serie A,Edoardo Goldaniga,ITA,"DF,MF",27,1993.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4b029b31/Edoardo-Goldaniga
+2021-2022,2022,Sassuolo,Serie A,Emil Ceide,NOR,"FW,MF",19,2001.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/98a84572/Emil-Ceide
+2021-2022,2022,Sassuolo,Serie A,Federico Peluso,ITA,DF,37,1984.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4f2908e5/Federico-Peluso
+2021-2022,2022,Sassuolo,Serie A,Filip Đuričić,SRB,"MF,FW",29,1992.0,7.5,2.0,17.0,6.0,35.3,2.28,0.8,0.12,0.33,17.8,0.0,0.0,0.0,2.0,2.0,0.12,0.0,0.0,https://fbref.com/en/players/eccbe56a/Filip-Djuricic
+2021-2022,2022,Sassuolo,Serie A,Francesco Caputo,ITA,FW,33,1987.0,1.7,0.0,4.0,0.0,0.0,2.31,0.0,0.0,,12.3,0.0,0.0,0.0,0.9,0.9,0.22,-0.9,-0.9,https://fbref.com/en/players/5bd72174/Francesco-Caputo
+2021-2022,2022,Sassuolo,Serie A,Francesco Magnanelli,ITA,MF,36,1984.0,3.0,0.0,2.0,0.0,0.0,0.66,0.0,0.0,,28.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/07767f42/Francesco-Magnanelli
+2021-2022,2022,Sassuolo,Serie A,Giacomo Raspadori,ITA,"MF,FW",21,2000.0,30.4,10.0,71.0,25.0,35.2,2.33,0.82,0.14,0.4,17.9,0.0,0.0,3.0,7.2,7.2,0.1,2.8,2.8,https://fbref.com/en/players/6e058f06/Giacomo-Raspadori
+2021-2022,2022,Sassuolo,Serie A,Giacomo Satalino,ITA,GK,22,1999.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b1f0b916/Giacomo-Satalino
+2021-2022,2022,Sassuolo,Serie A,Gian Marco Ferrari,ITA,DF,29,1992.0,34.7,1.0,25.0,10.0,40.0,0.72,0.29,0.04,0.1,12.0,0.0,0.0,0.0,1.8,1.8,0.07,-0.8,-0.8,https://fbref.com/en/players/8650af85/Gian-Marco-Ferrari
+2021-2022,2022,Sassuolo,Serie A,Gianluca Pegolo,ITA,GK,40,1981.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f058ed1f/Gianluca-Pegolo
+2021-2022,2022,Sassuolo,Serie A,Gianluca Scamacca,ITA,FW,22,1999.0,23.8,16.0,78.0,36.0,46.2,3.27,1.51,0.19,0.42,17.4,1.0,1.0,1.0,11.0,10.2,0.13,5.0,4.8,https://fbref.com/en/players/8790f988/Gianluca-Scamacca
+2021-2022,2022,Sassuolo,Serie A,Giorgos Kyriakopoulos,GRE,"DF,FW",25,1996.0,21.9,0.0,30.0,10.0,33.3,1.37,0.46,0.0,0.0,23.2,0.0,0.0,0.0,1.1,1.1,0.04,-1.1,-1.1,https://fbref.com/en/players/0a483542/Giorgos-Kyriakopoulos
+2021-2022,2022,Sassuolo,Serie A,Grégoire Defrel,MTQ,FW,30,1991.0,15.1,2.0,27.0,10.0,37.0,1.78,0.66,0.07,0.2,13.8,0.0,0.0,0.0,4.0,4.0,0.15,-2.0,-2.0,https://fbref.com/en/players/854ee61a/Gregoire-Defrel
+2021-2022,2022,Sassuolo,Serie A,Hamed Junior Traorè,CIV,"FW,MF",21,2000.0,19.7,7.0,51.0,22.0,43.1,2.59,1.12,0.14,0.32,16.4,0.0,0.0,0.0,5.7,5.7,0.11,1.3,1.3,https://fbref.com/en/players/570bb4b9/Hamed-Junior-Traore
+2021-2022,2022,Sassuolo,Serie A,Jeremie Boga,CIV,"FW,MF",24,1997.0,7.4,0.0,15.0,5.0,33.3,2.01,0.67,0.0,0.0,20.2,0.0,0.0,0.0,1.0,1.0,0.07,-1.0,-1.0,https://fbref.com/en/players/fe012aca/Jeremie-Boga
+2021-2022,2022,Sassuolo,Serie A,Jeremy Toljan,GER,DF,26,1994.0,15.5,0.0,3.0,1.0,33.3,0.19,0.06,0.0,0.0,22.4,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/a96e5dc0/Jeremy-Toljan
+2021-2022,2022,Sassuolo,Serie A,Kaan Ayhan,TUR,DF,26,1994.0,15.0,1.0,5.0,1.0,20.0,0.33,0.07,0.2,1.0,16.9,0.0,0.0,2.0,0.3,0.3,0.06,0.7,0.7,https://fbref.com/en/players/2200181e/Kaan-Ayhan
+2021-2022,2022,Sassuolo,Serie A,Luigi Samele,ITA,FW,19,2002.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/548fea2f/Luigi-Samele
+2021-2022,2022,Sassuolo,Serie A,Matheus Henrique,BRA,MF,23,1997.0,12.0,0.0,8.0,0.0,0.0,0.67,0.0,0.0,,30.9,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/a2d9f138/Matheus-Henrique
+2021-2022,2022,Sassuolo,Serie A,Maxime Lopez,FRA,MF,23,1997.0,32.6,2.0,16.0,6.0,37.5,0.49,0.18,0.13,0.33,22.6,0.0,0.0,0.0,1.5,1.5,0.09,0.5,0.5,https://fbref.com/en/players/20094685/Maxime-Lopez
+2021-2022,2022,Sassuolo,Serie A,Mert Müldür,TUR,DF,22,1999.0,22.7,0.0,9.0,4.0,44.4,0.4,0.18,0.0,0.0,22.2,0.0,0.0,0.0,0.5,0.5,0.06,-0.5,-0.5,https://fbref.com/en/players/1295552e/Mert-Muldur
+2021-2022,2022,Sassuolo,Serie A,Rogério,BRA,DF,23,1998.0,19.2,0.0,14.0,4.0,28.6,0.73,0.21,0.0,0.0,23.4,0.0,0.0,0.0,0.4,0.4,0.03,-0.4,-0.4,https://fbref.com/en/players/10e7f486/Rogerio
+2021-2022,2022,Sassuolo,Serie A,Ruan,BRA,DF,22,1999.0,2.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a378a02a/Ruan
+2021-2022,2022,Sassuolo,Serie A,Vlad Chiricheș,ROU,DF,31,1989.0,25.6,0.0,9.0,2.0,22.2,0.35,0.08,0.0,0.0,16.0,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/c316607a/Vlad-Chiriches
+2021-2022,2022,Spezia,Serie A,Aimar Sher,SWE,MF,18,2002.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ef301f96/Aimar-Sher
+2021-2022,2022,Spezia,Serie A,Arkadiusz Reca,POL,DF,26,1995.0,19.7,0.0,8.0,4.0,50.0,0.41,0.2,0.0,0.0,20.8,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/6213fd82/Arkadiusz-Reca
+2021-2022,2022,Spezia,Serie A,Aurélien Nguiamba,FRA,MF,22,1999.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/de135234/Aurelien-Nguiamba
+2021-2022,2022,Spezia,Serie A,Daniele Verde,ITA,"FW,MF",25,1996.0,21.7,8.0,51.0,21.0,41.2,2.35,0.97,0.14,0.33,22.8,1.0,2.0,9.0,5.4,3.9,0.08,2.6,3.1,https://fbref.com/en/players/d3298c99/Daniele-Verde
+2021-2022,2022,Spezia,Serie A,Dimitris Nikolaou,GRE,DF,22,1998.0,36.0,0.0,3.0,0.0,0.0,0.08,0.0,0.0,,23.0,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/cf961d8d/Dimitris-Nikolaou
+2021-2022,2022,Spezia,Serie A,Dávid Strelec,SVK,"FW,MF",20,2001.0,5.6,1.0,4.0,3.0,75.0,0.72,0.54,0.25,0.33,14.0,0.0,0.0,0.0,0.5,0.5,0.12,0.5,0.5,https://fbref.com/en/players/2cb9486d/David-Strelec
+2021-2022,2022,Spezia,Serie A,Ebrima Colley,GAM,"FW,MF",21,2000.0,4.4,0.0,12.0,5.0,41.7,2.74,1.14,0.0,0.0,21.8,0.0,0.0,0.0,0.9,0.9,0.07,-0.9,-0.9,https://fbref.com/en/players/bf356094/Ebrima-Colley
+2021-2022,2022,Spezia,Serie A,Eddie Salcedo,ITA,"MF,FW",19,2001.0,4.8,0.0,16.0,4.0,25.0,3.36,0.84,0.0,0.0,15.2,0.0,0.0,1.0,1.5,1.5,0.09,-1.5,-1.5,https://fbref.com/en/players/0489bb30/Eddie-Salcedo
+2021-2022,2022,Spezia,Serie A,Emmanuel Gyasi,GHA,"FW,MF",27,1994.0,33.7,6.0,38.0,13.0,34.2,1.13,0.39,0.16,0.46,15.0,0.0,0.0,0.0,5.6,5.6,0.15,0.4,0.4,https://fbref.com/en/players/f9758dae/Emmanuel-Gyasi
+2021-2022,2022,Spezia,Serie A,Giulio Maggiore,ITA,MF,23,1998.0,31.3,2.0,42.0,8.0,19.0,1.34,0.26,0.05,0.25,20.9,0.0,0.0,0.0,4.0,4.0,0.09,-2.0,-2.0,https://fbref.com/en/players/957e4c87/Giulio-Maggiore
+2021-2022,2022,Spezia,Serie A,Ivan Provedel,ITA,GK,27,1994.0,30.7,0.0,1.0,1.0,100.0,0.03,0.03,0.0,0.0,68.4,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/277da414/Ivan-Provedel
+2021-2022,2022,Spezia,Serie A,Jacopo Sala,ITA,MF,29,1991.0,9.8,1.0,4.0,2.0,50.0,0.41,0.2,0.25,0.5,30.5,0.0,0.0,0.0,0.1,0.1,0.03,0.9,0.9,https://fbref.com/en/players/da5a981b/Jacopo-Sala
+2021-2022,2022,Spezia,Serie A,Jakub Kiwior,POL,MF,21,2000.0,21.8,0.0,8.0,4.0,50.0,0.37,0.18,0.0,0.0,14.4,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/dc3e663e/Jakub-Kiwior
+2021-2022,2022,Spezia,Serie A,Janis Antiste,FRA,FW,18,2002.0,8.8,1.0,11.0,2.0,18.2,1.24,0.23,0.09,0.5,10.4,0.0,0.0,0.0,1.4,1.4,0.13,-0.4,-0.4,https://fbref.com/en/players/38d9ce53/Janis-Antiste
+2021-2022,2022,Spezia,Serie A,Jeroen Zoet,NED,GK,30,1991.0,7.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cc1a0c57/Jeroen-Zoet
+2021-2022,2022,Spezia,Serie A,Kelvin Amian,FRA,DF,23,1998.0,29.4,1.0,26.0,7.0,26.9,0.88,0.24,0.04,0.14,15.1,0.0,0.0,0.0,2.6,2.6,0.1,-1.6,-1.6,https://fbref.com/en/players/bcc81786/Kelvin-Amian
+2021-2022,2022,Spezia,Serie A,Kevin Agudelo,COL,"MF,FW",22,1998.0,13.7,3.0,21.0,11.0,52.4,1.53,0.8,0.14,0.27,17.2,0.0,0.0,0.0,2.6,2.6,0.12,0.4,0.4,https://fbref.com/en/players/46fa7204/Kevin-Agudelo
+2021-2022,2022,Spezia,Serie A,Luca Vignali,ITA,"DF,MF",25,1996.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c1e8e74e/Luca-Vignali
+2021-2022,2022,Spezia,Serie A,M'Bala Nzola,ANG,FW,24,1996.0,11.9,2.0,22.0,13.0,59.1,1.85,1.1,0.09,0.15,14.0,0.0,0.0,0.0,2.4,2.4,0.11,-0.4,-0.4,https://fbref.com/en/players/a4948e67/MBala-Nzola
+2021-2022,2022,Spezia,Serie A,Martin Erlic,CRO,DF,23,1998.0,28.6,2.0,15.0,3.0,20.0,0.52,0.1,0.13,0.67,10.1,0.0,0.0,0.0,3.0,3.0,0.2,-1.0,-1.0,https://fbref.com/en/players/0fee6bda/Martin-Erlic
+2021-2022,2022,Spezia,Serie A,Mehdi Bourabia,MAR,MF,29,1991.0,3.1,1.0,1.0,1.0,100.0,0.32,0.32,1.0,1.0,27.4,0.0,0.0,0.0,0.0,0.0,0.03,1.0,1.0,https://fbref.com/en/players/0d077b88/Mehdi-Bourabia
+2021-2022,2022,Spezia,Serie A,Nicolò Bertola,ITA,"MF,DF",18,2003.0,0.4,0.0,1.0,1.0,100.0,2.57,2.57,0.0,0.0,34.3,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/04b40c58/Nicolo-Bertola
+2021-2022,2022,Spezia,Serie A,Petar Zovko,BIH,GK,19,2002.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/54f6afe3/Petar-Zovko
+2021-2022,2022,Spezia,Serie A,Petko Hristov,BUL,DF,22,1999.0,13.9,1.0,2.0,1.0,50.0,0.14,0.07,0.5,1.0,12.3,0.0,0.0,0.0,0.2,0.2,0.09,0.8,0.8,https://fbref.com/en/players/d8800a46/Petko-Hristov
+2021-2022,2022,Spezia,Serie A,Rey Manaj,ALB,FW,24,1997.0,19.6,5.0,51.0,14.0,27.5,2.6,0.71,0.06,0.21,18.4,2.0,3.0,6.0,7.5,5.1,0.1,-2.5,-2.1,https://fbref.com/en/players/7703afb6/Rey-Manaj
+2021-2022,2022,Spezia,Serie A,Salvador Ferrer,ESP,"DF,MF",23,1998.0,16.6,0.0,6.0,1.0,16.7,0.36,0.06,0.0,0.0,24.1,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/eb76987d/Salvador-Ferrer
+2021-2022,2022,Spezia,Serie A,Samuel Mráz,SVK,FW,24,1997.0,0.6,0.0,1.0,0.0,0.0,1.67,0.0,0.0,,31.7,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/be6c1ccc/Samuel-Mraz
+2021-2022,2022,Spezia,Serie A,Simone Bastoni,ITA,"MF,DF",24,1996.0,25.4,3.0,28.0,6.0,21.4,1.1,0.24,0.11,0.5,24.1,0.0,0.0,0.0,1.5,1.5,0.05,1.5,1.5,https://fbref.com/en/players/1ac232b8/Simone-Bastoni
+2021-2022,2022,Spezia,Serie A,Suf Podgoreanu,ISR,FW,19,2002.0,1.3,0.0,1.0,0.0,0.0,0.8,0.0,0.0,,25.7,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/d697a2d0/Suf-Podgoreanu
+2021-2022,2022,Spezia,Serie A,Viktor Kovalenko,UKR,MF,25,1996.0,14.7,1.0,8.0,2.0,25.0,0.54,0.14,0.13,0.5,24.2,0.0,0.0,1.0,0.3,0.3,0.04,0.7,0.7,https://fbref.com/en/players/9d60028d/Viktor-Kovalenko
+2021-2022,2022,Torino,Serie A,Alessandro Buongiorno,ITA,DF,22,1999.0,13.1,0.0,6.0,1.0,16.7,0.46,0.08,0.0,0.0,8.8,0.0,0.0,0.0,0.9,0.9,0.15,-0.9,-0.9,https://fbref.com/en/players/4ae67f27/Alessandro-Buongiorno
+2021-2022,2022,Torino,Serie A,Andrea Belotti,ITA,FW,27,1993.0,15.2,8.0,55.0,17.0,30.9,3.61,1.12,0.09,0.29,15.5,3.0,3.0,3.0,7.9,5.6,0.1,0.1,-0.6,https://fbref.com/en/players/d705ba44/Andrea-Belotti
+2021-2022,2022,Torino,Serie A,Antonio Sanabria,PAR,FW,25,1996.0,20.0,6.0,49.0,19.0,38.8,2.45,0.95,0.12,0.32,12.5,0.0,0.0,1.0,8.3,8.3,0.17,-2.3,-2.3,https://fbref.com/en/players/0a447501/Antonio-Sanabria
+2021-2022,2022,Torino,Serie A,Armando Izzo,ITA,DF,29,1992.0,5.8,0.0,5.0,3.0,60.0,0.86,0.51,0.0,0.0,8.7,0.0,0.0,0.0,0.6,0.6,0.12,-0.6,-0.6,https://fbref.com/en/players/89976232/Armando-Izzo
+2021-2022,2022,Torino,Serie A,Ben Lhassine Kone,CIV,MF,21,2000.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7452c7a8/Ben-Lhassine-Kone
+2021-2022,2022,Torino,Serie A,Cristian Ansaldi,ARG,DF,34,1986.0,7.7,0.0,7.0,1.0,14.3,0.91,0.13,0.0,0.0,18.4,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/bbafc0c4/Cristian-Ansaldi
+2021-2022,2022,Torino,Serie A,Daniele Baselli,ITA,"MF,FW",29,1992.0,1.7,0.0,1.0,0.0,0.0,0.6,0.0,0.0,,5.4,0.0,0.0,0.0,0.7,0.7,0.75,-0.7,-0.7,https://fbref.com/en/players/ea06dd97/Daniele-Baselli
+2021-2022,2022,Torino,Serie A,David Zima,CZE,DF,20,2000.0,14.6,0.0,6.0,3.0,50.0,0.41,0.21,0.0,0.0,11.7,0.0,0.0,0.0,0.7,0.7,0.11,-0.7,-0.7,https://fbref.com/en/players/acf7e795/David-Zima
+2021-2022,2022,Torino,Serie A,Demba Seck,SEN,"MF,FW",20,2001.0,1.6,0.0,4.0,3.0,75.0,2.47,1.85,0.0,0.0,18.4,0.0,0.0,0.0,0.6,0.6,0.16,-0.6,-0.6,https://fbref.com/en/players/16463a79/Demba-Seck
+2021-2022,2022,Torino,Serie A,Dennis Praet,BEL,MF,27,1994.0,17.1,2.0,24.0,8.0,33.3,1.4,0.47,0.08,0.25,17.4,0.0,0.0,0.0,2.3,2.3,0.11,-0.3,-0.3,https://fbref.com/en/players/86695068/Dennis-Praet
+2021-2022,2022,Torino,Serie A,Etrit Berisha,ALB,GK,32,1989.0,10.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ee833569/Etrit-Berisha
+2021-2022,2022,Torino,Serie A,Gleison Bremer,BRA,DF,24,1997.0,32.1,3.0,27.0,10.0,37.0,0.84,0.31,0.11,0.3,10.0,0.0,0.0,0.0,4.4,4.4,0.17,-1.4,-1.4,https://fbref.com/en/players/5fd5ed86/Gleison-Bremer
+2021-2022,2022,Torino,Serie A,Josip Brekalo,CRO,MF,23,1998.0,25.4,7.0,44.0,17.0,38.6,1.73,0.67,0.16,0.41,19.4,0.0,0.0,2.0,4.3,4.3,0.1,2.7,2.7,https://fbref.com/en/players/d4a2533d/Josip-Brekalo
+2021-2022,2022,Torino,Serie A,Karol Linetty,POL,"MF,FW",26,1995.0,10.0,0.0,13.0,2.0,15.4,1.31,0.2,0.0,0.0,19.6,0.0,0.0,0.0,0.7,0.7,0.06,-0.7,-0.7,https://fbref.com/en/players/d023d70f/Karol-Linetty
+2021-2022,2022,Torino,Serie A,Koffi Djidji,CIV,DF,28,1992.0,19.3,0.0,10.0,3.0,30.0,0.52,0.16,0.0,0.0,17.8,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/933d3b51/Koffi-Djidji
+2021-2022,2022,Torino,Serie A,Luca Gemello,ITA,GK,21,2000.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/53e494ec/Luca-Gemello
+2021-2022,2022,Torino,Serie A,Magnus Warming,DEN,"MF,FW",21,2000.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/55e098cd/Magnus-Warming
+2021-2022,2022,Torino,Serie A,Marko Pjaca,CRO,MF,26,1995.0,12.8,3.0,21.0,11.0,52.4,1.64,0.86,0.14,0.27,17.1,0.0,0.0,0.0,2.0,2.0,0.09,1.0,1.0,https://fbref.com/en/players/2c38b327/Marko-Pjaca
+2021-2022,2022,Torino,Serie A,Mërgim Vojvoda,KVX,DF,26,1995.0,22.0,0.0,18.0,6.0,33.3,0.82,0.27,0.0,0.0,18.9,0.0,0.0,0.0,1.2,1.2,0.07,-1.2,-1.2,https://fbref.com/en/players/be2706c0/Mergim-Vojvoda
+2021-2022,2022,Torino,Serie A,Ola Aina,NGA,DF,24,1996.0,16.0,0.0,10.0,4.0,40.0,0.63,0.25,0.0,0.0,23.6,0.0,0.0,0.0,0.2,0.2,0.02,-0.2,-0.2,https://fbref.com/en/players/246d153b/Ola-Aina
+2021-2022,2022,Torino,Serie A,Pietro Pellegri,ITA,FW,20,2001.0,2.4,1.0,5.0,2.0,40.0,2.08,0.83,0.2,0.5,15.7,0.0,0.0,0.0,0.4,0.4,0.08,0.6,0.6,https://fbref.com/en/players/a44d3a3c/Pietro-Pellegri
+2021-2022,2022,Torino,Serie A,Ricardo Rodríguez,SUI,DF,28,1992.0,27.5,0.0,9.0,0.0,0.0,0.33,0.0,0.0,,26.3,0.0,0.0,3.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/7f78ad23/Ricardo-Rodriguez
+2021-2022,2022,Torino,Serie A,Rolando Mandragora,ITA,MF,24,1997.0,14.7,0.0,23.0,5.0,21.7,1.57,0.34,0.0,0.0,24.5,0.0,0.0,3.0,1.2,1.2,0.05,-1.2,-1.2,https://fbref.com/en/players/c7259b83/Rolando-Mandragora
+2021-2022,2022,Torino,Serie A,Samuele Ricci,ITA,MF,19,2001.0,8.0,0.0,4.0,1.0,25.0,0.5,0.12,0.0,0.0,16.2,0.0,0.0,0.0,0.4,0.4,0.1,-0.4,-0.4,https://fbref.com/en/players/9823be92/Samuele-Ricci
+2021-2022,2022,Torino,Serie A,Saša Lukić,SRB,MF,24,1996.0,33.1,5.0,29.0,7.0,24.1,0.88,0.21,0.07,0.29,24.7,3.0,3.0,4.0,4.7,2.3,0.08,0.3,-0.3,https://fbref.com/en/players/c6e8cf1f/Sasa-Lukic
+2021-2022,2022,Torino,Serie A,Simone Verdi,ITA,"MF,FW",29,1992.0,0.5,1.0,2.0,1.0,50.0,3.91,1.96,0.5,1.0,22.3,0.0,0.0,0.0,0.2,0.2,0.11,0.8,0.8,https://fbref.com/en/players/0375723e/Simone-Verdi
+2021-2022,2022,Torino,Serie A,Simone Zaza,ITA,"FW,DF",30,1991.0,1.4,0.0,8.0,3.0,37.5,5.58,2.09,0.0,0.0,12.2,0.0,0.0,0.0,1.0,1.0,0.13,-1.0,-1.0,https://fbref.com/en/players/9592289a/Simone-Zaza
+2021-2022,2022,Torino,Serie A,Tommaso Pobega,ITA,MF,22,1999.0,24.9,4.0,48.0,8.0,16.7,1.93,0.32,0.08,0.5,19.5,0.0,0.0,0.0,3.2,3.2,0.07,0.8,0.8,https://fbref.com/en/players/55a1cac2/Tommaso-Pobega
+2021-2022,2022,Torino,Serie A,Tomás Rincón,VEN,MF,33,1988.0,1.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f1cfc209/Tomas-Rincon
+2021-2022,2022,Torino,Serie A,Vanja Milinković-Savić,SRB,GK,24,1997.0,27.0,0.0,1.0,0.0,0.0,0.04,0.0,0.0,,9.6,0.0,0.0,0.0,0.1,0.1,0.1,-0.1,-0.1,https://fbref.com/en/players/9fa26bc2/Vanja-Milinkovic-Savic
+2021-2022,2022,Torino,Serie A,Wilfried Singo,CIV,DF,20,2000.0,29.0,3.0,41.0,7.0,17.1,1.42,0.24,0.07,0.43,15.3,0.0,0.0,0.0,2.6,2.6,0.06,0.4,0.4,https://fbref.com/en/players/8b609c34/Wilfried-Singo
+2021-2022,2022,Udinese,Serie A,Beto,GNB,FW,23,1998.0,24.1,11.0,64.0,26.0,40.6,2.65,1.08,0.17,0.42,13.5,0.0,0.0,0.0,12.7,12.7,0.2,-1.7,-1.7,https://fbref.com/en/players/ed5c0319/Beto
+2021-2022,2022,Udinese,Serie A,Bram Nuytinck,NED,DF,31,1990.0,22.6,1.0,10.0,3.0,30.0,0.44,0.13,0.1,0.33,8.9,0.0,0.0,0.0,1.2,1.2,0.12,-0.2,-0.2,https://fbref.com/en/players/e33f36d5/Bram-Nuytinck
+2021-2022,2022,Udinese,Serie A,Brandon Soppy,FRA,"DF,MF",19,2002.0,8.6,0.0,6.0,2.0,33.3,0.69,0.23,0.0,0.0,12.0,0.0,0.0,0.0,0.4,0.4,0.07,-0.4,-0.4,https://fbref.com/en/players/28f66c2e/Brandon-Soppy
+2021-2022,2022,Udinese,Serie A,Daniele Padelli,ITA,GK,35,1985.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cf1c23d8/Daniele-Padelli
+2021-2022,2022,Udinese,Serie A,Fernando Forestieri,ITA,"FW,MF",31,1990.0,0.6,2.0,3.0,2.0,66.7,4.66,3.1,0.67,1.0,14.1,0.0,0.0,1.0,1.1,1.1,0.37,0.9,0.9,https://fbref.com/en/players/d60c26fc/Fernando-Forestieri
+2021-2022,2022,Udinese,Serie A,Filip Benković,CRO,"DF,FW",24,1997.0,0.1,0.0,1.0,1.0,100.0,11.25,11.25,0.0,0.0,9.5,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/305a3820/Filip-Benkovic
+2021-2022,2022,Udinese,Serie A,Gerard Deulofeu,ESP,"FW,MF",27,1994.0,29.1,13.0,77.0,33.0,42.9,2.65,1.14,0.16,0.36,17.8,1.0,1.0,13.0,6.9,6.1,0.08,6.1,5.9,https://fbref.com/en/players/39583cfd/Gerard-Deulofeu
+2021-2022,2022,Udinese,Serie A,Ignacio Pussetto,ARG,"FW,MF",25,1995.0,13.4,4.0,31.0,12.0,38.7,2.32,0.9,0.1,0.25,17.6,1.0,1.0,0.0,3.8,3.0,0.1,0.2,0.0,https://fbref.com/en/players/62437b4f/Ignacio-Pussetto
+2021-2022,2022,Udinese,Serie A,Ilija Nestorovski,MKD,FW,31,1990.0,2.1,1.0,5.0,1.0,20.0,2.39,0.48,0.2,1.0,13.6,0.0,0.0,0.0,0.8,0.8,0.16,0.2,0.2,https://fbref.com/en/players/b1236c63/Ilija-Nestorovski
+2021-2022,2022,Udinese,Serie A,Isaac Success,NGA,"FW,MF",25,1996.0,10.1,2.0,25.0,12.0,48.0,2.47,1.19,0.08,0.17,17.3,0.0,0.0,0.0,2.1,2.1,0.08,-0.1,-0.1,https://fbref.com/en/players/f573a8bf/Isaac-Success
+2021-2022,2022,Udinese,Serie A,Iyenoma Udogie,ITA,DF,18,2002.0,27.5,5.0,27.0,12.0,44.4,0.98,0.44,0.19,0.42,13.2,0.0,0.0,0.0,4.4,4.4,0.16,0.6,0.6,https://fbref.com/en/players/7cd520e8/Iyenoma-Udogie
+2021-2022,2022,Udinese,Serie A,Jean-Victor Makengo,FRA,MF,23,1998.0,26.1,1.0,32.0,10.0,31.3,1.23,0.38,0.03,0.1,21.2,0.0,0.0,0.0,3.0,3.0,0.09,-2.0,-2.0,https://fbref.com/en/players/22bfb57e/Jean-Victor-Makengo
+2021-2022,2022,Udinese,Serie A,Jens Stryger Larsen,DEN,DF,30,1991.0,7.6,0.0,9.0,4.0,44.4,1.18,0.53,0.0,0.0,18.6,0.0,0.0,0.0,0.5,0.5,0.06,-0.5,-0.5,https://fbref.com/en/players/f91e81c9/Jens-Stryger-Larsen
+2021-2022,2022,Udinese,Serie A,Lazar Samardzic,GER,"MF,FW",19,2002.0,5.4,2.0,17.0,6.0,35.3,3.12,1.1,0.12,0.33,24.0,0.0,0.0,1.0,1.0,1.0,0.06,1.0,1.0,https://fbref.com/en/players/217c93a1/Lazar-Samardzic
+2021-2022,2022,Udinese,Serie A,Marco Silvestri,ITA,GK,30,1991.0,35.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0d422df7/Marco-Silvestri
+2021-2022,2022,Udinese,Serie A,Marvin Zeegelaar,NED,DF,30,1990.0,7.1,0.0,3.0,0.0,0.0,0.42,0.0,0.0,,12.5,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/8abd0c03/Marvin-Zeegelaar
+2021-2022,2022,Udinese,Serie A,Mato Jajalo,BIH,MF,33,1988.0,7.0,0.0,5.0,0.0,0.0,0.72,0.0,0.0,,21.7,0.0,0.0,0.0,0.4,0.4,0.07,-0.4,-0.4,https://fbref.com/en/players/8c65eb5f/Mato-Jajalo
+2021-2022,2022,Udinese,Serie A,Nahuel Molina,ARG,DF,23,1998.0,29.3,7.0,44.0,16.0,36.4,1.5,0.55,0.16,0.44,20.5,0.0,0.0,2.0,3.8,3.8,0.09,3.2,3.2,https://fbref.com/en/players/23610943/Nahuel-Molina
+2021-2022,2022,Udinese,Serie A,Nehuén Pérez,ARG,DF,21,2000.0,18.8,0.0,10.0,1.0,10.0,0.53,0.05,0.0,0.0,10.5,0.0,0.0,0.0,1.1,1.1,0.12,-1.1,-1.1,https://fbref.com/en/players/f7c491f1/Nehuen-Perez
+2021-2022,2022,Udinese,Serie A,Pablo Marí,ESP,DF,27,1993.0,14.9,2.0,10.0,5.0,50.0,0.67,0.34,0.2,0.4,11.5,0.0,0.0,0.0,0.7,0.7,0.07,1.3,1.3,https://fbref.com/en/players/aa54ec6f/Pablo-Mari
+2021-2022,2022,Udinese,Serie A,Riccardo Pinzi,ITA,FW,17,2003.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5dafcdce/Riccardo-Pinzi
+2021-2022,2022,Udinese,Serie A,Roberto Pereyra,ARG,"MF,FW",30,1991.0,19.9,3.0,28.0,6.0,21.4,1.4,0.3,0.07,0.33,17.2,1.0,2.0,1.0,4.7,3.1,0.11,-1.7,-1.1,https://fbref.com/en/players/75f2c59f/Roberto-Pereyra
+2021-2022,2022,Udinese,Serie A,Rodrigo Becão,BRA,DF,25,1996.0,34.8,2.0,19.0,5.0,26.3,0.55,0.14,0.11,0.4,13.5,0.0,0.0,0.0,1.0,1.0,0.05,1.0,1.0,https://fbref.com/en/players/19e4eab9/Rodrigo-Becao
+2021-2022,2022,Udinese,Serie A,Samir Santos,BRA,DF,26,1994.0,15.8,0.0,7.0,3.0,42.9,0.44,0.19,0.0,0.0,12.8,0.0,0.0,0.0,0.8,0.8,0.11,-0.8,-0.8,https://fbref.com/en/players/92b4758e/Samir-Santos
+2021-2022,2022,Udinese,Serie A,Sebastien De Maio,FRA,DF,34,1987.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/952a03fe/Sebastien-De-Maio
+2021-2022,2022,Udinese,Serie A,Simone Pafundi,ITA,FW,15,2006.0,0.3,0.0,1.0,1.0,100.0,3.91,3.91,0.0,0.0,21.5,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/8daee720/Simone-Pafundi
+2021-2022,2022,Udinese,Serie A,Stefano Okaka,ITA,FW,31,1989.0,0.2,0.0,1.0,0.0,0.0,4.09,0.0,0.0,,15.0,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/601ef102/Stefano-Okaka
+2021-2022,2022,Udinese,Serie A,Tolgay Arslan,GER,MF,30,1990.0,18.4,1.0,23.0,9.0,39.1,1.25,0.49,0.04,0.11,22.8,0.0,0.0,1.0,1.2,1.2,0.05,-0.2,-0.2,https://fbref.com/en/players/963a328b/Tolgay-Arslan
+2021-2022,2022,Udinese,Serie A,Walace,BRA,MF,26,1995.0,33.0,1.0,47.0,11.0,23.4,1.42,0.33,0.02,0.09,25.7,0.0,0.0,0.0,1.5,1.5,0.03,-0.5,-0.5,https://fbref.com/en/players/26db8853/Walace
+2021-2022,2022,Venezia,Serie A,Aleš Matějů,CZE,DF,25,1996.0,8.1,0.0,2.0,2.0,100.0,0.25,0.25,0.0,0.0,11.2,0.0,0.0,0.0,0.3,0.3,0.13,-0.3,-0.3,https://fbref.com/en/players/deb748c9/Ales-Mateju
+2021-2022,2022,Venezia,Serie A,Antonio Vacca,ITA,MF,31,1990.0,11.8,0.0,1.0,0.0,0.0,0.08,0.0,0.0,,29.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/444c89d9/Antonio-Vacca
+2021-2022,2022,Venezia,Serie A,Arnór Sigurðsson,ISL,"FW,MF",22,1999.0,2.0,0.0,1.0,0.0,0.0,0.49,0.0,0.0,,11.2,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/f209b81e/Arnor-Sigurdsson
+2021-2022,2022,Venezia,Serie A,Bjarki Bjarkason,ISL,MF,21,2000.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f1d25de7/Bjarki-Bjarkason
+2021-2022,2022,Venezia,Serie A,Cristian Molinaro,ITA,DF,38,1983.0,6.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1c8c5aed/Cristian-Molinaro
+2021-2022,2022,Venezia,Serie A,Daan Heymans,BEL,"MF,FW",22,1999.0,2.8,0.0,3.0,1.0,33.3,1.05,0.35,0.0,0.0,14.5,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/6d70c771/Daan-Heymans
+2021-2022,2022,Venezia,Serie A,David Okereke,NGA,"FW,MF",23,1997.0,22.8,7.0,40.0,19.0,47.5,1.75,0.83,0.18,0.37,15.6,0.0,0.0,0.0,5.0,5.0,0.12,2.0,2.0,https://fbref.com/en/players/d125f22f/David-Okereke
+2021-2022,2022,Venezia,Serie A,David Schnegg,AUT,DF,22,1998.0,1.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1c341b14/David-Schnegg
+2021-2022,2022,Venezia,Serie A,Dennis Johnsen,NOR,"FW,MF",23,1998.0,16.1,1.0,14.0,5.0,35.7,0.87,0.31,0.07,0.2,16.5,0.0,0.0,0.0,2.3,2.3,0.16,-1.3,-1.3,https://fbref.com/en/players/66784dee/Dennis-Johnsen
+2021-2022,2022,Venezia,Serie A,Domen Črnigoj,SVN,MF,25,1995.0,20.9,3.0,32.0,12.0,37.5,1.53,0.57,0.09,0.25,22.4,0.0,0.0,0.0,2.2,2.2,0.07,0.8,0.8,https://fbref.com/en/players/22cd43d2/Domen-Crnigoj
+2021-2022,2022,Venezia,Serie A,Dor Peretz,ISR,MF,26,1995.0,6.5,0.0,5.0,0.0,0.0,0.77,0.0,0.0,,18.3,0.0,0.0,0.0,0.8,0.8,0.17,-0.8,-0.8,https://fbref.com/en/players/e2a302a8/Dor-Peretz
+2021-2022,2022,Venezia,Serie A,Ethan Ampadu,WAL,"MF,DF",20,2000.0,25.4,0.0,7.0,1.0,14.3,0.28,0.04,0.0,0.0,20.2,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/10b9fa99/Ethan-Ampadu
+2021-2022,2022,Venezia,Serie A,Francesco Di Mariano,ITA,FW,25,1996.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/35a2557c/Francesco-Di-Mariano
+2021-2022,2022,Venezia,Serie A,Francesco Forte,ITA,FW,28,1993.0,4.7,1.0,11.0,2.0,18.2,2.35,0.43,0.09,0.5,10.5,0.0,0.0,0.0,1.0,1.0,0.09,0.0,0.0,https://fbref.com/en/players/69e11a01/Francesco-Forte
+2021-2022,2022,Venezia,Serie A,Gianluca Busio,USA,MF,19,2002.0,21.7,1.0,14.0,5.0,35.7,0.65,0.23,0.07,0.2,20.3,0.0,0.0,1.0,0.9,0.9,0.07,0.1,0.1,https://fbref.com/en/players/4a0b7f07/Gianluca-Busio
+2021-2022,2022,Venezia,Serie A,Hilmir Mikaelsson,ISL,FW,17,2004.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5add9b29/Hilmir-Mikaelsson
+2021-2022,2022,Venezia,Serie A,Issa Bah,LUX,FW,19,2002.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/956a78ea/Issa-Bah
+2021-2022,2022,Venezia,Serie A,Jacopo Dezi,ITA,MF,29,1992.0,0.2,0.0,1.0,0.0,0.0,5.63,0.0,0.0,,24.3,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/e921b9db/Jacopo-Dezi
+2021-2022,2022,Venezia,Serie A,Jean-Pierre Nsame,CMR,FW,28,1993.0,2.7,0.0,5.0,0.0,0.0,1.84,0.0,0.0,,10.0,0.0,0.0,0.0,0.7,0.7,0.14,-0.7,-0.7,https://fbref.com/en/players/12e6d21a/Jean-Pierre-Nsame
+2021-2022,2022,Venezia,Serie A,Luca Fiordilino,ITA,MF,25,1996.0,7.3,0.0,3.0,1.0,33.3,0.41,0.14,0.0,0.0,19.7,0.0,0.0,0.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/9bb1ad91/Luca-Fiordilino
+2021-2022,2022,Venezia,Serie A,Luca Lezzerini,ITA,GK,26,1995.0,5.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c9c32262/Luca-Lezzerini
+2021-2022,2022,Venezia,Serie A,Marco Modolo,ITA,DF,32,1989.0,4.4,0.0,1.0,1.0,100.0,0.23,0.23,0.0,0.0,8.1,0.0,0.0,0.0,0.2,0.2,0.22,-0.2,-0.2,https://fbref.com/en/players/fdcdb521/Marco-Modolo
+2021-2022,2022,Venezia,Serie A,Mattia Aramu,ITA,"MF,FW",26,1995.0,23.3,7.0,55.0,15.0,27.3,2.36,0.64,0.07,0.27,24.5,3.0,4.0,17.0,6.8,3.6,0.07,0.2,0.4,https://fbref.com/en/players/0847b5a5/Mattia-Aramu
+2021-2022,2022,Venezia,Serie A,Mattia Caldara,ITA,DF,27,1994.0,30.0,1.0,16.0,7.0,43.8,0.53,0.23,0.06,0.14,14.5,0.0,0.0,0.0,1.8,1.8,0.11,-0.8,-0.8,https://fbref.com/en/players/ac7e640b/Mattia-Caldara
+2021-2022,2022,Venezia,Serie A,Maximilian Ullmann,AUT,DF,25,1996.0,2.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/caaf2ed1/Maximilian-Ullmann
+2021-2022,2022,Venezia,Serie A,Michael Svoboda,AUT,DF,22,1998.0,13.7,0.0,7.0,0.0,0.0,0.51,0.0,0.0,,7.3,0.0,0.0,0.0,1.1,1.1,0.15,-1.1,-1.1,https://fbref.com/en/players/8abd174d/Michael-Svoboda
+2021-2022,2022,Venezia,Serie A,Mickaël Cuisance,FRA,MF,21,1999.0,10.2,0.0,6.0,1.0,16.7,0.59,0.1,0.0,0.0,20.5,0.0,0.0,2.0,0.6,0.6,0.1,-0.6,-0.6,https://fbref.com/en/players/5722eced/Mickael-Cuisance
+2021-2022,2022,Venezia,Serie A,Nani,POR,"MF,FW",34,1986.0,3.2,0.0,3.0,0.0,0.0,0.94,0.0,0.0,,24.3,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/15e9c7e6/Nani
+2021-2022,2022,Venezia,Serie A,Nicolas Galazzi,ITA,MF,20,2000.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a796492f/Nicolas-Galazzi
+2021-2022,2022,Venezia,Serie A,Niki Mäenpää,FIN,GK,36,1985.0,16.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/14a96e1c/Niki-Maenpaa
+2021-2022,2022,Venezia,Serie A,Pasquale Mazzocchi,ITA,DF,26,1995.0,13.8,0.0,6.0,0.0,0.0,0.43,0.0,0.0,,22.3,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/eb0ec070/Pasquale-Mazzocchi
+2021-2022,2022,Venezia,Serie A,Patrick Leal,USA,FW,18,2003.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d97ec0d1/Patrick-Leal
+2021-2022,2022,Venezia,Serie A,Pietro Ceccaroni,ITA,DF,25,1995.0,34.7,2.0,19.0,6.0,31.6,0.55,0.17,0.11,0.33,11.1,0.0,0.0,0.0,2.3,2.3,0.12,-0.3,-0.3,https://fbref.com/en/players/4d1efb48/Pietro-Ceccaroni
+2021-2022,2022,Venezia,Serie A,Ridgeciano Haps,SUR,DF,28,1993.0,22.8,1.0,11.0,2.0,18.2,0.48,0.09,0.09,0.5,22.9,0.0,0.0,0.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/c8d7131c/Ridgeciano-Haps
+2021-2022,2022,Venezia,Serie A,Sergio Romero,ARG,GK,34,1987.0,16.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1e26e376/Sergio-Romero
+2021-2022,2022,Venezia,Serie A,Sofian Kiyine,MAR,"MF,FW",23,1997.0,13.8,1.0,20.0,5.0,25.0,1.45,0.36,0.05,0.2,27.5,0.0,1.0,2.0,1.5,0.6,0.03,-0.5,0.4,https://fbref.com/en/players/ce1806be/Sofian-Kiyine
+2021-2022,2022,Venezia,Serie A,Tanner Tessmann,USA,MF,19,2001.0,7.6,0.0,8.0,3.0,37.5,1.06,0.4,0.0,0.0,16.5,0.0,0.0,0.0,0.6,0.6,0.08,-0.6,-0.6,https://fbref.com/en/players/ac277993/Tanner-Tessmann
+2021-2022,2022,Venezia,Serie A,Thomas Henry,FRA,FW,26,1994.0,23.5,9.0,51.0,24.0,47.1,2.17,1.02,0.18,0.38,13.3,0.0,0.0,0.0,6.8,6.8,0.13,2.2,2.2,https://fbref.com/en/players/9ef42479/Thomas-Henry
+2021-2022,2022,Venezia,Serie A,Tyronne Ebuehi,NGA,DF,25,1995.0,12.6,0.0,7.0,1.0,14.3,0.55,0.08,0.0,0.0,14.1,0.0,0.0,0.0,0.6,0.6,0.08,-0.6,-0.6,https://fbref.com/en/players/6af30900/Tyronne-Ebuehi

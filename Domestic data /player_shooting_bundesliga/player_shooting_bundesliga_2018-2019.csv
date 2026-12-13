@@ -1,0 +1,475 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2018-2019,2019,Augsburg,Bundesliga,Alfreð Finnbogason,ISL,FW,29,1989.0,14.8,10.0,36.0,14.0,38.9,2.43,0.94,0.17,0.43,14.5,4.0,4.0,0.0,10.6,7.5,0.21,-0.6,-1.5,https://fbref.com/en/players/f9e7c4ac/Alfred-Finnbogason
+2018-2019,2019,Augsburg,Bundesliga,Andreas Luthe,GER,GK,31,1987.0,14.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7fe12375/Andreas-Luthe
+2018-2019,2019,Augsburg,Bundesliga,André Hahn,GER,"FW,MF",27,1990.0,22.8,4.0,37.0,14.0,37.8,1.62,0.61,0.11,0.29,17.2,0.0,0.0,0.0,2.9,2.9,0.08,1.1,1.1,https://fbref.com/en/players/cd82452e/Andre-Hahn
+2018-2019,2019,Augsburg,Bundesliga,Caiuby,BRA,"MF,FW",30,1988.0,11.2,1.0,32.0,9.0,28.1,2.86,0.81,0.03,0.11,17.7,0.0,0.0,0.0,2.2,2.2,0.07,-1.2,-1.2,https://fbref.com/en/players/c6637acf/Caiuby
+2018-2019,2019,Augsburg,Bundesliga,Christoph Janker,GER,"MF,FW",33,1985.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cf01fe3a/Christoph-Janker
+2018-2019,2019,Augsburg,Bundesliga,Daniel Baier,GER,MF,34,1984.0,31.3,0.0,26.0,10.0,38.5,0.83,0.32,0.0,0.0,27.2,0.0,0.0,0.0,0.9,0.9,0.03,-0.9,-0.9,https://fbref.com/en/players/f261abcb/Daniel-Baier
+2018-2019,2019,Augsburg,Bundesliga,Fabian Giefer,GER,GK,28,1990.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fbefefdb/Fabian-Giefer
+2018-2019,2019,Augsburg,Bundesliga,Felix Götze,GER,MF,20,1998.0,1.4,1.0,2.0,2.0,100.0,1.43,1.43,0.5,0.5,5.2,0.0,0.0,0.0,1.1,1.1,0.53,-0.1,-0.1,https://fbref.com/en/players/ee7cdd0c/Felix-Gotze
+2018-2019,2019,Augsburg,Bundesliga,Fredrik Jensen,FIN,"FW,MF",20,1997.0,2.3,0.0,2.0,0.0,0.0,0.87,0.0,0.0,,21.7,0.0,0.0,0.0,0.3,0.3,0.13,-0.3,-0.3,https://fbref.com/en/players/3eeb80e0/Fredrik-Jensen
+2018-2019,2019,Augsburg,Bundesliga,Georg Teigl,AUT,"MF,FW",27,1991.0,3.3,0.0,1.0,1.0,100.0,0.3,0.3,0.0,0.0,18.7,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/c8cfb04d/Georg-Teigl
+2018-2019,2019,Augsburg,Bundesliga,Gregor Kobel,SUI,GK,20,1997.0,15.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cd59b9df/Gregor-Kobel
+2018-2019,2019,Augsburg,Bundesliga,Jan Morávek,CZE,MF,28,1989.0,8.4,0.0,3.0,2.0,66.7,0.36,0.24,0.0,0.0,9.6,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/e7d22eae/Jan-Moravek
+2018-2019,2019,Augsburg,Bundesliga,Jan-Ingwer Callsen-Bracker,GER,DF,33,1984.0,0.1,0.0,1.0,0.0,0.0,12.86,0.0,0.0,,17.0,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/0999a593/Jan-Ingwer-Callsen-Bracker
+2018-2019,2019,Augsburg,Bundesliga,Jeffrey Gouweleeuw,NED,DF,27,1991.0,23.2,0.0,8.0,2.0,25.0,0.34,0.09,0.0,0.0,19.7,0.0,0.0,0.0,0.7,0.7,0.09,-0.7,-0.7,https://fbref.com/en/players/1025db8e/Jeffrey-Gouweleeuw
+2018-2019,2019,Augsburg,Bundesliga,Ji Dong-won,KOR,"MF,FW",27,1991.0,9.9,4.0,22.0,7.0,31.8,2.22,0.71,0.18,0.57,19.0,0.0,0.0,0.0,1.6,1.6,0.07,2.4,2.4,https://fbref.com/en/players/7d841904/Ji-Dong-won
+2018-2019,2019,Augsburg,Bundesliga,Jonathan Schmid,FRA,DF,28,1990.0,28.0,3.0,17.0,9.0,52.9,0.61,0.32,0.18,0.33,27.6,0.0,0.0,8.0,0.8,0.8,0.05,2.2,2.2,https://fbref.com/en/players/088ca1bd/Jonathan-Schmid
+2018-2019,2019,Augsburg,Bundesliga,Jozo Stanić,CRO,MF,19,1999.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/597ff9d3/Jozo-Stanic
+2018-2019,2019,Augsburg,Bundesliga,Julian Schieber,GER,FW,29,1989.0,2.9,1.0,4.0,1.0,25.0,1.4,0.35,0.25,1.0,14.9,0.0,0.0,1.0,0.7,0.7,0.17,0.3,0.3,https://fbref.com/en/players/37c213cf/Julian-Schieber
+2018-2019,2019,Augsburg,Bundesliga,Kevin Danso,AUT,DF,19,1998.0,13.9,1.0,10.0,5.0,50.0,0.72,0.36,0.1,0.2,13.1,0.0,0.0,0.0,0.5,0.5,0.05,0.5,0.5,https://fbref.com/en/players/6e33125f/Kevin-Danso
+2018-2019,2019,Augsburg,Bundesliga,Koo Ja-cheol,KOR,MF,29,1989.0,18.2,2.0,26.0,7.0,26.9,1.43,0.38,0.08,0.29,17.1,0.0,0.0,0.0,3.7,3.7,0.14,-1.7,-1.7,https://fbref.com/en/players/3c05e082/Koo-Ja-cheol
+2018-2019,2019,Augsburg,Bundesliga,Kostas Stafylidis,GRE,DF,24,1993.0,10.2,0.0,10.0,1.0,10.0,0.98,0.1,0.0,0.0,35.2,0.0,0.0,1.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/861e0116/Kostas-Stafylidis
+2018-2019,2019,Augsburg,Bundesliga,Marco Richter,GER,"MF,FW",20,1997.0,15.8,4.0,55.0,23.0,41.8,3.47,1.45,0.07,0.17,20.5,0.0,0.0,0.0,3.5,3.5,0.06,0.5,0.5,https://fbref.com/en/players/f972644c/Marco-Richter
+2018-2019,2019,Augsburg,Bundesliga,Martin Hinteregger,AUT,DF,25,1992.0,17.5,2.0,17.0,4.0,23.5,0.97,0.23,0.12,0.5,21.3,0.0,0.0,1.0,0.9,0.9,0.05,1.1,1.1,https://fbref.com/en/players/080440a4/Martin-Hinteregger
+2018-2019,2019,Augsburg,Bundesliga,Michael Gregoritsch,AUT,"MF,FW",24,1994.0,27.6,6.0,84.0,23.0,27.4,3.04,0.83,0.06,0.22,16.6,1.0,1.0,6.0,10.1,9.3,0.11,-4.1,-4.3,https://fbref.com/en/players/8e235926/Michael-Gregoritsch
+2018-2019,2019,Augsburg,Bundesliga,Philipp Max,GER,"DF,MF",24,1993.0,28.5,4.0,24.0,13.0,54.2,0.84,0.46,0.17,0.31,20.2,0.0,0.0,2.0,2.4,2.4,0.1,1.6,1.6,https://fbref.com/en/players/826e8b63/Philipp-Max
+2018-2019,2019,Augsburg,Bundesliga,Rani Khedira,GER,"DF,MF",24,1994.0,29.2,4.0,14.0,5.0,35.7,0.48,0.17,0.29,0.8,12.8,0.0,0.0,0.0,1.5,1.5,0.11,2.5,2.5,https://fbref.com/en/players/59e4b92e/Rani-Khedira
+2018-2019,2019,Augsburg,Bundesliga,Raphael Framberger,GER,"DF,MF",22,1995.0,6.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/626fab5f/Raphael-Framberger
+2018-2019,2019,Augsburg,Bundesliga,Reece Oxford,ENG,DF,19,1998.0,5.6,0.0,4.0,0.0,0.0,0.71,0.0,0.0,,9.2,0.0,0.0,0.0,0.3,0.3,0.08,-0.3,-0.3,https://fbref.com/en/players/8b6e0db2/Reece-Oxford
+2018-2019,2019,Augsburg,Bundesliga,Sergio Córdova,VEN,FW,20,1997.0,5.9,3.0,13.0,4.0,30.8,2.2,0.68,0.23,0.75,15.5,0.0,0.0,0.0,1.0,1.0,0.08,2.0,2.0,https://fbref.com/en/players/229cd98a/Sergio-Cordova
+2018-2019,2019,Augsburg,Bundesliga,Simon Asta,GER,DF,17,2001.0,1.0,0.0,2.0,0.0,0.0,2.0,0.0,0.0,,25.6,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/dfc85b89/Simon-Asta
+2018-2019,2019,Bayern Munich,Bundesliga,Alphonso Davies,CAN,"MF,FW",17,2000.0,0.9,1.0,2.0,1.0,50.0,2.25,1.13,0.5,1.0,19.0,0.0,0.0,0.0,0.1,0.1,0.06,0.9,0.9,https://fbref.com/en/players/d781d855/Alphonso-Davies
+2018-2019,2019,Bayern Munich,Bundesliga,Arjen Robben,NED,"FW,MF",34,1984.0,6.3,4.0,22.0,12.0,54.5,3.49,1.9,0.18,0.33,14.7,0.0,0.0,1.0,3.4,3.4,0.16,0.6,0.6,https://fbref.com/en/players/09586899/Arjen-Robben
+2018-2019,2019,Bayern Munich,Bundesliga,Corentin Tolisso,FRA,MF,23,1994.0,0.6,1.0,1.0,1.0,100.0,1.73,1.73,1.0,1.0,10.8,0.0,0.0,0.0,0.1,0.1,0.1,0.9,0.9,https://fbref.com/en/players/652d4c37/Corentin-Tolisso
+2018-2019,2019,Bayern Munich,Bundesliga,David Alaba,AUT,DF,26,1992.0,28.1,3.0,47.0,16.0,34.0,1.67,0.57,0.06,0.19,25.8,0.0,0.0,16.0,3.2,3.2,0.07,-0.2,-0.2,https://fbref.com/en/players/05439de2/David-Alaba
+2018-2019,2019,Bayern Munich,Bundesliga,Franck Ribéry,FRA,"MF,FW",35,1983.0,13.0,6.0,26.0,11.0,42.3,1.99,0.84,0.23,0.55,14.3,0.0,0.0,0.0,3.9,3.9,0.15,2.1,2.1,https://fbref.com/en/players/f61c7c4e/Franck-Ribery
+2018-2019,2019,Bayern Munich,Bundesliga,James Rodríguez,COL,MF,27,1991.0,12.6,7.0,36.0,19.0,52.8,2.85,1.5,0.19,0.37,17.3,0.0,0.0,5.0,5.1,5.1,0.14,1.9,1.9,https://fbref.com/en/players/715bf047/James-Rodriguez
+2018-2019,2019,Bayern Munich,Bundesliga,Javi Martínez,ESP,MF,29,1988.0,14.5,3.0,18.0,8.0,44.4,1.24,0.55,0.17,0.38,14.2,0.0,0.0,0.0,1.5,1.5,0.09,1.5,1.5,https://fbref.com/en/players/7f97771d/Javi-Martinez
+2018-2019,2019,Bayern Munich,Bundesliga,Jeong Woo-yeong,KOR,FW,18,1999.0,0.1,0.0,1.0,1.0,100.0,18.0,18.0,0.0,0.0,18.6,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/6190474d/Jeong-Woo-yeong
+2018-2019,2019,Bayern Munich,Bundesliga,Joshua Kimmich,GER,"DF,MF",23,1995.0,34.0,2.0,25.0,8.0,32.0,0.74,0.24,0.08,0.25,18.5,0.0,0.0,0.0,2.2,2.2,0.09,-0.2,-0.2,https://fbref.com/en/players/49296448/Joshua-Kimmich
+2018-2019,2019,Bayern Munich,Bundesliga,Jérôme Boateng,GER,DF,29,1988.0,18.8,0.0,14.0,3.0,21.4,0.74,0.16,0.0,0.0,21.7,0.0,0.0,0.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/2db2fd7b/Jerome-Boateng
+2018-2019,2019,Bayern Munich,Bundesliga,Kingsley Coman,FRA,"FW,MF",22,1996.0,15.3,6.0,31.0,19.0,61.3,2.02,1.24,0.19,0.32,16.2,0.0,0.0,0.0,4.0,4.0,0.13,2.0,2.0,https://fbref.com/en/players/042e8a49/Kingsley-Coman
+2018-2019,2019,Bayern Munich,Bundesliga,Leon Goretzka,GER,MF,23,1995.0,22.5,8.0,55.0,21.0,38.2,2.45,0.93,0.15,0.38,16.7,0.0,0.0,0.0,6.3,6.3,0.11,1.7,1.7,https://fbref.com/en/players/cc86b9a3/Leon-Goretzka
+2018-2019,2019,Bayern Munich,Bundesliga,Manuel Neuer,GER,GK,32,1986.0,25.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8778c910/Manuel-Neuer
+2018-2019,2019,Bayern Munich,Bundesliga,Mats Hummels,GER,DF,29,1988.0,19.7,1.0,19.0,5.0,26.3,0.96,0.25,0.05,0.2,9.2,0.0,0.0,0.0,2.4,2.4,0.15,-1.4,-1.4,https://fbref.com/en/players/05d548d8/Mats-Hummels
+2018-2019,2019,Bayern Munich,Bundesliga,Meritan Shabani,ALB,MF,19,1999.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/012c38ec/Meritan-Shabani
+2018-2019,2019,Bayern Munich,Bundesliga,Niklas Süle,GER,DF,22,1995.0,29.5,2.0,20.0,6.0,30.0,0.68,0.2,0.1,0.33,17.9,0.0,0.0,0.0,1.5,1.5,0.07,0.5,0.5,https://fbref.com/en/players/e33c06cf/Niklas-Sule
+2018-2019,2019,Bayern Munich,Bundesliga,Rafinha,BRA,DF,32,1985.0,10.0,1.0,4.0,1.0,25.0,0.4,0.1,0.25,1.0,21.9,0.0,0.0,0.0,0.1,0.1,0.03,0.9,0.9,https://fbref.com/en/players/d003e213/Rafinha
+2018-2019,2019,Bayern Munich,Bundesliga,Renato Sanches,POR,MF,20,1997.0,6.4,1.0,17.0,4.0,23.5,2.65,0.62,0.06,0.25,20.5,0.0,0.0,0.0,0.9,0.9,0.05,0.1,0.1,https://fbref.com/en/players/032f894e/Renato-Sanches
+2018-2019,2019,Bayern Munich,Bundesliga,Robert Lewandowski,POL,FW,29,1988.0,32.9,22.0,140.0,48.0,34.3,4.26,1.46,0.14,0.4,13.2,3.0,4.0,5.0,30.7,27.5,0.2,-8.7,-8.5,https://fbref.com/en/players/8d78e732/Robert-Lewandowski
+2018-2019,2019,Bayern Munich,Bundesliga,Sandro Wagner,GER,FW,30,1987.0,1.6,0.0,3.0,2.0,66.7,1.89,1.26,0.0,0.0,9.3,0.0,0.0,0.0,0.6,0.6,0.19,-0.6,-0.6,https://fbref.com/en/players/61b0b44d/Sandro-Wagner
+2018-2019,2019,Bayern Munich,Bundesliga,Serge Gnabry,GER,"FW,MF",23,1995.0,19.6,10.0,66.0,32.0,48.5,3.37,1.63,0.15,0.31,14.9,0.0,0.0,0.0,9.4,9.4,0.15,0.6,0.6,https://fbref.com/en/players/88e357ef/Serge-Gnabry
+2018-2019,2019,Bayern Munich,Bundesliga,Sven Ulreich,GER,GK,29,1988.0,8.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7d3e7da6/Sven-Ulreich
+2018-2019,2019,Bayern Munich,Bundesliga,Thiago Alcántara,ESP,MF,27,1991.0,26.8,2.0,23.0,7.0,30.4,0.86,0.26,0.09,0.29,20.1,0.0,0.0,1.0,1.9,1.9,0.08,0.1,0.1,https://fbref.com/en/players/77e84962/Thiago-Alcantara
+2018-2019,2019,Bayern Munich,Bundesliga,Thomas Müller,GER,"MF,FW",28,1989.0,26.4,6.0,63.0,27.0,42.9,2.38,1.02,0.1,0.22,13.2,0.0,0.0,0.0,9.3,9.3,0.15,-3.3,-3.3,https://fbref.com/en/players/3c6089ab/Thomas-Muller
+2018-2019,2019,Dortmund,Bundesliga,Abdou Diallo,SEN,DF,22,1996.0,26.4,1.0,10.0,4.0,40.0,0.38,0.15,0.1,0.25,8.1,0.0,0.0,0.0,1.6,1.6,0.26,-0.6,-0.6,https://fbref.com/en/players/fc62f087/Abdou-Diallo
+2018-2019,2019,Dortmund,Bundesliga,Achraf Hakimi,MAR,DF,19,1998.0,19.3,2.0,20.0,5.0,25.0,1.03,0.26,0.1,0.4,21.5,0.0,0.0,0.0,1.7,1.7,0.08,0.3,0.3,https://fbref.com/en/players/e42d61c7/Achraf-Hakimi
+2018-2019,2019,Dortmund,Bundesliga,Axel Witsel,BEL,MF,29,1989.0,31.9,4.0,36.0,11.0,30.6,1.13,0.34,0.11,0.36,20.5,0.0,0.0,0.0,2.5,2.5,0.07,1.5,1.5,https://fbref.com/en/players/5dfc6ad5/Axel-Witsel
+2018-2019,2019,Dortmund,Bundesliga,Christian Pulisic,USA,FW,19,1998.0,10.4,4.0,27.0,10.0,37.0,2.61,0.97,0.15,0.4,13.8,0.0,0.0,0.0,4.8,4.8,0.18,-0.8,-0.8,https://fbref.com/en/players/1bf33a9a/Christian-Pulisic
+2018-2019,2019,Dortmund,Bundesliga,Dan-Axel Zagadou,FRA,DF,19,1999.0,14.1,2.0,10.0,3.0,30.0,0.71,0.21,0.2,0.67,9.5,0.0,0.0,0.0,1.4,1.4,0.14,0.6,0.6,https://fbref.com/en/players/a4effc55/Dan-Axel-Zagadou
+2018-2019,2019,Dortmund,Bundesliga,Jacob Bruun Larsen,DEN,FW,19,1998.0,14.1,2.0,26.0,9.0,34.6,1.85,0.64,0.08,0.22,17.7,0.0,0.0,0.0,3.3,3.3,0.13,-1.3,-1.3,https://fbref.com/en/players/4e204552/Jacob-Bruun-Larsen
+2018-2019,2019,Dortmund,Bundesliga,Jadon Sancho,ENG,"FW,MF",18,2000.0,27.3,12.0,40.0,21.0,52.5,1.46,0.77,0.3,0.57,14.6,0.0,0.0,0.0,7.0,7.0,0.18,5.0,5.0,https://fbref.com/en/players/dbf053da/Jadon-Sancho
+2018-2019,2019,Dortmund,Bundesliga,Julian Weigl,GER,"DF,MF",22,1995.0,16.2,1.0,3.0,1.0,33.3,0.19,0.06,0.33,1.0,20.8,0.0,0.0,0.0,0.2,0.2,0.05,0.8,0.8,https://fbref.com/en/players/346d51d9/Julian-Weigl
+2018-2019,2019,Dortmund,Bundesliga,Mahmoud Dahoud,GER,MF,22,1996.0,7.7,1.0,11.0,2.0,18.2,1.42,0.26,0.09,0.5,23.7,0.0,0.0,0.0,1.2,1.2,0.11,-0.2,-0.2,https://fbref.com/en/players/db4ed67b/Mahmoud-Dahoud
+2018-2019,2019,Dortmund,Bundesliga,Manuel Akanji,SUI,DF,23,1995.0,24.5,1.0,7.0,2.0,28.6,0.29,0.08,0.14,0.5,13.2,0.0,0.0,0.0,0.5,0.5,0.07,0.5,0.5,https://fbref.com/en/players/89ac64a6/Manuel-Akanji
+2018-2019,2019,Dortmund,Bundesliga,Marcel Schmelzer,GER,DF,30,1988.0,6.3,0.0,4.0,0.0,0.0,0.64,0.0,0.0,,18.6,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/89565ac5/Marcel-Schmelzer
+2018-2019,2019,Dortmund,Bundesliga,Marco Reus,GER,"MF,FW",29,1989.0,25.7,17.0,66.0,30.0,45.5,2.56,1.17,0.21,0.47,15.8,3.0,3.0,7.0,15.7,13.4,0.2,1.3,0.6,https://fbref.com/en/players/36a3ff67/Marco-Reus
+2018-2019,2019,Dortmund,Bundesliga,Mario Götze,GER,"FW,MF",26,1992.0,18.6,7.0,28.0,16.0,57.1,1.51,0.86,0.25,0.44,14.7,0.0,0.0,0.0,4.7,4.7,0.17,2.3,2.3,https://fbref.com/en/players/9efa1d25/Mario-Gotze
+2018-2019,2019,Dortmund,Bundesliga,Marius Wolf,GER,"DF,FW",23,1995.0,9.2,1.0,7.0,3.0,42.9,0.76,0.33,0.14,0.33,22.5,0.0,0.0,0.0,0.5,0.5,0.07,0.5,0.5,https://fbref.com/en/players/fa661778/Marius-Wolf
+2018-2019,2019,Dortmund,Bundesliga,Marwin Hitz,SUI,GK,30,1987.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2e7ff968/Marwin-Hitz
+2018-2019,2019,Dortmund,Bundesliga,Maximilian Philipp,GER,"FW,MF",24,1994.0,8.4,1.0,13.0,3.0,23.1,1.54,0.36,0.08,0.33,17.3,0.0,0.0,0.0,1.0,1.0,0.08,0.0,0.0,https://fbref.com/en/players/061e8e23/Maximilian-Philipp
+2018-2019,2019,Dortmund,Bundesliga,Paco Alcácer,ESP,FW,24,1993.0,13.5,18.0,51.0,26.0,51.0,3.79,1.93,0.33,0.65,16.0,1.0,1.0,6.0,9.5,8.8,0.17,8.5,8.2,https://fbref.com/en/players/a7a9d95a/Paco-Alcacer
+2018-2019,2019,Dortmund,Bundesliga,Raphaël Guerreiro,POR,"FW,DF",24,1993.0,17.0,2.0,35.0,14.0,40.0,2.06,0.83,0.06,0.14,20.3,0.0,0.0,3.0,2.8,2.8,0.08,-0.8,-0.8,https://fbref.com/en/players/048a1cbc/Raphael-Guerreiro
+2018-2019,2019,Dortmund,Bundesliga,Roman Bürki,SUI,GK,27,1990.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9d12e142/Roman-Burki
+2018-2019,2019,Dortmund,Bundesliga,Shinji Kagawa,JPN,MF,29,1989.0,1.1,0.0,4.0,2.0,50.0,3.67,1.84,0.0,0.0,21.4,0.0,0.0,0.0,0.4,0.4,0.11,-0.4,-0.4,https://fbref.com/en/players/5afafbfe/Shinji-Kagawa
+2018-2019,2019,Dortmund,Bundesliga,Thomas Delaney,DEN,MF,26,1991.0,25.4,3.0,33.0,10.0,30.3,1.3,0.39,0.09,0.3,17.0,0.0,0.0,1.0,2.4,2.4,0.07,0.6,0.6,https://fbref.com/en/players/fe641c1a/Thomas-Delaney
+2018-2019,2019,Dortmund,Bundesliga,Ömer Toprak,TUR,DF,29,1989.0,2.6,0.0,1.0,0.0,0.0,0.38,0.0,0.0,,12.4,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/c5fd13e9/Omer-Toprak
+2018-2019,2019,Dortmund,Bundesliga,Łukasz Piszczek,POL,DF,33,1985.0,19.5,1.0,12.0,4.0,33.3,0.62,0.21,0.08,0.25,18.6,0.0,0.0,0.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/fe2db476/Lukasz-Piszczek
+2018-2019,2019,Düsseldorf,Bundesliga,Adam Bodzek,GER,"MF,DF",32,1985.0,17.7,0.0,2.0,0.0,0.0,0.11,0.0,0.0,,25.0,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/bb8a42fa/Adam-Bodzek
+2018-2019,2019,Düsseldorf,Bundesliga,Alfredo Morales,USA,MF,28,1990.0,17.0,1.0,19.0,9.0,47.4,1.12,0.53,0.05,0.11,18.1,0.0,0.0,0.0,1.0,1.0,0.05,0.0,0.0,https://fbref.com/en/players/ff45add5/Alfredo-Morales
+2018-2019,2019,Düsseldorf,Bundesliga,André Hoffmann,GER,"DF,MF",25,1993.0,11.7,0.0,5.0,0.0,0.0,0.43,0.0,0.0,,15.2,0.0,0.0,0.0,0.3,0.3,0.07,-0.3,-0.3,https://fbref.com/en/players/34b306a1/Andre-Hoffmann
+2018-2019,2019,Düsseldorf,Bundesliga,Aymen Barkok,MAR,MF,20,1998.0,5.7,0.0,5.0,0.0,0.0,0.88,0.0,0.0,,24.0,0.0,0.0,0.0,0.5,0.5,0.1,-0.5,-0.5,https://fbref.com/en/players/a2a85828/Aymen-Barkok
+2018-2019,2019,Düsseldorf,Bundesliga,Benito Raman,BEL,"MF,FW",23,1994.0,18.7,10.0,55.0,26.0,47.3,2.94,1.39,0.18,0.38,16.9,0.0,0.0,0.0,7.4,7.4,0.14,2.6,2.6,https://fbref.com/en/players/867501bf/Benito-Raman
+2018-2019,2019,Düsseldorf,Bundesliga,Davor Lovren,CRO,MF,19,1998.0,0.5,0.0,1.0,1.0,100.0,1.96,1.96,0.0,0.0,27.8,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/58007d77/Davor-Lovren
+2018-2019,2019,Düsseldorf,Bundesliga,Dawid Kownacki,POL,"MF,FW",21,1997.0,6.4,4.0,13.0,5.0,38.5,2.03,0.78,0.31,0.8,14.9,0.0,0.0,0.0,1.6,1.6,0.12,2.4,2.4,https://fbref.com/en/players/be5e1c4c/Dawid-Kownacki
+2018-2019,2019,Düsseldorf,Bundesliga,Dodi Lukebakio,BEL,"FW,MF",20,1997.0,21.9,10.0,50.0,26.0,52.0,2.28,1.19,0.12,0.23,18.2,4.0,6.0,0.0,12.7,8.0,0.16,-2.7,-2.0,https://fbref.com/en/players/0c61c77c/Dodi-Lukebakio
+2018-2019,2019,Düsseldorf,Bundesliga,Jaroslav Drobný,CZE,GK,38,1979.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e4a30d8c/Jaroslav-Drobny
+2018-2019,2019,Düsseldorf,Bundesliga,Jean Zimmer,GER,"DF,FW",24,1993.0,15.9,1.0,9.0,3.0,33.3,0.56,0.19,0.11,0.33,21.0,0.0,0.0,0.0,0.5,0.5,0.06,0.5,0.5,https://fbref.com/en/players/912e63b5/Jean-Zimmer
+2018-2019,2019,Düsseldorf,Bundesliga,Kaan Ayhan,TUR,DF,23,1994.0,27.2,4.0,23.0,9.0,39.1,0.85,0.33,0.17,0.44,14.5,0.0,0.0,5.0,2.3,2.3,0.1,1.7,1.7,https://fbref.com/en/players/2200181e/Kaan-Ayhan
+2018-2019,2019,Düsseldorf,Bundesliga,Kenan Karaman,TUR,"FW,MF",24,1994.0,10.2,3.0,21.0,8.0,38.1,2.06,0.78,0.14,0.38,12.1,0.0,0.0,0.0,3.4,3.4,0.16,-0.4,-0.4,https://fbref.com/en/players/8f0f2230/Kenan-Karaman
+2018-2019,2019,Düsseldorf,Bundesliga,Kevin Stöger,AUT,MF,24,1993.0,23.5,1.0,33.0,10.0,30.3,1.4,0.42,0.03,0.1,25.2,0.0,0.0,5.0,2.4,2.4,0.07,-1.4,-1.4,https://fbref.com/en/players/e5649a78/Kevin-Stoger
+2018-2019,2019,Düsseldorf,Bundesliga,Marcel Sobottka,GER,MF,24,1994.0,10.5,0.0,6.0,2.0,33.3,0.57,0.19,0.0,0.0,14.2,0.0,0.0,0.0,0.4,0.4,0.07,-0.4,-0.4,https://fbref.com/en/players/664590fa/Marcel-Sobottka
+2018-2019,2019,Düsseldorf,Bundesliga,Marcin Kamiński,POL,DF,26,1992.0,27.0,0.0,8.0,1.0,12.5,0.3,0.04,0.0,0.0,18.2,0.0,0.0,2.0,0.7,0.7,0.09,-0.7,-0.7,https://fbref.com/en/players/463503e2/Marcin-Kaminski
+2018-2019,2019,Düsseldorf,Bundesliga,Markus Suttner,AUT,"DF,MF",31,1987.0,5.4,1.0,4.0,1.0,25.0,0.74,0.18,0.25,1.0,23.2,0.0,0.0,2.0,0.2,0.2,0.05,0.8,0.8,https://fbref.com/en/players/7391c2d9/Markus-Suttner
+2018-2019,2019,Düsseldorf,Bundesliga,Marvin Ducksch,GER,FW,24,1994.0,9.1,1.0,18.0,10.0,55.6,1.97,1.09,0.06,0.1,19.4,0.0,0.0,1.0,1.6,1.6,0.09,-0.6,-0.6,https://fbref.com/en/players/638a4d71/Marvin-Ducksch
+2018-2019,2019,Düsseldorf,Bundesliga,Matthias Zimmermann,GER,"DF,MF",26,1992.0,33.9,1.0,15.0,4.0,26.7,0.44,0.12,0.07,0.25,26.5,0.0,0.0,0.0,0.5,0.5,0.03,0.5,0.5,https://fbref.com/en/players/e199d5b0/Matthias-Zimmermann
+2018-2019,2019,Düsseldorf,Bundesliga,Michael Rensing,GER,GK,34,1984.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c476b0c0/Michael-Rensing
+2018-2019,2019,Düsseldorf,Bundesliga,Niko Gießelmann,GER,DF,26,1991.0,28.8,0.0,26.0,7.0,26.9,0.9,0.24,0.0,0.0,20.5,0.0,0.0,0.0,1.3,1.3,0.05,-1.3,-1.3,https://fbref.com/en/players/7242b495/Niko-Giesselmann
+2018-2019,2019,Düsseldorf,Bundesliga,Oliver Fink,GER,MF,36,1982.0,11.7,3.0,12.0,3.0,25.0,1.02,0.26,0.25,1.0,16.7,0.0,0.0,0.0,0.7,0.7,0.06,2.3,2.3,https://fbref.com/en/players/316162b6/Oliver-Fink
+2018-2019,2019,Düsseldorf,Bundesliga,Robin Bormuth,GER,DF,22,1995.0,6.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d728acae/Robin-Bormuth
+2018-2019,2019,Düsseldorf,Bundesliga,Rouwen Hennings,GER,FW,30,1987.0,20.4,7.0,58.0,21.0,36.2,2.85,1.03,0.1,0.29,15.7,1.0,1.0,0.0,8.5,7.7,0.13,-1.5,-1.7,https://fbref.com/en/players/17611373/Rouwen-Hennings
+2018-2019,2019,Düsseldorf,Bundesliga,Takashi Usami,JPN,"MF,FW",26,1992.0,9.8,1.0,27.0,7.0,25.9,2.76,0.72,0.04,0.14,21.0,0.0,0.0,0.0,2.1,2.1,0.08,-1.1,-1.1,https://fbref.com/en/players/2bed2986/Takashi-Usami
+2018-2019,2019,Eint Frankfurt,Bundesliga,Allan,BRA,MF,21,1997.0,2.0,0.0,2.0,0.0,0.0,1.02,0.0,0.0,,21.3,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/b15e93aa/Allan
+2018-2019,2019,Eint Frankfurt,Bundesliga,Almamy Touré,MLI,"DF,MF",22,1996.0,5.8,0.0,2.0,0.0,0.0,0.35,0.0,0.0,,13.9,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/c8c60119/Almamy-Toure
+2018-2019,2019,Eint Frankfurt,Bundesliga,Ante Rebić,CRO,"FW,MF",24,1993.0,22.0,9.0,61.0,28.0,45.9,2.78,1.27,0.15,0.32,16.7,0.0,0.0,2.0,9.2,9.2,0.16,-0.2,-0.2,https://fbref.com/en/players/536cebe5/Ante-Rebic
+2018-2019,2019,Eint Frankfurt,Bundesliga,Branimir Hrgota,SWE,FW,25,1993.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/710fbdd1/Branimir-Hrgota
+2018-2019,2019,Eint Frankfurt,Bundesliga,Carlos Salcedo,MEX,DF,24,1993.0,5.1,0.0,3.0,1.0,33.3,0.59,0.2,0.0,0.0,30.5,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/64c07ae1/Carlos-Salcedo
+2018-2019,2019,Eint Frankfurt,Bundesliga,Danny Blum,GER,MF,27,1991.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/eb61713c/Danny-Blum
+2018-2019,2019,Eint Frankfurt,Bundesliga,Danny da Costa,GER,"DF,FW",25,1993.0,33.7,2.0,20.0,6.0,30.0,0.59,0.18,0.1,0.33,14.2,0.0,0.0,0.0,3.6,3.6,0.18,-1.6,-1.6,https://fbref.com/en/players/5ddb8f9f/Danny-da-Costa
+2018-2019,2019,Eint Frankfurt,Bundesliga,David Abraham,ARG,DF,32,1986.0,15.8,0.0,5.0,1.0,20.0,0.32,0.06,0.0,0.0,11.4,0.0,0.0,0.0,0.8,0.8,0.15,-0.8,-0.8,https://fbref.com/en/players/565bf0da/David-Abraham
+2018-2019,2019,Eint Frankfurt,Bundesliga,Filip Kostić,SRB,"DF,FW",25,1992.0,32.8,6.0,62.0,18.0,29.0,1.89,0.55,0.1,0.33,21.4,0.0,0.0,7.0,4.5,4.5,0.07,1.5,1.5,https://fbref.com/en/players/b1cd37e6/Filip-Kostic
+2018-2019,2019,Eint Frankfurt,Bundesliga,Frederik Rønnow,DEN,GK,25,1992.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a70b8345/Frederik-Ronnow
+2018-2019,2019,Eint Frankfurt,Bundesliga,Gelson Fernandes,SUI,MF,31,1986.0,24.7,1.0,4.0,3.0,75.0,0.16,0.12,0.25,0.33,15.4,0.0,0.0,0.0,0.8,0.8,0.21,0.2,0.2,https://fbref.com/en/players/8e58987d/Gelson-Fernandes
+2018-2019,2019,Eint Frankfurt,Bundesliga,Gonçalo Paciência,POR,FW,23,1994.0,4.3,3.0,19.0,7.0,36.8,4.38,1.62,0.16,0.43,15.0,0.0,0.0,0.0,2.5,2.5,0.13,0.5,0.5,https://fbref.com/en/players/962e54cb/Goncalo-Paciencia
+2018-2019,2019,Eint Frankfurt,Bundesliga,Jetro Willems,NED,"MF,DF",24,1994.0,8.1,0.0,5.0,1.0,20.0,0.62,0.12,0.0,0.0,21.3,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/9050ddc4/Jetro-Willems
+2018-2019,2019,Eint Frankfurt,Bundesliga,Jonathan de Guzmán,NED,MF,30,1987.0,17.4,3.0,22.0,7.0,31.8,1.27,0.4,0.14,0.43,20.6,0.0,0.0,2.0,3.2,3.2,0.15,-0.2,-0.2,https://fbref.com/en/players/1bcca8b8/Jonathan-de-Guzman
+2018-2019,2019,Eint Frankfurt,Bundesliga,Kevin Trapp,GER,GK,28,1990.0,32.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ce17b5eb/Kevin-Trapp
+2018-2019,2019,Eint Frankfurt,Bundesliga,Lucas Torró,ESP,MF,24,1994.0,6.2,0.0,5.0,1.0,20.0,0.8,0.16,0.0,0.0,16.3,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/0e4fef6e/Lucas-Torro
+2018-2019,2019,Eint Frankfurt,Bundesliga,Luka Jović,SRB,"FW,MF",20,1997.0,24.9,17.0,96.0,41.0,42.7,3.85,1.65,0.17,0.39,14.6,1.0,1.0,0.0,14.9,14.1,0.15,2.1,1.9,https://fbref.com/en/players/4d8cd038/Luka-Jovic
+2018-2019,2019,Eint Frankfurt,Bundesliga,Makoto Hasebe,JPN,"DF,MF",34,1984.0,28.0,0.0,2.0,1.0,50.0,0.07,0.04,0.0,0.0,24.9,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/9ab16552/Makoto-Hasebe
+2018-2019,2019,Eint Frankfurt,Bundesliga,Marc Stendera,GER,MF,22,1995.0,1.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/500cd987/Marc-Stendera
+2018-2019,2019,Eint Frankfurt,Bundesliga,Marco Fabián,MEX,FW,29,1989.0,0.7,0.0,1.0,0.0,0.0,1.45,0.0,0.0,,16.0,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/e665a2db/Marco-Fabian
+2018-2019,2019,Eint Frankfurt,Bundesliga,Marco Russ,GER,DF,32,1985.0,4.2,0.0,1.0,0.0,0.0,0.24,0.0,0.0,,15.7,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/e26c4233/Marco-Russ
+2018-2019,2019,Eint Frankfurt,Bundesliga,Martin Hinteregger,AUT,DF,25,1992.0,12.7,1.0,11.0,2.0,18.2,0.87,0.16,0.09,0.5,21.5,0.0,0.0,0.0,1.2,1.2,0.11,-0.2,-0.2,https://fbref.com/en/players/080440a4/Martin-Hinteregger
+2018-2019,2019,Eint Frankfurt,Bundesliga,Mijat Gaćinović,SRB,MF,23,1995.0,18.1,0.0,21.0,1.0,4.8,1.16,0.06,0.0,0.0,24.5,0.0,0.0,0.0,1.5,1.5,0.07,-1.5,-1.5,https://fbref.com/en/players/16daec92/Mijat-Gacinovic
+2018-2019,2019,Eint Frankfurt,Bundesliga,Nicolai Müller,GER,"FW,MF",30,1987.0,2.4,2.0,3.0,2.0,66.7,1.24,0.83,0.67,1.0,15.7,0.0,0.0,0.0,0.7,0.7,0.22,1.3,1.3,https://fbref.com/en/players/5e1df051/Nicolai-Muller
+2018-2019,2019,Eint Frankfurt,Bundesliga,Obite N'Dicka,FRA,DF,18,1999.0,25.6,1.0,13.0,2.0,15.4,0.51,0.08,0.08,0.5,11.3,0.0,0.0,0.0,1.1,1.1,0.09,-0.1,-0.1,https://fbref.com/en/players/441197b8/Obite-NDicka
+2018-2019,2019,Eint Frankfurt,Bundesliga,Sebastian Rode,GER,MF,27,1990.0,10.3,0.0,4.0,2.0,50.0,0.39,0.2,0.0,0.0,20.2,0.0,0.0,0.0,0.5,0.5,0.12,-0.5,-0.5,https://fbref.com/en/players/e12b0b5b/Sebastian-Rode
+2018-2019,2019,Eint Frankfurt,Bundesliga,Simon Falette,GUI,DF,26,1992.0,6.7,0.0,3.0,1.0,33.3,0.45,0.15,0.0,0.0,26.2,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/b82880c6/Simon-Falette
+2018-2019,2019,Eint Frankfurt,Bundesliga,Sébastien Haller,CIV,FW,24,1994.0,24.2,15.0,51.0,23.0,45.1,2.1,0.95,0.24,0.52,11.8,3.0,3.0,0.0,13.1,10.7,0.21,1.9,1.3,https://fbref.com/en/players/ba115a40/Sebastien-Haller
+2018-2019,2019,Eint Frankfurt,Bundesliga,Taleb Tawatha,ISR,"FW,DF",26,1992.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bbb496b5/Taleb-Tawatha
+2018-2019,2019,Eint Frankfurt,Bundesliga,Timothy Chandler,USA,DF,28,1990.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b3b7f5a6/Timothy-Chandler
+2018-2019,2019,Freiburg,Bundesliga,Alexander Schwolow,GER,GK,26,1992.0,33.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0d55d942/Alexander-Schwolow
+2018-2019,2019,Freiburg,Bundesliga,Amir Abrashi,ALB,MF,28,1990.0,8.8,0.0,7.0,2.0,28.6,0.8,0.23,0.0,0.0,26.9,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/1c08a3c8/Amir-Abrashi
+2018-2019,2019,Freiburg,Bundesliga,Chima Okoroji,NGA,"DF,MF",21,1997.0,1.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d453346c/Chima-Okoroji
+2018-2019,2019,Freiburg,Bundesliga,Christian Günter,GER,"DF,MF",25,1993.0,32.0,0.0,29.0,8.0,27.6,0.91,0.25,0.0,0.0,24.0,0.0,0.0,1.0,1.2,1.2,0.04,-1.2,-1.2,https://fbref.com/en/players/8593f88c/Christian-Gunter
+2018-2019,2019,Freiburg,Bundesliga,Christoph Daferner,GER,FW,20,1998.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e5be34dd/Christoph-Daferner
+2018-2019,2019,Freiburg,Bundesliga,Dominique Heintz,GER,DF,24,1993.0,33.9,1.0,10.0,4.0,40.0,0.29,0.12,0.1,0.25,14.8,0.0,0.0,0.0,0.8,0.8,0.08,0.2,0.2,https://fbref.com/en/players/699fb8db/Dominique-Heintz
+2018-2019,2019,Freiburg,Bundesliga,Florian Niederlechner,GER,"FW,MF",27,1990.0,10.8,4.0,31.0,18.0,58.1,2.88,1.67,0.13,0.22,16.9,0.0,0.0,0.0,4.6,4.6,0.15,-0.6,-0.6,https://fbref.com/en/players/d6862409/Florian-Niederlechner
+2018-2019,2019,Freiburg,Bundesliga,Janik Haberer,GER,"MF,FW",24,1994.0,26.0,1.0,26.0,3.0,11.5,1.0,0.12,0.04,0.33,22.1,0.0,0.0,0.0,1.3,1.3,0.05,-0.3,-0.3,https://fbref.com/en/players/70dcf94d/Janik-Haberer
+2018-2019,2019,Freiburg,Bundesliga,Jérôme Gondorf,GER,"MF,FW",30,1988.0,14.4,2.0,23.0,7.0,30.4,1.6,0.49,0.09,0.29,22.8,0.0,0.0,4.0,1.5,1.5,0.07,0.5,0.5,https://fbref.com/en/players/49ffe0f2/Jerome-Gondorf
+2018-2019,2019,Freiburg,Bundesliga,Keven Schlotterbeck,GER,DF,21,1997.0,8.6,0.0,2.0,1.0,50.0,0.23,0.12,0.0,0.0,8.5,0.0,0.0,0.0,0.2,0.2,0.09,-0.2,-0.2,https://fbref.com/en/players/f6bdc830/Keven-Schlotterbeck
+2018-2019,2019,Freiburg,Bundesliga,Luca Waldschmidt,GER,"FW,MF",22,1996.0,19.1,9.0,61.0,27.0,44.3,3.2,1.42,0.1,0.22,20.9,3.0,3.0,3.0,7.9,5.6,0.09,1.1,0.4,https://fbref.com/en/players/e5a35ae9/Luca-Waldschmidt
+2018-2019,2019,Freiburg,Bundesliga,Lucas Höler,GER,FW,24,1994.0,11.2,4.0,26.0,11.0,42.3,2.33,0.98,0.15,0.36,15.3,0.0,0.0,0.0,3.9,3.9,0.15,0.1,0.1,https://fbref.com/en/players/ca618d23/Lucas-Holer
+2018-2019,2019,Freiburg,Bundesliga,Lukas Kübler,GER,"DF,MF",25,1992.0,13.2,0.0,6.0,2.0,33.3,0.46,0.15,0.0,0.0,22.6,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/2a29eb9b/Lukas-Kubler
+2018-2019,2019,Freiburg,Bundesliga,Manuel Gulde,GER,DF,27,1991.0,19.0,1.0,6.0,2.0,33.3,0.32,0.11,0.17,0.5,8.9,0.0,0.0,0.0,0.9,0.9,0.14,0.1,0.1,https://fbref.com/en/players/25ab9c9c/Manuel-Gulde
+2018-2019,2019,Freiburg,Bundesliga,Marco Terrazzino,GER,"MF,FW",27,1991.0,5.7,1.0,12.0,5.0,41.7,2.09,0.87,0.08,0.2,22.4,0.0,0.0,2.0,0.8,0.8,0.07,0.2,0.2,https://fbref.com/en/players/7e689867/Marco-Terrazzino
+2018-2019,2019,Freiburg,Bundesliga,Mark Flekken,NED,GK,25,1993.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a92ab7be/Mark-Flekken
+2018-2019,2019,Freiburg,Bundesliga,Mike Frantz,GER,"MF,FW",31,1986.0,24.6,2.0,19.0,9.0,47.4,0.77,0.37,0.11,0.22,16.5,0.0,0.0,0.0,1.7,1.7,0.09,0.3,0.3,https://fbref.com/en/players/482b70ad/Mike-Frantz
+2018-2019,2019,Freiburg,Bundesliga,Nico Schlotterbeck,GER,DF,18,1999.0,2.5,0.0,1.0,0.0,0.0,0.4,0.0,0.0,,31.6,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/34e12499/Nico-Schlotterbeck
+2018-2019,2019,Freiburg,Bundesliga,Nicolas Höfler,GER,MF,28,1990.0,17.9,0.0,12.0,4.0,33.3,0.67,0.22,0.0,0.0,20.6,0.0,0.0,0.0,0.8,0.8,0.07,-0.8,-0.8,https://fbref.com/en/players/5d8e331f/Nicolas-Hofler
+2018-2019,2019,Freiburg,Bundesliga,Nils Petersen,GER,FW,29,1988.0,21.4,10.0,47.0,21.0,44.7,2.19,0.98,0.19,0.43,14.6,1.0,2.0,0.0,7.2,5.6,0.12,2.8,3.4,https://fbref.com/en/players/f93e6e94/Nils-Petersen
+2018-2019,2019,Freiburg,Bundesliga,Pascal Stenzel,GER,"DF,MF",22,1996.0,16.1,0.0,25.0,9.0,36.0,1.55,0.56,0.0,0.0,25.3,0.0,0.0,0.0,1.0,1.0,0.04,-1.0,-1.0,https://fbref.com/en/players/99f7e9aa/Pascal-Stenzel
+2018-2019,2019,Freiburg,Bundesliga,Patrick Kammerbauer,GER,FW,21,1997.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8bdcb6fd/Patrick-Kammerbauer
+2018-2019,2019,Freiburg,Bundesliga,Philipp Lienhart,AUT,DF,22,1996.0,6.8,0.0,4.0,0.0,0.0,0.59,0.0,0.0,,11.8,0.0,0.0,0.0,0.5,0.5,0.12,-0.5,-0.5,https://fbref.com/en/players/302527b2/Philipp-Lienhart
+2018-2019,2019,Freiburg,Bundesliga,Robin Koch,GER,"MF,DF",22,1996.0,21.1,1.0,11.0,2.0,18.2,0.52,0.09,0.09,0.5,17.3,0.0,0.0,0.0,0.9,0.9,0.09,0.1,0.1,https://fbref.com/en/players/ea6bc03a/Robin-Koch
+2018-2019,2019,Freiburg,Bundesliga,Roland Sallai,HUN,MF,21,1997.0,5.9,2.0,14.0,5.0,35.7,2.39,0.85,0.14,0.4,19.7,0.0,0.0,0.0,1.5,1.5,0.1,0.5,0.5,https://fbref.com/en/players/bf075f6b/Roland-Sallai
+2018-2019,2019,Freiburg,Bundesliga,Tim Kleindienst,GER,FW,22,1995.0,2.2,0.0,5.0,1.0,20.0,2.25,0.45,0.0,0.0,17.2,0.0,0.0,0.0,0.7,0.7,0.14,-0.7,-0.7,https://fbref.com/en/players/258a6f4d/Tim-Kleindienst
+2018-2019,2019,Freiburg,Bundesliga,Vincenzo Grifo,ITA,"MF,FW",25,1993.0,15.9,6.0,41.0,13.0,31.7,2.59,0.82,0.12,0.38,20.8,1.0,1.0,7.0,3.6,2.9,0.07,2.4,2.1,https://fbref.com/en/players/54e4866f/Vincenzo-Grifo
+2018-2019,2019,Freiburg,Bundesliga,Yoric Ravet,FRA,"FW,MF",28,1989.0,0.8,0.0,1.0,0.0,0.0,1.2,0.0,0.0,,21.4,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/4d74201d/Yoric-Ravet
+2018-2019,2019,Hannover 96,Bundesliga,Benjamin Hadžić,BIH,"FW,MF",19,1999.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f765bb88/Benjamin-Hadzic
+2018-2019,2019,Hannover 96,Bundesliga,Bobby Wood,USA,"FW,MF",25,1992.0,13.1,3.0,18.0,8.0,44.4,1.37,0.61,0.17,0.38,13.8,0.0,0.0,0.0,2.5,2.5,0.14,0.5,0.5,https://fbref.com/en/players/9853983f/Bobby-Wood
+2018-2019,2019,Hannover 96,Bundesliga,Edgar Prib,GER,MF,28,1989.0,2.2,0.0,6.0,1.0,16.7,2.67,0.45,0.0,0.0,24.6,0.0,0.0,1.0,0.6,0.6,0.1,-0.6,-0.6,https://fbref.com/en/players/420ff5a3/Edgar-Prib
+2018-2019,2019,Hannover 96,Bundesliga,Felipe,BRA,DF,31,1987.0,12.2,2.0,10.0,2.0,20.0,0.82,0.16,0.2,1.0,14.4,0.0,0.0,1.0,1.1,1.1,0.11,0.9,0.9,https://fbref.com/en/players/de164de6/Felipe
+2018-2019,2019,Hannover 96,Bundesliga,Florent Muslija,KVX,"MF,FW",20,1998.0,7.5,2.0,20.0,11.0,55.0,2.65,1.46,0.1,0.18,24.9,0.0,0.0,5.0,1.2,1.2,0.06,0.8,0.8,https://fbref.com/en/players/ae961785/Florent-Muslija
+2018-2019,2019,Hannover 96,Bundesliga,Genki Haraguchi,JPN,"MF,DF",27,1991.0,23.7,0.0,32.0,6.0,18.8,1.35,0.25,0.0,0.0,20.5,0.0,0.0,3.0,2.6,2.6,0.08,-2.6,-2.6,https://fbref.com/en/players/f24ea523/Genki-Haraguchi
+2018-2019,2019,Hannover 96,Bundesliga,Hendrik Weydandt,GER,FW,23,1995.0,19.1,6.0,62.0,20.0,32.3,3.24,1.04,0.1,0.3,13.0,0.0,0.0,0.0,8.0,8.0,0.13,-2.0,-2.0,https://fbref.com/en/players/773968e4/Hendrik-Weydandt
+2018-2019,2019,Hannover 96,Bundesliga,Ihlas Bebou,TOG,"MF,FW",24,1994.0,11.8,4.0,26.0,10.0,38.5,2.2,0.84,0.12,0.3,21.9,1.0,1.0,2.0,4.6,3.8,0.15,-0.6,-0.8,https://fbref.com/en/players/a53b661f/Ihlas-Bebou
+2018-2019,2019,Hannover 96,Bundesliga,Iver Fossum,NOR,MF,22,1996.0,5.1,0.0,5.0,1.0,20.0,0.99,0.2,0.0,0.0,20.9,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/ce218223/Iver-Fossum
+2018-2019,2019,Hannover 96,Bundesliga,Jonathas,BRA,FW,29,1989.0,6.7,3.0,12.0,5.0,41.7,1.78,0.74,0.17,0.4,17.6,1.0,1.0,0.0,2.3,1.5,0.13,0.7,0.5,https://fbref.com/en/players/531807b3/Jonathas
+2018-2019,2019,Hannover 96,Bundesliga,Josip Elez,CRO,DF,24,1994.0,7.2,0.0,3.0,0.0,0.0,0.42,0.0,0.0,,22.6,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/eafac393/Josip-Elez
+2018-2019,2019,Hannover 96,Bundesliga,Julian Korb,GER,DF,26,1992.0,11.2,0.0,2.0,0.0,0.0,0.18,0.0,0.0,,27.0,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/3dffff26/Julian-Korb
+2018-2019,2019,Hannover 96,Bundesliga,Kevin Akpoguma,NGA,DF,23,1995.0,3.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6ec6fde0/Kevin-Akpoguma
+2018-2019,2019,Hannover 96,Bundesliga,Kevin Wimmer,AUT,DF,25,1992.0,18.7,0.0,3.0,0.0,0.0,0.16,0.0,0.0,,17.2,0.0,0.0,1.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/faf55ce4/Kevin-Wimmer
+2018-2019,2019,Hannover 96,Bundesliga,Linton Maina,GER,"FW,MF",19,1999.0,15.7,1.0,22.0,2.0,9.1,1.4,0.13,0.05,0.5,19.0,0.0,0.0,0.0,1.6,1.6,0.07,-0.6,-0.6,https://fbref.com/en/players/e5d85da8/Linton-Maina
+2018-2019,2019,Hannover 96,Bundesliga,Marvin Bakalorz,GER,MF,28,1989.0,16.3,1.0,12.0,5.0,41.7,0.73,0.31,0.08,0.2,19.2,0.0,0.0,0.0,0.8,0.8,0.06,0.2,0.2,https://fbref.com/en/players/04c11885/Marvin-Bakalorz
+2018-2019,2019,Hannover 96,Bundesliga,Matthias Ostrzolek,GER,DF,28,1990.0,16.3,0.0,6.0,2.0,33.3,0.37,0.12,0.0,0.0,23.0,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/1cd87320/Matthias-Ostrzolek
+2018-2019,2019,Hannover 96,Bundesliga,Michael Esser,GER,GK,30,1987.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/83e0eeb4/Michael-Esser
+2018-2019,2019,Hannover 96,Bundesliga,Miiko Albornoz,CHI,"DF,MF",27,1990.0,18.4,1.0,11.0,4.0,36.4,0.6,0.22,0.09,0.25,25.5,0.0,0.0,0.0,0.3,0.3,0.03,0.7,0.7,https://fbref.com/en/players/d459281d/Miiko-Albornoz
+2018-2019,2019,Hannover 96,Bundesliga,Niclas Füllkrug,GER,FW,25,1993.0,12.4,2.0,36.0,12.0,33.3,2.91,0.97,0.03,0.08,16.0,1.0,1.0,0.0,3.8,3.1,0.08,-1.8,-2.1,https://fbref.com/en/players/4f16405e/Niclas-Fullkrug
+2018-2019,2019,Hannover 96,Bundesliga,Nicolai Müller,GER,"MF,FW",30,1987.0,10.0,3.0,20.0,7.0,35.0,2.0,0.7,0.15,0.43,16.4,0.0,0.0,0.0,2.4,2.4,0.12,0.6,0.6,https://fbref.com/en/players/5e1df051/Nicolai-Muller
+2018-2019,2019,Hannover 96,Bundesliga,Noah Joel Sarenren Bazee,NGA,"FW,MF",21,1996.0,1.7,0.0,5.0,0.0,0.0,2.9,0.0,0.0,,17.3,0.0,0.0,0.0,0.5,0.5,0.1,-0.5,-0.5,https://fbref.com/en/players/fbbc8e15/Noah-Joel-Sarenren-Bazee
+2018-2019,2019,Hannover 96,Bundesliga,Oliver Sorg,GER,DF,28,1990.0,17.6,0.0,4.0,2.0,50.0,0.23,0.11,0.0,0.0,30.5,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/541cdd20/Oliver-Sorg
+2018-2019,2019,Hannover 96,Bundesliga,Philipp Tschauner,GER,GK,32,1985.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/73e2f6eb/Philipp-Tschauner
+2018-2019,2019,Hannover 96,Bundesliga,Pirmin Schwegler,SUI,MF,31,1987.0,23.1,0.0,12.0,1.0,8.3,0.52,0.04,0.0,0.0,27.3,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/5528407e/Pirmin-Schwegler
+2018-2019,2019,Hannover 96,Bundesliga,Samuel Şahin-Radlinger,AUT,GK,25,1992.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e385200c/Samuel-Sahin-Radlinger
+2018-2019,2019,Hannover 96,Bundesliga,Sebastian Soto,USA,"MF,FW",18,2000.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/00c3d4dc/Sebastian-Soto
+2018-2019,2019,Hannover 96,Bundesliga,Takuma Asano,JPN,"MF,FW",23,1994.0,7.8,0.0,13.0,3.0,23.1,1.67,0.39,0.0,0.0,17.1,0.0,0.0,0.0,1.6,1.6,0.12,-1.6,-1.6,https://fbref.com/en/players/13ddc856/Takuma-Asano
+2018-2019,2019,Hannover 96,Bundesliga,Tim Dierßen,GER,MF,22,1996.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/96f8ab0c/Tim-Dierssen
+2018-2019,2019,Hannover 96,Bundesliga,Uffe Bech,DEN,FW,25,1993.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f7097e8a/Uffe-Bech
+2018-2019,2019,Hannover 96,Bundesliga,Walace,BRA,MF,23,1995.0,22.2,1.0,19.0,6.0,31.6,0.86,0.27,0.05,0.17,22.7,0.0,0.0,0.0,0.8,0.8,0.04,0.2,0.2,https://fbref.com/en/players/26db8853/Walace
+2018-2019,2019,Hannover 96,Bundesliga,Waldemar Anton,GER,DF,22,1996.0,34.0,1.0,23.0,4.0,17.4,0.68,0.12,0.04,0.25,13.9,0.0,0.0,0.0,1.8,1.8,0.08,-0.8,-0.8,https://fbref.com/en/players/5e66fa06/Waldemar-Anton
+2018-2019,2019,Hertha BSC,Bundesliga,Arne Maier,GER,MF,19,1999.0,22.9,0.0,20.0,6.0,30.0,0.87,0.26,0.0,0.0,24.7,0.0,0.0,0.0,0.8,0.8,0.04,-0.8,-0.8,https://fbref.com/en/players/ab700320/Arne-Maier
+2018-2019,2019,Hertha BSC,Bundesliga,Davie Selke,GER,FW,23,1995.0,19.3,3.0,44.0,19.0,43.2,2.28,0.98,0.07,0.16,13.7,0.0,0.0,0.0,5.2,5.2,0.12,-2.2,-2.2,https://fbref.com/en/players/1238a3f9/Davie-Selke
+2018-2019,2019,Hertha BSC,Bundesliga,Dennis Jastrzembski,POL,"FW,DF",18,2000.0,0.7,0.0,1.0,0.0,0.0,1.48,0.0,0.0,,33.8,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/6bba916f/Dennis-Jastrzembski
+2018-2019,2019,Hertha BSC,Bundesliga,Derrick Luckassen,NED,DF,23,1995.0,2.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/30a09cb5/Derrick-Luckassen
+2018-2019,2019,Hertha BSC,Bundesliga,Fabian Lustenberger,SUI,"DF,MF",30,1988.0,24.1,0.0,2.0,0.0,0.0,0.08,0.0,0.0,,9.0,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/a63a995f/Fabian-Lustenberger
+2018-2019,2019,Hertha BSC,Bundesliga,Florian Baak,GER,MF,19,1999.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/150d5992/Florian-Baak
+2018-2019,2019,Hertha BSC,Bundesliga,Javairô Dilrosun,NED,"FW,MF",20,1998.0,10.0,2.0,11.0,5.0,45.5,1.1,0.5,0.18,0.4,19.9,0.0,0.0,0.0,0.5,0.5,0.04,1.5,1.5,https://fbref.com/en/players/34a0f5ff/Javairo-Dilrosun
+2018-2019,2019,Hertha BSC,Bundesliga,Jordan Torunarigha,GER,DF,20,1997.0,12.9,2.0,7.0,2.0,28.6,0.54,0.16,0.29,1.0,10.9,0.0,0.0,0.0,1.1,1.1,0.16,0.9,0.9,https://fbref.com/en/players/f86cabbd/Jordan-Torunarigha
+2018-2019,2019,Hertha BSC,Bundesliga,Karim Rekik,NED,DF,23,1994.0,23.0,0.0,7.0,2.0,28.6,0.3,0.09,0.0,0.0,14.6,0.0,0.0,0.0,0.6,0.6,0.08,-0.6,-0.6,https://fbref.com/en/players/3376a776/Karim-Rekik
+2018-2019,2019,Hertha BSC,Bundesliga,Lukas Klünter,GER,DF,22,1996.0,6.6,0.0,5.0,1.0,20.0,0.76,0.15,0.0,0.0,21.4,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/92948149/Lukas-Klunter
+2018-2019,2019,Hertha BSC,Bundesliga,Marko Grujić,SRB,MF,22,1996.0,19.8,5.0,46.0,20.0,43.5,2.33,1.01,0.11,0.25,19.2,0.0,0.0,0.0,4.4,4.4,0.1,0.6,0.6,https://fbref.com/en/players/8b8e759d/Marko-Grujic
+2018-2019,2019,Hertha BSC,Bundesliga,Marvin Plattenhardt,GER,DF,26,1992.0,21.4,1.0,11.0,2.0,18.2,0.51,0.09,0.09,0.5,26.7,0.0,0.0,5.0,0.8,0.8,0.07,0.2,0.2,https://fbref.com/en/players/f7aa75bd/Marvin-Plattenhardt
+2018-2019,2019,Hertha BSC,Bundesliga,Mathew Leckie,AUS,"FW,MF",27,1991.0,10.5,2.0,22.0,9.0,40.9,2.1,0.86,0.09,0.22,12.9,0.0,0.0,0.0,2.7,2.7,0.12,-0.7,-0.7,https://fbref.com/en/players/b93b7882/Mathew-Leckie
+2018-2019,2019,Hertha BSC,Bundesliga,Maximilian Mittelstädt,GER,"DF,MF",21,1997.0,20.0,1.0,23.0,6.0,26.1,1.15,0.3,0.04,0.17,18.8,0.0,0.0,0.0,1.3,1.3,0.06,-0.3,-0.3,https://fbref.com/en/players/88d4144a/Maximilian-Mittelstadt
+2018-2019,2019,Hertha BSC,Bundesliga,Niklas Stark,GER,DF,23,1995.0,20.8,1.0,11.0,4.0,36.4,0.53,0.19,0.09,0.25,11.2,0.0,0.0,0.0,0.8,0.8,0.07,0.2,0.2,https://fbref.com/en/players/aad48be9/Niklas-Stark
+2018-2019,2019,Hertha BSC,Bundesliga,Ondrej Duda,SVK,MF,23,1994.0,28.5,11.0,54.0,20.0,37.0,1.9,0.7,0.2,0.55,19.3,0.0,0.0,6.0,7.0,7.0,0.13,4.0,4.0,https://fbref.com/en/players/79ca3e23/Ondrej-Duda
+2018-2019,2019,Hertha BSC,Bundesliga,Palkó Dárdai,HUN,"FW,MF",19,1999.0,1.3,0.0,1.0,0.0,0.0,0.8,0.0,0.0,,13.0,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/db7161ed/Palko-Dardai
+2018-2019,2019,Hertha BSC,Bundesliga,Pascal Köpke,GER,"FW,MF",22,1995.0,0.8,0.0,4.0,1.0,25.0,4.86,1.22,0.0,0.0,18.8,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/3861d9cc/Pascal-Kopke
+2018-2019,2019,Hertha BSC,Bundesliga,Per Ciljan Skjelbred,NOR,MF,31,1987.0,11.1,0.0,5.0,1.0,20.0,0.45,0.09,0.0,0.0,23.4,0.0,0.0,0.0,0.5,0.5,0.09,-0.5,-0.5,https://fbref.com/en/players/ecab64a0/Per-Ciljan-Skjelbred
+2018-2019,2019,Hertha BSC,Bundesliga,Peter Pekarík,SVK,DF,31,1986.0,2.4,0.0,1.0,0.0,0.0,0.41,0.0,0.0,,22.9,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/c18d22f5/Peter-Pekarik
+2018-2019,2019,Hertha BSC,Bundesliga,Rune Jarstein,NOR,GK,33,1984.0,30.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/27d2618c/Rune-Jarstein
+2018-2019,2019,Hertha BSC,Bundesliga,Salomon Kalou,CIV,"FW,MF",32,1985.0,25.7,8.0,44.0,14.0,31.8,1.71,0.54,0.11,0.36,14.2,3.0,3.0,1.0,10.1,7.7,0.18,-2.1,-2.7,https://fbref.com/en/players/2042d931/Salomon-Kalou
+2018-2019,2019,Hertha BSC,Bundesliga,Thomas Kraft,GER,GK,30,1988.0,3.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bb25c778/Thomas-Kraft
+2018-2019,2019,Hertha BSC,Bundesliga,Valentino Lazaro,AUT,"DF,FW",22,1996.0,30.5,3.0,20.0,8.0,40.0,0.66,0.26,0.15,0.38,18.3,0.0,0.0,3.0,2.1,2.1,0.11,0.9,0.9,https://fbref.com/en/players/016ff750/Valentino-Lazaro
+2018-2019,2019,Hertha BSC,Bundesliga,Vedad Ibišević,BIH,FW,33,1984.0,20.1,10.0,52.0,19.0,36.5,2.59,0.95,0.17,0.47,11.0,1.0,1.0,0.0,12.4,11.8,0.23,-2.4,-2.8,https://fbref.com/en/players/c3fd9887/Vedad-Ibisevic
+2018-2019,2019,Hertha BSC,Bundesliga,Vladimír Darida,CZE,MF,27,1990.0,4.2,0.0,9.0,4.0,44.4,2.15,0.96,0.0,0.0,18.4,0.0,0.0,0.0,1.0,1.0,0.11,-1.0,-1.0,https://fbref.com/en/players/3eb0f2df/Vladimir-Darida
+2018-2019,2019,Hoffenheim,Bundesliga,Alfons Amade,GER,MF,18,1999.0,0.1,0.0,1.0,0.0,0.0,10.0,0.0,0.0,,11.7,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/d73a07e2/Alfons-Amade
+2018-2019,2019,Hoffenheim,Bundesliga,Andrej Kramarić,CRO,"MF,FW",27,1991.0,26.6,17.0,104.0,38.0,36.5,3.91,1.43,0.12,0.32,18.6,5.0,6.0,8.0,21.0,16.3,0.16,-4.0,-4.3,https://fbref.com/en/players/603cb947/Andrej-Kramaric
+2018-2019,2019,Hoffenheim,Bundesliga,Benjamin Hübner,GER,DF,29,1989.0,9.0,0.0,9.0,4.0,44.4,1.0,0.44,0.0,0.0,10.4,0.0,0.0,0.0,0.7,0.7,0.08,-0.7,-0.7,https://fbref.com/en/players/99de6b6f/Benjamin-Hubner
+2018-2019,2019,Hoffenheim,Bundesliga,Christoph Baumgartner,AUT,MF,18,1999.0,0.9,0.0,2.0,0.0,0.0,2.12,0.0,0.0,,19.2,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/437f2b00/Christoph-Baumgartner
+2018-2019,2019,Hoffenheim,Bundesliga,David Otto,GER,"MF,FW",19,1999.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/676ff98c/David-Otto
+2018-2019,2019,Hoffenheim,Bundesliga,Dennis Geiger,GER,MF,20,1998.0,2.7,0.0,4.0,2.0,50.0,1.46,0.73,0.0,0.0,27.4,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/37f606f0/Dennis-Geiger
+2018-2019,2019,Hoffenheim,Bundesliga,Ermin Bičakčić,BIH,DF,28,1990.0,19.9,1.0,9.0,4.0,44.4,0.45,0.2,0.11,0.25,7.9,0.0,0.0,0.0,1.5,1.5,0.18,-0.5,-0.5,https://fbref.com/en/players/7aac47fe/Ermin-Bicakcic
+2018-2019,2019,Hoffenheim,Bundesliga,Florian Grillitsch,AUT,MF,22,1995.0,26.6,0.0,32.0,10.0,31.3,1.2,0.38,0.0,0.0,24.0,0.0,0.0,0.0,1.3,1.3,0.04,-1.3,-1.3,https://fbref.com/en/players/ffbbc83b/Florian-Grillitsch
+2018-2019,2019,Hoffenheim,Bundesliga,Gregor Kobel,SUI,GK,20,1997.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cd59b9df/Gregor-Kobel
+2018-2019,2019,Hoffenheim,Bundesliga,Håvard Nordtveit,NOR,"MF,DF",28,1990.0,5.2,0.0,4.0,0.0,0.0,0.77,0.0,0.0,,15.4,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/6cafd68d/Havard-Nordtveit
+2018-2019,2019,Hoffenheim,Bundesliga,Ishak Belfodil,ALG,"FW,MF",26,1992.0,20.7,16.0,88.0,36.0,40.9,4.25,1.74,0.18,0.44,13.2,0.0,0.0,1.0,12.3,12.3,0.14,3.7,3.7,https://fbref.com/en/players/ff182fdc/Ishak-Belfodil
+2018-2019,2019,Hoffenheim,Bundesliga,Joelinton,BRA,"FW,MF",21,1996.0,23.7,7.0,56.0,24.0,42.9,2.37,1.01,0.13,0.29,16.4,0.0,0.0,0.0,8.3,8.3,0.15,-1.3,-1.3,https://fbref.com/en/players/c17bfb65/Joelinton
+2018-2019,2019,Hoffenheim,Bundesliga,Joshua Brenet,NED,DF,24,1994.0,10.1,2.0,10.0,7.0,70.0,0.99,0.7,0.2,0.29,15.2,0.0,0.0,0.0,1.7,1.7,0.17,0.3,0.3,https://fbref.com/en/players/2b5527c4/Joshua-Brenet
+2018-2019,2019,Hoffenheim,Bundesliga,Justin Hoogma,NED,"DF,MF",20,1998.0,1.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/816192f0/Justin-Hoogma
+2018-2019,2019,Hoffenheim,Bundesliga,Kasim Nuhu,GHA,DF,23,1995.0,10.0,0.0,2.0,0.0,0.0,0.2,0.0,0.0,,14.6,0.0,0.0,0.0,0.2,0.2,0.09,-0.2,-0.2,https://fbref.com/en/players/93a50d2c/Kasim-Nuhu
+2018-2019,2019,Hoffenheim,Bundesliga,Kerem Demirbay,GER,MF,25,1993.0,22.4,4.0,59.0,16.0,27.1,2.63,0.71,0.07,0.25,23.2,0.0,0.0,4.0,4.5,4.5,0.08,-0.5,-0.5,https://fbref.com/en/players/54b4dc4e/Kerem-Demirbay
+2018-2019,2019,Hoffenheim,Bundesliga,Kevin Akpoguma,NGA,DF,23,1995.0,5.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6ec6fde0/Kevin-Akpoguma
+2018-2019,2019,Hoffenheim,Bundesliga,Kevin Vogt,GER,DF,26,1991.0,26.6,0.0,4.0,1.0,25.0,0.15,0.04,0.0,0.0,15.4,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/1d8e9add/Kevin-Vogt
+2018-2019,2019,Hoffenheim,Bundesliga,Leonardo Bittencourt,GER,MF,24,1993.0,11.9,1.0,23.0,9.0,39.1,1.94,0.76,0.04,0.11,19.1,0.0,0.0,0.0,2.6,2.6,0.14,-1.6,-1.6,https://fbref.com/en/players/dc62fbee/Leonardo-Bittencourt
+2018-2019,2019,Hoffenheim,Bundesliga,Lukas Rupp,GER,"MF,DF",27,1991.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3faa1780/Lukas-Rupp
+2018-2019,2019,Hoffenheim,Bundesliga,Nadiem Amiri,GER,MF,21,1996.0,8.4,3.0,18.0,6.0,33.3,2.15,0.72,0.17,0.5,18.8,0.0,0.0,0.0,2.2,2.2,0.12,0.8,0.8,https://fbref.com/en/players/555d5edd/Nadiem-Amiri
+2018-2019,2019,Hoffenheim,Bundesliga,Nico Schulz,GER,DF,25,1993.0,28.2,1.0,30.0,8.0,26.7,1.06,0.28,0.03,0.13,18.4,0.0,0.0,0.0,2.3,2.3,0.08,-1.3,-1.3,https://fbref.com/en/players/fa274d97/Nico-Schulz
+2018-2019,2019,Hoffenheim,Bundesliga,Oliver Baumann,GER,GK,28,1990.0,33.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/47064058/Oliver-Baumann
+2018-2019,2019,Hoffenheim,Bundesliga,Pavel Kadeřábek,CZE,DF,26,1992.0,27.9,3.0,28.0,11.0,39.3,1.0,0.39,0.11,0.27,11.6,0.0,0.0,0.0,3.8,3.8,0.14,-0.8,-0.8,https://fbref.com/en/players/79c90e45/Pavel-Kaderabek
+2018-2019,2019,Hoffenheim,Bundesliga,Reiss Nelson,ENG,"MF,FW",18,1999.0,7.1,7.0,21.0,11.0,52.4,2.94,1.54,0.33,0.64,14.3,0.0,0.0,0.0,3.3,3.3,0.16,3.7,3.7,https://fbref.com/en/players/c5bdb6e3/Reiss-Nelson
+2018-2019,2019,Hoffenheim,Bundesliga,Stefan Posch,AUT,DF,21,1997.0,15.6,0.0,5.0,2.0,40.0,0.32,0.13,0.0,0.0,13.6,0.0,0.0,0.0,0.3,0.3,0.07,-0.3,-0.3,https://fbref.com/en/players/7f609bfc/Stefan-Posch
+2018-2019,2019,Hoffenheim,Bundesliga,Steven Zuber,SUI,"MF,FW",26,1991.0,6.3,0.0,16.0,4.0,25.0,2.52,0.63,0.0,0.0,22.4,0.0,0.0,0.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/b6a6e0a7/Steven-Zuber
+2018-2019,2019,Hoffenheim,Bundesliga,Vincenzo Grifo,ITA,"MF,FW",25,1993.0,3.7,1.0,14.0,2.0,14.3,3.76,0.54,0.0,0.0,21.6,1.0,1.0,2.0,1.5,0.7,0.05,-0.5,-0.7,https://fbref.com/en/players/54e4866f/Vincenzo-Grifo
+2018-2019,2019,Hoffenheim,Bundesliga,Ádám Szalai,HUN,FW,30,1987.0,18.1,6.0,66.0,20.0,30.3,3.65,1.11,0.09,0.3,12.7,0.0,0.0,0.0,9.6,9.6,0.15,-3.6,-3.6,https://fbref.com/en/players/53e07d0b/Adam-Szalai
+2018-2019,2019,Leverkusen,Bundesliga,Aleksandar Dragović,AUT,DF,27,1991.0,14.8,2.0,4.0,2.0,50.0,0.27,0.13,0.5,1.0,12.9,0.0,0.0,0.0,0.8,0.8,0.2,1.2,1.2,https://fbref.com/en/players/6fd8a334/Aleksandar-Dragovic
+2018-2019,2019,Leverkusen,Bundesliga,Benjamin Henrichs,GER,DF,21,1997.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0a89e877/Benjamin-Henrichs
+2018-2019,2019,Leverkusen,Bundesliga,Charles Aránguiz,CHI,MF,29,1989.0,21.0,2.0,23.0,5.0,21.7,1.09,0.24,0.09,0.4,23.3,0.0,0.0,3.0,1.4,1.4,0.06,0.6,0.6,https://fbref.com/en/players/56413b1f/Charles-Aranguiz
+2018-2019,2019,Leverkusen,Bundesliga,Dominik Kohr,GER,MF,24,1994.0,10.8,0.0,15.0,4.0,26.7,1.39,0.37,0.0,0.0,22.5,0.0,0.0,0.0,1.4,1.4,0.09,-1.4,-1.4,https://fbref.com/en/players/0fbecd11/Dominik-Kohr
+2018-2019,2019,Leverkusen,Bundesliga,Isaac Kiese Thelin,SWE,"FW,MF",26,1992.0,2.0,0.0,5.0,1.0,20.0,2.5,0.5,0.0,0.0,12.8,0.0,0.0,0.0,0.3,0.3,0.07,-0.3,-0.3,https://fbref.com/en/players/b956af7d/Isaac-Kiese-Thelin
+2018-2019,2019,Leverkusen,Bundesliga,Jonathan Tah,GER,DF,22,1996.0,32.6,3.0,12.0,4.0,33.3,0.37,0.12,0.25,0.75,10.6,0.0,0.0,0.0,1.1,1.1,0.1,1.9,1.9,https://fbref.com/en/players/bd142efb/Jonathan-Tah
+2018-2019,2019,Leverkusen,Bundesliga,Julian Baumgartlinger,AUT,MF,30,1988.0,17.3,0.0,11.0,0.0,0.0,0.64,0.0,0.0,,23.0,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/69374ff5/Julian-Baumgartlinger
+2018-2019,2019,Leverkusen,Bundesliga,Julian Brandt,GER,"MF,FW",22,1996.0,29.6,7.0,65.0,25.0,38.5,2.19,0.84,0.11,0.28,18.6,0.0,0.0,3.0,8.0,8.0,0.12,-1.0,-1.0,https://fbref.com/en/players/a167537f/Julian-Brandt
+2018-2019,2019,Leverkusen,Bundesliga,Kai Havertz,GER,"MF,FW",19,1999.0,32.2,17.0,84.0,39.0,46.4,2.61,1.21,0.17,0.36,17.1,3.0,3.0,3.0,12.1,9.7,0.12,4.9,4.3,https://fbref.com/en/players/fed7cb61/Kai-Havertz
+2018-2019,2019,Leverkusen,Bundesliga,Karim Bellarabi,GER,FW,28,1990.0,11.7,5.0,42.0,11.0,26.2,3.58,0.94,0.12,0.45,19.7,0.0,0.0,0.0,3.3,3.3,0.08,1.7,1.7,https://fbref.com/en/players/bee0bab1/Karim-Bellarabi
+2018-2019,2019,Leverkusen,Bundesliga,Kevin Volland,GER,FW,26,1992.0,31.3,14.0,87.0,43.0,49.4,2.78,1.38,0.16,0.33,14.2,0.0,0.0,2.0,13.8,13.8,0.16,0.2,0.2,https://fbref.com/en/players/64f69877/Kevin-Volland
+2018-2019,2019,Leverkusen,Bundesliga,Lars Bender,GER,"MF,DF",29,1989.0,15.1,1.0,16.0,5.0,31.3,1.06,0.33,0.06,0.2,16.6,0.0,0.0,0.0,1.1,1.1,0.07,-0.1,-0.1,https://fbref.com/en/players/c50281a0/Lars-Bender
+2018-2019,2019,Leverkusen,Bundesliga,Leon Bailey,JAM,FW,20,1997.0,21.3,5.0,56.0,17.0,30.4,2.63,0.8,0.09,0.29,21.0,0.0,0.0,13.0,5.0,5.0,0.09,0.0,0.0,https://fbref.com/en/players/3a233281/Leon-Bailey
+2018-2019,2019,Leverkusen,Bundesliga,Lucas Alario,ARG,"FW,MF",25,1992.0,14.1,9.0,43.0,16.0,37.2,3.06,1.14,0.21,0.56,11.7,0.0,0.0,0.0,6.7,6.7,0.15,2.3,2.3,https://fbref.com/en/players/834d0be5/Lucas-Alario
+2018-2019,2019,Leverkusen,Bundesliga,Lukáš Hrádecký,FIN,GK,28,1989.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ad3389d5/Lukas-Hradecky
+2018-2019,2019,Leverkusen,Bundesliga,Mitchell Weiser,GER,DF,24,1994.0,23.5,1.0,12.0,6.0,50.0,0.51,0.26,0.08,0.17,20.1,0.0,0.0,0.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/30c220c3/Mitchell-Weiser
+2018-2019,2019,Leverkusen,Bundesliga,Paulinho,BRA,"FW,MF",18,2000.0,2.0,0.0,6.0,0.0,0.0,3.0,0.0,0.0,,21.4,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/53070b63/Paulinho
+2018-2019,2019,Leverkusen,Bundesliga,Ramazan Özcan,AUT,GK,34,1984.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a165a577/Ramazan-Ozcan
+2018-2019,2019,Leverkusen,Bundesliga,Sven Bender,GER,DF,29,1989.0,22.1,0.0,14.0,3.0,21.4,0.63,0.14,0.0,0.0,13.0,0.0,0.0,0.0,0.9,0.9,0.07,-0.9,-0.9,https://fbref.com/en/players/070ec0b1/Sven-Bender
+2018-2019,2019,Leverkusen,Bundesliga,Tin Jedvaj,CRO,DF,22,1995.0,12.5,0.0,9.0,3.0,33.3,0.72,0.24,0.0,0.0,21.2,0.0,0.0,0.0,0.7,0.7,0.08,-0.7,-0.7,https://fbref.com/en/players/f820504e/Tin-Jedvaj
+2018-2019,2019,Leverkusen,Bundesliga,Wendell,BRA,DF,25,1993.0,25.3,2.0,9.0,4.0,44.4,0.36,0.16,0.11,0.25,26.1,1.0,2.0,1.0,2.8,1.3,0.14,-0.8,-0.3,https://fbref.com/en/players/f9acca3a/Wendell
+2018-2019,2019,M'Gladbach,Bundesliga,Alassane Pléa,FRA,FW,25,1993.0,27.8,12.0,83.0,41.0,49.4,2.98,1.47,0.14,0.29,15.3,0.0,0.0,0.0,10.4,10.3,0.12,1.6,1.7,https://fbref.com/en/players/bc6bd723/Alassane-Plea
+2018-2019,2019,M'Gladbach,Bundesliga,Christoph Kramer,GER,MF,27,1991.0,12.6,2.0,8.0,3.0,37.5,0.63,0.24,0.25,0.67,17.6,0.0,0.0,0.0,1.0,1.0,0.13,1.0,1.0,https://fbref.com/en/players/496aeede/Christoph-Kramer
+2018-2019,2019,M'Gladbach,Bundesliga,Denis Zakaria,SUI,MF,21,1996.0,21.8,4.0,36.0,13.0,36.1,1.65,0.6,0.11,0.31,18.2,0.0,0.0,0.0,3.8,3.8,0.11,0.2,0.2,https://fbref.com/en/players/384d58d9/Denis-Zakaria
+2018-2019,2019,M'Gladbach,Bundesliga,Fabian Johnson,USA,"DF,FW",30,1987.0,11.2,1.0,3.0,1.0,33.3,0.27,0.09,0.33,1.0,12.1,0.0,0.0,0.0,1.1,1.1,0.36,-0.1,-0.1,https://fbref.com/en/players/76e5da9d/Fabian-Johnson
+2018-2019,2019,M'Gladbach,Bundesliga,Florian Neuhaus,GER,MF,21,1997.0,22.9,3.0,51.0,11.0,21.6,2.23,0.48,0.06,0.27,19.6,0.0,0.0,0.0,5.7,5.7,0.11,-2.7,-2.7,https://fbref.com/en/players/36a59ba4/Florian-Neuhaus
+2018-2019,2019,M'Gladbach,Bundesliga,Ibrahima Traoré,GUI,"FW,MF",30,1988.0,6.1,0.0,15.0,5.0,33.3,2.45,0.82,0.0,0.0,18.8,0.0,0.0,0.0,0.8,0.8,0.06,-0.8,-0.8,https://fbref.com/en/players/096a77c4/Ibrahima-Traore
+2018-2019,2019,M'Gladbach,Bundesliga,Jonas Hofmann,GER,MF,26,1992.0,21.2,5.0,34.0,8.0,23.5,1.6,0.38,0.12,0.5,22.7,1.0,2.0,1.0,5.5,3.9,0.12,-0.5,0.1,https://fbref.com/en/players/2903a856/Jonas-Hofmann
+2018-2019,2019,M'Gladbach,Bundesliga,Josip Drmić,SUI,FW,25,1992.0,2.5,2.0,7.0,3.0,42.9,2.84,1.22,0.29,0.67,13.3,0.0,0.0,0.0,1.4,1.4,0.2,0.6,0.6,https://fbref.com/en/players/15ea94de/Josip-Drmic
+2018-2019,2019,M'Gladbach,Bundesliga,Lars Stindl,GER,"FW,MF",29,1988.0,16.8,3.0,34.0,12.0,35.3,2.03,0.72,0.09,0.25,18.8,0.0,0.0,1.0,2.3,2.3,0.07,0.7,0.7,https://fbref.com/en/players/7cd6badb/Lars-Stindl
+2018-2019,2019,M'Gladbach,Bundesliga,Louis Beyer,GER,DF,18,2000.0,8.0,0.0,5.0,1.0,20.0,0.62,0.12,0.0,0.0,14.6,0.0,0.0,0.0,0.4,0.4,0.08,-0.4,-0.4,https://fbref.com/en/players/9af1f9ff/Louis-Beyer
+2018-2019,2019,M'Gladbach,Bundesliga,László Bénes,SVK,"MF,FW",20,1997.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fe888e39/Laszlo-Benes
+2018-2019,2019,M'Gladbach,Bundesliga,Matthias Ginter,GER,DF,24,1994.0,26.4,2.0,23.0,8.0,34.8,0.87,0.3,0.09,0.25,11.9,0.0,0.0,0.0,1.8,1.8,0.08,0.2,0.2,https://fbref.com/en/players/f521b80a/Matthias-Ginter
+2018-2019,2019,M'Gladbach,Bundesliga,Michael Lang,SUI,DF,27,1991.0,13.9,1.0,11.0,3.0,27.3,0.79,0.22,0.09,0.33,10.5,0.0,0.0,0.0,1.9,1.9,0.17,-0.9,-0.9,https://fbref.com/en/players/864db10a/Michael-Lang
+2018-2019,2019,M'Gladbach,Bundesliga,Mickaël Cuisance,FRA,MF,18,1999.0,3.1,0.0,8.0,1.0,12.5,2.58,0.32,0.0,0.0,22.0,0.0,0.0,1.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/5722eced/Mickael-Cuisance
+2018-2019,2019,M'Gladbach,Bundesliga,Nico Elvedi,SUI,DF,21,1996.0,29.1,2.0,14.0,3.0,21.4,0.48,0.1,0.14,0.67,9.5,0.0,0.0,0.0,1.4,1.4,0.1,0.6,0.6,https://fbref.com/en/players/48035304/Nico-Elvedi
+2018-2019,2019,M'Gladbach,Bundesliga,Oscar Wendt,SWE,DF,32,1985.0,30.3,1.0,8.0,5.0,62.5,0.26,0.16,0.13,0.2,22.9,0.0,0.0,3.0,0.5,0.5,0.06,0.5,0.5,https://fbref.com/en/players/b69261a0/Oscar-Wendt
+2018-2019,2019,M'Gladbach,Bundesliga,Patrick Herrmann,GER,"FW,DF",27,1991.0,12.0,3.0,19.0,4.0,21.1,1.58,0.33,0.16,0.75,19.8,0.0,0.0,2.0,1.5,1.5,0.08,1.5,1.5,https://fbref.com/en/players/dfb6490a/Patrick-Herrmann
+2018-2019,2019,M'Gladbach,Bundesliga,Raffael,BRA,FW,33,1985.0,6.0,2.0,11.0,3.0,27.3,1.82,0.5,0.18,0.67,13.6,0.0,0.0,1.0,2.1,2.1,0.19,-0.1,-0.1,https://fbref.com/en/players/791af558/Raffael
+2018-2019,2019,M'Gladbach,Bundesliga,Thorgan Hazard,BEL,"FW,MF",25,1993.0,31.9,10.0,70.0,22.0,31.4,2.19,0.69,0.1,0.32,21.6,3.0,5.0,7.0,9.8,5.9,0.08,0.2,1.1,https://fbref.com/en/players/50871bcc/Thorgan-Hazard
+2018-2019,2019,M'Gladbach,Bundesliga,Tobias Strobl,GER,"MF,DF",28,1990.0,25.5,0.0,8.0,2.0,25.0,0.31,0.08,0.0,0.0,16.2,0.0,0.0,0.0,0.9,0.9,0.12,-0.9,-0.9,https://fbref.com/en/players/17780d2b/Tobias-Strobl
+2018-2019,2019,M'Gladbach,Bundesliga,Tony Jantschke,GER,DF,28,1990.0,10.4,0.0,4.0,0.0,0.0,0.39,0.0,0.0,,10.0,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/34b54da7/Tony-Jantschke
+2018-2019,2019,M'Gladbach,Bundesliga,Yann Sommer,SUI,GK,29,1988.0,34.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/420c18a1/Yann-Sommer
+2018-2019,2019,Mainz 05,Bundesliga,Aarón Martín,ESP,DF,21,1997.0,32.0,0.0,18.0,5.0,27.8,0.56,0.16,0.0,0.0,23.6,0.0,0.0,2.0,0.8,0.8,0.04,-0.8,-0.8,https://fbref.com/en/players/2f3e911a/Aaron-Martin
+2018-2019,2019,Mainz 05,Bundesliga,Ahmet Gürleyen,GER,DF,19,1999.0,0.1,0.0,1.0,0.0,0.0,6.92,0.0,0.0,,14.3,0.0,0.0,0.0,0.6,0.6,0.61,-0.6,-0.6,https://fbref.com/en/players/c58a9db7/Ahmet-Gurleyen
+2018-2019,2019,Mainz 05,Bundesliga,Alexander Hack,GER,DF,24,1993.0,11.3,1.0,12.0,2.0,16.7,1.06,0.18,0.08,0.5,13.9,0.0,0.0,0.0,0.9,0.9,0.07,0.1,0.1,https://fbref.com/en/players/a5ec3ede/Alexander-Hack
+2018-2019,2019,Mainz 05,Bundesliga,Alexandru Maxim,ROU,"MF,FW",28,1990.0,6.4,1.0,15.0,3.0,20.0,2.33,0.47,0.07,0.33,19.0,0.0,0.0,2.0,1.1,1.1,0.07,-0.1,-0.1,https://fbref.com/en/players/61fc9685/Alexandru-Maxim
+2018-2019,2019,Mainz 05,Bundesliga,Anthony Ujah,NGA,FW,27,1990.0,8.2,4.0,27.0,12.0,44.4,3.31,1.47,0.15,0.33,12.6,0.0,0.0,0.0,4.2,4.2,0.17,-0.2,-0.2,https://fbref.com/en/players/99be8fb5/Anthony-Ujah
+2018-2019,2019,Mainz 05,Bundesliga,Daniel Brosinski,GER,DF,30,1988.0,24.5,3.0,15.0,3.0,20.0,0.61,0.12,0.0,0.0,30.9,3.0,3.0,7.0,3.1,0.7,0.05,-0.1,-0.7,https://fbref.com/en/players/a7813ac4/Daniel-Brosinski
+2018-2019,2019,Mainz 05,Bundesliga,Danny Latza,GER,MF,28,1989.0,20.7,0.0,39.0,7.0,17.9,1.88,0.34,0.0,0.0,21.6,0.0,0.0,1.0,2.9,2.9,0.08,-2.9,-2.9,https://fbref.com/en/players/33b554b7/Danny-Latza
+2018-2019,2019,Mainz 05,Bundesliga,Florian Müller,GER,GK,20,1997.0,24.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cbac6ec9/Florian-Muller
+2018-2019,2019,Mainz 05,Bundesliga,Gaëtan Bussmann,FRA,DF,27,1991.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/278f6efc/Gaetan-Bussmann
+2018-2019,2019,Mainz 05,Bundesliga,Gerrit Holtmann,PHI,"FW,MF",23,1995.0,1.6,0.0,2.0,0.0,0.0,1.24,0.0,0.0,,13.3,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/2979c05a/Gerrit-Holtmann
+2018-2019,2019,Mainz 05,Bundesliga,Giulio Donati,ITA,DF,28,1990.0,6.9,0.0,2.0,0.0,0.0,0.29,0.0,0.0,,24.8,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/22051fbe/Giulio-Donati
+2018-2019,2019,Mainz 05,Bundesliga,Issah Abbas,GHA,FW,19,1998.0,0.1,0.0,1.0,0.0,0.0,10.0,0.0,0.0,,24.4,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/2590ddf7/Issah-Abbas
+2018-2019,2019,Mainz 05,Bundesliga,Jean-Paul Boëtius,NED,MF,24,1994.0,23.6,4.0,46.0,12.0,26.1,1.95,0.51,0.09,0.33,21.9,0.0,0.0,1.0,2.6,2.6,0.06,1.4,1.4,https://fbref.com/en/players/635f2732/Jean-Paul-Boetius
+2018-2019,2019,Mainz 05,Bundesliga,Jean-Philippe Gbamin,CIV,MF,22,1995.0,29.7,2.0,36.0,7.0,19.4,1.21,0.24,0.06,0.29,31.2,0.0,0.0,3.0,1.4,1.4,0.04,0.6,0.6,https://fbref.com/en/players/6bd603db/Jean-Philippe-Gbamin
+2018-2019,2019,Mainz 05,Bundesliga,Jean-Philippe Mateta,FRA,FW,21,1997.0,27.6,14.0,97.0,34.0,35.1,3.52,1.23,0.14,0.41,14.7,0.0,0.0,0.0,13.8,13.8,0.14,0.2,0.2,https://fbref.com/en/players/50e6dc35/Jean-Philippe-Mateta
+2018-2019,2019,Mainz 05,Bundesliga,Jonathan Burkardt,GER,"FW,MF",18,2000.0,2.9,0.0,6.0,2.0,33.3,2.08,0.69,0.0,0.0,15.0,0.0,0.0,0.0,0.8,0.8,0.14,-0.8,-0.8,https://fbref.com/en/players/05f99a4a/Jonathan-Burkardt
+2018-2019,2019,Mainz 05,Bundesliga,Karim Onisiwo,AUT,"FW,MF",26,1992.0,12.9,7.0,39.0,17.0,43.6,3.02,1.32,0.18,0.41,12.9,0.0,0.0,0.0,5.6,5.6,0.14,1.4,1.4,https://fbref.com/en/players/f26834c7/Karim-Onisiwo
+2018-2019,2019,Mainz 05,Bundesliga,Leandro Barreiro Martins,LUX,MF,18,2000.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,29.1,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/00242b75/Leandro-Barreiro-Martins
+2018-2019,2019,Mainz 05,Bundesliga,Levin Öztunalı,GER,"MF,FW",22,1996.0,10.2,0.0,16.0,7.0,43.8,1.56,0.68,0.0,0.0,26.2,0.0,0.0,0.0,0.5,0.5,0.03,-0.5,-0.5,https://fbref.com/en/players/66385c46/Levin-Oztunali
+2018-2019,2019,Mainz 05,Bundesliga,Moussa Niakhate,FRA,DF,22,1996.0,31.0,1.0,10.0,3.0,30.0,0.32,0.1,0.1,0.33,9.7,0.0,0.0,0.0,1.5,1.5,0.15,-0.5,-0.5,https://fbref.com/en/players/00242715/Moussa-Niakhate
+2018-2019,2019,Mainz 05,Bundesliga,Niko Bungert,GER,DF,31,1986.0,3.2,0.0,1.0,1.0,100.0,0.32,0.32,0.0,0.0,9.0,0.0,0.0,0.0,0.2,0.2,0.16,-0.2,-0.2,https://fbref.com/en/players/0e0ab524/Niko-Bungert
+2018-2019,2019,Mainz 05,Bundesliga,Pablo de Blasis,ARG,FW,30,1988.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,9.8,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/9ab48bde/Pablo-de-Blasis
+2018-2019,2019,Mainz 05,Bundesliga,Phillipp Mwene,AUT,"DF,MF",24,1994.0,3.0,0.0,1.0,0.0,0.0,0.33,0.0,0.0,,33.4,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/2ff76adc/Phillipp-Mwene
+2018-2019,2019,Mainz 05,Bundesliga,Pierre Kunde,CMR,MF,23,1995.0,21.2,0.0,30.0,7.0,23.3,1.41,0.33,0.0,0.0,28.8,0.0,0.0,2.0,0.9,0.9,0.03,-0.9,-0.9,https://fbref.com/en/players/9ceb7642/Pierre-Kunde
+2018-2019,2019,Mainz 05,Bundesliga,Ridle Baku,GER,MF,20,1998.0,10.4,0.0,11.0,3.0,27.3,1.06,0.29,0.0,0.0,19.0,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/442b56fa/Ridle-Baku
+2018-2019,2019,Mainz 05,Bundesliga,Robin Quaison,SWE,"FW,MF",24,1993.0,24.4,7.0,50.0,17.0,34.0,2.05,0.7,0.14,0.41,14.6,0.0,0.0,0.0,8.5,8.5,0.17,-1.5,-1.5,https://fbref.com/en/players/74c7c2db/Robin-Quaison
+2018-2019,2019,Mainz 05,Bundesliga,Robin Zentner,GER,GK,23,1994.0,10.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5c4bf6ba/Robin-Zentner
+2018-2019,2019,Mainz 05,Bundesliga,Stefan Bell,GER,DF,26,1991.0,25.0,0.0,17.0,4.0,23.5,0.68,0.16,0.0,0.0,13.4,0.0,0.0,0.0,1.6,1.6,0.09,-1.6,-1.6,https://fbref.com/en/players/857a5abe/Stefan-Bell
+2018-2019,2019,Nürnberg,Bundesliga,Adam Zreľák,SVK,FW,24,1994.0,10.5,2.0,17.0,6.0,35.3,1.63,0.57,0.12,0.33,9.9,0.0,0.0,0.0,3.7,3.7,0.22,-1.7,-1.7,https://fbref.com/en/players/8c8b4a01/Adam-Zrelak
+2018-2019,2019,Nürnberg,Bundesliga,Alexander Fuchs,GER,"MF,FW",21,1997.0,7.3,1.0,9.0,1.0,11.1,1.24,0.14,0.11,1.0,17.4,0.0,0.0,0.0,0.6,0.6,0.06,0.4,0.4,https://fbref.com/en/players/9c9bd01f/Alexander-Fuchs
+2018-2019,2019,Nürnberg,Bundesliga,Christian Mathenia,GER,GK,26,1992.0,21.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4a15e95b/Christian-Mathenia
+2018-2019,2019,Nürnberg,Bundesliga,Edgar Salli,CMR,"FW,MF",25,1992.0,1.3,0.0,1.0,1.0,100.0,0.78,0.78,0.0,0.0,17.0,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/41d1fbc6/Edgar-Salli
+2018-2019,2019,Nürnberg,Bundesliga,Eduard Löwen,GER,"MF,FW",21,1997.0,18.0,3.0,37.0,13.0,35.1,2.05,0.72,0.08,0.23,25.0,0.0,0.0,7.0,3.1,3.1,0.08,-0.1,-0.1,https://fbref.com/en/players/70678132/Eduard-Lowen
+2018-2019,2019,Nürnberg,Bundesliga,Enrico Valentini,ITA,DF,29,1989.0,14.4,0.0,8.0,1.0,12.5,0.55,0.07,0.0,0.0,28.4,0.0,0.0,1.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/5c4d9be7/Enrico-Valentini
+2018-2019,2019,Nürnberg,Bundesliga,Ewerton,BRA,DF,29,1989.0,14.9,0.0,8.0,1.0,12.5,0.54,0.07,0.0,0.0,10.0,0.0,0.0,0.0,0.6,0.6,0.07,-0.6,-0.6,https://fbref.com/en/players/78cd577c/Ewerton
+2018-2019,2019,Nürnberg,Bundesliga,Fabian Bredlow,GER,GK,23,1995.0,12.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d28339cb/Fabian-Bredlow
+2018-2019,2019,Nürnberg,Bundesliga,Federico Palacios Martínez,GER,"MF,FW",23,1995.0,10.5,2.0,7.0,2.0,28.6,0.67,0.19,0.29,1.0,18.9,0.0,0.0,0.0,1.3,1.3,0.19,0.7,0.7,https://fbref.com/en/players/434cf5b7/Federico-Palacios-Martinez
+2018-2019,2019,Nürnberg,Bundesliga,Georg Margreitter,AUT,DF,29,1988.0,22.9,2.0,16.0,4.0,25.0,0.7,0.17,0.13,0.5,12.2,0.0,0.0,0.0,1.2,1.2,0.07,0.8,0.8,https://fbref.com/en/players/b5114f85/Georg-Margreitter
+2018-2019,2019,Nürnberg,Bundesliga,Hanno Behrens,GER,MF,28,1990.0,29.3,4.0,35.0,6.0,17.1,1.19,0.2,0.06,0.33,17.4,2.0,4.0,0.0,7.9,4.8,0.14,-3.9,-2.8,https://fbref.com/en/players/77b41ac0/Hanno-Behrens
+2018-2019,2019,Nürnberg,Bundesliga,Ivo Iličević,CRO,MF,31,1986.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4e3e4138/Ivo-Ilicevic
+2018-2019,2019,Nürnberg,Bundesliga,Kevin Goden,GER,"DF,MF",19,1999.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/25c633b0/Kevin-Goden
+2018-2019,2019,Nürnberg,Bundesliga,Lukas Jäger,AUT,"FW,MF",24,1994.0,0.3,0.0,1.0,0.0,0.0,3.33,0.0,0.0,,29.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/6be813ab/Lukas-Jager
+2018-2019,2019,Nürnberg,Bundesliga,Lukas Mühl,GER,DF,21,1997.0,31.0,1.0,12.0,2.0,16.7,0.39,0.06,0.08,0.5,13.5,0.0,0.0,0.0,1.0,1.0,0.09,0.0,0.0,https://fbref.com/en/players/6b32d0a6/Lukas-Muhl
+2018-2019,2019,Nürnberg,Bundesliga,Matheus Pereira,POR,"MF,FW",22,1996.0,13.7,3.0,29.0,10.0,34.5,2.12,0.73,0.1,0.3,22.9,0.0,0.0,2.0,2.3,2.3,0.08,0.7,0.7,https://fbref.com/en/players/b04ee927/Matheus-Pereira
+2018-2019,2019,Nürnberg,Bundesliga,Mikael Ishak,SWE,FW,25,1993.0,21.3,4.0,37.0,13.0,35.1,1.74,0.61,0.11,0.31,19.4,0.0,1.0,1.0,4.5,3.8,0.1,-0.5,0.2,https://fbref.com/en/players/0c3057a9/Mikael-Ishak
+2018-2019,2019,Nürnberg,Bundesliga,Ondřej Petrák,CZE,MF,26,1992.0,18.0,0.0,14.0,4.0,28.6,0.78,0.22,0.0,0.0,23.5,0.0,0.0,0.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/3e81a228/Ondrej-Petrak
+2018-2019,2019,Nürnberg,Bundesliga,Patrick Erras,GER,MF,23,1995.0,13.6,0.0,8.0,1.0,12.5,0.59,0.07,0.0,0.0,15.6,0.0,0.0,0.0,0.8,0.7,0.09,-0.8,-0.7,https://fbref.com/en/players/e3f6253d/Patrick-Erras
+2018-2019,2019,Nürnberg,Bundesliga,Robert Bauer,GER,DF,23,1995.0,19.1,0.0,8.0,1.0,12.5,0.42,0.05,0.0,0.0,27.8,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/9b88e120/Robert-Bauer
+2018-2019,2019,Nürnberg,Bundesliga,Sebastian Kerk,GER,"MF,FW",24,1994.0,13.1,0.0,18.0,6.0,33.3,1.37,0.46,0.0,0.0,25.4,0.0,0.0,5.0,0.8,0.8,0.05,-0.8,-0.8,https://fbref.com/en/players/87fdfb9b/Sebastian-Kerk
+2018-2019,2019,Nürnberg,Bundesliga,Simon Rhein,GER,MF,20,1998.0,5.5,0.0,1.0,0.0,0.0,0.18,0.0,0.0,,24.7,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/8f6bfe11/Simon-Rhein
+2018-2019,2019,Nürnberg,Bundesliga,Tim Leibold,GER,DF,24,1993.0,30.7,0.0,27.0,5.0,18.5,0.88,0.16,0.0,0.0,22.8,0.0,1.0,3.0,2.0,1.2,0.04,-2.0,-1.2,https://fbref.com/en/players/f2571c91/Tim-Leibold
+2018-2019,2019,Nürnberg,Bundesliga,Timothy Tillman,GER,"FW,MF",19,1999.0,2.3,0.0,3.0,0.0,0.0,1.31,0.0,0.0,,17.6,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/a5bea1fb/Timothy-Tillman
+2018-2019,2019,Nürnberg,Bundesliga,Törles Knöll,GER,"FW,MF",20,1997.0,4.1,1.0,6.0,3.0,50.0,1.46,0.73,0.17,0.33,9.6,0.0,0.0,0.0,1.0,1.0,0.17,0.0,0.0,https://fbref.com/en/players/b883006f/Torles-Knoll
+2018-2019,2019,Nürnberg,Bundesliga,Virgil Misidjan,NED,"MF,FW",25,1993.0,17.1,1.0,23.0,8.0,34.8,1.34,0.47,0.04,0.13,19.5,0.0,0.0,0.0,2.5,2.5,0.11,-1.5,-1.5,https://fbref.com/en/players/09bcc566/Virgil-Misidjan
+2018-2019,2019,Nürnberg,Bundesliga,Yuya Kubo,JPN,"FW,MF",24,1993.0,15.1,1.0,29.0,11.0,37.9,1.92,0.73,0.03,0.09,19.5,0.0,0.0,0.0,2.4,2.4,0.08,-1.4,-1.4,https://fbref.com/en/players/cba16a46/Yuya-Kubo
+2018-2019,2019,RB Leipzig,Bundesliga,Amadou Haidara,MLI,MF,20,1998.0,4.2,1.0,12.0,2.0,16.7,2.86,0.48,0.08,0.5,22.1,0.0,0.0,0.0,0.6,0.6,0.05,0.4,0.4,https://fbref.com/en/players/92432bc6/Amadou-Haidara
+2018-2019,2019,RB Leipzig,Bundesliga,Bruma,POR,MF,23,1994.0,6.1,1.0,13.0,6.0,46.2,2.12,0.98,0.08,0.17,21.4,0.0,1.0,0.0,1.5,0.7,0.05,-0.5,0.3,https://fbref.com/en/players/5caa62a7/Bruma
+2018-2019,2019,RB Leipzig,Bundesliga,Dayot Upamecano,FRA,DF,19,1998.0,14.4,0.0,10.0,1.0,10.0,0.7,0.07,0.0,0.0,13.1,0.0,0.0,0.0,0.9,0.9,0.09,-0.9,-0.9,https://fbref.com/en/players/d248cd8f/Dayot-Upamecano
+2018-2019,2019,RB Leipzig,Bundesliga,Diego Demme,GER,MF,26,1991.0,22.8,0.0,10.0,3.0,30.0,0.44,0.13,0.0,0.0,21.5,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/dc3fa3b5/Diego-Demme
+2018-2019,2019,RB Leipzig,Bundesliga,Emil Forsberg,SWE,"MF,FW",26,1991.0,13.9,4.0,27.0,11.0,40.7,1.95,0.79,0.04,0.09,22.9,3.0,3.0,3.0,4.8,2.5,0.09,-0.8,-1.5,https://fbref.com/en/players/9a2e0ccc/Emil-Forsberg
+2018-2019,2019,RB Leipzig,Bundesliga,Emile Smith Rowe,ENG,MF,18,2000.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/17695062/Emile-Smith-Rowe
+2018-2019,2019,RB Leipzig,Bundesliga,Ibrahima Konaté,FRA,DF,19,1999.0,27.0,1.0,13.0,3.0,23.1,0.48,0.11,0.08,0.33,11.7,0.0,0.0,0.0,1.7,1.7,0.13,-0.7,-0.7,https://fbref.com/en/players/5ed9b537/Ibrahima-Konate
+2018-2019,2019,RB Leipzig,Bundesliga,Jean-Kévin Augustin,FRA,FW,21,1997.0,5.1,3.0,13.0,8.0,61.5,2.54,1.56,0.23,0.38,12.6,0.0,0.0,0.0,2.8,2.8,0.25,0.2,0.2,https://fbref.com/en/players/97bfa797/Jean-Kevin-Augustin
+2018-2019,2019,RB Leipzig,Bundesliga,Kevin Kampl,SVN,MF,27,1990.0,23.5,2.0,34.0,15.0,44.1,1.45,0.64,0.06,0.13,23.1,0.0,0.0,0.0,1.8,1.8,0.05,0.2,0.2,https://fbref.com/en/players/b825a650/Kevin-Kampl
+2018-2019,2019,RB Leipzig,Bundesliga,Konrad Laimer,AUT,"MF,DF",21,1997.0,20.8,1.0,14.0,5.0,35.7,0.67,0.24,0.07,0.2,16.2,0.0,0.0,0.0,2.5,2.5,0.18,-1.5,-1.5,https://fbref.com/en/players/c1b7847c/Konrad-Laimer
+2018-2019,2019,RB Leipzig,Bundesliga,Lukas Klostermann,GER,DF,22,1996.0,22.3,5.0,13.0,6.0,46.2,0.58,0.27,0.38,0.83,12.5,0.0,0.0,0.0,2.0,2.0,0.16,3.0,3.0,https://fbref.com/en/players/ca8033cb/Lukas-Klostermann
+2018-2019,2019,RB Leipzig,Bundesliga,Marcel Halstenberg,GER,"DF,FW",26,1991.0,26.8,3.0,21.0,8.0,38.1,0.78,0.3,0.05,0.13,20.4,2.0,2.0,6.0,3.6,2.0,0.1,-0.6,-1.0,https://fbref.com/en/players/8ff2354e/Marcel-Halstenberg
+2018-2019,2019,RB Leipzig,Bundesliga,Marcel Sabitzer,AUT,MF,24,1994.0,26.1,4.0,63.0,16.0,25.4,2.41,0.61,0.06,0.25,19.8,0.0,0.0,9.0,5.1,5.1,0.08,-1.1,-1.1,https://fbref.com/en/players/e280527c/Marcel-Sabitzer
+2018-2019,2019,RB Leipzig,Bundesliga,Marcelo Saracchi,URU,DF,20,1998.0,7.3,0.0,1.0,0.0,0.0,0.14,0.0,0.0,,19.2,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/1c96ad85/Marcelo-Saracchi
+2018-2019,2019,RB Leipzig,Bundesliga,Matheus Cunha,BRA,"FW,MF",19,1999.0,9.5,2.0,34.0,10.0,29.4,3.59,1.06,0.06,0.2,17.4,0.0,0.0,0.0,4.2,4.2,0.12,-2.2,-2.2,https://fbref.com/en/players/dc62b55d/Matheus-Cunha
+2018-2019,2019,RB Leipzig,Bundesliga,Nordi Mukiele,FRA,DF,20,1997.0,13.6,1.0,8.0,3.0,37.5,0.59,0.22,0.13,0.33,21.9,0.0,0.0,0.0,0.4,0.4,0.05,0.6,0.6,https://fbref.com/en/players/ac73ec79/Nordi-Mukiele
+2018-2019,2019,RB Leipzig,Bundesliga,Péter Gulácsi,HUN,GK,28,1990.0,32.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bcb2ccd8/Peter-Gulacsi
+2018-2019,2019,RB Leipzig,Bundesliga,Stefan Ilsanker,AUT,"DF,MF",29,1989.0,10.4,0.0,4.0,0.0,0.0,0.39,0.0,0.0,,13.5,0.0,0.0,0.0,0.5,0.5,0.13,-0.5,-0.5,https://fbref.com/en/players/8494acc4/Stefan-Ilsanker
+2018-2019,2019,RB Leipzig,Bundesliga,Timo Werner,GER,FW,22,1996.0,27.9,16.0,106.0,38.0,35.8,3.8,1.36,0.15,0.42,13.9,0.0,1.0,0.0,17.5,16.7,0.16,-1.5,-0.7,https://fbref.com/en/players/49fe9070/Timo-Werner
+2018-2019,2019,RB Leipzig,Bundesliga,Tyler Adams,USA,MF,19,1999.0,8.0,0.0,2.0,1.0,50.0,0.25,0.12,0.0,0.0,26.9,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/2b09d998/Tyler-Adams
+2018-2019,2019,RB Leipzig,Bundesliga,Willi Orban,HUN,DF,25,1992.0,22.8,4.0,27.0,9.0,33.3,1.19,0.4,0.15,0.44,9.5,0.0,0.0,0.0,4.5,4.5,0.17,-0.5,-0.5,https://fbref.com/en/players/20030c06/Willi-Orban
+2018-2019,2019,RB Leipzig,Bundesliga,Yussuf Poulsen,DEN,FW,24,1994.0,27.2,15.0,65.0,27.0,41.5,2.39,0.99,0.23,0.56,12.6,0.0,0.0,0.0,12.0,11.7,0.18,3.0,3.3,https://fbref.com/en/players/d2416c2e/Yussuf-Poulsen
+2018-2019,2019,RB Leipzig,Bundesliga,Yvon Mvogo,SUI,GK,24,1994.0,1.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dc29b608/Yvon-Mvogo
+2018-2019,2019,Schalke 04,Bundesliga,Ahmed Kutucu,TUR,"FW,MF",18,2000.0,4.7,2.0,13.0,7.0,53.8,2.75,1.48,0.15,0.29,20.8,0.0,0.0,1.0,1.4,1.4,0.11,0.6,0.6,https://fbref.com/en/players/beda9675/Ahmed-Kutucu
+2018-2019,2019,Schalke 04,Bundesliga,Alessandro Schöpf,AUT,"MF,DF",24,1994.0,11.2,1.0,18.0,3.0,16.7,1.61,0.27,0.06,0.33,20.5,0.0,0.0,0.0,1.2,1.2,0.07,-0.2,-0.2,https://fbref.com/en/players/106bca06/Alessandro-Schopf
+2018-2019,2019,Schalke 04,Bundesliga,Alexander Nübel,GER,GK,21,1996.0,17.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/afb0c500/Alexander-Nubel
+2018-2019,2019,Schalke 04,Bundesliga,Amine Harit,MAR,"MF,FW",21,1997.0,12.0,1.0,12.0,5.0,41.7,1.0,0.42,0.08,0.2,22.2,0.0,0.0,0.0,1.0,1.0,0.09,0.0,0.0,https://fbref.com/en/players/e7d59f4f/Amine-Harit
+2018-2019,2019,Schalke 04,Bundesliga,Baba Rahman,GHA,DF,24,1994.0,1.8,0.0,2.0,0.0,0.0,1.11,0.0,0.0,,27.2,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/e4086af3/Baba-Rahman
+2018-2019,2019,Schalke 04,Bundesliga,Bastian Oczipka,GER,"DF,FW",29,1989.0,20.8,1.0,13.0,1.0,7.7,0.62,0.05,0.08,1.0,28.3,0.0,0.0,1.0,0.4,0.4,0.03,0.6,0.6,https://fbref.com/en/players/d1661819/Bastian-Oczipka
+2018-2019,2019,Schalke 04,Bundesliga,Benjamin Stambouli,FRA,"DF,MF",27,1990.0,19.6,0.0,3.0,1.0,33.3,0.15,0.05,0.0,0.0,27.1,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/5939baa2/Benjamin-Stambouli
+2018-2019,2019,Schalke 04,Bundesliga,Breel Embolo,SUI,FW,21,1997.0,14.9,5.0,26.0,13.0,50.0,1.74,0.87,0.19,0.38,13.4,0.0,0.0,0.0,4.2,4.2,0.16,0.8,0.8,https://fbref.com/en/players/0b4f388a/Breel-Embolo
+2018-2019,2019,Schalke 04,Bundesliga,Cedric Teuchert,GER,"FW,MF",21,1997.0,1.8,0.0,1.0,1.0,100.0,0.56,0.56,0.0,0.0,7.7,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/f956479d/Cedric-Teuchert
+2018-2019,2019,Schalke 04,Bundesliga,Daniel Caligiuri,ITA,"DF,FW",30,1988.0,30.6,7.0,44.0,9.0,20.5,1.44,0.29,0.07,0.33,25.2,4.0,6.0,7.0,6.5,1.8,0.04,0.5,1.2,https://fbref.com/en/players/d1273f09/Daniel-Caligiuri
+2018-2019,2019,Schalke 04,Bundesliga,Franco Di Santo,ARG,"MF,FW",29,1989.0,2.7,0.0,3.0,1.0,33.3,1.1,0.37,0.0,0.0,15.8,0.0,0.0,0.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/549c6ba7/Franco-Di-Santo
+2018-2019,2019,Schalke 04,Bundesliga,George Timotheou,AUS,DF,21,1997.0,1.0,0.0,2.0,1.0,50.0,2.0,1.0,0.0,0.0,21.9,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/8fa80ec8/George-Timotheou
+2018-2019,2019,Schalke 04,Bundesliga,Guido Burgstaller,AUT,FW,29,1989.0,17.0,4.0,44.0,18.0,40.9,2.6,1.06,0.09,0.22,12.5,0.0,0.0,0.0,5.9,5.9,0.13,-1.9,-1.9,https://fbref.com/en/players/2bcc6d52/Guido-Burgstaller
+2018-2019,2019,Schalke 04,Bundesliga,Haji Wright,USA,FW,20,1998.0,2.2,1.0,3.0,1.0,33.3,1.37,0.46,0.33,1.0,13.3,0.0,0.0,0.0,0.9,0.9,0.3,0.1,0.1,https://fbref.com/en/players/91cd37b7/Haji-Wright
+2018-2019,2019,Schalke 04,Bundesliga,Hamza Mendyl,MAR,DF,20,1997.0,6.0,0.0,3.0,2.0,66.7,0.5,0.33,0.0,0.0,23.4,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/f99fe221/Hamza-Mendyl
+2018-2019,2019,Schalke 04,Bundesliga,Jeffrey Bruma,NED,DF,26,1991.0,6.9,0.0,2.0,0.0,0.0,0.29,0.0,0.0,,14.4,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/fbffc4b1/Jeffrey-Bruma
+2018-2019,2019,Schalke 04,Bundesliga,Jonas Carls,GER,FW,21,1997.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2bb48e86/Jonas-Carls
+2018-2019,2019,Schalke 04,Bundesliga,Mark Uth,GER,"FW,MF",26,1991.0,15.6,2.0,39.0,15.0,38.5,2.49,0.96,0.05,0.13,15.7,0.0,0.0,0.0,4.7,4.7,0.12,-2.7,-2.7,https://fbref.com/en/players/a3ddb1b9/Mark-Uth
+2018-2019,2019,Schalke 04,Bundesliga,Matija Nastasić,SRB,DF,25,1993.0,27.2,1.0,21.0,5.0,23.8,0.77,0.18,0.05,0.2,13.3,0.0,0.0,4.0,2.0,2.0,0.1,-1.0,-1.0,https://fbref.com/en/players/f35430a4/Matija-Nastasic
+2018-2019,2019,Schalke 04,Bundesliga,Nabil Bentaleb,ALG,MF,23,1994.0,19.9,3.0,18.0,4.0,22.2,0.9,0.2,0.0,0.0,27.9,3.0,3.0,1.0,3.5,1.1,0.06,-0.5,-1.1,https://fbref.com/en/players/3189f61a/Nabil-Bentaleb
+2018-2019,2019,Schalke 04,Bundesliga,Naldo,BRA,DF,35,1982.0,7.0,0.0,9.0,1.0,11.1,1.29,0.14,0.0,0.0,15.7,0.0,0.0,3.0,0.8,0.8,0.09,-0.8,-0.8,https://fbref.com/en/players/03bd0bf4/Naldo
+2018-2019,2019,Schalke 04,Bundesliga,Nassim Boujellab,MAR,MF,19,1999.0,4.2,0.0,9.0,1.0,11.1,2.14,0.24,0.0,0.0,20.3,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/541127d5/Nassim-Boujellab
+2018-2019,2019,Schalke 04,Bundesliga,Omar Mascarell,ESP,MF,25,1993.0,11.0,0.0,6.0,0.0,0.0,0.54,0.0,0.0,,24.5,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/11fd2b75/Omar-Mascarell
+2018-2019,2019,Schalke 04,Bundesliga,Rabbi Matondo,WAL,"FW,MF",17,2000.0,2.1,0.0,3.0,1.0,33.3,1.43,0.48,0.0,0.0,12.0,0.0,0.0,0.0,0.3,0.3,0.12,-0.3,-0.3,https://fbref.com/en/players/33144cc5/Rabbi-Matondo
+2018-2019,2019,Schalke 04,Bundesliga,Ralf Fährmann,GER,GK,29,1988.0,16.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1e43fad8/Ralf-Fahrmann
+2018-2019,2019,Schalke 04,Bundesliga,Salif Sané,SEN,DF,27,1990.0,29.0,2.0,19.0,3.0,15.8,0.65,0.1,0.11,0.67,15.5,0.0,0.0,0.0,1.6,1.6,0.09,0.4,0.4,https://fbref.com/en/players/791abba1/Salif-Sane
+2018-2019,2019,Schalke 04,Bundesliga,Sascha Riether,GER,FW,35,1983.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3cb009c5/Sascha-Riether
+2018-2019,2019,Schalke 04,Bundesliga,Sebastian Rudy,GER,MF,28,1990.0,15.1,0.0,5.0,1.0,20.0,0.33,0.07,0.0,0.0,17.5,0.0,0.0,0.0,0.3,0.2,0.04,-0.3,-0.2,https://fbref.com/en/players/80f36c88/Sebastian-Rudy
+2018-2019,2019,Schalke 04,Bundesliga,Steven Skrzybski,GER,"FW,MF",25,1992.0,7.4,3.0,17.0,7.0,41.2,2.3,0.95,0.18,0.43,14.1,0.0,0.0,0.0,2.6,2.6,0.15,0.4,0.4,https://fbref.com/en/players/58ce23e5/Steven-Skrzybski
+2018-2019,2019,Schalke 04,Bundesliga,Suat Serdar,GER,MF,21,1997.0,19.2,2.0,30.0,9.0,30.0,1.56,0.47,0.07,0.22,18.8,0.0,0.0,0.0,3.0,3.0,0.1,-1.0,-1.0,https://fbref.com/en/players/b3325a30/Suat-Serdar
+2018-2019,2019,Schalke 04,Bundesliga,Weston McKennie,USA,"MF,FW",19,1998.0,19.4,1.0,25.0,7.0,28.0,1.29,0.36,0.04,0.14,13.2,0.0,0.0,0.0,3.0,3.0,0.12,-2.0,-2.0,https://fbref.com/en/players/01c3aff5/Weston-McKennie
+2018-2019,2019,Schalke 04,Bundesliga,Yevhen Konoplyanka,UKR,"FW,MF",28,1989.0,7.3,1.0,17.0,5.0,29.4,2.33,0.69,0.06,0.2,23.6,0.0,0.0,1.0,1.5,1.5,0.09,-0.5,-0.5,https://fbref.com/en/players/d9a5d930/Yevhen-Konoplyanka
+2018-2019,2019,Stuttgart,Bundesliga,Alexander Esswein,GER,"MF,FW",28,1990.0,13.9,0.0,29.0,9.0,31.0,2.09,0.65,0.0,0.0,20.3,0.0,0.0,1.0,1.7,1.7,0.06,-1.7,-1.7,https://fbref.com/en/players/b48215cd/Alexander-Esswein
+2018-2019,2019,Stuttgart,Bundesliga,Anastasios Donis,GRE,"FW,MF",21,1996.0,10.7,5.0,30.0,10.0,33.3,2.81,0.94,0.17,0.5,18.4,0.0,0.0,0.0,2.9,2.9,0.1,2.1,2.1,https://fbref.com/en/players/0f26fd24/Anastasios-Donis
+2018-2019,2019,Stuttgart,Bundesliga,Andreas Beck,GER,DF,31,1987.0,19.7,0.0,12.0,2.0,16.7,0.61,0.1,0.0,0.0,20.6,0.0,0.0,0.0,0.7,0.7,0.06,-0.7,-0.7,https://fbref.com/en/players/00a6485f/Andreas-Beck
+2018-2019,2019,Stuttgart,Bundesliga,Antonis Aidonis,GER,DF,17,2001.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/54507986/Antonis-Aidonis
+2018-2019,2019,Stuttgart,Bundesliga,Benjamin Pavard,FRA,DF,22,1996.0,29.0,0.0,12.0,4.0,33.3,0.41,0.14,0.0,0.0,14.2,0.0,0.0,0.0,0.9,0.9,0.07,-0.9,-0.9,https://fbref.com/en/players/45a03961/Benjamin-Pavard
+2018-2019,2019,Stuttgart,Bundesliga,Berkay Özcan,TUR,"MF,DF",20,1998.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/31114001/Berkay-Ozcan
+2018-2019,2019,Stuttgart,Bundesliga,Borna Sosa,CRO,"DF,MF",20,1998.0,6.8,0.0,5.0,3.0,60.0,0.73,0.44,0.0,0.0,20.3,0.0,0.0,1.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/af0d79a9/Borna-Sosa
+2018-2019,2019,Stuttgart,Bundesliga,Chadrac Akolo,COD,"MF,FW",23,1995.0,5.8,0.0,14.0,3.0,21.4,2.4,0.51,0.0,0.0,20.2,0.0,0.0,0.0,0.9,0.9,0.07,-0.9,-0.9,https://fbref.com/en/players/debc2f28/Chadrac-Akolo
+2018-2019,2019,Stuttgart,Bundesliga,Christian Gentner,GER,"MF,FW",32,1985.0,22.4,0.0,29.0,5.0,17.2,1.29,0.22,0.0,0.0,16.3,0.0,0.0,1.0,2.5,2.5,0.09,-2.5,-2.5,https://fbref.com/en/players/a4f94a0d/Christian-Gentner
+2018-2019,2019,Stuttgart,Bundesliga,Daniel Didavi,GER,"MF,FW",28,1990.0,10.6,2.0,24.0,9.0,37.5,2.26,0.85,0.08,0.22,20.6,0.0,0.0,2.0,1.9,1.9,0.08,0.1,0.1,https://fbref.com/en/players/d3096421/Daniel-Didavi
+2018-2019,2019,Stuttgart,Bundesliga,Dennis Aogo,GER,MF,31,1987.0,11.4,0.0,10.0,1.0,10.0,0.88,0.09,0.0,0.0,23.2,0.0,0.0,2.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/c311243f/Dennis-Aogo
+2018-2019,2019,Stuttgart,Bundesliga,Emiliano Insúa,ARG,DF,29,1989.0,23.5,2.0,8.0,5.0,62.5,0.34,0.21,0.25,0.4,22.4,0.0,0.0,1.0,0.5,0.5,0.06,1.5,1.5,https://fbref.com/en/players/f3cccffe/Emiliano-Insua
+2018-2019,2019,Stuttgart,Bundesliga,Erik Thommy,GER,"MF,FW",23,1994.0,8.8,1.0,25.0,4.0,16.0,2.83,0.45,0.04,0.25,24.8,0.0,0.0,5.0,1.2,1.2,0.05,-0.2,-0.2,https://fbref.com/en/players/df8e7b62/Erik-Thommy
+2018-2019,2019,Stuttgart,Bundesliga,Gonzalo Castro,GER,MF,31,1987.0,18.8,2.0,13.0,3.0,23.1,0.69,0.16,0.15,0.67,22.4,0.0,0.0,3.0,1.2,1.2,0.09,0.8,0.8,https://fbref.com/en/players/68829001/Gonzalo-Castro
+2018-2019,2019,Stuttgart,Bundesliga,Hans Nunoo Sarpei,GHA,"FW,MF",19,1998.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9593331d/Hans-Nunoo-Sarpei
+2018-2019,2019,Stuttgart,Bundesliga,Holger Badstuber,GER,DF,29,1989.0,5.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/45b7edae/Holger-Badstuber
+2018-2019,2019,Stuttgart,Bundesliga,Leon Dajaku,GER,"DF,MF",17,2001.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/aeaf1bc1/Leon-Dajaku
+2018-2019,2019,Stuttgart,Bundesliga,Marc-Oliver Kempf,GER,DF,23,1995.0,22.5,2.0,14.0,2.0,14.3,0.62,0.09,0.14,1.0,12.4,0.0,0.0,0.0,1.7,1.7,0.12,0.3,0.3,https://fbref.com/en/players/815c314f/Marc-Oliver-Kempf
+2018-2019,2019,Stuttgart,Bundesliga,Mario Gómez,GER,FW,33,1985.0,24.6,7.0,53.0,21.0,39.6,2.16,0.85,0.13,0.33,15.1,0.0,0.0,0.0,9.3,9.3,0.19,-2.3,-2.3,https://fbref.com/en/players/71a20ce8/Mario-Gomez
+2018-2019,2019,Stuttgart,Bundesliga,Nicolás González,ARG,"FW,MF",20,1998.0,24.0,2.0,59.0,11.0,18.6,2.46,0.46,0.03,0.18,15.0,0.0,0.0,0.0,6.3,6.3,0.11,-4.3,-4.3,https://fbref.com/en/players/2374aaca/Nicolas-Gonzalez
+2018-2019,2019,Stuttgart,Bundesliga,Ozan Kabak,TUR,DF,18,2000.0,15.0,3.0,11.0,5.0,45.5,0.73,0.33,0.27,0.6,14.1,0.0,0.0,0.0,1.3,1.3,0.12,1.7,1.7,https://fbref.com/en/players/2d61d13a/Ozan-Kabak
+2018-2019,2019,Stuttgart,Bundesliga,Pablo Maffeo,ESP,"DF,MF",21,1997.0,6.6,0.0,4.0,1.0,25.0,0.6,0.15,0.0,0.0,21.0,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/5db04597/Pablo-Maffeo
+2018-2019,2019,Stuttgart,Bundesliga,Ron-Robert Zieler,GER,GK,29,1989.0,34.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a0606ae8/Ron-Robert-Zieler
+2018-2019,2019,Stuttgart,Bundesliga,Santiago Ascacíbar,ARG,MF,21,1997.0,27.0,0.0,19.0,5.0,26.3,0.7,0.19,0.0,0.0,20.0,0.0,0.0,0.0,1.3,1.3,0.07,-1.3,-1.3,https://fbref.com/en/players/e26fcca3/Santiago-Ascacibar
+2018-2019,2019,Stuttgart,Bundesliga,Steven Zuber,SUI,"MF,FW",26,1991.0,11.7,5.0,31.0,8.0,25.8,2.65,0.69,0.13,0.5,21.1,1.0,1.0,0.0,3.2,2.4,0.08,1.8,1.6,https://fbref.com/en/players/b6a6e0a7/Steven-Zuber
+2018-2019,2019,Stuttgart,Bundesliga,Timo Baumgartl,GER,DF,22,1996.0,18.0,1.0,5.0,2.0,40.0,0.28,0.11,0.2,0.5,12.1,0.0,0.0,0.0,0.3,0.3,0.07,0.7,0.7,https://fbref.com/en/players/bd7d2e6d/Timo-Baumgartl
+2018-2019,2019,Werder Bremen,Bundesliga,Aron Jóhannsson,USA,MF,27,1990.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c0dc9fc7/Aron-Johannsson
+2018-2019,2019,Werder Bremen,Bundesliga,Claudio Pizarro,PER,FW,39,1978.0,7.7,5.0,26.0,9.0,34.6,3.38,1.17,0.19,0.56,13.4,0.0,0.0,1.0,3.1,3.1,0.12,1.9,1.9,https://fbref.com/en/players/54b6ee79/Claudio-Pizarro
+2018-2019,2019,Werder Bremen,Bundesliga,Davy Klaassen,NED,MF,25,1993.0,31.3,5.0,32.0,9.0,28.1,1.02,0.29,0.16,0.56,20.0,0.0,0.0,0.0,3.0,3.0,0.1,2.0,2.0,https://fbref.com/en/players/15fd5593/Davy-Klaassen
+2018-2019,2019,Werder Bremen,Bundesliga,Fin Bartels,GER,"MF,FW",31,1987.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/acc7b7ec/Fin-Bartels
+2018-2019,2019,Werder Bremen,Bundesliga,Florian Kainz,AUT,FW,25,1992.0,4.1,0.0,8.0,2.0,25.0,1.93,0.48,0.0,0.0,20.1,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/94c18565/Florian-Kainz
+2018-2019,2019,Werder Bremen,Bundesliga,Jiří Pavlenka,CZE,GK,26,1992.0,33.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0a1cb833/Jiri-Pavlenka
+2018-2019,2019,Werder Bremen,Bundesliga,Johannes Eggestein,GER,"FW,MF",20,1998.0,12.4,4.0,34.0,12.0,35.3,2.75,0.97,0.12,0.33,14.2,0.0,0.0,0.0,4.6,4.6,0.14,-0.6,-0.6,https://fbref.com/en/players/d571df78/Johannes-Eggestein
+2018-2019,2019,Werder Bremen,Bundesliga,Josh Sargent,USA,FW,18,2000.0,2.4,2.0,4.0,2.0,50.0,1.7,0.85,0.5,1.0,6.5,0.0,0.0,0.0,1.5,1.5,0.37,0.5,0.5,https://fbref.com/en/players/a8d4428b/Josh-Sargent
+2018-2019,2019,Werder Bremen,Bundesliga,Kevin Möhwald,GER,MF,25,1993.0,9.7,3.0,20.0,10.0,50.0,2.06,1.03,0.15,0.3,23.0,0.0,0.0,1.0,1.0,1.0,0.05,2.0,2.0,https://fbref.com/en/players/a5ce09f2/Kevin-Mohwald
+2018-2019,2019,Werder Bremen,Bundesliga,Luca Plogmann,GER,GK,18,2000.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/206c37d3/Luca-Plogmann
+2018-2019,2019,Werder Bremen,Bundesliga,Ludwig Augustinsson,SWE,DF,24,1994.0,33.6,1.0,22.0,6.0,27.3,0.65,0.18,0.05,0.17,14.7,0.0,0.0,0.0,1.5,1.5,0.07,-0.5,-0.5,https://fbref.com/en/players/9fec8860/Ludwig-Augustinsson
+2018-2019,2019,Werder Bremen,Bundesliga,Marco Friedl,AUT,DF,20,1998.0,5.3,0.0,1.0,0.0,0.0,0.19,0.0,0.0,,13.9,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/f86ad3f5/Marco-Friedl
+2018-2019,2019,Werder Bremen,Bundesliga,Martin Harnik,AUT,"FW,MF",31,1987.0,9.2,4.0,28.0,17.0,60.7,3.04,1.85,0.14,0.24,13.0,0.0,0.0,0.0,5.8,5.8,0.21,-1.8,-1.8,https://fbref.com/en/players/99b7584f/Martin-Harnik
+2018-2019,2019,Werder Bremen,Bundesliga,Max Kruse,GER,"FW,MF",30,1988.0,31.5,11.0,88.0,37.0,42.0,2.8,1.18,0.09,0.22,19.9,3.0,3.0,2.0,10.3,8.0,0.09,0.7,0.0,https://fbref.com/en/players/f9446dcd/Max-Kruse
+2018-2019,2019,Werder Bremen,Bundesliga,Maximilian Eggestein,GER,MF,21,1996.0,33.9,5.0,45.0,14.0,31.1,1.33,0.41,0.11,0.36,20.8,0.0,0.0,0.0,2.1,2.1,0.05,2.9,2.9,https://fbref.com/en/players/beb882a8/Maximilian-Eggestein
+2018-2019,2019,Werder Bremen,Bundesliga,Milot Rashica,KVX,"FW,MF",22,1996.0,17.2,9.0,58.0,24.0,41.4,3.37,1.39,0.14,0.33,21.0,1.0,1.0,5.0,7.0,6.2,0.11,2.0,1.8,https://fbref.com/en/players/6c6a3300/Milot-Rashica
+2018-2019,2019,Werder Bremen,Bundesliga,Miloš Veljković,SRB,DF,22,1995.0,20.9,1.0,9.0,3.0,33.3,0.43,0.14,0.11,0.33,9.8,0.0,0.0,0.0,0.8,0.8,0.09,0.2,0.2,https://fbref.com/en/players/a5ae8f8e/Milos-Veljkovic
+2018-2019,2019,Werder Bremen,Bundesliga,Niklas Moisander,FIN,DF,32,1985.0,29.3,0.0,8.0,1.0,12.5,0.27,0.03,0.0,0.0,15.3,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/00844823/Niklas-Moisander
+2018-2019,2019,Werder Bremen,Bundesliga,Nuri Şahin,TUR,MF,29,1988.0,16.4,1.0,12.0,3.0,25.0,0.73,0.18,0.08,0.33,22.2,0.0,0.0,2.0,0.6,0.6,0.05,0.4,0.4,https://fbref.com/en/players/f4081572/Nuri-Sahin
+2018-2019,2019,Werder Bremen,Bundesliga,Philipp Bargfrede,GER,"MF,DF",29,1989.0,12.0,0.0,7.0,1.0,14.3,0.58,0.08,0.0,0.0,28.8,0.0,0.0,0.0,0.2,0.2,0.02,-0.2,-0.2,https://fbref.com/en/players/3f7cd8f1/Philipp-Bargfrede
+2018-2019,2019,Werder Bremen,Bundesliga,Sebastian Langkamp,GER,DF,30,1988.0,15.7,0.0,10.0,2.0,20.0,0.64,0.13,0.0,0.0,10.0,0.0,0.0,0.0,1.2,1.2,0.12,-1.2,-1.2,https://fbref.com/en/players/74d70fb5/Sebastian-Langkamp
+2018-2019,2019,Werder Bremen,Bundesliga,Stefanos Kapino,GRE,GK,24,1994.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/62ba5881/Stefanos-Kapino
+2018-2019,2019,Werder Bremen,Bundesliga,Theodor Gebre Selassie,CZE,DF,31,1986.0,31.3,3.0,28.0,12.0,42.9,0.9,0.38,0.11,0.25,11.9,0.0,0.0,0.0,3.9,3.9,0.14,-0.9,-0.9,https://fbref.com/en/players/3f65898c/Theodor-Gebre-Selassie
+2018-2019,2019,Werder Bremen,Bundesliga,Yuya Osako,JPN,"FW,MF",28,1990.0,15.0,3.0,27.0,6.0,22.2,1.81,0.4,0.11,0.5,13.8,0.0,0.0,0.0,3.4,3.4,0.13,-0.4,-0.4,https://fbref.com/en/players/f69fba57/Yuya-Osako
+2018-2019,2019,Wolfsburg,Bundesliga,Admir Mehmedi,SUI,"FW,MF",27,1991.0,18.8,6.0,36.0,13.0,36.1,1.91,0.69,0.17,0.46,17.1,0.0,0.0,1.0,4.0,4.0,0.11,2.0,2.0,https://fbref.com/en/players/b500b384/Admir-Mehmedi
+2018-2019,2019,Wolfsburg,Bundesliga,Daniel Ginczek,GER,FW,27,1991.0,14.2,6.0,35.0,14.0,40.0,2.47,0.99,0.17,0.43,16.8,0.0,0.0,0.0,3.8,3.8,0.11,2.2,2.2,https://fbref.com/en/players/e5f63987/Daniel-Ginczek
+2018-2019,2019,Wolfsburg,Bundesliga,Elvis Rexhbeçaj,GER,MF,20,1997.0,12.7,2.0,10.0,4.0,40.0,0.79,0.31,0.2,0.5,23.1,0.0,0.0,0.0,0.7,0.7,0.07,1.3,1.3,https://fbref.com/en/players/1ae836b1/Elvis-Rexhbecaj
+2018-2019,2019,Wolfsburg,Bundesliga,Felix Klaus,GER,"FW,MF",25,1992.0,4.9,1.0,16.0,6.0,37.5,3.25,1.22,0.06,0.17,18.2,0.0,0.0,0.0,1.9,1.9,0.12,-0.9,-0.9,https://fbref.com/en/players/aeda1f69/Felix-Klaus
+2018-2019,2019,Wolfsburg,Bundesliga,Gian-Luca Itter,GER,DF,19,1999.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e6c15f6e/Gian-Luca-Itter
+2018-2019,2019,Wolfsburg,Bundesliga,Ignacio Camacho,ESP,MF,28,1990.0,6.0,0.0,7.0,3.0,42.9,1.17,0.5,0.0,0.0,17.7,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/8ed9b33a/Ignacio-Camacho
+2018-2019,2019,Wolfsburg,Bundesliga,Jakub Błaszczykowski,POL,MF,32,1985.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2b350e6b/Jakub-Blaszczykowski
+2018-2019,2019,Wolfsburg,Bundesliga,John Brooks,USA,DF,25,1993.0,29.0,3.0,19.0,5.0,26.3,0.66,0.17,0.16,0.6,9.7,0.0,0.0,0.0,2.6,2.6,0.14,0.4,0.4,https://fbref.com/en/players/e27da244/John-Brooks
+2018-2019,2019,Wolfsburg,Bundesliga,John Yeboah,GER,"MF,FW",18,2000.0,0.6,0.0,1.0,1.0,100.0,1.64,1.64,0.0,0.0,19.1,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/8dfdc6c3/John-Yeboah
+2018-2019,2019,Wolfsburg,Bundesliga,Josip Brekalo,CRO,"FW,MF",20,1998.0,15.7,3.0,26.0,13.0,50.0,1.65,0.83,0.12,0.23,19.8,0.0,0.0,0.0,2.3,2.3,0.09,0.7,0.7,https://fbref.com/en/players/d4a2533d/Josip-Brekalo
+2018-2019,2019,Wolfsburg,Bundesliga,Josuha Guilavogui,FRA,MF,27,1990.0,17.4,2.0,7.0,5.0,71.4,0.4,0.29,0.29,0.4,14.1,0.0,0.0,0.0,1.0,1.0,0.15,1.0,1.0,https://fbref.com/en/players/e6c43eec/Josuha-Guilavogui
+2018-2019,2019,Wolfsburg,Bundesliga,Jérôme Roussillon,FRA,DF,25,1993.0,27.3,3.0,20.0,10.0,50.0,0.73,0.37,0.15,0.3,20.8,0.0,0.0,0.0,1.7,1.7,0.09,1.3,1.3,https://fbref.com/en/players/13203c45/Jerome-Roussillon
+2018-2019,2019,Wolfsburg,Bundesliga,Koen Casteels,BEL,GK,26,1992.0,25.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/db401046/Koen-Casteels
+2018-2019,2019,Wolfsburg,Bundesliga,Marcel Tisserand,COD,DF,25,1993.0,9.8,1.0,10.0,2.0,20.0,1.02,0.2,0.1,0.5,8.7,0.0,0.0,0.0,1.1,1.1,0.11,-0.1,-0.1,https://fbref.com/en/players/45954ec7/Marcel-Tisserand
+2018-2019,2019,Wolfsburg,Bundesliga,Maximilian Arnold,GER,MF,24,1994.0,31.9,2.0,54.0,23.0,42.6,1.69,0.72,0.04,0.09,27.7,0.0,0.0,8.0,2.7,2.7,0.05,-0.7,-0.7,https://fbref.com/en/players/86e119e0/Maximilian-Arnold
+2018-2019,2019,Wolfsburg,Bundesliga,Ohis Felix Uduokhai,GER,DF,20,1997.0,2.7,0.0,1.0,0.0,0.0,0.37,0.0,0.0,,11.7,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/677da306/Ohis-Felix-Uduokhai
+2018-2019,2019,Wolfsburg,Bundesliga,Paul Verhaegh,NED,DF,34,1983.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/97655ccd/Paul-Verhaegh
+2018-2019,2019,Wolfsburg,Bundesliga,Pavao Pervan,AUT,GK,30,1987.0,8.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c89e8aae/Pavao-Pervan
+2018-2019,2019,Wolfsburg,Bundesliga,Renato Steffen,SUI,"FW,MF",26,1991.0,16.7,5.0,27.0,8.0,29.6,1.62,0.48,0.19,0.63,16.5,0.0,0.0,0.0,3.1,3.1,0.11,1.9,1.9,https://fbref.com/en/players/dd669209/Renato-Steffen
+2018-2019,2019,Wolfsburg,Bundesliga,Robin Knoche,GER,DF,26,1992.0,31.0,3.0,14.0,5.0,35.7,0.45,0.16,0.21,0.6,9.4,0.0,0.0,0.0,1.8,1.8,0.13,1.2,1.2,https://fbref.com/en/players/6bd5cd5d/Robin-Knoche
+2018-2019,2019,Wolfsburg,Bundesliga,Sebastian Jung,GER,DF,28,1990.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/86b30561/Sebastian-Jung
+2018-2019,2019,Wolfsburg,Bundesliga,William,BRA,DF,23,1995.0,29.7,2.0,25.0,6.0,24.0,0.84,0.2,0.08,0.33,23.0,0.0,0.0,6.0,1.4,1.4,0.06,0.6,0.6,https://fbref.com/en/players/d4d0a9ad/William
+2018-2019,2019,Wolfsburg,Bundesliga,Wout Weghorst,NED,FW,25,1992.0,32.5,17.0,69.0,30.0,43.5,2.12,0.92,0.19,0.43,12.6,4.0,4.0,0.0,14.3,11.3,0.17,2.7,1.7,https://fbref.com/en/players/c4e87b8b/Wout-Weghorst
+2018-2019,2019,Wolfsburg,Bundesliga,Yannick Gerhardt,GER,MF,24,1994.0,27.3,2.0,36.0,8.0,22.2,1.32,0.29,0.06,0.25,16.6,0.0,0.0,0.0,3.5,3.5,0.1,-1.5,-1.5,https://fbref.com/en/players/62ab9184/Yannick-Gerhardt
+2018-2019,2019,Wolfsburg,Bundesliga,Yunus Mallı,TUR,"MF,FW",26,1992.0,7.8,1.0,7.0,3.0,42.9,0.9,0.39,0.0,0.0,20.4,1.0,1.0,0.0,1.9,1.1,0.15,-0.9,-1.1,https://fbref.com/en/players/f3722c97/Yunus-Malli

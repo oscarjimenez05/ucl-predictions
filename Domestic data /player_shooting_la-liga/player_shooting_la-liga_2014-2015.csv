@@ -1,0 +1,528 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2014-2015,2015,Almería,La Liga,Antonio Marín,ESP,DF,18,1996.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/27383431/Antonio-Marin
+2014-2015,2015,Almería,La Liga,Carlos Selfa,ESP,MF,22,1992.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/162b5811/Carlos-Selfa
+2014-2015,2015,Almería,La Liga,Corona,ESP,MF,33,1981.0,22.5,0.0,,4.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4798bc33/Corona
+2014-2015,2015,Almería,La Liga,Dani Romera,ESP,FW,18,1995.0,0.7,0.0,,1.0,,,1.48,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2855ce9/Dani-Romera
+2014-2015,2015,Almería,La Liga,Edgar Mendez,ESP,MF,24,1990.0,21.2,4.0,,13.0,,,0.61,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5e19d23/Edgar-Mendez
+2014-2015,2015,Almería,La Liga,Fernando Soriano,ESP,MF,34,1979.0,16.0,3.0,,10.0,,,0.62,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/1aa72854/Fernando-Soriano
+2014-2015,2015,Almería,La Liga,Fran Vélez,ESP,"DF,MF",23,1991.0,13.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d619e08/Fran-Velez
+2014-2015,2015,Almería,La Liga,Gaspar Panadero,ESP,MF,16,1997.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/39b011f1/Gaspar-Panadero
+2014-2015,2015,Almería,La Liga,Javier Espinosa,ESP,MF,21,1992.0,8.0,1.0,,5.0,,,0.63,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e08d88c/Javier-Espinosa
+2014-2015,2015,Almería,La Liga,Jonathan Zongo,BFA,"FW,MF",25,1989.0,17.4,2.0,,9.0,,,0.52,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5dbef51/Jonathan-Zongo
+2014-2015,2015,Almería,La Liga,José Manuel Casado,ESP,DF,27,1986.0,4.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0b6d20e/Jose-Manuel-Casado
+2014-2015,2015,Almería,La Liga,Julián Cuesta,ESP,GK,23,1991.0,15.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7b52b90/Julian-Cuesta
+2014-2015,2015,Almería,La Liga,Mané,ESP,"DF,MF",32,1981.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b015a27/Mane
+2014-2015,2015,Almería,La Liga,Mauro dos Santos,ARG,DF,25,1989.0,25.5,1.0,,6.0,,,0.24,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/ec699fdd/Mauro-dos-Santos
+2014-2015,2015,Almería,La Liga,Michel,BRA,DF,24,1990.0,13.4,2.0,,4.0,,,0.3,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/05384ea1/Michel
+2014-2015,2015,Almería,La Liga,Quique,ESP,"FW,MF",24,1990.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c966fce1/Quique
+2014-2015,2015,Almería,La Liga,Ramon Azeez,NGA,MF,21,1992.0,9.4,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0cc474e7/Ramon-Azeez
+2014-2015,2015,Almería,La Liga,Rubén,ESP,GK,30,1984.0,23.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/24279b8b/Ruben
+2014-2015,2015,Almería,La Liga,Sebastián Dubarbier,ARG,"DF,FW",28,1986.0,30.7,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/83877c7c/Sebastian-Dubarbier
+2014-2015,2015,Almería,La Liga,Teerasil Dangda,THA,FW,26,1988.0,1.6,0.0,,1.0,,,0.62,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e3697ce/Teerasil-Dangda
+2014-2015,2015,Almería,La Liga,Thievy Bifouma,CGO,"FW,MF",22,1992.0,19.7,4.0,,16.0,,,0.81,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/5978dc3c/Thievy-Bifouma
+2014-2015,2015,Almería,La Liga,Thomas Partey,GHA,MF,21,1993.0,26.2,4.0,,9.0,,,0.34,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/529f49ab/Thomas-Partey
+2014-2015,2015,Almería,La Liga,Tomer Hemed,ISR,FW,27,1987.0,25.8,8.0,,30.0,,,1.16,,0.2,,2.0,2.0,,,,,,,https://fbref.com/en/players/27d7453c/Tomer-Hemed
+2014-2015,2015,Almería,La Liga,Verza,ESP,MF,27,1986.0,31.6,4.0,,7.0,,,0.22,,0.14,,3.0,4.0,,,,,,,https://fbref.com/en/players/f972b073/Verza
+2014-2015,2015,Almería,La Liga,Wellington Silva,BRA,"FW,MF",21,1993.0,22.0,0.0,,5.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c60f49c/Wellington-Silva
+2014-2015,2015,Almería,La Liga,Ximo Navarro,ESP,DF,24,1990.0,26.7,0.0,,6.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8db394aa/Ximo-Navarro
+2014-2015,2015,Almería,La Liga,Ángel Trujillo,ESP,DF,26,1987.0,35.6,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/08011c9c/Angel-Trujillo
+2014-2015,2015,Athletic Club,La Liga,Ager Aketxe,ESP,MF,20,1993.0,3.3,1.0,,2.0,,,0.6,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5eaff5c/Ager-Aketxe
+2014-2015,2015,Athletic Club,La Liga,Ander Iturraspe,ESP,MF,25,1989.0,20.2,2.0,,5.0,,,0.25,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/6dce77a5/Ander-Iturraspe
+2014-2015,2015,Athletic Club,La Liga,Andoni Iraola,ESP,"DF,MF",32,1982.0,17.0,1.0,,4.0,,,0.24,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4bbed41/Andoni-Iraola
+2014-2015,2015,Athletic Club,La Liga,Aritz Aduriz,ESP,FW,33,1981.0,28.7,18.0,,48.0,,,1.68,,0.27,,5.0,5.0,,,,,,,https://fbref.com/en/players/293211e1/Aritz-Aduriz
+2014-2015,2015,Athletic Club,La Liga,Aymeric Laporte,ESP,DF,20,1994.0,32.9,0.0,,3.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/119b9a8e/Aymeric-Laporte
+2014-2015,2015,Athletic Club,La Liga,Beñat Etxebarria,ESP,MF,27,1987.0,19.0,2.0,,9.0,,,0.47,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/b037bd4f/Benat-Etxebarria
+2014-2015,2015,Athletic Club,La Liga,Borja Viguera,ESP,FW,27,1987.0,10.8,1.0,,7.0,,,0.65,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/d906a703/Borja-Viguera
+2014-2015,2015,Athletic Club,La Liga,Carlos Gurpegui,ESP,"DF,MF",33,1980.0,16.1,1.0,,2.0,,,0.12,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6920be59/Carlos-Gurpegui
+2014-2015,2015,Athletic Club,La Liga,Enrique Sola,ESP,FW,28,1986.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bef2e50e/Enrique-Sola
+2014-2015,2015,Athletic Club,La Liga,Erik Morán,ESP,MF,23,1991.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6941883f/Erik-Moran
+2014-2015,2015,Athletic Club,La Liga,Gaizka Toquero,ESP,"FW,MF",29,1984.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b78144a6/Gaizka-Toquero
+2014-2015,2015,Athletic Club,La Liga,Gorka Iraizoz,ESP,GK,33,1981.0,34.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/26f2473f/Gorka-Iraizoz
+2014-2015,2015,Athletic Club,La Liga,Guillermo,ESP,FW,21,1993.0,6.3,0.0,,7.0,,,1.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/15107141/Guillermo
+2014-2015,2015,Athletic Club,La Liga,Iago Herrerín,ESP,GK,26,1988.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9109185e/Iago-Herrerin
+2014-2015,2015,Athletic Club,La Liga,Ibai Gómez,ESP,"FW,MF",24,1989.0,11.2,1.0,,11.0,,,0.98,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d2a3d5f/Ibai-Gomez
+2014-2015,2015,Athletic Club,La Liga,Iker Muniain,ESP,"FW,MF",21,1992.0,22.2,1.0,,7.0,,,0.32,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/c05dfb74/Iker-Muniain
+2014-2015,2015,Athletic Club,La Liga,Iñaki Williams,GHA,"FW,MF",20,1994.0,14.6,1.0,,7.0,,,0.48,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/6a99e0b1/Inaki-Williams
+2014-2015,2015,Athletic Club,La Liga,Jon Aurtenetxe,ESP,DF,22,1992.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/74b0e3ce/Jon-Aurtenetxe
+2014-2015,2015,Athletic Club,La Liga,Markel Susaeta,ESP,"FW,MF",26,1987.0,19.7,1.0,,11.0,,,0.56,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/6fd1ba62/Markel-Susaeta
+2014-2015,2015,Athletic Club,La Liga,Mikel Balenziaga,ESP,DF,26,1988.0,32.4,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1fe67e86/Mikel-Balenziaga
+2014-2015,2015,Athletic Club,La Liga,Mikel Rico,ESP,MF,29,1984.0,31.0,3.0,,13.0,,,0.42,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/def69cd0/Mikel-Rico
+2014-2015,2015,Athletic Club,La Liga,Mikel San José,ESP,"DF,MF",25,1989.0,23.8,5.0,,7.0,,,0.29,,0.71,,0.0,0.0,,,,,,,https://fbref.com/en/players/003a5c72/Mikel-San-Jose
+2014-2015,2015,Athletic Club,La Liga,Unai Bustinza,ESP,DF,22,1992.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3112790/Unai-Bustinza
+2014-2015,2015,Athletic Club,La Liga,Unai López,ESP,MF,18,1995.0,9.2,0.0,,2.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/88050721/Unai-Lopez
+2014-2015,2015,Athletic Club,La Liga,Xabier Etxeita,ESP,DF,26,1987.0,21.9,2.0,,4.0,,,0.18,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a895384/Xabier-Etxeita
+2014-2015,2015,Athletic Club,La Liga,Óscar de Marcos,ESP,"DF,FW",25,1989.0,32.8,1.0,,2.0,,,0.06,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f323c71/Oscar-de-Marcos
+2014-2015,2015,Atlético Madrid,La Liga,Alessio Cerci,ITA,"FW,MF",27,1987.0,1.4,0.0,,3.0,,,2.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5370cba7/Alessio-Cerci
+2014-2015,2015,Atlético Madrid,La Liga,Antoine Griezmann,FRA,"FW,MF",23,1991.0,27.2,22.0,,41.0,,,1.51,,0.54,,0.0,0.0,,,,,,,https://fbref.com/en/players/df69b544/Antoine-Griezmann
+2014-2015,2015,Atlético Madrid,La Liga,Arda Turan,TUR,"FW,MF",27,1987.0,25.7,2.0,,12.0,,,0.47,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/017ab4d4/Arda-Turan
+2014-2015,2015,Atlético Madrid,La Liga,Cani,ESP,MF,32,1981.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b493db11/Cani
+2014-2015,2015,Atlético Madrid,La Liga,Cristian Ansaldi,ARG,"DF,MF",27,1986.0,6.4,0.0,,1.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bbafc0c4/Cristian-Ansaldi
+2014-2015,2015,Atlético Madrid,La Liga,Cristian Rodríguez,URU,MF,28,1985.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dcd67568/Cristian-Rodriguez
+2014-2015,2015,Atlético Madrid,La Liga,Diego Godín,URU,DF,28,1986.0,34.0,3.0,,8.0,,,0.24,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc4f85b1/Diego-Godin
+2014-2015,2015,Atlético Madrid,La Liga,Fernando Torres,ESP,FW,30,1984.0,9.8,3.0,,13.0,,,1.33,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/bdf7b97d/Fernando-Torres
+2014-2015,2015,Atlético Madrid,La Liga,Gabi,ESP,MF,31,1983.0,28.8,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/65d750b5/Gabi
+2014-2015,2015,Atlético Madrid,La Liga,Guilherme Siqueira,BRA,"DF,MF",28,1986.0,23.1,1.0,,5.0,,,0.22,,0.2,,0.0,1.0,,,,,,,https://fbref.com/en/players/3770a135/Guilherme-Siqueira
+2014-2015,2015,Atlético Madrid,La Liga,Héctor,ESP,"DF,FW",18,1995.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6294bc9d/Hector
+2014-2015,2015,Atlético Madrid,La Liga,Jan Oblak,SVN,GK,21,1993.0,11.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee8508c0/Jan-Oblak
+2014-2015,2015,Atlético Madrid,La Liga,Jesús Gámez,ESP,DF,29,1985.0,12.0,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd1d1cbb/Jesus-Gamez
+2014-2015,2015,Atlético Madrid,La Liga,José María Giménez,URU,DF,19,1995.0,19.5,1.0,,5.0,,,0.26,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0da930c/Jose-Maria-Gimenez
+2014-2015,2015,Atlético Madrid,La Liga,Juanfran,ESP,"DF,MF",29,1985.0,34.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfd8d664/Juanfran
+2014-2015,2015,Atlético Madrid,La Liga,Koke,ESP,MF,22,1992.0,32.0,2.0,,15.0,,,0.47,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/55126f3b/Koke
+2014-2015,2015,Atlético Madrid,La Liga,Lucas Hernández,FRA,DF,18,1996.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3ee18ef/Lucas-Hernandez
+2014-2015,2015,Atlético Madrid,La Liga,Mario Mandžukić,CRO,"FW,MF",28,1986.0,21.4,12.0,,26.0,,,1.22,,0.35,,3.0,3.0,,,,,,,https://fbref.com/en/players/afa0d4e0/Mario-Mandzukic
+2014-2015,2015,Atlético Madrid,La Liga,Mario Suárez,ESP,MF,27,1987.0,12.7,1.0,,3.0,,,0.24,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/7106f0a0/Mario-Suarez
+2014-2015,2015,Atlético Madrid,La Liga,Miguel Ángel Moyá,ESP,GK,30,1984.0,27.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/011d8c56/Miguel-Angel-Moya
+2014-2015,2015,Atlético Madrid,La Liga,Miranda,BRA,DF,29,1984.0,22.5,3.0,,4.0,,,0.18,,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/314f2124/Miranda
+2014-2015,2015,Atlético Madrid,La Liga,Raúl García,ESP,"FW,MF",28,1986.0,19.0,5.0,,22.0,,,1.16,,0.14,,2.0,2.0,,,,,,,https://fbref.com/en/players/b418dbd4/Raul-Garcia
+2014-2015,2015,Atlético Madrid,La Liga,Raúl Jiménez,MEX,FW,23,1991.0,6.6,1.0,,11.0,,,1.66,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/b561db50/Raul-Jimenez
+2014-2015,2015,Atlético Madrid,La Liga,Saúl Ñíguez,ESP,"DF,MF",19,1994.0,11.9,4.0,,12.0,,,1.01,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c14bc029/Saul-Niguez
+2014-2015,2015,Atlético Madrid,La Liga,Tiago Mendes,POR,MF,33,1981.0,29.7,5.0,,12.0,,,0.4,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e0f7b89/Tiago-Mendes
+2014-2015,2015,Barcelona,La Liga,Adriano,BRA,"DF,MF",29,1984.0,10.7,0.0,,3.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d8586c4/Adriano
+2014-2015,2015,Barcelona,La Liga,Andrés Iniesta,ESP,MF,30,1984.0,17.5,0.0,,7.0,,,0.4,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfd65a29/Andres-Iniesta
+2014-2015,2015,Barcelona,La Liga,Claudio Bravo,CHI,GK,31,1983.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/10072610/Claudio-Bravo
+2014-2015,2015,Barcelona,La Liga,Dani Alves,BRA,"DF,MF",31,1983.0,28.0,0.0,,4.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c9e99e49/Dani-Alves
+2014-2015,2015,Barcelona,La Liga,Douglas,BRA,DF,23,1990.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee0da7af/Douglas
+2014-2015,2015,Barcelona,La Liga,Gerard Piqué,ESP,DF,27,1987.0,26.5,5.0,,10.0,,,0.38,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/adfc9123/Gerard-Pique
+2014-2015,2015,Barcelona,La Liga,Ivan Rakitić,CRO,MF,26,1988.0,22.6,5.0,,13.0,,,0.58,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/89f951b5/Ivan-Rakitic
+2014-2015,2015,Barcelona,La Liga,Javier Mascherano,ARG,"DF,MF",30,1984.0,24.5,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5070881b/Javier-Mascherano
+2014-2015,2015,Barcelona,La Liga,Jordi Alba,ESP,"DF,MF",25,1989.0,25.9,1.0,,9.0,,,0.35,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/4601e194/Jordi-Alba
+2014-2015,2015,Barcelona,La Liga,Jordi Masip,ESP,GK,25,1989.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8fae77ea/Jordi-Masip
+2014-2015,2015,Barcelona,La Liga,Jérémy Mathieu,FRA,DF,30,1983.0,23.4,2.0,,6.0,,,0.26,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b887c7a/Jeremy-Mathieu
+2014-2015,2015,Barcelona,La Liga,Lionel Messi,ARG,"FW,MF",27,1987.0,37.5,43.0,,104.0,,,2.77,,0.37,,5.0,6.0,,,,,,,https://fbref.com/en/players/d70ce98e/Lionel-Messi
+2014-2015,2015,Barcelona,La Liga,Luis Suárez,URU,FW,27,1987.0,24.0,16.0,,38.0,,,1.58,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6154613/Luis-Suarez
+2014-2015,2015,Barcelona,La Liga,Marc Bartra,ESP,DF,23,1991.0,11.5,1.0,,4.0,,,0.35,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/b742cc0d/Marc-Bartra
+2014-2015,2015,Barcelona,La Liga,Martín Montoya,ESP,DF,23,1991.0,6.6,0.0,,1.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5cec2487/Martin-Montoya
+2014-2015,2015,Barcelona,La Liga,Munir El Haddadi,MAR,"FW,MF",18,1995.0,5.1,1.0,,5.0,,,0.98,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/8696bc90/Munir-El-Haddadi
+2014-2015,2015,Barcelona,La Liga,Neymar,BRA,"FW,MF",22,1992.0,28.5,22.0,,47.0,,,1.65,,0.45,,1.0,1.0,,,,,,,https://fbref.com/en/players/69384e5d/Neymar
+2014-2015,2015,Barcelona,La Liga,Pedro,ESP,"FW,MF",27,1987.0,17.3,6.0,,18.0,,,1.04,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ca7254a/Pedro
+2014-2015,2015,Barcelona,La Liga,Rafinha,BRA,MF,21,1993.0,12.9,1.0,,5.0,,,0.39,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/0c2ac3cb/Rafinha
+2014-2015,2015,Barcelona,La Liga,Sandro Ramírez,ESP,FW,19,1995.0,1.8,2.0,,3.0,,,1.71,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/833fb62e/Sandro-Ramirez
+2014-2015,2015,Barcelona,La Liga,Sergi Roberto,ESP,"DF,MF",22,1992.0,5.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/335fa267/Sergi-Roberto
+2014-2015,2015,Barcelona,La Liga,Sergio Busquets,ESP,MF,26,1988.0,27.5,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ab0ea87/Sergio-Busquets
+2014-2015,2015,Barcelona,La Liga,Thomas Vermaelen,BEL,DF,28,1985.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0d79694/Thomas-Vermaelen
+2014-2015,2015,Barcelona,La Liga,Xavi,ESP,MF,34,1980.0,19.8,2.0,,11.0,,,0.55,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1b4188c/Xavi
+2014-2015,2015,Celta Vigo,La Liga,Andreu Fontàs,ESP,DF,24,1989.0,33.2,0.0,,4.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f138d5a/Andreu-Fontas
+2014-2015,2015,Celta Vigo,La Liga,Augusto Fernández,ARG,MF,28,1986.0,23.5,1.0,,10.0,,,0.43,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/78c40e94/Augusto-Fernandez
+2014-2015,2015,Celta Vigo,La Liga,Borja Fernández,ESP,MF,18,1995.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ebe8651/Borja-Fernandez
+2014-2015,2015,Celta Vigo,La Liga,Borja Iglesias,ESP,FW,21,1993.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/75645f0e/Borja-Iglesias
+2014-2015,2015,Celta Vigo,La Liga,Carles Planas,ESP,DF,23,1991.0,9.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/72b92c4e/Carles-Planas
+2014-2015,2015,Celta Vigo,La Liga,Charles,BRA,FW,30,1984.0,12.4,3.0,,10.0,,,0.81,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4b8bcf4/Charles
+2014-2015,2015,Celta Vigo,La Liga,David Costas,ESP,DF,19,1995.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/545e2f01/David-Costas
+2014-2015,2015,Celta Vigo,La Liga,Fabián Orellana,CHI,"FW,MF",28,1986.0,32.8,5.0,,31.0,,,0.94,,0.16,,0.0,1.0,,,,,,,https://fbref.com/en/players/c90977db/Fabian-Orellana
+2014-2015,2015,Celta Vigo,La Liga,Gustavo Cabral,ARG,DF,28,1985.0,34.2,1.0,,4.0,,,0.12,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/92b4a127/Gustavo-Cabral
+2014-2015,2015,Celta Vigo,La Liga,Hugo Mallo,ESP,DF,23,1991.0,25.9,1.0,,5.0,,,0.19,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/cb574619/Hugo-Mallo
+2014-2015,2015,Celta Vigo,La Liga,Joaquín Larrivey,ARG,FW,29,1984.0,24.4,11.0,,32.0,,,1.31,,0.34,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ae94e67/Joaquin-Larrivey
+2014-2015,2015,Celta Vigo,La Liga,Jonny Castro,ESP,"DF,MF",20,1994.0,33.0,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e28868f3/Jonny-Castro
+2014-2015,2015,Celta Vigo,La Liga,Lévy Madinda,GAB,MF,22,1992.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea26e99f/Levy-Madinda
+2014-2015,2015,Celta Vigo,La Liga,Michael Krohn-Dehli,DEN,"FW,MF",31,1983.0,34.2,1.0,,12.0,,,0.35,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c8dc17d/Michael-Krohn-Dehli
+2014-2015,2015,Celta Vigo,La Liga,Nemanja Radoja,SRB,"DF,MF",21,1993.0,22.3,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b5dd3469/Nemanja-Radoja
+2014-2015,2015,Celta Vigo,La Liga,Nolito,ESP,"FW,MF",27,1986.0,33.0,13.0,,34.0,,,1.03,,0.29,,3.0,4.0,,,,,,,https://fbref.com/en/players/b2d0ec1b/Nolito
+2014-2015,2015,Celta Vigo,La Liga,Pablo Hernández,CHI,"FW,MF",27,1986.0,15.0,2.0,,4.0,,,0.27,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6c2f5996/Pablo-Hernandez
+2014-2015,2015,Celta Vigo,La Liga,Rubén Blanco,ESP,GK,19,1995.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/967f34d3/Ruben-Blanco
+2014-2015,2015,Celta Vigo,La Liga,Santi Mina,ESP,FW,18,1995.0,12.8,7.0,,18.0,,,1.41,,0.33,,1.0,1.0,,,,,,,https://fbref.com/en/players/0b90bb97/Santi-Mina
+2014-2015,2015,Celta Vigo,La Liga,Sergi Gómez,ESP,DF,22,1992.0,14.3,0.0,,2.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bc6f5f06/Sergi-Gomez
+2014-2015,2015,Celta Vigo,La Liga,Sergio Álvarez,ESP,GK,27,1986.0,37.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8875b8c9/Sergio-Alvarez
+2014-2015,2015,Celta Vigo,La Liga,Theo Bongonda,COD,"FW,MF",18,1995.0,1.6,1.0,,1.0,,,0.64,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0da6a13e/Theo-Bongonda
+2014-2015,2015,Celta Vigo,La Liga,Álex López,ESP,MF,26,1988.0,12.5,1.0,,7.0,,,0.56,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/30b44896/Alex-Lopez
+2014-2015,2015,Córdoba,La Liga,Abel Gómez Moreno,ESP,MF,32,1982.0,13.9,0.0,,8.0,,,0.57,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b09801d8/Abel-Gomez-Moreno
+2014-2015,2015,Córdoba,La Liga,Adrián Gunino,URU,DF,25,1989.0,21.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/05652d7c/Adrian-Gunino
+2014-2015,2015,Córdoba,La Liga,Aleksandar Pantić,SRB,DF,22,1992.0,26.8,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/70e5566a/Aleksandar-Pantic
+2014-2015,2015,Córdoba,La Liga,Aritz López Garai,ESP,MF,33,1980.0,4.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/59b0c4a0/Aritz-Lopez-Garai
+2014-2015,2015,Córdoba,La Liga,Bebé,CPV,"FW,MF",24,1990.0,16.2,0.0,,16.0,,,0.99,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d8712bf9/Bebe
+2014-2015,2015,Córdoba,La Liga,Borja García,ESP,"FW,MF",23,1990.0,21.9,1.0,,11.0,,,0.5,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/e7f4603c/Borja-Garcia
+2014-2015,2015,Córdoba,La Liga,Bruno Zuculini,ARG,MF,21,1993.0,4.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/17cddb4d/Bruno-Zuculini
+2014-2015,2015,Córdoba,La Liga,Carlos Caballero,ESP,MF,29,1984.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/38afdbc5/Carlos-Caballero
+2014-2015,2015,Córdoba,La Liga,Daniel Pinillos,ESP,DF,21,1992.0,9.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/09d26c80/Daniel-Pinillos
+2014-2015,2015,Córdoba,La Liga,Deivid,ESP,"DF,MF",25,1989.0,20.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1c76662/Deivid
+2014-2015,2015,Córdoba,La Liga,Edimar Fraga,BRA,"DF,MF",28,1986.0,16.6,0.0,,3.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1bcce4c/Edimar-Fraga
+2014-2015,2015,Córdoba,La Liga,Edu Caballer,ESP,DF,32,1981.0,12.1,0.0,,2.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e7586bb/Edu-Caballer
+2014-2015,2015,Córdoba,La Liga,Fausto Rossi,ITA,MF,23,1990.0,16.3,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/79a8fa04/Fausto-Rossi
+2014-2015,2015,Córdoba,La Liga,Fede Vico,ESP,MF,20,1994.0,10.2,0.0,,3.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f681a8ef/Fede-Vico
+2014-2015,2015,Córdoba,La Liga,Federico Cartabia,ARG,MF,21,1993.0,24.0,4.0,,21.0,,,0.88,,0.19,,0.0,1.0,,,,,,,https://fbref.com/en/players/a8e6bebf/Federico-Cartabia
+2014-2015,2015,Córdoba,La Liga,Fidel,ESP,MF,24,1989.0,15.8,1.0,,4.0,,,0.25,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb82b6f1/Fidel
+2014-2015,2015,Córdoba,La Liga,Florin Andone,ROU,FW,21,1993.0,16.9,5.0,,17.0,,,1.01,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc008610/Florin-Andone
+2014-2015,2015,Córdoba,La Liga,Fran Serrano,ESP,DF,19,1995.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1eeef2c/Fran-Serrano
+2014-2015,2015,Córdoba,La Liga,Héldon Ramos,CPV,"FW,MF",25,1988.0,5.9,0.0,,3.0,,,0.51,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/64ded08c/Heldon-Ramos
+2014-2015,2015,Córdoba,La Liga,Iago Bouzón,ESP,DF,31,1983.0,2.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b687c98/Iago-Bouzon
+2014-2015,2015,Córdoba,La Liga,José Carlos,ESP,"FW,MF",27,1987.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6738f3c6/Jose-Carlos
+2014-2015,2015,Córdoba,La Liga,José López Silva,ESP,MF,31,1983.0,3.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/60d6ed20/Jose-Lopez-Silva
+2014-2015,2015,Córdoba,La Liga,José Ángel Crespo,ESP,DF,27,1987.0,24.0,0.0,,3.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ec4c2f7/Jose-Angel-Crespo
+2014-2015,2015,Córdoba,La Liga,Juan Carlos,ESP,GK,26,1988.0,32.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/688b96e3/Juan-Carlos
+2014-2015,2015,Córdoba,La Liga,Luso,ESP,"DF,MF",29,1984.0,15.5,1.0,,4.0,,,0.26,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/9cd41fda/Luso
+2014-2015,2015,Córdoba,La Liga,Mike Havenaar,JPN,FW,27,1987.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2475a31d/Mike-Havenaar
+2014-2015,2015,Córdoba,La Liga,Mikel Saizar,ESP,GK,31,1983.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b9ddfda6/Mikel-Saizar
+2014-2015,2015,Córdoba,La Liga,Nabil Ghilas,ALG,"FW,MF",24,1990.0,23.3,7.0,,17.0,,,0.73,,0.29,,2.0,2.0,,,,,,,https://fbref.com/en/players/cee627f6/Nabil-Ghilas
+2014-2015,2015,Córdoba,La Liga,Patrick Ekeng,CMR,MF,24,1990.0,8.4,1.0,,3.0,,,0.36,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/3bcb7df2/Patrick-Ekeng
+2014-2015,2015,Córdoba,La Liga,Rene Krhin,SVN,"FW,MF",24,1990.0,13.3,0.0,,4.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a506145/Rene-Krhin
+2014-2015,2015,Córdoba,La Liga,Ryder Matos,BRA,"FW,MF",21,1993.0,1.6,0.0,,1.0,,,0.62,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7280b54f/Ryder-Matos
+2014-2015,2015,Córdoba,La Liga,Xisco,ESP,FW,28,1986.0,2.7,1.0,,1.0,,,0.37,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2790f7a/Xisco
+2014-2015,2015,Córdoba,La Liga,Íñigo López,ESP,DF,32,1982.0,19.9,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8c61ca86/Inigo-Lopez
+2014-2015,2015,Eibar,La Liga,Abraham Minero,ESP,"DF,MF",28,1986.0,14.7,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce2c56fc/Abraham-Minero
+2014-2015,2015,Eibar,La Liga,Ander Capa,ESP,"DF,MF",22,1992.0,26.7,3.0,,10.0,,,0.37,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/37f1cf47/Ander-Capa
+2014-2015,2015,Eibar,La Liga,Borja Ekiza,ESP,DF,26,1988.0,10.3,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6465e1c9/Borja-Ekiza
+2014-2015,2015,Eibar,La Liga,Borja Fernández,ESP,MF,33,1981.0,12.5,1.0,,5.0,,,0.4,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/9127f9ce/Borja-Fernandez
+2014-2015,2015,Eibar,La Liga,Dani García,ESP,MF,24,1990.0,32.8,1.0,,2.0,,,0.06,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/240d3a0b/Dani-Garcia
+2014-2015,2015,Eibar,La Liga,Dani Nieto,ESP,"FW,MF",23,1991.0,2.5,0.0,,2.0,,,0.81,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7d46f3b/Dani-Nieto
+2014-2015,2015,Eibar,La Liga,Dejan Lekić,SRB,FW,29,1985.0,4.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f73b1a65/Dejan-Lekic
+2014-2015,2015,Eibar,La Liga,Derek Boateng,GHA,MF,31,1983.0,8.1,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9ef3a0d/Derek-Boateng
+2014-2015,2015,Eibar,La Liga,Dídac Vilà,ESP,DF,25,1989.0,12.4,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bad38a94/Didac-Vila
+2014-2015,2015,Eibar,La Liga,Eneko Bóveda,ESP,DF,25,1988.0,34.8,1.0,,7.0,,,0.2,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/1771f2c1/Eneko-Boveda
+2014-2015,2015,Eibar,La Liga,Federico Piovaccari,ITA,FW,29,1984.0,17.7,6.0,,17.0,,,0.96,,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/fa49f136/Federico-Piovaccari
+2014-2015,2015,Eibar,La Liga,Jaime,ESP,GK,33,1980.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7f052c3/Jaime
+2014-2015,2015,Eibar,La Liga,Javi Lara,ESP,MF,28,1985.0,19.1,1.0,,8.0,,,0.42,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd1babf1/Javi-Lara
+2014-2015,2015,Eibar,La Liga,Jon Errasti,ESP,MF,26,1988.0,19.2,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4243631a/Jon-Errasti
+2014-2015,2015,Eibar,La Liga,Lillo,ESP,DF,25,1989.0,28.2,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/476ca810/Lillo
+2014-2015,2015,Eibar,La Liga,Manu del Moral,ESP,FW,30,1984.0,18.6,3.0,,17.0,,,0.91,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/1026f88d/Manu-del-Moral
+2014-2015,2015,Eibar,La Liga,Mikel Arruabarrena,ESP,FW,31,1983.0,28.2,9.0,,18.0,,,0.64,,0.39,,2.0,2.0,,,,,,,https://fbref.com/en/players/ad0c4ebb/Mikel-Arruabarrena
+2014-2015,2015,Eibar,La Liga,Raúl Albentosa,ESP,DF,25,1988.0,17.0,2.0,,4.0,,,0.24,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/348e4809/Raul-Albentosa
+2014-2015,2015,Eibar,La Liga,Raúl Navas,ESP,DF,26,1988.0,27.3,2.0,,7.0,,,0.26,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad178594/Raul-Navas
+2014-2015,2015,Eibar,La Liga,Saúl Berjón,ESP,"FW,MF",28,1986.0,26.5,3.0,,18.0,,,0.68,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/59e3e14b/Saul-Berjon
+2014-2015,2015,Eibar,La Liga,Txema Añibarro,ESP,"DF,MF",35,1979.0,12.7,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/34b0ee60/Txema-Anibarro
+2014-2015,2015,Eibar,La Liga,Xabi Irureta,ESP,GK,28,1986.0,33.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad11657f/Xabi-Irureta
+2014-2015,2015,Eibar,La Liga,Ángel Rodríguez,ESP,FW,27,1987.0,5.9,0.0,,1.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cfc2f69/Angel-Rodriguez
+2014-2015,2015,Elche,La Liga,Aarón Ñíguez,ESP,"FW,MF",25,1989.0,12.9,0.0,,7.0,,,0.54,,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/5d720396/Aaron-Niguez
+2014-2015,2015,Elche,La Liga,Adrián González,ESP,MF,26,1988.0,21.2,0.0,,8.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/57ebd662/Adrian-Gonzalez
+2014-2015,2015,Elche,La Liga,Cristian Herrera,ESP,"FW,MF",23,1991.0,9.8,1.0,,5.0,,,0.51,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/f814e5d3/Cristian-Herrera
+2014-2015,2015,Elche,La Liga,Damián Suárez,URU,DF,26,1988.0,33.8,1.0,,6.0,,,0.18,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba5004e1/Damian-Suarez
+2014-2015,2015,Elche,La Liga,David Lombán,ESP,DF,27,1987.0,33.2,5.0,,7.0,,,0.21,,0.29,,3.0,3.0,,,,,,,https://fbref.com/en/players/b43b81f1/David-Lomban
+2014-2015,2015,Elche,La Liga,Domingo Cisma,ESP,DF,32,1982.0,24.0,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d85b73c/Domingo-Cisma
+2014-2015,2015,Elche,La Liga,Edu Albácar,ESP,DF,34,1979.0,16.0,3.0,,6.0,,,0.38,,0.33,,1.0,1.0,,,,,,,https://fbref.com/en/players/fc8a84b8/Edu-Albacar
+2014-2015,2015,Elche,La Liga,Enzo Roco,CHI,DF,21,1992.0,32.0,0.0,,5.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/37f827ec/Enzo-Roco
+2014-2015,2015,Elche,La Liga,Fayçal Fajr,MAR,MF,25,1988.0,28.5,1.0,,18.0,,,0.63,,0.06,,0.0,1.0,,,,,,,https://fbref.com/en/players/79135368/Faycal-Fajr
+2014-2015,2015,Elche,La Liga,Ferran Corominas,ESP,"FW,MF",31,1983.0,13.5,0.0,,3.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/46d0c528/Ferran-Corominas
+2014-2015,2015,Elche,La Liga,Franco Fragapane,ARG,"FW,MF",21,1993.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/09538c47/Franco-Fragapane
+2014-2015,2015,Elche,La Liga,Garry Rodrigues,CPV,"FW,MF",23,1990.0,17.3,2.0,,7.0,,,0.4,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/149895bf/Garry-Rodrigues
+2014-2015,2015,Elche,La Liga,Jonathas,BRA,FW,25,1989.0,33.5,14.0,,37.0,,,1.1,,0.38,,0.0,1.0,,,,,,,https://fbref.com/en/players/531807b3/Jonathas
+2014-2015,2015,Elche,La Liga,José Ángel Alonso,ESP,DF,25,1989.0,7.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1950ed97/Jose-Angel-Alonso
+2014-2015,2015,Elche,La Liga,Manu Herrera,ESP,GK,32,1981.0,6.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad2acc39/Manu-Herrera
+2014-2015,2015,Elche,La Liga,Mario Arqués,ESP,MF,22,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ebe6f10b/Mario-Arques
+2014-2015,2015,Elche,La Liga,Mario Pašalić,CRO,"FW,MF",19,1995.0,24.3,3.0,,8.0,,,0.33,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/e599253a/Mario-Pasalic
+2014-2015,2015,Elche,La Liga,Pedro Mosquera,ESP,MF,26,1988.0,23.8,1.0,,7.0,,,0.29,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5fa58ea/Pedro-Mosquera
+2014-2015,2015,Elche,La Liga,Przemysław Tytoń,POL,GK,27,1987.0,31.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1fa85681/Przemyslaw-Tyton
+2014-2015,2015,Elche,La Liga,Rafa Gálvez,ESP,"DF,MF",21,1993.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/445ca2c1/Rafa-Galvez
+2014-2015,2015,Elche,La Liga,Samu Martínez,ESP,MF,20,1994.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c0bf2d6/Samu-Martinez
+2014-2015,2015,Elche,La Liga,Sergio Pelegrín,ESP,DF,35,1979.0,8.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e360782f/Sergio-Pelegrin
+2014-2015,2015,Elche,La Liga,Víctor Rodríguez,ESP,"FW,MF",25,1989.0,31.6,4.0,,11.0,,,0.35,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/15781606/Victor-Rodriguez
+2014-2015,2015,Elche,La Liga,Álvaro Giménez,ESP,"FW,MF",23,1991.0,4.3,0.0,,1.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/18017beb/Alvaro-Gimenez
+2014-2015,2015,Espanyol,La Liga,Abraham González,ESP,MF,29,1985.0,14.0,1.0,,3.0,,,0.21,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/682bd745/Abraham-Gonzalez
+2014-2015,2015,Espanyol,La Liga,Anaitz Arbilla,ESP,DF,27,1987.0,24.8,1.0,,6.0,,,0.24,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/850c0a0d/Anaitz-Arbilla
+2014-2015,2015,Espanyol,La Liga,Cristhian Stuani,URU,"FW,MF",27,1986.0,19.7,12.0,,27.0,,,1.37,,0.37,,2.0,2.0,,,,,,,https://fbref.com/en/players/220c11f1/Cristhian-Stuani
+2014-2015,2015,Espanyol,La Liga,David López,ESP,"DF,MF",24,1989.0,1.0,0.0,,1.0,,,1.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f03f284b/David-Lopez
+2014-2015,2015,Espanyol,La Liga,Diego Colotto,ARG,DF,33,1981.0,21.9,1.0,,7.0,,,0.32,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9d4e0c0/Diego-Colotto
+2014-2015,2015,Espanyol,La Liga,Eric Bailly,CIV,DF,20,1994.0,3.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1232f4e/Eric-Bailly
+2014-2015,2015,Espanyol,La Liga,Felipe Caicedo,ECU,"FW,MF",25,1988.0,21.0,9.0,,21.0,,,1.0,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/93b891d1/Felipe-Caicedo
+2014-2015,2015,Espanyol,La Liga,Felipe Mattioni,BRA,DF,25,1988.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8dbe6343/Felipe-Mattioni
+2014-2015,2015,Espanyol,La Liga,Héctor Moreno,MEX,DF,26,1988.0,17.7,1.0,,3.0,,,0.17,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d311e8d/Hector-Moreno
+2014-2015,2015,Espanyol,La Liga,Jairo Morillas,ESP,FW,21,1993.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0414cb4/Jairo-Morillas
+2014-2015,2015,Espanyol,La Liga,Javi López,ESP,"DF,MF",28,1986.0,24.2,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ffad706e/Javi-Lopez
+2014-2015,2015,Espanyol,La Liga,Joan Jordán,ESP,MF,20,1994.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2a0c8ba4/Joan-Jordan
+2014-2015,2015,Espanyol,La Liga,José Cañas,ESP,MF,27,1987.0,24.6,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab77f2d9/Jose-Canas
+2014-2015,2015,Espanyol,La Liga,Juan Rafael Fuentes,ESP,DF,24,1990.0,20.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b54a75f/Juan-Rafael-Fuentes
+2014-2015,2015,Espanyol,La Liga,Julián Luque Conde,ESP,"FW,MF",22,1992.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/61d8d347/Julian-Luque-Conde
+2014-2015,2015,Espanyol,La Liga,Kiko Casilla,ESP,GK,27,1986.0,36.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/58bc7d18/Kiko-Casilla
+2014-2015,2015,Espanyol,La Liga,Lucas Vázquez,ESP,"DF,FW",23,1991.0,30.5,3.0,,20.0,,,0.66,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd51b456/Lucas-Vazquez
+2014-2015,2015,Espanyol,La Liga,Paco Montañés,ESP,"FW,MF",27,1986.0,12.1,1.0,,6.0,,,0.49,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/9cc493b1/Paco-Montanes
+2014-2015,2015,Espanyol,La Liga,Pau López,ESP,GK,19,1994.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/20b9f052/Pau-Lopez
+2014-2015,2015,Espanyol,La Liga,Raúl Rodríguez,ESP,DF,26,1987.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/815a6c71/Raul-Rodriguez
+2014-2015,2015,Espanyol,La Liga,Rubén Duarte,ESP,DF,18,1995.0,11.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1fe0492d/Ruben-Duarte
+2014-2015,2015,Espanyol,La Liga,Salva Sevilla,ESP,MF,30,1984.0,15.8,0.0,,7.0,,,0.44,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/75bd85ea/Salva-Sevilla
+2014-2015,2015,Espanyol,La Liga,Sergio García,ESP,"FW,MF",31,1983.0,33.5,14.0,,38.0,,,1.13,,0.32,,2.0,2.0,,,,,,,https://fbref.com/en/players/2bee98fd/Sergio-Garcia
+2014-2015,2015,Espanyol,La Liga,Víctor Sánchez,ESP,"DF,MF",26,1987.0,28.5,3.0,,7.0,,,0.25,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad4d0985/Victor-Sanchez
+2014-2015,2015,Espanyol,La Liga,Víctor Álvarez,ESP,"DF,MF",21,1993.0,13.6,0.0,,2.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/563f3469/Victor-Alvarez
+2014-2015,2015,Espanyol,La Liga,Álex Fernández,ESP,"DF,MF",21,1992.0,1.9,0.0,,1.0,,,0.54,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa677a35/Alex-Fernandez
+2014-2015,2015,Espanyol,La Liga,Álvaro González,ESP,DF,24,1990.0,34.9,1.0,,2.0,,,0.06,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/42dcf26d/Alvaro-Gonzalez
+2014-2015,2015,Getafe,La Liga,Alex Felip,ESP,MF,22,1992.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/90c022f3/Alex-Felip
+2014-2015,2015,Getafe,La Liga,Alexis,ESP,DF,28,1985.0,27.9,1.0,,4.0,,,0.14,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/db0cd1ae/Alexis
+2014-2015,2015,Getafe,La Liga,Baba Diawara,SEN,FW,26,1988.0,6.5,1.0,,6.0,,,0.92,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/09b7100a/Baba-Diawara
+2014-2015,2015,Getafe,La Liga,Carlos Vigaray,ESP,DF,19,1994.0,10.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f69d934e/Carlos-Vigaray
+2014-2015,2015,Getafe,La Liga,Diego Castro,ESP,"FW,MF",32,1982.0,25.0,3.0,,15.0,,,0.6,,0.2,,0.0,1.0,,,,,,,https://fbref.com/en/players/3ddc0a25/Diego-Castro
+2014-2015,2015,Getafe,La Liga,Emi Buendía,ARG,"FW,MF",17,1996.0,1.5,0.0,,2.0,,,1.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/66b76d44/Emi-Buendia
+2014-2015,2015,Getafe,La Liga,Emiliano Velázquez,URU,DF,20,1994.0,26.1,1.0,,4.0,,,0.15,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/5efb80d5/Emiliano-Velazquez
+2014-2015,2015,Getafe,La Liga,Fredy Hinestroza,COL,MF,24,1990.0,20.8,2.0,,14.0,,,0.67,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac330d8c/Fredy-Hinestroza
+2014-2015,2015,Getafe,La Liga,Ivi,ESP,"FW,MF",20,1994.0,1.6,0.0,,1.0,,,0.64,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2fa73e7/Ivi
+2014-2015,2015,Getafe,La Liga,Jonathan López,ESP,GK,33,1981.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f872f11/Jonathan-Lopez
+2014-2015,2015,Getafe,La Liga,Jordi Codina,ESP,GK,32,1982.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/812088cd/Jordi-Codina
+2014-2015,2015,Getafe,La Liga,Juan Rodríguez,ESP,MF,32,1982.0,30.2,1.0,,6.0,,,0.2,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/25c3c939/Juan-Rodriguez
+2014-2015,2015,Getafe,La Liga,Juan Valera Espín,ESP,"DF,MF",29,1984.0,10.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/947fa33c/Juan-Valera-Espin
+2014-2015,2015,Getafe,La Liga,Karim Yoda,FRA,MF,25,1988.0,11.5,4.0,,7.0,,,0.61,,0.57,,0.0,0.0,,,,,,,https://fbref.com/en/players/a7893629/Karim-Yoda
+2014-2015,2015,Getafe,La Liga,Mehdi Lacen,ALG,MF,30,1984.0,28.9,2.0,,4.0,,,0.14,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/a3a306f6/Mehdi-Lacen
+2014-2015,2015,Getafe,La Liga,Míchel,ESP,MF,26,1988.0,8.7,1.0,,6.0,,,0.69,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/418f8f61/Michel
+2014-2015,2015,Getafe,La Liga,Naldo,BRA,DF,25,1988.0,28.6,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a2609621/Naldo
+2014-2015,2015,Getafe,La Liga,Pablo Sarabia,ESP,"FW,MF",22,1992.0,28.8,2.0,,19.0,,,0.66,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/9744ff80/Pablo-Sarabia
+2014-2015,2015,Getafe,La Liga,Pedro León,ESP,"FW,MF",27,1986.0,16.3,2.0,,15.0,,,0.92,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/d66b9872/Pedro-Leon
+2014-2015,2015,Getafe,La Liga,Rafa,ESP,"DF,MF",29,1985.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b89dbcc/Rafa
+2014-2015,2015,Getafe,La Liga,Roberto Lago,ESP,"DF,MF",28,1985.0,11.4,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/98e0ad35/Roberto-Lago
+2014-2015,2015,Getafe,La Liga,Sammir,CRO,"FW,MF",27,1987.0,15.8,1.0,,7.0,,,0.44,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ba410e6/Sammir
+2014-2015,2015,Getafe,La Liga,Sergio Escudero,ESP,"DF,MF",24,1989.0,24.5,2.0,,9.0,,,0.37,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/b0616e3d/Sergio-Escudero
+2014-2015,2015,Getafe,La Liga,Vicente Guaita,ESP,GK,27,1987.0,29.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab13a5aa/Vicente-Guaita
+2014-2015,2015,Getafe,La Liga,Álvaro Arroyo,ESP,DF,26,1988.0,9.9,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2fa39c5/Alvaro-Arroyo
+2014-2015,2015,Getafe,La Liga,Álvaro Vázquez,ESP,FW,23,1991.0,19.3,7.0,,17.0,,,0.88,,0.35,,1.0,1.0,,,,,,,https://fbref.com/en/players/d2d8675a/Alvaro-Vazquez
+2014-2015,2015,Getafe,La Liga,Ángel Lafita,ESP,"FW,MF",29,1984.0,11.8,2.0,,14.0,,,1.18,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b68c35a/Angel-Lafita
+2014-2015,2015,Granada,La Liga,Abdoul Sissoko,FRA,MF,24,1990.0,8.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7288611/Abdoul-Sissoko
+2014-2015,2015,Granada,La Liga,Adrián Colunga,ESP,"FW,MF",29,1984.0,2.4,0.0,,1.0,,,0.41,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2212dd4e/Adrian-Colunga
+2014-2015,2015,Granada,La Liga,Alfredo Ortuño,ESP,"DF,FW",23,1991.0,2.7,0.0,,2.0,,,0.73,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b5077003/Alfredo-Ortuno
+2014-2015,2015,Granada,La Liga,Allan Nyom,CMR,"DF,MF",26,1988.0,33.2,1.0,,5.0,,,0.15,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/97572117/Allan-Nyom
+2014-2015,2015,Granada,La Liga,Cala,ESP,DF,24,1989.0,5.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe05804b/Cala
+2014-2015,2015,Granada,La Liga,Daniel Candeias,POR,"FW,MF",26,1988.0,5.9,0.0,,3.0,,,0.51,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0366fc78/Daniel-Candeias
+2014-2015,2015,Granada,La Liga,Daniel Larsson,SWE,"FW,MF",27,1987.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/43833b31/Daniel-Larsson
+2014-2015,2015,Granada,La Liga,Darwin Machís,VEN,"FW,MF",21,1993.0,2.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed6ea4d9/Darwin-Machis
+2014-2015,2015,Granada,La Liga,Diego Mainz,ESP,DF,31,1982.0,19.2,3.0,,5.0,,,0.26,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/95db62b7/Diego-Mainz
+2014-2015,2015,Granada,La Liga,Dimitri Foulquier,FRA,"DF,MF",21,1993.0,18.9,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/45e17712/Dimitri-Foulquier
+2014-2015,2015,Granada,La Liga,Eddy Silvestre,AZE,MF,21,1992.0,2.6,0.0,,1.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/15ac2dc2/Eddy-Silvestre
+2014-2015,2015,Granada,La Liga,Emanuel Insúa,ARG,DF,23,1991.0,11.3,0.0,,3.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/792c7b94/Emanuel-Insua
+2014-2015,2015,Granada,La Liga,Fran Rico,ESP,MF,26,1987.0,28.3,3.0,,8.0,,,0.28,,0.13,,2.0,2.0,,,,,,,https://fbref.com/en/players/eda29127/Fran-Rico
+2014-2015,2015,Granada,La Liga,Héctor Yuste,ESP,"DF,MF",26,1988.0,3.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f50a668a/Hector-Yuste
+2014-2015,2015,Granada,La Liga,Isaac Success,NGA,"FW,MF",18,1996.0,10.4,1.0,,2.0,,,0.19,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f573a8bf/Isaac-Success
+2014-2015,2015,Granada,La Liga,Javi Márquez,ESP,MF,28,1986.0,15.8,0.0,,12.0,,,0.76,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/40c7cdd2/Javi-Marquez
+2014-2015,2015,Granada,La Liga,Jean-Sylvain Babin,MTQ,DF,27,1986.0,33.7,1.0,,4.0,,,0.12,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba998e22/Jean-Sylvain-Babin
+2014-2015,2015,Granada,La Liga,Jeison Murillo,COL,DF,22,1992.0,17.7,0.0,,3.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b233e8e4/Jeison-Murillo
+2014-2015,2015,Granada,La Liga,Jhon Córdoba,COL,FW,21,1993.0,15.7,4.0,,12.0,,,0.77,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f381d8b/Jhon-Cordoba
+2014-2015,2015,Granada,La Liga,Juankar,ESP,"DF,FW",24,1990.0,14.9,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9a12436/Juankar
+2014-2015,2015,Granada,La Liga,Lass Bangoura,GUI,"FW,MF",22,1992.0,10.2,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/740f39d4/Lass-Bangoura
+2014-2015,2015,Granada,La Liga,Luís Martins,POR,DF,22,1992.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/56b7c09b/Luis-Martins
+2014-2015,2015,Granada,La Liga,Manuel Iturra,CHI,MF,30,1984.0,26.2,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/000b3da6/Manuel-Iturra
+2014-2015,2015,Granada,La Liga,Oier Olazábal,ESP,GK,24,1989.0,14.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b5bdf144/Oier-Olazabal
+2014-2015,2015,Granada,La Liga,Piti,ESP,"FW,MF",33,1981.0,25.6,1.0,,19.0,,,0.74,,0.05,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab530738/Piti
+2014-2015,2015,Granada,La Liga,Riki,ESP,FW,33,1980.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab21507f/Riki
+2014-2015,2015,Granada,La Liga,Robert Ibáñez,ESP,"FW,MF",21,1993.0,11.8,5.0,,9.0,,,0.76,,0.56,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7429db3/Robert-Ibanez
+2014-2015,2015,Granada,La Liga,Roberto,ESP,GK,35,1979.0,23.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/95cf42ac/Roberto
+2014-2015,2015,Granada,La Liga,Rubén Pérez,ESP,MF,25,1989.0,12.3,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c7bc9bd/Ruben-Perez
+2014-2015,2015,Granada,La Liga,Rubén Rochina,ESP,"FW,MF",23,1991.0,12.6,2.0,,14.0,,,1.11,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/ecd8c01e/Ruben-Rochina
+2014-2015,2015,Granada,La Liga,Stole Dimitrievski,MKD,GK,20,1993.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc70e345/Stole-Dimitrievski
+2014-2015,2015,Granada,La Liga,Sulayman Marreh,GAM,"DF,MF",18,1996.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/44b49036/Sulayman-Marreh
+2014-2015,2015,Granada,La Liga,Uche Henry Agbo,NGA,MF,18,1995.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/98554bfd/Uche-Henry-Agbo
+2014-2015,2015,Granada,La Liga,Youssef El-Arabi,MAR,FW,27,1987.0,22.0,8.0,,27.0,,,1.23,,0.15,,4.0,4.0,,,,,,,https://fbref.com/en/players/c63f6e46/Youssef-El-Arabi
+2014-2015,2015,La Coruña,La Liga,Alberto Lopo,ESP,DF,34,1980.0,29.7,2.0,,4.0,,,0.13,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/17cd5bb7/Alberto-Lopo
+2014-2015,2015,La Coruña,La Liga,Celso Borges,CRC,"FW,MF",26,1988.0,16.3,3.0,,7.0,,,0.43,,0.29,,1.0,1.0,,,,,,,https://fbref.com/en/players/b8836910/Celso-Borges
+2014-2015,2015,La Coruña,La Liga,Cezary Wilk,POL,MF,28,1986.0,6.8,0.0,,2.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bf526c15/Cezary-Wilk
+2014-2015,2015,La Coruña,La Liga,Diogo Salomão,POR,"FW,MF",25,1988.0,3.2,1.0,,1.0,,,0.31,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/45e4d136/Diogo-Salomao
+2014-2015,2015,La Coruña,La Liga,Fabricio,ESP,GK,26,1987.0,31.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/af245161/Fabricio
+2014-2015,2015,La Coruña,La Liga,Germán Lux,ARG,GK,32,1982.0,7.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/14ed837f/German-Lux
+2014-2015,2015,La Coruña,La Liga,Haris Medunjanin,BIH,MF,29,1985.0,16.5,2.0,,8.0,,,0.49,,0.13,,1.0,2.0,,,,,,,https://fbref.com/en/players/de5d5d41/Haris-Medunjanin
+2014-2015,2015,La Coruña,La Liga,Hélder Costa,ANG,"FW,MF",20,1994.0,1.7,0.0,,2.0,,,1.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f13d02a6/Helder-Costa
+2014-2015,2015,La Coruña,La Liga,Hélder Postiga,POR,FW,31,1982.0,8.0,1.0,,6.0,,,0.75,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/c8504093/Helder-Postiga
+2014-2015,2015,La Coruña,La Liga,Isaac Cuenca,ESP,"FW,MF",23,1991.0,16.2,2.0,,9.0,,,0.56,,0.11,,1.0,1.0,,,,,,,https://fbref.com/en/players/24e9421b/Isaac-Cuenca
+2014-2015,2015,La Coruña,La Liga,Ivan Cavaleiro,POR,"FW,MF",20,1993.0,26.5,3.0,,16.0,,,0.6,,0.19,,0.0,1.0,,,,,,,https://fbref.com/en/players/979b811d/Ivan-Cavaleiro
+2014-2015,2015,La Coruña,La Liga,José Rodríguez,ESP,MF,19,1994.0,16.6,2.0,,9.0,,,0.54,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/55e81c76/Jose-Rodriguez
+2014-2015,2015,La Coruña,La Liga,Juan Carlos,ESP,"FW,MF",23,1991.0,0.8,0.0,,1.0,,,1.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/82803509/Juan-Carlos
+2014-2015,2015,La Coruña,La Liga,Juan Domínguez,ESP,MF,24,1990.0,14.0,1.0,,6.0,,,0.43,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/b85adf53/Juan-Dominguez
+2014-2015,2015,La Coruña,La Liga,Juanfran,ESP,"DF,FW",25,1988.0,30.5,1.0,,9.0,,,0.3,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/9ba48d64/Juanfran
+2014-2015,2015,La Coruña,La Liga,Laure,ESP,DF,29,1985.0,15.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/256f3aa9/Laure
+2014-2015,2015,La Coruña,La Liga,Lucas Pérez,ESP,"FW,MF",25,1988.0,17.1,6.0,,18.0,,,1.05,,0.28,,1.0,2.0,,,,,,,https://fbref.com/en/players/a300ac7e/Lucas-Perez
+2014-2015,2015,La Coruña,La Liga,Luis Fariña,ARG,"FW,MF",23,1991.0,13.2,1.0,,5.0,,,0.38,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/2a8b21d4/Luis-Farina
+2014-2015,2015,La Coruña,La Liga,Luisinho,POR,DF,29,1985.0,33.2,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a7f00c8c/Luisinho
+2014-2015,2015,La Coruña,La Liga,Manuel Pablo,ESP,DF,38,1976.0,3.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1776cef/Manuel-Pablo
+2014-2015,2015,La Coruña,La Liga,Modibo Diakité,FRA,DF,27,1987.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e5eb4ab4/Modibo-Diakite
+2014-2015,2015,La Coruña,La Liga,Oriol Riera,ESP,FW,28,1986.0,16.7,4.0,,15.0,,,0.9,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed742ed9/Oriol-Riera
+2014-2015,2015,La Coruña,La Liga,Pablo Insua,ESP,DF,20,1993.0,13.6,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b5e7e90/Pablo-Insua
+2014-2015,2015,La Coruña,La Liga,Roberto Canella,ESP,DF,26,1988.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/18c74b8d/Roberto-Canella
+2014-2015,2015,La Coruña,La Liga,Sidnei,BRA,DF,24,1989.0,32.0,0.0,,6.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b14d0c5d/Sidnei
+2014-2015,2015,La Coruña,La Liga,Toché,ESP,FW,31,1983.0,11.0,4.0,,12.0,,,1.1,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/64e35e11/Toche
+2014-2015,2015,La Coruña,La Liga,Álex Bergantiños,ESP,MF,29,1985.0,29.4,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/65ea8868/Alex-Bergantinos
+2014-2015,2015,Levante,La Liga,Andreas Ivanschitz,AUT,MF,30,1983.0,14.7,1.0,,9.0,,,0.61,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/d045ccb2/Andreas-Ivanschitz
+2014-2015,2015,Levante,La Liga,David Barral,ESP,FW,31,1983.0,29.2,11.0,,23.0,,,0.79,,0.39,,2.0,2.0,,,,,,,https://fbref.com/en/players/d99f9282/David-Barral
+2014-2015,2015,Levante,La Liga,David Navarro,ESP,DF,34,1980.0,19.8,0.0,,3.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5dbdb37b/David-Navarro
+2014-2015,2015,Levante,La Liga,Diego Mariño,ESP,GK,24,1990.0,32.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9235a45/Diego-Marino
+2014-2015,2015,Levante,La Liga,Héctor Rodas,ESP,DF,26,1988.0,6.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dcdd3a95/Hector-Rodas
+2014-2015,2015,Levante,La Liga,Issam El Adoua,MAR,DF,27,1986.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/16edc522/Issam-El-Adoua
+2014-2015,2015,Levante,La Liga,Iván López,ESP,DF,20,1993.0,23.2,0.0,,4.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/576575e5/Ivan-Lopez
+2014-2015,2015,Levante,La Liga,Iván Ramis,ESP,DF,29,1984.0,12.4,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2be40f2/Ivan-Ramis
+2014-2015,2015,Levante,La Liga,Jaime Gavilán,ESP,MF,29,1985.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/95de0931/Jaime-Gavilan
+2014-2015,2015,Levante,La Liga,Jason,ESP,"FW,MF",20,1994.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9038c2a1/Jason
+2014-2015,2015,Levante,La Liga,Jesús,ESP,GK,26,1988.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fba3c8c1/Jesus
+2014-2015,2015,Levante,La Liga,Jordi Xumetra,ESP,"FW,MF",28,1985.0,10.8,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b79dbdb/Jordi-Xumetra
+2014-2015,2015,Levante,La Liga,José Luis Morales,ESP,"FW,MF",27,1987.0,30.9,3.0,,13.0,,,0.42,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a478107/Jose-Luis-Morales
+2014-2015,2015,Levante,La Liga,José Mari,ESP,MF,26,1987.0,7.1,0.0,,2.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f4c734d/Jose-Mari
+2014-2015,2015,Levante,La Liga,Juanfran,ESP,DF,38,1976.0,15.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d8a22e59/Juanfran
+2014-2015,2015,Levante,La Liga,Kalu Uche,NGA,"FW,MF",31,1982.0,9.7,5.0,,11.0,,,1.13,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cc97b1d/Kalu-Uche
+2014-2015,2015,Levante,La Liga,Loukas Vyntra,GRE,DF,33,1981.0,26.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/db07afa3/Loukas-Vyntra
+2014-2015,2015,Levante,La Liga,Mohamed Sissoko,MLI,MF,29,1985.0,12.1,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c1a819e/Mohamed-Sissoko
+2014-2015,2015,Levante,La Liga,Nabil El Zhar,MAR,"FW,MF",27,1986.0,7.6,1.0,,5.0,,,0.66,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/37f96552/Nabil-El-Zhar
+2014-2015,2015,Levante,La Liga,Nikolaos Karabelas,GRE,DF,29,1984.0,10.5,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a41c6410/Nikolaos-Karabelas
+2014-2015,2015,Levante,La Liga,Papakouli Diop,SEN,MF,28,1986.0,17.1,0.0,,2.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7329018e/Papakouli-Diop
+2014-2015,2015,Levante,La Liga,Pedro López Muñoz,ESP,DF,30,1983.0,9.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a60823a4/Pedro-Lopez-Munoz
+2014-2015,2015,Levante,La Liga,Rafael Martins,BRA,FW,25,1989.0,3.7,1.0,,2.0,,,0.54,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7e1c3b5/Rafael-Martins
+2014-2015,2015,Levante,La Liga,Rubén García,ESP,"FW,MF",21,1993.0,15.2,1.0,,7.0,,,0.46,,0.14,,0.0,1.0,,,,,,,https://fbref.com/en/players/5c96b017/Ruben-Garcia
+2014-2015,2015,Levante,La Liga,Simão Mate Junior,MOZ,"DF,MF",26,1988.0,22.0,1.0,,3.0,,,0.14,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/68723d1f/Simao-Mate-Junior
+2014-2015,2015,Levante,La Liga,Toño,ESP,"DF,MF",24,1989.0,19.4,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4ef9ac5/Tono
+2014-2015,2015,Levante,La Liga,Víctor Camarasa,ESP,MF,20,1994.0,20.1,2.0,,6.0,,,0.3,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2d03887/Victor-Camarasa
+2014-2015,2015,Levante,La Liga,Víctor Casadesús,ESP,FW,29,1985.0,27.1,8.0,,18.0,,,0.67,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/73cd0a2a/Victor-Casadesus
+2014-2015,2015,Levante,La Liga,Víctor Pérez,ESP,MF,26,1988.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5918a484/Victor-Perez
+2014-2015,2015,Málaga,La Liga,Arthur Boka,CIV,DF,31,1983.0,19.0,0.0,,8.0,,,0.42,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3abb0642/Arthur-Boka
+2014-2015,2015,Málaga,La Liga,Carlos Kameni,CMR,GK,30,1984.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/867c7fb3/Carlos-Kameni
+2014-2015,2015,Málaga,La Liga,Duda,POR,"DF,FW",34,1980.0,9.8,1.0,,9.0,,,0.92,,0.11,,0.0,1.0,,,,,,,https://fbref.com/en/players/13d41642/Duda
+2014-2015,2015,Málaga,La Liga,Ezequiel Rescaldani,ARG,FW,22,1992.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fa1042a6/Ezequiel-Rescaldani
+2014-2015,2015,Málaga,La Liga,Fernando Tissone,ARG,MF,28,1986.0,3.7,0.0,,1.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e224238d/Fernando-Tissone
+2014-2015,2015,Málaga,La Liga,Ignacio Camacho,ESP,MF,24,1990.0,24.5,2.0,,8.0,,,0.33,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ed9b33a/Ignacio-Camacho
+2014-2015,2015,Málaga,La Liga,Javi Guerra,ESP,FW,32,1982.0,7.7,5.0,,17.0,,,2.22,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa386464/Javi-Guerra
+2014-2015,2015,Málaga,La Liga,Juanmi,ESP,"FW,MF",21,1993.0,24.7,8.0,,16.0,,,0.65,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/84399660/Juanmi
+2014-2015,2015,Málaga,La Liga,Juanpi,VEN,MF,20,1994.0,2.3,0.0,,1.0,,,0.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d79afcfc/Juanpi
+2014-2015,2015,Málaga,La Liga,Luis Alberto,ESP,"FW,MF",21,1992.0,6.5,2.0,,8.0,,,1.24,,0.25,,0.0,1.0,,,,,,,https://fbref.com/en/players/5294a83f/Luis-Alberto
+2014-2015,2015,Málaga,La Liga,Marcos Angeleri,ARG,DF,31,1983.0,20.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1c9c320/Marcos-Angeleri
+2014-2015,2015,Málaga,La Liga,Miguel Torres,ESP,DF,28,1986.0,13.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/44b61913/Miguel-Torres
+2014-2015,2015,Málaga,La Liga,Nordin Amrabat,MAR,"FW,MF",27,1987.0,22.8,6.0,,20.0,,,0.88,,0.15,,3.0,4.0,,,,,,,https://fbref.com/en/players/7c2a398c/Nordin-Amrabat
+2014-2015,2015,Málaga,La Liga,Recio,ESP,MF,23,1991.0,16.6,1.0,,7.0,,,0.42,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/54073b28/Recio
+2014-2015,2015,Málaga,La Liga,Ricardo Horta,POR,"FW,MF",19,1994.0,16.9,1.0,,17.0,,,1.01,,0.06,,0.0,0.0,,,,,,,https://fbref.com/en/players/6603fed7/Ricardo-Horta
+2014-2015,2015,Málaga,La Liga,Roberto Rosales,VEN,"DF,MF",25,1988.0,33.7,0.0,,4.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/81069528/Roberto-Rosales
+2014-2015,2015,Málaga,La Liga,Roque Santa Cruz,PAR,FW,32,1981.0,10.1,4.0,,10.0,,,0.99,,0.3,,1.0,1.0,,,,,,,https://fbref.com/en/players/7f2107eb/Roque-Santa-Cruz
+2014-2015,2015,Málaga,La Liga,Samu Castillejo,ESP,"FW,MF",19,1995.0,26.0,1.0,,9.0,,,0.35,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/130a7a3f/Samu-Castillejo
+2014-2015,2015,Málaga,La Liga,Samu García,ESP,"FW,MF",24,1990.0,24.8,5.0,,18.0,,,0.73,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f7db81a/Samu-Garcia
+2014-2015,2015,Málaga,La Liga,Sergi Darder,ESP,MF,20,1993.0,30.5,4.0,,17.0,,,0.56,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/070a3904/Sergi-Darder
+2014-2015,2015,Málaga,La Liga,Sergio Sánchez,ESP,DF,28,1986.0,19.0,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/83a83b0a/Sergio-Sanchez
+2014-2015,2015,Málaga,La Liga,Vitorino Antunes,POR,DF,27,1987.0,14.7,0.0,,6.0,,,0.41,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e4f735d/Vitorino-Antunes
+2014-2015,2015,Málaga,La Liga,Weligton Oliveira,BRA,DF,34,1979.0,30.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce8c6861/Weligton-Oliveira
+2014-2015,2015,Rayo Vallecano,La Liga,Abdoulaye Ba,SEN,DF,23,1991.0,17.9,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f54ed90/Abdoulaye-Ba
+2014-2015,2015,Rayo Vallecano,La Liga,Adri Embarba,ESP,"FW,MF",22,1992.0,9.3,3.0,,11.0,,,1.18,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/db8f0eba/Adri-Embarba
+2014-2015,2015,Rayo Vallecano,La Liga,Alberto Bueno,ESP,"FW,MF",26,1988.0,31.8,17.0,,43.0,,,1.35,,0.35,,2.0,3.0,,,,,,,https://fbref.com/en/players/9b878773/Alberto-Bueno
+2014-2015,2015,Rayo Vallecano,La Liga,Alejandro Pozuelo,ESP,"FW,MF",22,1991.0,4.8,0.0,,3.0,,,0.62,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e1280ff/Alejandro-Pozuelo
+2014-2015,2015,Rayo Vallecano,La Liga,Antonio Amaya,ESP,DF,31,1983.0,17.6,1.0,,3.0,,,0.17,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfe5ba41/Antonio-Amaya
+2014-2015,2015,Rayo Vallecano,La Liga,Cristian Álvarez,ARG,GK,28,1985.0,16.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/87e89eb4/Cristian-Alvarez
+2014-2015,2015,Rayo Vallecano,La Liga,David Cobeño,ESP,GK,32,1982.0,2.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/df7b0840/David-Cobeno
+2014-2015,2015,Rayo Vallecano,La Liga,Emiliano Insúa,ARG,DF,25,1989.0,20.0,1.0,,3.0,,,0.15,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3cccffe/Emiliano-Insua
+2014-2015,2015,Rayo Vallecano,La Liga,Gaël Kakuta,COD,"FW,MF",23,1991.0,33.9,5.0,,25.0,,,0.74,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b1bf5e3/Gael-Kakuta
+2014-2015,2015,Rayo Vallecano,La Liga,Javier Aquino,MEX,"DF,FW",24,1990.0,14.1,0.0,,6.0,,,0.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/215104cc/Javier-Aquino
+2014-2015,2015,Rayo Vallecano,La Liga,Jonathan Pereira,ESP,FW,27,1987.0,1.3,0.0,,1.0,,,0.78,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/806ab4b6/Jonathan-Pereira
+2014-2015,2015,Rayo Vallecano,La Liga,Jorge Morcillo,ESP,DF,28,1986.0,8.3,1.0,,1.0,,,0.12,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ebbbf1dd/Jorge-Morcillo
+2014-2015,2015,Rayo Vallecano,La Liga,Jozabed,ESP,MF,23,1991.0,13.2,1.0,,4.0,,,0.3,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b337c7c/Jozabed
+2014-2015,2015,Rayo Vallecano,La Liga,Lass Bangoura,GUI,"FW,MF",22,1992.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/740f39d4/Lass-Bangoura
+2014-2015,2015,Rayo Vallecano,La Liga,Licá,POR,"FW,MF",25,1988.0,14.4,0.0,,7.0,,,0.49,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/41d84fed/Lica
+2014-2015,2015,Rayo Vallecano,La Liga,Léo Baptistão,BRA,"FW,MF",21,1992.0,19.7,7.0,,17.0,,,0.86,,0.41,,0.0,0.0,,,,,,,https://fbref.com/en/players/35f6db55/Leo-Baptistao
+2014-2015,2015,Rayo Vallecano,La Liga,Manucho,ANG,FW,31,1983.0,18.3,5.0,,19.0,,,1.04,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/89b18034/Manucho
+2014-2015,2015,Rayo Vallecano,La Liga,Miku,VEN,FW,28,1985.0,2.5,2.0,,4.0,,,1.59,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/4eba9598/Miku
+2014-2015,2015,Rayo Vallecano,La Liga,Mohammed Fatau,GHA,MF,21,1992.0,7.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b4dd30a0/Mohammed-Fatau
+2014-2015,2015,Rayo Vallecano,La Liga,Nacho,ESP,DF,25,1989.0,10.4,0.0,,2.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e29d1111/Nacho
+2014-2015,2015,Rayo Vallecano,La Liga,Pablo Clavería,ESP,MF,18,1996.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1624d75b/Pablo-Claveria
+2014-2015,2015,Rayo Vallecano,La Liga,Quini,ESP,"DF,MF",24,1989.0,12.8,0.0,,2.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7a538238/Quini
+2014-2015,2015,Rayo Vallecano,La Liga,Raúl Baena,ESP,MF,25,1989.0,25.9,2.0,,5.0,,,0.19,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/df9c9276/Raul-Baena
+2014-2015,2015,Rayo Vallecano,La Liga,Roberto Trashorras,ESP,MF,33,1981.0,32.0,1.0,,11.0,,,0.34,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/5252fdf5/Roberto-Trashorras
+2014-2015,2015,Rayo Vallecano,La Liga,Tito,ESP,DF,29,1985.0,31.5,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cefa219/Tito
+2014-2015,2015,Rayo Vallecano,La Liga,Toño,ESP,GK,34,1979.0,19.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ed4ea81/Tono
+2014-2015,2015,Rayo Vallecano,La Liga,Zé Castro,POR,DF,31,1983.0,26.8,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea2434db/Ze-Castro
+2014-2015,2015,Rayo Vallecano,La Liga,Álex Moreno,ESP,"DF,MF",21,1993.0,5.1,0.0,,4.0,,,0.78,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/16e9d0ea/Alex-Moreno
+2014-2015,2015,Real Madrid,La Liga,Asier Illarramendi,ESP,MF,24,1990.0,13.9,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ce0b5ba/Asier-Illarramendi
+2014-2015,2015,Real Madrid,La Liga,Cristiano Ronaldo,POR,"FW,MF",29,1985.0,34.4,48.0,,106.0,,,3.08,,0.36,,10.0,12.0,,,,,,,https://fbref.com/en/players/dea698d9/Cristiano-Ronaldo
+2014-2015,2015,Real Madrid,La Liga,Dani Carvajal,ESP,DF,22,1992.0,25.2,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4958bfb2/Dani-Carvajal
+2014-2015,2015,Real Madrid,La Liga,Fábio Coentrão,POR,DF,26,1988.0,4.6,0.0,,1.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f8bd0a6/Fabio-Coentrao
+2014-2015,2015,Real Madrid,La Liga,Gareth Bale,WAL,"FW,MF",25,1989.0,28.6,13.0,,40.0,,,1.4,,0.3,,1.0,1.0,,,,,,,https://fbref.com/en/players/a58bb1e1/Gareth-Bale
+2014-2015,2015,Real Madrid,La Liga,Iker Casillas,ESP,GK,33,1981.0,32.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ddbb0da/Iker-Casillas
+2014-2015,2015,Real Madrid,La Liga,Isco,ESP,"FW,MF",22,1992.0,25.9,4.0,,20.0,,,0.77,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0b4bb3e/Isco
+2014-2015,2015,Real Madrid,La Liga,James Rodríguez,COL,"FW,MF",23,1991.0,25.2,13.0,,29.0,,,1.15,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/715bf047/James-Rodriguez
+2014-2015,2015,Real Madrid,La Liga,Javier Hernández,MEX,FW,26,1988.0,9.7,7.0,,20.0,,,2.06,,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/189cee7b/Javier-Hernandez
+2014-2015,2015,Real Madrid,La Liga,Jesé,ESP,"FW,MF",21,1993.0,6.2,3.0,,6.0,,,0.97,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a537185/Jese
+2014-2015,2015,Real Madrid,La Liga,Karim Benzema,FRA,FW,26,1987.0,25.3,15.0,,36.0,,,1.42,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/70d74ece/Karim-Benzema
+2014-2015,2015,Real Madrid,La Liga,Keylor Navas,CRC,GK,27,1986.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ecada4fc/Keylor-Navas
+2014-2015,2015,Real Madrid,La Liga,Lucas Silva,BRA,MF,21,1993.0,3.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c646218/Lucas-Silva
+2014-2015,2015,Real Madrid,La Liga,Luka Modrić,CRO,MF,28,1985.0,14.3,1.0,,6.0,,,0.42,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/6025fab1/Luka-Modric
+2014-2015,2015,Real Madrid,La Liga,Marcelo,BRA,"DF,MF",26,1988.0,32.5,2.0,,9.0,,,0.28,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/603116a7/Marcelo
+2014-2015,2015,Real Madrid,La Liga,Martin Ødegaard,NOR,"FW,MF",15,1998.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/79300479/Martin-Odegaard
+2014-2015,2015,Real Madrid,La Liga,Nacho,ESP,DF,24,1990.0,7.4,1.0,,1.0,,,0.13,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2946f9a1/Nacho
+2014-2015,2015,Real Madrid,La Liga,Pepe,POR,"DF,MF",31,1983.0,24.7,2.0,,2.0,,,0.08,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c906ce0f/Pepe
+2014-2015,2015,Real Madrid,La Liga,Raphaël Varane,FRA,"DF,MF",21,1993.0,22.7,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f8e9423/Raphael-Varane
+2014-2015,2015,Real Madrid,La Liga,Sami Khedira,GER,MF,27,1987.0,3.4,0.0,,1.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/38ac43d3/Sami-Khedira
+2014-2015,2015,Real Madrid,La Liga,Sergio Ramos,ESP,DF,28,1986.0,24.8,4.0,,12.0,,,0.48,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/08511d65/Sergio-Ramos
+2014-2015,2015,Real Madrid,La Liga,Toni Kroos,GER,MF,24,1990.0,33.9,2.0,,10.0,,,0.3,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ce1f46f/Toni-Kroos
+2014-2015,2015,Real Madrid,La Liga,Álvaro Arbeloa,ESP,DF,31,1983.0,12.5,1.0,,2.0,,,0.16,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6dc73abd/Alvaro-Arbeloa
+2014-2015,2015,Real Madrid,La Liga,Álvaro Medrán,ESP,MF,20,1994.0,0.2,0.0,,1.0,,,4.74,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/31223bcf/Alvaro-Medran
+2014-2015,2015,Real Sociedad,La Liga,Alberto de la Bella,ESP,DF,28,1985.0,21.2,1.0,,3.0,,,0.14,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/8497faf7/Alberto-de-la-Bella
+2014-2015,2015,Real Sociedad,La Liga,Alfreð Finnbogason,ISL,FW,25,1989.0,9.1,2.0,,4.0,,,0.44,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9e7c4ac/Alfred-Finnbogason
+2014-2015,2015,Real Sociedad,La Liga,Aritz Elustondo,ESP,DF,20,1994.0,3.5,1.0,,1.0,,,0.28,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7dc2ae5/Aritz-Elustondo
+2014-2015,2015,Real Sociedad,La Liga,Carlos Martínez,ESP,DF,28,1986.0,13.1,0.0,,2.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9b0cc38/Carlos-Martinez
+2014-2015,2015,Real Sociedad,La Liga,Carlos Vela,MEX,"FW,MF",25,1989.0,22.8,9.0,,30.0,,,1.31,,0.27,,1.0,1.0,,,,,,,https://fbref.com/en/players/e0cd04e0/Carlos-Vela
+2014-2015,2015,Real Sociedad,La Liga,Chory Castro,URU,"FW,MF",29,1984.0,20.1,4.0,,18.0,,,0.9,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cc3d96e/Chory-Castro
+2014-2015,2015,Real Sociedad,La Liga,David Zurutuza,ESP,MF,28,1986.0,10.9,2.0,,3.0,,,0.27,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9bda115/David-Zurutuza
+2014-2015,2015,Real Sociedad,La Liga,Eneko Capilla,ESP,MF,19,1995.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/54bed007/Eneko-Capilla
+2014-2015,2015,Real Sociedad,La Liga,Esteban Granero,ESP,MF,27,1987.0,27.7,0.0,,5.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b17ed86/Esteban-Granero
+2014-2015,2015,Real Sociedad,La Liga,Eñaut Zubikarai,ESP,GK,30,1984.0,16.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e92d0ec/Enaut-Zubikarai
+2014-2015,2015,Real Sociedad,La Liga,Gerónimo Rulli,ARG,GK,22,1992.0,22.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/625c144a/Geronimo-Rulli
+2014-2015,2015,Real Sociedad,La Liga,Gorka Elustondo,ESP,"DF,MF",27,1987.0,12.9,1.0,,2.0,,,0.15,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b309e55/Gorka-Elustondo
+2014-2015,2015,Real Sociedad,La Liga,Iker Hernández,ESP,FW,20,1994.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c9ee1793/Iker-Hernandez
+2014-2015,2015,Real Sociedad,La Liga,Imanol Agirretxe,ESP,FW,27,1987.0,21.6,7.0,,28.0,,,1.29,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c84c1afc/Imanol-Agirretxe
+2014-2015,2015,Real Sociedad,La Liga,Ion Ansotegi,ESP,DF,32,1982.0,19.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/72b26e8e/Ion-Ansotegi
+2014-2015,2015,Real Sociedad,La Liga,Iñigo Martínez,ESP,DF,23,1991.0,33.6,3.0,,5.0,,,0.15,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/3fc45c73/Inigo-Martinez
+2014-2015,2015,Real Sociedad,La Liga,Jon Gaztañaga,ESP,"DF,MF",23,1991.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/806872d2/Jon-Gaztanaga
+2014-2015,2015,Real Sociedad,La Liga,Joseba Zaldúa,ESP,DF,22,1992.0,21.3,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ca20b7a/Joseba-Zaldua
+2014-2015,2015,Real Sociedad,La Liga,Markel Bergara,ESP,MF,28,1986.0,23.6,1.0,,4.0,,,0.17,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/04a65a8f/Markel-Bergara
+2014-2015,2015,Real Sociedad,La Liga,Mikel González,ESP,DF,28,1985.0,13.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cc5bd9c/Mikel-Gonzalez
+2014-2015,2015,Real Sociedad,La Liga,Pablo Hervías,ESP,MF,21,1993.0,4.3,1.0,,3.0,,,0.7,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba5a9545/Pablo-Hervias
+2014-2015,2015,Real Sociedad,La Liga,Rubén Pardo,ESP,MF,21,1992.0,21.3,1.0,,5.0,,,0.23,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/2306bfde/Ruben-Pardo
+2014-2015,2015,Real Sociedad,La Liga,Sergio Canales,ESP,"FW,MF",23,1991.0,28.1,4.0,,23.0,,,0.82,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6de370d/Sergio-Canales
+2014-2015,2015,Real Sociedad,La Liga,Xabi Prieto,ESP,MF,30,1983.0,33.1,4.0,,9.0,,,0.27,,0.22,,2.0,2.0,,,,,,,https://fbref.com/en/players/d054d8b0/Xabi-Prieto
+2014-2015,2015,Real Sociedad,La Liga,Yuri Berchiche,ESP,DF,24,1990.0,16.3,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6e50615/Yuri-Berchiche
+2014-2015,2015,Sevilla,La Liga,Aleix Vidal,ESP,"DF,MF",24,1989.0,24.2,4.0,,12.0,,,0.5,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/04965583/Aleix-Vidal
+2014-2015,2015,Sevilla,La Liga,Alejandro Arribas,ESP,DF,25,1989.0,9.6,0.0,,3.0,,,0.31,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc29324e/Alejandro-Arribas
+2014-2015,2015,Sevilla,La Liga,Benoît Trémoulinas,FRA,DF,28,1985.0,18.2,0.0,,3.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/37a24709/Benoit-Tremoulinas
+2014-2015,2015,Sevilla,La Liga,Beto,POR,GK,32,1982.0,16.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b4941e4/Beto
+2014-2015,2015,Sevilla,La Liga,Carlos Bacca,COL,FW,27,1986.0,28.2,20.0,,42.0,,,1.49,,0.33,,6.0,8.0,,,,,,,https://fbref.com/en/players/09a9e921/Carlos-Bacca
+2014-2015,2015,Sevilla,La Liga,Carlos Fernández,ESP,FW,18,1996.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e08647d6/Carlos-Fernandez
+2014-2015,2015,Sevilla,La Liga,Coke,ESP,DF,27,1987.0,20.1,2.0,,7.0,,,0.35,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d8f8441/Coke
+2014-2015,2015,Sevilla,La Liga,Daniel Carriço,POR,"DF,MF",25,1988.0,28.0,1.0,,4.0,,,0.14,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1deea75/Daniel-Carrico
+2014-2015,2015,Sevilla,La Liga,Denis Suárez,ESP,MF,20,1994.0,18.0,2.0,,12.0,,,0.67,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/12c50af5/Denis-Suarez
+2014-2015,2015,Sevilla,La Liga,Diogo Figueiras,POR,"DF,MF",23,1991.0,20.4,1.0,,7.0,,,0.34,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e587547/Diogo-Figueiras
+2014-2015,2015,Sevilla,La Liga,Fernando Navarro,ESP,DF,32,1982.0,15.3,0.0,,3.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a3f6fae/Fernando-Navarro
+2014-2015,2015,Sevilla,La Liga,Gerard Deulofeu,ESP,"FW,MF",20,1994.0,8.7,1.0,,6.0,,,0.69,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/39583cfd/Gerard-Deulofeu
+2014-2015,2015,Sevilla,La Liga,Grzegorz Krychowiak,POL,MF,24,1990.0,30.1,2.0,,9.0,,,0.3,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/580d52dd/Grzegorz-Krychowiak
+2014-2015,2015,Sevilla,La Liga,Iago Aspas,ESP,"FW,MF",26,1987.0,5.1,2.0,,7.0,,,1.37,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/7dcf86f6/Iago-Aspas
+2014-2015,2015,Sevilla,La Liga,José Antonio Reyes,ESP,MF,30,1983.0,13.5,3.0,,10.0,,,0.74,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/19058f02/Jose-Antonio-Reyes
+2014-2015,2015,Sevilla,La Liga,Juan Muñoz,ESP,"FW,MF",18,1995.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/25018d62/Juan-Munoz
+2014-2015,2015,Sevilla,La Liga,Kévin Gameiro,FRA,FW,27,1987.0,10.7,8.0,,19.0,,,1.78,,0.32,,2.0,2.0,,,,,,,https://fbref.com/en/players/42276181/Kevin-Gameiro
+2014-2015,2015,Sevilla,La Liga,Luismi,ESP,"DF,MF",22,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2cfbfc9/Luismi
+2014-2015,2015,Sevilla,La Liga,Mariano Barbosa,ARG,GK,30,1984.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/aad4f74f/Mariano-Barbosa
+2014-2015,2015,Sevilla,La Liga,Nicolás Pareja,ARG,DF,30,1984.0,25.3,1.0,,5.0,,,0.2,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/a92669f6/Nicolas-Pareja
+2014-2015,2015,Sevilla,La Liga,Sergio Rico,ESP,GK,20,1993.0,20.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f0241b2/Sergio-Rico
+2014-2015,2015,Sevilla,La Liga,Stéphane Mbia,CMR,"DF,MF",28,1986.0,16.4,4.0,,7.0,,,0.43,,0.57,,0.0,0.0,,,,,,,https://fbref.com/en/players/c39d9657/Stephane-Mbia
+2014-2015,2015,Sevilla,La Liga,Timothée Kolodziejczak,FRA,DF,22,1991.0,17.5,1.0,,1.0,,,0.06,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab096c6f/Timothee-Kolodziejczak
+2014-2015,2015,Sevilla,La Liga,Vicente Iborra,ESP,MF,26,1988.0,22.4,7.0,,15.0,,,0.67,,0.47,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad1ffcfd/Vicente-Iborra
+2014-2015,2015,Sevilla,La Liga,Vitolo,ESP,"FW,MF",24,1989.0,23.1,6.0,,16.0,,,0.69,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/db750822/Vitolo
+2014-2015,2015,Sevilla,La Liga,Éver Banega,ARG,MF,26,1988.0,24.4,3.0,,12.0,,,0.49,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/fa937f7a/Ever-Banega
+2014-2015,2015,Valencia,La Liga,André Gomes,POR,MF,21,1993.0,28.2,4.0,,11.0,,,0.39,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/1961b2aa/Andre-Gomes
+2014-2015,2015,Valencia,La Liga,Antonio Barragán,ESP,"DF,MF",27,1987.0,31.6,1.0,,1.0,,,0.03,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/487d9b09/Antonio-Barragan
+2014-2015,2015,Valencia,La Liga,Bruno Zuculini,ARG,MF,21,1993.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/17cddb4d/Bruno-Zuculini
+2014-2015,2015,Valencia,La Liga,Carles Gil,ESP,"FW,MF",21,1992.0,3.1,1.0,,1.0,,,0.33,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/11c30a46/Carles-Gil
+2014-2015,2015,Valencia,La Liga,Daniel Parejo,ESP,MF,25,1989.0,32.4,12.0,,22.0,,,0.68,,0.41,,3.0,5.0,,,,,,,https://fbref.com/en/players/7460ca0d/Daniel-Parejo
+2014-2015,2015,Valencia,La Liga,Diego Alves,BRA,GK,29,1985.0,36.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/12421a7c/Diego-Alves
+2014-2015,2015,Valencia,La Liga,Enzo Pérez,ARG,MF,28,1986.0,11.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d27cfc2/Enzo-Perez
+2014-2015,2015,Valencia,La Liga,Filipe Augusto,BRA,MF,20,1993.0,1.7,0.0,,2.0,,,1.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e34de55/Filipe-Augusto
+2014-2015,2015,Valencia,La Liga,Javi Fuego,ESP,MF,30,1984.0,33.3,3.0,,5.0,,,0.15,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e8fc160/Javi-Fuego
+2014-2015,2015,Valencia,La Liga,José Luis Gayà,ESP,"DF,MF",19,1995.0,32.4,1.0,,5.0,,,0.15,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/b05e2dbd/Jose-Luis-Gaya
+2014-2015,2015,Valencia,La Liga,João Cancelo,POR,"DF,MF",20,1994.0,5.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd6351cd/Joao-Cancelo
+2014-2015,2015,Valencia,La Liga,Lucas Orbán,ARG,DF,25,1989.0,10.1,1.0,,1.0,,,0.1,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ff1d70e/Lucas-Orban
+2014-2015,2015,Valencia,La Liga,Nicolás Otamendi,ARG,DF,26,1988.0,34.4,6.0,,9.0,,,0.26,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d267745/Nicolas-Otamendi
+2014-2015,2015,Valencia,La Liga,Pablo Piatti,ARG,"FW,MF",25,1989.0,20.9,7.0,,15.0,,,0.72,,0.47,,0.0,0.0,,,,,,,https://fbref.com/en/players/48e89655/Pablo-Piatti
+2014-2015,2015,Valencia,La Liga,Paco Alcácer,ESP,FW,20,1993.0,23.9,11.0,,27.0,,,1.13,,0.41,,0.0,0.0,,,,,,,https://fbref.com/en/players/a7a9d95a/Paco-Alcacer
+2014-2015,2015,Valencia,La Liga,Robert Ibáñez,ESP,"FW,MF",21,1993.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7429db3/Robert-Ibanez
+2014-2015,2015,Valencia,La Liga,Rodrigo,ESP,"FW,MF",23,1991.0,23.0,3.0,,25.0,,,1.09,,0.08,,1.0,1.0,,,,,,,https://fbref.com/en/players/1fb1c435/Rodrigo
+2014-2015,2015,Valencia,La Liga,Rodrigo De Paul,ARG,"FW,MF",20,1994.0,8.3,1.0,,7.0,,,0.85,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/162efffd/Rodrigo-De-Paul
+2014-2015,2015,Valencia,La Liga,Rúben Vezo,POR,DF,20,1994.0,6.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c67cd65c/Ruben-Vezo
+2014-2015,2015,Valencia,La Liga,Shkodran Mustafi,GER,DF,22,1992.0,32.3,4.0,,7.0,,,0.22,,0.57,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f2d59fe/Shkodran-Mustafi
+2014-2015,2015,Valencia,La Liga,Sofiane Feghouli,ALG,"FW,MF",24,1989.0,21.4,6.0,,12.0,,,0.56,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/691f64f5/Sofiane-Feghouli
+2014-2015,2015,Valencia,La Liga,Tropi,ESP,MF,19,1995.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/50f1ed37/Tropi
+2014-2015,2015,Valencia,La Liga,Yoel,ESP,GK,25,1988.0,1.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/61bb7498/Yoel
+2014-2015,2015,Valencia,La Liga,Álvaro Negredo,ESP,FW,28,1985.0,17.2,5.0,,21.0,,,1.22,,0.19,,1.0,1.0,,,,,,,https://fbref.com/en/players/63b0ca6b/Alvaro-Negredo
+2014-2015,2015,Villarreal,La Liga,Adrián Marín,ESP,DF,17,1997.0,3.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7f2edff/Adrian-Marin
+2014-2015,2015,Villarreal,La Liga,Alfonso Pedraza,ESP,"DF,FW",18,1996.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/63f04c6c/Alfonso-Pedraza
+2014-2015,2015,Villarreal,La Liga,Antonio Rukavina,SRB,DF,30,1984.0,15.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e12d7851/Antonio-Rukavina
+2014-2015,2015,Villarreal,La Liga,Bojan Jokić,SVN,"DF,MF",28,1986.0,6.1,0.0,,1.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ac44cc2/Bojan-Jokic
+2014-2015,2015,Villarreal,La Liga,Bruno Soriano,ESP,MF,30,1984.0,23.1,2.0,,7.0,,,0.3,,0.14,,1.0,1.0,,,,,,,https://fbref.com/en/players/09332647/Bruno-Soriano
+2014-2015,2015,Villarreal,La Liga,Cani,ESP,MF,32,1981.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b493db11/Cani
+2014-2015,2015,Villarreal,La Liga,Chechu,ESP,DF,32,1982.0,12.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e98f3a6a/Chechu
+2014-2015,2015,Villarreal,La Liga,Denis Cheryshev,RUS,"FW,MF",23,1990.0,18.7,4.0,,26.0,,,1.39,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ac94a23/Denis-Cheryshev
+2014-2015,2015,Villarreal,La Liga,Eric Bailly,CIV,DF,20,1994.0,9.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1232f4e/Eric-Bailly
+2014-2015,2015,Villarreal,La Liga,Fran Sol,ESP,FW,22,1992.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9bd3b683/Fran-Sol
+2014-2015,2015,Villarreal,La Liga,Gabriel Paulista,BRA,DF,23,1990.0,17.6,0.0,,5.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7ca5c51/Gabriel-Paulista
+2014-2015,2015,Villarreal,La Liga,Gerard Moreno,ESP,FW,22,1992.0,17.9,7.0,,22.0,,,1.23,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/81f0781e/Gerard-Moreno
+2014-2015,2015,Villarreal,La Liga,Giovani dos Santos,MEX,"FW,MF",25,1989.0,15.4,1.0,,9.0,,,0.58,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/7dba6233/Giovani-dos-Santos
+2014-2015,2015,Villarreal,La Liga,Ikechukwu Uche,NGA,FW,30,1984.0,15.1,6.0,,19.0,,,1.25,,0.26,,1.0,1.0,,,,,,,https://fbref.com/en/players/ba7c6d25/Ikechukwu-Uche
+2014-2015,2015,Villarreal,La Liga,Jaume Costa,ESP,DF,26,1988.0,27.0,1.0,,3.0,,,0.11,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/808d48f3/Jaume-Costa
+2014-2015,2015,Villarreal,La Liga,Javier Espinosa,ESP,MF,21,1992.0,3.2,1.0,,2.0,,,0.62,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e08d88c/Javier-Espinosa
+2014-2015,2015,Villarreal,La Liga,Joel Campbell,CRC,"FW,MF",22,1992.0,13.3,1.0,,11.0,,,0.83,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/895ff3ca/Joel-Campbell
+2014-2015,2015,Villarreal,La Liga,Jonathan dos Santos,MEX,MF,24,1990.0,18.2,2.0,,8.0,,,0.44,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/91872dec/Jonathan-dos-Santos
+2014-2015,2015,Villarreal,La Liga,Juan Carlos,ESP,GK,27,1987.0,4.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bc5adc98/Juan-Carlos
+2014-2015,2015,Villarreal,La Liga,Luciano Vietto,ARG,"FW,MF",20,1993.0,21.2,12.0,,31.0,,,1.46,,0.39,,0.0,0.0,,,,,,,https://fbref.com/en/players/2513a588/Luciano-Vietto
+2014-2015,2015,Villarreal,La Liga,Manu Trigueros,ESP,MF,22,1991.0,26.8,1.0,,12.0,,,0.45,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/963829d0/Manu-Trigueros
+2014-2015,2015,Villarreal,La Liga,Mario Gaspar,ESP,DF,23,1990.0,31.6,3.0,,10.0,,,0.32,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/fb5d47b3/Mario-Gaspar
+2014-2015,2015,Villarreal,La Liga,Mateo Musacchio,ARG,DF,23,1990.0,12.7,3.0,,4.0,,,0.32,,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/91899ca8/Mateo-Musacchio
+2014-2015,2015,Villarreal,La Liga,Moi Gómez,ESP,"FW,MF",20,1994.0,18.0,4.0,,11.0,,,0.61,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a626448/Moi-Gomez
+2014-2015,2015,Villarreal,La Liga,Sergio Asenjo,ESP,GK,25,1989.0,33.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f0ea33f/Sergio-Asenjo
+2014-2015,2015,Villarreal,La Liga,Sergio Marcos,ESP,MF,22,1992.0,5.4,0.0,,3.0,,,0.56,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e331be23/Sergio-Marcos
+2014-2015,2015,Villarreal,La Liga,Tomás Pina Isla,ESP,MF,26,1987.0,16.1,0.0,,3.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e54bd0a2/Tomas-Pina-Isla
+2014-2015,2015,Villarreal,La Liga,Víctor Ruiz,ESP,"DF,MF",25,1989.0,24.5,0.0,,3.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b3dc6eca/Victor-Ruiz

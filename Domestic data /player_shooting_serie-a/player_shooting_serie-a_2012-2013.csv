@@ -1,0 +1,628 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2012-2013,2013,Atalanta,Serie A,Andrea Consigli,ITA,GK,25,1987.0,34.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cabdc1e/Andrea-Consigli
+2012-2013,2013,Atalanta,Serie A,Antonio Palma,ITA,MF,18,1994.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/71fc9954/Antonio-Palma
+2012-2013,2013,Atalanta,Serie A,Carlos Carmona,CHI,MF,25,1987.0,17.0,2.0,,5.0,,,0.29,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/12b9753e/Carlos-Carmona
+2012-2013,2013,Atalanta,Serie A,Carlos Matheu,ARG,DF,27,1985.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2616beec/Carlos-Matheu
+2012-2013,2013,Atalanta,Serie A,Ciro Polito,ITA,GK,33,1979.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/52ab87eb/Ciro-Polito
+2012-2013,2013,Atalanta,Serie A,Cristian Raimondi,ITA,"DF,MF",31,1981.0,22.7,1.0,,5.0,,,0.22,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6909989/Cristian-Raimondi
+2012-2013,2013,Atalanta,Serie A,Cristiano Del Grosso,ITA,DF,29,1983.0,11.7,1.0,,1.0,,,0.09,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b0603a52/Cristiano-Del-Grosso
+2012-2013,2013,Atalanta,Serie A,Daniele Capelli,ITA,DF,26,1986.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac58c6a7/Daniele-Capelli
+2012-2013,2013,Atalanta,Serie A,Davide Biondini,ITA,MF,29,1983.0,19.7,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b4c3070a/Davide-Biondini
+2012-2013,2013,Atalanta,Serie A,Davide Brivio,ITA,DF,24,1988.0,16.1,0.0,,3.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/32e0c69e/Davide-Brivio
+2012-2013,2013,Atalanta,Serie A,Ezequiel Schelotto,ITA,"DF,MF",23,1989.0,12.1,0.0,,4.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6e316c1/Ezequiel-Schelotto
+2012-2013,2013,Atalanta,Serie A,Facundo Parra,ARG,FW,27,1985.0,4.8,0.0,,5.0,,,1.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/338a1ebb/Facundo-Parra
+2012-2013,2013,Atalanta,Serie A,Federico Peluso,ITA,DF,28,1984.0,11.8,1.0,,5.0,,,0.42,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f2908e5/Federico-Peluso
+2012-2013,2013,Atalanta,Serie A,Franco Brienza,ITA,"FW,MF",33,1979.0,3.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/aff058a4/Franco-Brienza
+2012-2013,2013,Atalanta,Serie A,Germán Denis,ARG,FW,30,1981.0,34.7,15.0,,42.0,,,1.21,,0.24,,5.0,5.0,,,,,,,https://fbref.com/en/players/3b64f69d/German-Denis
+2012-2013,2013,Atalanta,Serie A,Giacomo Bonaventura,ITA,MF,22,1989.0,29.3,7.0,,24.0,,,0.82,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/d995ed27/Giacomo-Bonaventura
+2012-2013,2013,Atalanta,Serie A,Gianpaolo Bellini,ITA,DF,32,1980.0,9.3,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/77b818ea/Gianpaolo-Bellini
+2012-2013,2013,Atalanta,Serie A,Giuseppe De Luca,ITA,FW,20,1991.0,8.3,2.0,,9.0,,,1.08,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/65195d00/Giuseppe-De-Luca
+2012-2013,2013,Atalanta,Serie A,Guglielmo Stendardo,ITA,DF,31,1981.0,29.3,2.0,,4.0,,,0.14,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/333a9ae7/Guglielmo-Stendardo
+2012-2013,2013,Atalanta,Serie A,Guido Marilungo,ITA,FW,22,1989.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d575bcaf/Guido-Marilungo
+2012-2013,2013,Atalanta,Serie A,Igor Budan,CRO,FW,32,1980.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/61d0e7a8/Igor-Budan
+2012-2013,2013,Atalanta,Serie A,Ivan Radovanović,SRB,"DF,MF",23,1988.0,7.3,0.0,,1.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/023937a9/Ivan-Radovanovic
+2012-2013,2013,Atalanta,Serie A,James Troisi,AUS,"FW,MF",24,1988.0,2.2,0.0,,3.0,,,1.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b4706ab/James-Troisi
+2012-2013,2013,Atalanta,Serie A,Lionel Scaloni,ARG,"DF,MF",34,1978.0,5.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cc4990c/Lionel-Scaloni
+2012-2013,2013,Atalanta,Serie A,Luca Cigarini,ITA,MF,26,1986.0,25.1,2.0,,6.0,,,0.24,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae64d449/Luca-Cigarini
+2012-2013,2013,Atalanta,Serie A,Luigi Giorgi,ITA,MF,25,1987.0,10.7,2.0,,6.0,,,0.56,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2aa89f5/Luigi-Giorgi
+2012-2013,2013,Atalanta,Serie A,Marko Livaja,CRO,"FW,MF",18,1993.0,6.8,2.0,,4.0,,,0.59,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e5497ca/Marko-Livaja
+2012-2013,2013,Atalanta,Serie A,Matteo Contini,ITA,DF,32,1980.0,1.8,0.0,,1.0,,,0.55,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/dec20583/Matteo-Contini
+2012-2013,2013,Atalanta,Serie A,Matteo Scozzarella,ITA,MF,24,1988.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea164f99/Matteo-Scozzarella
+2012-2013,2013,Atalanta,Serie A,Maximiliano Moralez,ARG,"FW,MF",25,1987.0,22.3,1.0,,9.0,,,0.4,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/f99f37fc/Maximiliano-Moralez
+2012-2013,2013,Atalanta,Serie A,Michele Canini,ITA,DF,27,1985.0,10.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e171f762/Michele-Canini
+2012-2013,2013,Atalanta,Serie A,Michele Ferri,ITA,DF,31,1981.0,6.2,0.0,,1.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/504124ad/Michele-Ferri
+2012-2013,2013,Atalanta,Serie A,Riccardo Cazzola,ITA,MF,26,1985.0,10.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1960e24a/Riccardo-Cazzola
+2012-2013,2013,Atalanta,Serie A,Stefano Lucchini,ITA,DF,31,1980.0,18.8,0.0,,6.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a324ef67/Stefano-Lucchini
+2012-2013,2013,Atalanta,Serie A,Thomas Manfredini,ITA,DF,32,1980.0,13.8,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd2d825f/Thomas-Manfredini
+2012-2013,2013,Bologna,Serie A,Alberto Gilardino,ITA,FW,30,1982.0,33.9,13.0,,32.0,,,0.94,,0.41,,0.0,0.0,,,,,,,https://fbref.com/en/players/45aa5d13/Alberto-Gilardino
+2012-2013,2013,Bologna,Serie A,Alessandro Diamanti,ITA,"FW,MF",29,1983.0,32.6,7.0,,46.0,,,1.41,,0.09,,3.0,4.0,,,,,,,https://fbref.com/en/players/cb5af1af/Alessandro-Diamanti
+2012-2013,2013,Bologna,Serie A,Archimede Morleo,ITA,DF,28,1983.0,27.1,0.0,,4.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2260bad9/Archimede-Morleo
+2012-2013,2013,Bologna,Serie A,Cesare Natali,ITA,DF,33,1979.0,3.9,0.0,,1.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fcfbceaf/Cesare-Natali
+2012-2013,2013,Bologna,Serie A,Cristian Pasquato,ITA,"FW,MF",23,1989.0,3.9,2.0,,4.0,,,1.04,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d518454e/Cristian-Pasquato
+2012-2013,2013,Bologna,Serie A,Daniele Paponi,ITA,FW,24,1988.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/33bb8ee8/Daniele-Paponi
+2012-2013,2013,Bologna,Serie A,Daniele Portanova,ITA,DF,33,1978.0,5.0,1.0,,1.0,,,0.2,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/19dee7dd/Daniele-Portanova
+2012-2013,2013,Bologna,Serie A,Davide Moscardelli,ITA,FW,32,1980.0,1.8,1.0,,4.0,,,2.22,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/3031dca3/Davide-Moscardelli
+2012-2013,2013,Bologna,Serie A,Dejan Stojanović,AUT,GK,19,1993.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d00539cf/Dejan-Stojanovic
+2012-2013,2013,Bologna,Serie A,Diego Pérez,URU,MF,32,1980.0,19.0,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9590d6c5/Diego-Perez
+2012-2013,2013,Bologna,Serie A,Federico Agliardi,ITA,GK,29,1983.0,21.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/18b0ad94/Federico-Agliardi
+2012-2013,2013,Bologna,Serie A,Frederik Sørensen,DEN,DF,20,1992.0,20.3,1.0,,2.0,,,0.1,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/68635c10/Frederik-Sorensen
+2012-2013,2013,Bologna,Serie A,Gianluca Curci,ITA,GK,27,1985.0,12.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/40ca7873/Gianluca-Curci
+2012-2013,2013,Bologna,Serie A,György Garics,AUT,"DF,MF",28,1984.0,21.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ca50fc0e/Gyorgy-Garics
+2012-2013,2013,Bologna,Serie A,Henry Giménez,URU,"FW,MF",26,1986.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/26aaaaa2/Henry-Gimenez
+2012-2013,2013,Bologna,Serie A,Lazaros Christodoulopoulos,GRE,"FW,MF",25,1986.0,7.5,1.0,,7.0,,,0.93,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/f73abe54/Lazaros-Christodoulopoulos
+2012-2013,2013,Bologna,Serie A,Manolo Gabbiadini,ITA,FW,20,1991.0,19.2,6.0,,17.0,,,0.89,,0.29,,1.0,1.0,,,,,,,https://fbref.com/en/players/8f866fe8/Manolo-Gabbiadini
+2012-2013,2013,Bologna,Serie A,Marco Motta,ITA,DF,26,1986.0,16.5,1.0,,5.0,,,0.3,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c65a088/Marco-Motta
+2012-2013,2013,Bologna,Serie A,Martí Riverola,ESP,MF,21,1991.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4de54dcf/Marti-Riverola
+2012-2013,2013,Bologna,Serie A,Mathías Abero,URU,"DF,MF",22,1990.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/33cb8ca4/Mathias-Abero
+2012-2013,2013,Bologna,Serie A,Michele Pazienza,ITA,MF,29,1982.0,9.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f5d69e7/Michele-Pazienza
+2012-2013,2013,Bologna,Serie A,Mikael Antonsson,SWE,DF,31,1981.0,30.3,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f2d791b6/Mikael-Antonsson
+2012-2013,2013,Bologna,Serie A,Naldo,BRA,DF,23,1988.0,3.0,0.0,,3.0,,,1.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a2609621/Naldo
+2012-2013,2013,Bologna,Serie A,Nico Pulzetti,ITA,MF,28,1984.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3b19afe/Nico-Pulzetti
+2012-2013,2013,Bologna,Serie A,Nicolò Cherubin,ITA,DF,25,1986.0,27.8,1.0,,1.0,,,0.04,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/88189b42/Nicolo-Cherubin
+2012-2013,2013,Bologna,Serie A,Panagiotis Kone,GRE,MF,25,1987.0,23.5,6.0,,21.0,,,0.9,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/27d34558/Panagiotis-Kone
+2012-2013,2013,Bologna,Serie A,Rene Krhin,SVN,"FW,MF",22,1990.0,14.6,0.0,,3.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a506145/Rene-Krhin
+2012-2013,2013,Bologna,Serie A,Robert Acquafresca,ITA,FW,24,1987.0,3.1,0.0,,1.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2b115ae/Robert-Acquafresca
+2012-2013,2013,Bologna,Serie A,Roger Carvalho,BRA,DF,25,1986.0,4.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/839aeeb4/Roger-Carvalho
+2012-2013,2013,Bologna,Serie A,Saphir Taïder,ALG,MF,20,1992.0,32.0,3.0,,7.0,,,0.22,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/a12d0c05/Saphir-Taider
+2012-2013,2013,Bologna,Serie A,Tiberio Guarente,ITA,MF,26,1985.0,11.6,2.0,,3.0,,,0.26,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5b9b859/Tiberio-Guarente
+2012-2013,2013,Cagliari,Serie A,Albin Ekdal,SWE,MF,23,1989.0,26.0,1.0,,6.0,,,0.23,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/f503ea63/Albin-Ekdal
+2012-2013,2013,Cagliari,Serie A,Andrea Cossu,ITA,MF,32,1980.0,13.3,0.0,,2.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/70fd593e/Andrea-Cossu
+2012-2013,2013,Cagliari,Serie A,Daniele Conti,ITA,MF,33,1979.0,28.4,3.0,,12.0,,,0.42,,0.25,,0.0,1.0,,,,,,,https://fbref.com/en/players/25df5a0d/Daniele-Conti
+2012-2013,2013,Cagliari,Serie A,Daniele Dessena,ITA,MF,25,1987.0,25.6,3.0,,9.0,,,0.35,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/02b2937c/Daniele-Dessena
+2012-2013,2013,Cagliari,Serie A,Danilo Avelar,BRA,"DF,MF",23,1989.0,18.5,0.0,,6.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/eacb45fd/Danilo-Avelar
+2012-2013,2013,Cagliari,Serie A,Dario Del Fabro,ITA,DF,17,1995.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b36f1ce8/Dario-Del-Fabro
+2012-2013,2013,Cagliari,Serie A,Davide Astori,ITA,DF,25,1987.0,30.7,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1522dab2/Davide-Astori
+2012-2013,2013,Cagliari,Serie A,Federico Casarini,ITA,MF,22,1989.0,4.1,1.0,,2.0,,,0.49,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d72be2a/Federico-Casarini
+2012-2013,2013,Cagliari,Serie A,Francesco Pisano,ITA,DF,26,1986.0,27.0,1.0,,4.0,,,0.15,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/d76a53f3/Francesco-Pisano
+2012-2013,2013,Cagliari,Serie A,Gabriele Perico,ITA,DF,28,1984.0,12.2,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/afaccb74/Gabriele-Perico
+2012-2013,2013,Cagliari,Serie A,Joaquín Larrivey,ARG,FW,27,1984.0,2.2,0.0,,1.0,,,0.46,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ae94e67/Joaquin-Larrivey
+2012-2013,2013,Cagliari,Serie A,Lorenzo Ariaudo,ITA,DF,23,1989.0,15.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/68b78c2a/Lorenzo-Ariaudo
+2012-2013,2013,Cagliari,Serie A,Luca Rossettini,ITA,DF,27,1985.0,26.9,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/47a500ae/Luca-Rossettini
+2012-2013,2013,Cagliari,Serie A,Marco Sau,ITA,"FW,MF",24,1987.0,21.7,12.0,,29.0,,,1.34,,0.38,,1.0,1.0,,,,,,,https://fbref.com/en/players/1ad1f50d/Marco-Sau
+2012-2013,2013,Cagliari,Serie A,Matías Cabrera,URU,MF,26,1986.0,2.7,0.0,,1.0,,,0.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/348e0a2e/Matias-Cabrera
+2012-2013,2013,Cagliari,Serie A,Mauricio Pinilla,CHI,FW,28,1984.0,14.4,7.0,,20.0,,,1.39,,0.1,,5.0,6.0,,,,,,,https://fbref.com/en/players/33bd231e/Mauricio-Pinilla
+2012-2013,2013,Cagliari,Serie A,Michael Agazzi,ITA,GK,28,1984.0,34.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0eda0ab8/Michael-Agazzi
+2012-2013,2013,Cagliari,Serie A,Nenê,BRA,FW,29,1983.0,11.1,3.0,,13.0,,,1.17,,0.15,,1.0,1.0,,,,,,,https://fbref.com/en/players/fbd40d07/Nene
+2012-2013,2013,Cagliari,Serie A,Nicola Murru,ITA,DF,17,1994.0,11.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d183e9d6/Nicola-Murru
+2012-2013,2013,Cagliari,Serie A,Pablo Ceppelini,URU,MF,20,1991.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d9c1055/Pablo-Ceppelini
+2012-2013,2013,Cagliari,Serie A,Radja Nainggolan,BEL,MF,24,1988.0,33.0,2.0,,13.0,,,0.39,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f9328da/Radja-Nainggolan
+2012-2013,2013,Cagliari,Serie A,Sebastian Eriksson,SWE,"DF,MF",23,1989.0,1.8,0.0,,2.0,,,1.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/35d76360/Sebastian-Eriksson
+2012-2013,2013,Cagliari,Serie A,Thiago Ribeiro,BRA,FW,26,1986.0,16.4,2.0,,18.0,,,1.1,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/fda05b3b/Thiago-Ribeiro
+2012-2013,2013,Cagliari,Serie A,Vlada Avramov,SRB,GK,33,1979.0,3.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/baf76a08/Vlada-Avramov
+2012-2013,2013,Cagliari,Serie A,Víctor Ibarbo,COL,"FW,MF",22,1990.0,23.0,6.0,,14.0,,,0.61,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/552d1e41/Victor-Ibarbo
+2012-2013,2013,Catania,Serie A,Adrián Ricchiuti,ITA,MF,34,1978.0,1.1,0.0,,1.0,,,0.9,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2bf5418e/Adrian-Ricchiuti
+2012-2013,2013,Catania,Serie A,Alberto Frison,ITA,GK,24,1988.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5abbec5f/Alberto-Frison
+2012-2013,2013,Catania,Serie A,Alessandro Potenza,ITA,DF,28,1984.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/58e1cadb/Alessandro-Potenza
+2012-2013,2013,Catania,Serie A,Alexis Rolín,URU,DF,23,1989.0,9.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/83236dd7/Alexis-Rolin
+2012-2013,2013,Catania,Serie A,Amidu Salifu,GHA,MF,19,1992.0,3.3,0.0,,1.0,,,0.31,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d85e7f9/Amidu-Salifu
+2012-2013,2013,Catania,Serie A,Bruno Petković,CRO,FW,17,1994.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/24228180/Bruno-Petkovic
+2012-2013,2013,Catania,Serie A,Błażej Augustyn,POL,DF,24,1988.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb50330a/Blazej-Augustyn
+2012-2013,2013,Catania,Serie A,Ciro Capuano,ITA,DF,31,1981.0,7.5,0.0,,1.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/43973944/Ciro-Capuano
+2012-2013,2013,Catania,Serie A,Edgar Çani,ALB,FW,23,1989.0,0.4,0.0,,1.0,,,2.73,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7e1be926/Edgar-Cani
+2012-2013,2013,Catania,Serie A,Fabio Sciacca,ITA,MF,23,1989.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/92710aa6/Fabio-Sciacca
+2012-2013,2013,Catania,Serie A,Francesco Lodi,ITA,MF,28,1984.0,31.8,6.0,,18.0,,,0.57,,0.28,,1.0,1.0,,,,,,,https://fbref.com/en/players/3ddc8b87/Francesco-Lodi
+2012-2013,2013,Catania,Serie A,Giovanni Marchese,ITA,DF,27,1984.0,29.5,2.0,,7.0,,,0.24,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/55142846/Giovanni-Marchese
+2012-2013,2013,Catania,Serie A,Giuseppe Bellusci,ITA,DF,22,1989.0,23.1,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f1c3bca/Giuseppe-Bellusci
+2012-2013,2013,Catania,Serie A,Gonzalo Bergessio,ARG,FW,28,1984.0,29.6,13.0,,36.0,,,1.22,,0.36,,0.0,1.0,,,,,,,https://fbref.com/en/players/da001952/Gonzalo-Bergessio
+2012-2013,2013,Catania,Serie A,Keko,ESP,"FW,MF",20,1991.0,1.9,1.0,,1.0,,,0.53,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1512328c/Keko
+2012-2013,2013,Catania,Serie A,Lucas Castro,ARG,MF,23,1989.0,22.6,4.0,,19.0,,,0.84,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/56b2957b/Lucas-Castro
+2012-2013,2013,Catania,Serie A,Marco Biagianti,ITA,MF,28,1984.0,17.4,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e6f51b1/Marco-Biagianti
+2012-2013,2013,Catania,Serie A,Mariano Andújar,ARG,GK,29,1983.0,34.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/609cd867/Mariano-Andujar
+2012-2013,2013,Catania,Serie A,Mariano Julio Izco,ARG,MF,29,1983.0,31.2,1.0,,3.0,,,0.1,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d2bdb4b/Mariano-Julio-Izco
+2012-2013,2013,Catania,Serie A,Mario Paglialunga,ARG,MF,23,1988.0,2.2,1.0,,1.0,,,0.45,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/eda5ea84/Mario-Paglialunga
+2012-2013,2013,Catania,Serie A,Mirco Antenucci,ITA,FW,27,1984.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/43a2e16c/Mirco-Antenucci
+2012-2013,2013,Catania,Serie A,Nicola Legrottaglie,ITA,DF,35,1976.0,25.3,3.0,,5.0,,,0.2,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3c63a36/Nicola-Legrottaglie
+2012-2013,2013,Catania,Serie A,Nicolás Spolli,ARG,DF,29,1983.0,28.1,2.0,,4.0,,,0.14,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a560ebe/Nicolas-Spolli
+2012-2013,2013,Catania,Serie A,Pablo Barrientos,ARG,MF,27,1985.0,28.0,5.0,,16.0,,,0.57,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3a799f0/Pablo-Barrientos
+2012-2013,2013,Catania,Serie A,Pablo Álvarez,ARG,DF,28,1984.0,24.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1226cc4f/Pablo-Alvarez
+2012-2013,2013,Catania,Serie A,Papu Gómez,ARG,"FW,MF",24,1988.0,32.9,8.0,,26.0,,,0.79,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e4df551/Papu-Gomez
+2012-2013,2013,Catania,Serie A,Sergio Almirón,ARG,MF,31,1980.0,21.6,4.0,,12.0,,,0.55,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce05fadf/Sergio-Almiron
+2012-2013,2013,Catania,Serie A,Souleymane Doukara,MTN,"FW,MF",20,1991.0,3.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c48cd71d/Souleymane-Doukara
+2012-2013,2013,Catania,Serie A,Takayuki Morimoto,JPN,"FW,MF",24,1988.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae81fa62/Takayuki-Morimoto
+2012-2013,2013,Chievo,Serie A,Adrian Stoian,ROU,MF,21,1991.0,9.3,3.0,,5.0,,,0.54,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/4468b31a/Adrian-Stoian
+2012-2013,2013,Chievo,Serie A,Alberto Paloschi,ITA,FW,22,1990.0,14.2,7.0,,10.0,,,0.7,,0.5,,2.0,2.0,,,,,,,https://fbref.com/en/players/b5cae4e6/Alberto-Paloschi
+2012-2013,2013,Chievo,Serie A,Ali Sowe,GAM,FW,18,1994.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/84e5adcd/Ali-Sowe
+2012-2013,2013,Chievo,Serie A,Bojan Jokić,SVN,"DF,MF",26,1986.0,15.2,0.0,,4.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ac44cc2/Bojan-Jokic
+2012-2013,2013,Chievo,Serie A,Boukary Dramé,SEN,"DF,MF",27,1985.0,19.6,1.0,,5.0,,,0.25,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5cd894b/Boukary-Drame
+2012-2013,2013,Chievo,Serie A,Boštjan Cesar,SVN,DF,30,1982.0,19.1,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1d18f10/Bostjan-Cesar
+2012-2013,2013,Chievo,Serie A,Christian Puggioni,ITA,GK,31,1981.0,17.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b39dfab0/Christian-Puggioni
+2012-2013,2013,Chievo,Serie A,Cyril Théréau,FRA,FW,29,1983.0,33.3,11.0,,35.0,,,1.05,,0.29,,1.0,1.0,,,,,,,https://fbref.com/en/players/4d3ab428/Cyril-Thereau
+2012-2013,2013,Chievo,Serie A,Dario Dainelli,ITA,DF,33,1979.0,32.3,0.0,,3.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3858e611/Dario-Dainelli
+2012-2013,2013,Chievo,Serie A,David Di Michele,ITA,FW,36,1976.0,5.7,1.0,,5.0,,,0.88,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0edcd05/David-Di-Michele
+2012-2013,2013,Chievo,Serie A,Davide Moscardelli,ITA,FW,32,1980.0,2.2,0.0,,2.0,,,0.92,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3031dca3/Davide-Moscardelli
+2012-2013,2013,Chievo,Serie A,Felipe Seymour,CHI,MF,25,1987.0,4.0,0.0,,2.0,,,0.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/daf0a30e/Felipe-Seymour
+2012-2013,2013,Chievo,Serie A,Francesco Acerbi,ITA,DF,24,1988.0,4.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b96b595c/Francesco-Acerbi
+2012-2013,2013,Chievo,Serie A,Gabriel Hauche,ARG,"FW,MF",25,1986.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0abe95e/Gabriel-Hauche
+2012-2013,2013,Chievo,Serie A,Gennaro Sardo,ITA,DF,33,1979.0,17.3,0.0,,4.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/efffc3d5/Gennaro-Sardo
+2012-2013,2013,Chievo,Serie A,Isaac Cofie,GHA,MF,20,1991.0,23.0,2.0,,6.0,,,0.26,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6dda86e/Isaac-Cofie
+2012-2013,2013,Chievo,Serie A,Kamil Vacek,CZE,MF,25,1987.0,7.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/12aca697/Kamil-Vacek
+2012-2013,2013,Chievo,Serie A,Lorenzo Squizzi,ITA,GK,38,1974.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9285c4a/Lorenzo-Squizzi
+2012-2013,2013,Chievo,Serie A,Luca Rigoni,ITA,MF,27,1984.0,30.1,1.0,,3.0,,,0.1,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/4dba2a97/Luca-Rigoni
+2012-2013,2013,Chievo,Serie A,Luciano,BRA,MF,36,1975.0,12.4,1.0,,3.0,,,0.24,,0.0,,1.0,2.0,,,,,,,https://fbref.com/en/players/11adc5e8/Luciano
+2012-2013,2013,Chievo,Serie A,Mamadou Samassa,MLI,FW,26,1986.0,2.7,0.0,,1.0,,,0.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5ce7201/Mamadou-Samassa
+2012-2013,2013,Chievo,Serie A,Marco Andreolli,ITA,DF,26,1986.0,27.7,2.0,,3.0,,,0.11,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/13d820de/Marco-Andreolli
+2012-2013,2013,Chievo,Serie A,Marco Rigoni,ITA,MF,32,1980.0,4.8,1.0,,5.0,,,1.04,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/703d969c/Marco-Rigoni
+2012-2013,2013,Chievo,Serie A,Mario Sampirisi,ITA,"DF,MF",19,1992.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cda2ec29/Mario-Sampirisi
+2012-2013,2013,Chievo,Serie A,N'Diaye Djiby,SEN,MF,18,1994.0,1.0,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/5c00bcbd/NDiaye-Djiby
+2012-2013,2013,Chievo,Serie A,Nicolas Frey,FRA,DF,28,1984.0,20.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6378443d/Nicolas-Frey
+2012-2013,2013,Chievo,Serie A,Nikos Spyropoulos,GRE,DF,28,1983.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/44343e4d/Nikos-Spyropoulos
+2012-2013,2013,Chievo,Serie A,Paul Papp,ROU,DF,22,1989.0,5.8,1.0,,2.0,,,0.34,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/db51db03/Paul-Papp
+2012-2013,2013,Chievo,Serie A,Pavol Farkaš,SVK,DF,27,1985.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ad89d26/Pavol-Farkas
+2012-2013,2013,Chievo,Serie A,Përparim Hetemaj,FIN,MF,25,1986.0,26.4,0.0,,5.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/90b70194/Perparim-Hetemaj
+2012-2013,2013,Chievo,Serie A,Rinaldo Cruzado,PER,MF,27,1984.0,2.1,1.0,,1.0,,,0.48,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b737e5d4/Rinaldo-Cruzado
+2012-2013,2013,Chievo,Serie A,Roberto Guana,ITA,MF,31,1981.0,19.0,0.0,,4.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/65fcaf78/Roberto-Guana
+2012-2013,2013,Chievo,Serie A,Sergio Pellissier,ITA,FW,33,1979.0,14.6,5.0,,11.0,,,0.75,,0.36,,1.0,1.0,,,,,,,https://fbref.com/en/players/878ee034/Sergio-Pellissier
+2012-2013,2013,Chievo,Serie A,Stefano Sorrentino,ITA,GK,33,1979.0,20.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/048877f5/Stefano-Sorrentino
+2012-2013,2013,Chievo,Serie A,Victor da Silva,BRA,MF,17,1995.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e3d47d8/Victor-da-Silva
+2012-2013,2013,Fiorentina,Serie A,Adem Ljajić,SRB,"FW,MF",20,1991.0,17.9,11.0,,35.0,,,1.95,,0.29,,1.0,1.0,,,,,,,https://fbref.com/en/players/2648e18f/Adem-Ljajic
+2012-2013,2013,Fiorentina,Serie A,Ahmed Hegazi,EGY,DF,21,1991.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5540c9dc/Ahmed-Hegazi
+2012-2013,2013,Fiorentina,Serie A,Alberto Aquilani,ITA,MF,28,1984.0,18.5,7.0,,23.0,,,1.25,,0.3,,0.0,1.0,,,,,,,https://fbref.com/en/players/ad340e17/Alberto-Aquilani
+2012-2013,2013,Fiorentina,Serie A,Borja Valero,ESP,MF,27,1985.0,36.4,1.0,,14.0,,,0.38,,0.07,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e21fc3c/Borja-Valero
+2012-2013,2013,Fiorentina,Serie A,Cristian Llama,ARG,MF,26,1986.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb0a947b/Cristian-Llama
+2012-2013,2013,Fiorentina,Serie A,Cristiano Lupatelli,ITA,GK,34,1978.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0fb9a389/Cristiano-Lupatelli
+2012-2013,2013,Fiorentina,Serie A,David Pizarro,CHI,MF,32,1979.0,27.5,3.0,,9.0,,,0.33,,0.0,,3.0,3.0,,,,,,,https://fbref.com/en/players/8b92c119/David-Pizarro
+2012-2013,2013,Fiorentina,Serie A,Emiliano Viviano,ITA,GK,26,1985.0,31.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/03760df0/Emiliano-Viviano
+2012-2013,2013,Fiorentina,Serie A,Facundo Roncaglia,ARG,DF,25,1987.0,23.7,3.0,,9.0,,,0.38,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/51e3954c/Facundo-Roncaglia
+2012-2013,2013,Fiorentina,Serie A,Giulio Migliaccio,ITA,"DF,MF",31,1981.0,11.1,1.0,,2.0,,,0.18,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0d0587c/Giulio-Migliaccio
+2012-2013,2013,Fiorentina,Serie A,Giuseppe Rossi,ITA,FW,25,1987.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe48a073/Giuseppe-Rossi
+2012-2013,2013,Fiorentina,Serie A,Gonzalo Rodríguez,ARG,DF,28,1984.0,34.7,6.0,,7.0,,,0.2,,0.57,,2.0,2.0,,,,,,,https://fbref.com/en/players/46e6fea3/Gonzalo-Rodriguez
+2012-2013,2013,Fiorentina,Serie A,Haris Seferović,SUI,FW,20,1992.0,2.1,0.0,,1.0,,,0.48,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a45eac1f/Haris-Seferovic
+2012-2013,2013,Fiorentina,Serie A,Juan Cuadrado,COL,"DF,FW",24,1988.0,32.8,5.0,,17.0,,,0.52,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ab1f153/Juan-Cuadrado
+2012-2013,2013,Fiorentina,Serie A,Luca Toni,ITA,FW,35,1977.0,14.7,8.0,,18.0,,,1.23,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/dd74033b/Luca-Toni
+2012-2013,2013,Fiorentina,Serie A,Manuel Pasqual,ITA,"DF,MF",30,1982.0,34.1,2.0,,10.0,,,0.29,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/548902cc/Manuel-Pasqual
+2012-2013,2013,Fiorentina,Serie A,Marcelo Larrondo,CHI,FW,23,1988.0,3.0,2.0,,3.0,,,0.99,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/6c18f2a0/Marcelo-Larrondo
+2012-2013,2013,Fiorentina,Serie A,Marvin Compper,GER,DF,27,1985.0,6.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e99c613/Marvin-Compper
+2012-2013,2013,Fiorentina,Serie A,Matija Nastasić,SRB,DF,19,1993.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f35430a4/Matija-Nastasic
+2012-2013,2013,Fiorentina,Serie A,Mattia Cassani,ITA,DF,28,1983.0,3.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3d0d85e/Mattia-Cassani
+2012-2013,2013,Fiorentina,Serie A,Matías Fernández,CHI,MF,26,1986.0,11.1,1.0,,6.0,,,0.54,,0.17,,0.0,1.0,,,,,,,https://fbref.com/en/players/8a250399/Matias-Fernandez
+2012-2013,2013,Fiorentina,Serie A,Mohamed Sissoko,MLI,MF,27,1985.0,1.3,0.0,,1.0,,,0.75,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c1a819e/Mohamed-Sissoko
+2012-2013,2013,Fiorentina,Serie A,Mounir El Hamdaoui,MAR,FW,28,1984.0,6.8,3.0,,8.0,,,1.17,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/d23e085d/Mounir-El-Hamdaoui
+2012-2013,2013,Fiorentina,Serie A,Nenad Tomović,SRB,DF,24,1987.0,22.8,0.0,,3.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6aafdc27/Nenad-Tomovic
+2012-2013,2013,Fiorentina,Serie A,Neto,BRA,GK,23,1989.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a9dc785c/Neto
+2012-2013,2013,Fiorentina,Serie A,Rafał Wolski,POL,"FW,MF",19,1992.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e1802a6/Rafal-Wolski
+2012-2013,2013,Fiorentina,Serie A,Rubén Olivera,URU,MF,29,1983.0,3.3,0.0,,1.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/74b94461/Ruben-Olivera
+2012-2013,2013,Fiorentina,Serie A,Rômulo,ITA,"DF,MF",25,1987.0,11.1,2.0,,5.0,,,0.45,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/07abb358/Romulo
+2012-2013,2013,Fiorentina,Serie A,Stefan Savić,MNE,"DF,MF",21,1991.0,24.6,2.0,,3.0,,,0.12,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6ac68c1/Stefan-Savic
+2012-2013,2013,Fiorentina,Serie A,Stevan Jovetić,MNE,"FW,MF",22,1989.0,27.9,13.0,,45.0,,,1.61,,0.27,,1.0,2.0,,,,,,,https://fbref.com/en/players/f36c432f/Stevan-Jovetic
+2012-2013,2013,Genoa,Serie A,Alexander Merkel,KAZ,MF,20,1992.0,3.3,1.0,,2.0,,,0.6,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/5181e2cb/Alexander-Merkel
+2012-2013,2013,Genoa,Serie A,Alexandros Tzorvas,GRE,GK,29,1982.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b63345a0/Alexandros-Tzorvas
+2012-2013,2013,Genoa,Serie A,Andrea Bertolacci,ITA,MF,21,1991.0,22.4,4.0,,19.0,,,0.85,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/c75b6a02/Andrea-Bertolacci
+2012-2013,2013,Genoa,Serie A,Andreas Granqvist,SWE,"DF,MF",27,1985.0,32.8,1.0,,7.0,,,0.21,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/501992d4/Andreas-Granqvist
+2012-2013,2013,Genoa,Serie A,Anselmo de Moraes,BRA,MF,23,1989.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2bb57ba0/Anselmo-de-Moraes
+2012-2013,2013,Genoa,Serie A,Antonio Donnarumma,ITA,GK,22,1990.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a4bd9edd/Antonio-Donnarumma
+2012-2013,2013,Genoa,Serie A,Antonio Floro Flores,ITA,FW,29,1983.0,6.1,2.0,,8.0,,,1.3,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6846501/Antonio-Floro-Flores
+2012-2013,2013,Genoa,Serie A,Boško Janković,SRB,MF,28,1984.0,15.8,4.0,,13.0,,,0.82,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b17d906/Bosko-Jankovic
+2012-2013,2013,Genoa,Serie A,Cesare Bovo,ITA,DF,29,1983.0,10.6,0.0,,3.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d584b34/Cesare-Bovo
+2012-2013,2013,Genoa,Serie A,Ciro Immobile,ITA,FW,22,1990.0,22.5,5.0,,19.0,,,0.84,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/4431aed2/Ciro-Immobile
+2012-2013,2013,Genoa,Serie A,Cristóbal Jorquera,CHI,"FW,MF",23,1988.0,5.5,0.0,,6.0,,,1.1,,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/2f50ace0/Cristobal-Jorquera
+2012-2013,2013,Genoa,Serie A,Damiano Ferronetti,ITA,"DF,MF",27,1984.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6cc6dd6/Damiano-Ferronetti
+2012-2013,2013,Genoa,Serie A,Daniele Portanova,ITA,DF,33,1978.0,15.0,1.0,,2.0,,,0.13,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/19dee7dd/Daniele-Portanova
+2012-2013,2013,Genoa,Serie A,Dániel Tőzsér,HUN,MF,27,1985.0,14.8,0.0,,4.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/72d6b151/Daniel-Tozser
+2012-2013,2013,Genoa,Serie A,Emiliano Moretti,ITA,DF,31,1981.0,26.3,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/55667895/Emiliano-Moretti
+2012-2013,2013,Genoa,Serie A,Enis Nadarević,BIH,MF,25,1987.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ca695e60/Enis-Nadarevic
+2012-2013,2013,Genoa,Serie A,Eros Pisano,ITA,DF,25,1987.0,7.4,1.0,,2.0,,,0.27,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/81515841/Eros-Pisano
+2012-2013,2013,Genoa,Serie A,Felipe Seymour,CHI,MF,25,1987.0,8.5,0.0,,2.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/daf0a30e/Felipe-Seymour
+2012-2013,2013,Genoa,Serie A,Giammario Piscitella,ITA,FW,19,1993.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b78a88de/Giammario-Piscitella
+2012-2013,2013,Genoa,Serie A,Giandomenico Mesto,ITA,"DF,MF",30,1982.0,1.0,0.0,,1.0,,,1.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6447938e/Giandomenico-Mesto
+2012-2013,2013,Genoa,Serie A,Juan Manuel Vargas,PER,"DF,MF",28,1983.0,14.9,0.0,,5.0,,,0.34,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6804f6a/Juan-Manuel-Vargas
+2012-2013,2013,Genoa,Serie A,Juraj Kucka,SVK,MF,25,1987.0,31.3,3.0,,12.0,,,0.38,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/5aaef9ef/Juraj-Kucka
+2012-2013,2013,Genoa,Serie A,Leonardo Melazzi,URU,FW,21,1991.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b96f8ae/Leonardo-Melazzi
+2012-2013,2013,Genoa,Serie A,Linus Hallenius,SWE,FW,23,1989.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/532aa911/Linus-Hallenius
+2012-2013,2013,Genoa,Serie A,Luca Antonelli,ITA,"DF,MF",25,1987.0,31.2,1.0,,3.0,,,0.1,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/40f0ed6c/Luca-Antonelli
+2012-2013,2013,Genoa,Serie A,Luka Krajnc,SVN,DF,17,1994.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b71b88a/Luka-Krajnc
+2012-2013,2013,Genoa,Serie A,Marco Borriello,ITA,FW,30,1982.0,26.0,12.0,,43.0,,,1.65,,0.23,,2.0,3.0,,,,,,,https://fbref.com/en/players/a889ffc7/Marco-Borriello
+2012-2013,2013,Genoa,Serie A,Marco Rigoni,ITA,MF,32,1980.0,7.7,1.0,,2.0,,,0.26,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/703d969c/Marco-Rigoni
+2012-2013,2013,Genoa,Serie A,Marco Rossi,ITA,MF,34,1978.0,7.8,0.0,,1.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/85a6f80b/Marco-Rossi
+2012-2013,2013,Genoa,Serie A,Mario Sampirisi,ITA,"DF,MF",19,1992.0,14.4,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cda2ec29/Mario-Sampirisi
+2012-2013,2013,Genoa,Serie A,Mattia Cassani,ITA,DF,28,1983.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3d0d85e/Mattia-Cassani
+2012-2013,2013,Genoa,Serie A,Matuzalém,BRA,MF,32,1980.0,14.2,1.0,,3.0,,,0.21,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ba2fc63/Matuzalem
+2012-2013,2013,Genoa,Serie A,Michele Canini,ITA,DF,27,1985.0,14.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e171f762/Michele-Canini
+2012-2013,2013,Genoa,Serie A,Rubén Olivera,URU,MF,29,1983.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/74b94461/Ruben-Olivera
+2012-2013,2013,Genoa,Serie A,Said Ahmed Said,ITA,FW,19,1993.0,1.4,1.0,,1.0,,,0.71,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/99cc6628/Said-Ahmed-Said
+2012-2013,2013,Genoa,Serie A,Sébastien Frey,FRA,GK,32,1980.0,36.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1d3c5a8/Sebastien-Frey
+2012-2013,2013,Genoa,Serie A,Thomas Manfredini,ITA,DF,32,1980.0,13.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cd2d825f/Thomas-Manfredini
+2012-2013,2013,Inter,Serie A,Alfred Duncan,GHA,MF,19,1993.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/528492ea/Alfred-Duncan
+2012-2013,2013,Inter,Serie A,Andrea Ranocchia,ITA,DF,24,1988.0,31.0,2.0,,7.0,,,0.23,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/539230cf/Andrea-Ranocchia
+2012-2013,2013,Inter,Serie A,Antonio Cassano,ITA,FW,30,1982.0,21.1,7.0,,19.0,,,0.9,,0.37,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0ed4d32/Antonio-Cassano
+2012-2013,2013,Inter,Serie A,Cristian Chivu,ROU,DF,31,1980.0,6.6,1.0,,1.0,,,0.15,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3bf30a4f/Cristian-Chivu
+2012-2013,2013,Inter,Serie A,Dejan Stanković,SRB,MF,33,1978.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/167d7dd3/Dejan-Stankovic
+2012-2013,2013,Inter,Serie A,Diego Milito,ARG,FW,33,1979.0,17.5,9.0,,21.0,,,1.2,,0.29,,3.0,3.0,,,,,,,https://fbref.com/en/players/2188289f/Diego-Milito
+2012-2013,2013,Inter,Serie A,Esteban Cambiasso,ARG,MF,31,1980.0,26.8,3.0,,13.0,,,0.49,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d801075/Esteban-Cambiasso
+2012-2013,2013,Inter,Serie A,Ezequiel Schelotto,ITA,"DF,MF",23,1989.0,5.8,1.0,,7.0,,,1.21,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6e316c1/Ezequiel-Schelotto
+2012-2013,2013,Inter,Serie A,Francesco Forte,ITA,FW,19,1993.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/69e11a01/Francesco-Forte
+2012-2013,2013,Inter,Serie A,Fredy Guarín,COL,MF,26,1986.0,26.5,4.0,,27.0,,,1.02,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/c36ef7e9/Fredy-Guarin
+2012-2013,2013,Inter,Serie A,Gaby Mudingayi,BEL,MF,30,1981.0,3.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4a01bb2/Gaby-Mudingayi
+2012-2013,2013,Inter,Serie A,Javier Zanetti,ARG,"DF,MF",38,1973.0,31.7,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2fb9e5c1/Javier-Zanetti
+2012-2013,2013,Inter,Serie A,Joel Obi,NGA,MF,21,1991.0,1.0,0.0,,1.0,,,0.96,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/614c38fb/Joel-Obi
+2012-2013,2013,Inter,Serie A,Jonathan Moreira,BRA,DF,26,1986.0,6.3,0.0,,1.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/90a2a72b/Jonathan-Moreira
+2012-2013,2013,Inter,Serie A,Juan Jesus,BRA,DF,21,1991.0,30.0,1.0,,5.0,,,0.17,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/79083382/Juan-Jesus
+2012-2013,2013,Inter,Serie A,Juan Pablo Carrizo,ARG,GK,28,1984.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/04e6e152/Juan-Pablo-Carrizo
+2012-2013,2013,Inter,Serie A,Luca Castellazzi,ITA,GK,37,1975.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/36281ecb/Luca-Castellazzi
+2012-2013,2013,Inter,Serie A,Luca Garritano,ITA,"FW,MF",18,1994.0,0.5,0.0,,1.0,,,1.96,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ceeae3e/Luca-Garritano
+2012-2013,2013,Inter,Serie A,Lukas Spendlhofer,AUT,DF,19,1993.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab11bfbd/Lukas-Spendlhofer
+2012-2013,2013,Inter,Serie A,Marco Benassi,ITA,MF,17,1994.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0000acda/Marco-Benassi
+2012-2013,2013,Inter,Serie A,Marko Livaja,CRO,"FW,MF",18,1993.0,1.2,0.0,,1.0,,,0.81,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e5497ca/Marko-Livaja
+2012-2013,2013,Inter,Serie A,Mateo Kovačić,CRO,MF,18,1994.0,11.4,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/79c0821a/Mateo-Kovacic
+2012-2013,2013,Inter,Serie A,Matías Silvestre,ARG,DF,27,1984.0,6.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6ca47a2/Matias-Silvestre
+2012-2013,2013,Inter,Serie A,McDonald Mariga,KEN,MF,25,1987.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e88e5e34/McDonald-Mariga
+2012-2013,2013,Inter,Serie A,Philippe Coutinho,BRA,"FW,MF",20,1992.0,3.5,1.0,,6.0,,,1.74,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ef89a37/Philippe-Coutinho
+2012-2013,2013,Inter,Serie A,Ricky Álvarez,ARG,MF,24,1988.0,13.1,5.0,,14.0,,,1.07,,0.29,,1.0,2.0,,,,,,,https://fbref.com/en/players/92a5ac34/Ricky-Alvarez
+2012-2013,2013,Inter,Serie A,Rodrigo Palacio,ARG,"FW,MF",30,1982.0,21.9,12.0,,27.0,,,1.23,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d8178ac/Rodrigo-Palacio
+2012-2013,2013,Inter,Serie A,Samir Handanović,SVN,GK,28,1984.0,35.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/74419746/Samir-Handanovic
+2012-2013,2013,Inter,Serie A,Simone Pasa,ITA,"DF,MF",18,1994.0,2.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/68d6c86a/Simone-Pasa
+2012-2013,2013,Inter,Serie A,Tommaso Rocchi,ITA,"FW,MF",34,1977.0,8.1,3.0,,9.0,,,1.11,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/928198e6/Tommaso-Rocchi
+2012-2013,2013,Inter,Serie A,Walter Gargano,URU,MF,28,1984.0,23.4,0.0,,5.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7cb73ec/Walter-Gargano
+2012-2013,2013,Inter,Serie A,Walter Samuel,ARG,DF,34,1978.0,15.2,1.0,,3.0,,,0.2,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ceb6c79d/Walter-Samuel
+2012-2013,2013,Inter,Serie A,Wesley Sneijder,NED,MF,28,1984.0,4.0,1.0,,14.0,,,3.5,,0.07,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad625c12/Wesley-Sneijder
+2012-2013,2013,Inter,Serie A,Yuto Nagatomo,JPN,DF,25,1986.0,21.4,0.0,,6.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b6960d2/Yuto-Nagatomo
+2012-2013,2013,Inter,Serie A,Zdravko Kuzmanović,SRB,MF,24,1987.0,9.9,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6df0dc74/Zdravko-Kuzmanovic
+2012-2013,2013,Inter,Serie A,Álvaro Pereira,URU,"DF,MF",26,1985.0,23.7,1.0,,5.0,,,0.21,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b0aaf11/Alvaro-Pereira
+2012-2013,2013,Juventus,Serie A,Alessandro Matri,ITA,FW,27,1984.0,11.2,8.0,,15.0,,,1.34,,0.53,,0.0,0.0,,,,,,,https://fbref.com/en/players/58d97e77/Alessandro-Matri
+2012-2013,2013,Juventus,Serie A,Andrea Barzagli,ITA,DF,31,1981.0,32.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c0000fd/Andrea-Barzagli
+2012-2013,2013,Juventus,Serie A,Andrea Pirlo,ITA,MF,33,1979.0,31.7,5.0,,22.0,,,0.69,,0.23,,0.0,1.0,,,,,,,https://fbref.com/en/players/71c5f16f/Andrea-Pirlo
+2012-2013,2013,Juventus,Serie A,Arturo Vidal,CHI,MF,25,1987.0,28.7,10.0,,26.0,,,0.91,,0.19,,5.0,7.0,,,,,,,https://fbref.com/en/players/67cdbc0e/Arturo-Vidal
+2012-2013,2013,Juventus,Serie A,Claudio Marchisio,ITA,MF,26,1986.0,27.4,6.0,,23.0,,,0.84,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/e304acd5/Claudio-Marchisio
+2012-2013,2013,Juventus,Serie A,Emanuele Giaccherini,ITA,"FW,MF",27,1985.0,10.5,3.0,,15.0,,,1.42,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c50f354/Emanuele-Giaccherini
+2012-2013,2013,Juventus,Serie A,Fabio Quagliarella,ITA,FW,29,1983.0,12.8,9.0,,40.0,,,3.11,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee4f2f3b/Fabio-Quagliarella
+2012-2013,2013,Juventus,Serie A,Federico Peluso,ITA,DF,28,1984.0,7.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f2908e5/Federico-Peluso
+2012-2013,2013,Juventus,Serie A,Gianluigi Buffon,ITA,GK,34,1978.0,32.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e40d028b/Gianluigi-Buffon
+2012-2013,2013,Juventus,Serie A,Giorgio Chiellini,ITA,DF,27,1984.0,22.6,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e85fb9b8/Giorgio-Chiellini
+2012-2013,2013,Juventus,Serie A,Kwadwo Asamoah,GHA,"DF,MF",23,1988.0,21.9,2.0,,6.0,,,0.27,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/089550f5/Kwadwo-Asamoah
+2012-2013,2013,Juventus,Serie A,Leonardo Bonucci,ITA,DF,25,1987.0,32.9,0.0,,3.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/52ec54d0/Leonardo-Bonucci
+2012-2013,2013,Juventus,Serie A,Luca Marrone,ITA,"DF,MF",22,1990.0,8.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea468ea8/Luca-Marrone
+2012-2013,2013,Juventus,Serie A,Lúcio,BRA,DF,34,1978.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8abd0414/Lucio
+2012-2013,2013,Juventus,Serie A,Marco Storari,ITA,GK,35,1977.0,5.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fb5eb6e0/Marco-Storari
+2012-2013,2013,Juventus,Serie A,Martín Cáceres,URU,DF,25,1987.0,13.5,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e94d79e3/Martin-Caceres
+2012-2013,2013,Juventus,Serie A,Mauricio Isla,CHI,"DF,MF",24,1988.0,6.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/de4517dd/Mauricio-Isla
+2012-2013,2013,Juventus,Serie A,Mirko Vučinić,MNE,FW,28,1983.0,23.0,10.0,,42.0,,,1.83,,0.19,,2.0,2.0,,,,,,,https://fbref.com/en/players/b04b9530/Mirko-Vucinic
+2012-2013,2013,Juventus,Serie A,Nicklas Bendtner,DEN,FW,24,1988.0,3.8,0.0,,5.0,,,1.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f9c57f0/Nicklas-Bendtner
+2012-2013,2013,Juventus,Serie A,Nicolas Anelka,FRA,FW,33,1979.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/931ed5e9/Nicolas-Anelka
+2012-2013,2013,Juventus,Serie A,Paolo De Ceglie,ITA,DF,25,1986.0,9.7,0.0,,3.0,,,0.31,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bdc1a432/Paolo-De-Ceglie
+2012-2013,2013,Juventus,Serie A,Paul Pogba,FRA,MF,19,1993.0,19.3,5.0,,16.0,,,0.83,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/867239d3/Paul-Pogba
+2012-2013,2013,Juventus,Serie A,Rubinho,BRA,GK,29,1982.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/19aeb20a/Rubinho
+2012-2013,2013,Juventus,Serie A,Sebastian Giovinco,ITA,"FW,MF",25,1987.0,21.7,7.0,,33.0,,,1.52,,0.18,,1.0,1.0,,,,,,,https://fbref.com/en/players/2b7c18ae/Sebastian-Giovinco
+2012-2013,2013,Juventus,Serie A,Simone Padoin,ITA,"DF,MF",28,1984.0,8.7,0.0,,5.0,,,0.58,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5eb72339/Simone-Padoin
+2012-2013,2013,Juventus,Serie A,Simone Pepe,ITA,"FW,MF",28,1983.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f3674c2/Simone-Pepe
+2012-2013,2013,Juventus,Serie A,Stefano Beltrame,ITA,"FW,MF",19,1993.0,0.1,0.0,,1.0,,,10.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b50a9c75/Stefano-Beltrame
+2012-2013,2013,Juventus,Serie A,Stephan Lichtsteiner,SUI,"DF,MF",28,1984.0,22.9,4.0,,7.0,,,0.31,,0.57,,0.0,0.0,,,,,,,https://fbref.com/en/players/99b1d0e6/Stephan-Lichtsteiner
+2012-2013,2013,Lazio,Serie A,Abdoulay Konko,FRA,"DF,MF",28,1984.0,23.0,1.0,,6.0,,,0.26,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/43857861/Abdoulay-Konko
+2012-2013,2013,Lazio,Serie A,Albano Bizzarri,ARG,GK,34,1977.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/32b9b5fa/Albano-Bizzarri
+2012-2013,2013,Lazio,Serie A,André Dias,BRA,DF,33,1979.0,23.9,0.0,,5.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/873e2abf/Andre-Dias
+2012-2013,2013,Lazio,Serie A,Antonio Candreva,ITA,"DF,FW",25,1987.0,30.0,6.0,,39.0,,,1.3,,0.08,,3.0,3.0,,,,,,,https://fbref.com/en/players/356c9002/Antonio-Candreva
+2012-2013,2013,Lazio,Serie A,Bruno Pereirinha,POR,"DF,MF",24,1988.0,4.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/02e7fa4f/Bruno-Pereirinha
+2012-2013,2013,Lazio,Serie A,Cristian Brocchi,ITA,MF,36,1976.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/14165e5f/Cristian-Brocchi
+2012-2013,2013,Lazio,Serie A,Cristian Ledesma,ITA,MF,29,1982.0,32.8,1.0,,6.0,,,0.18,,0.0,,1.0,2.0,,,,,,,https://fbref.com/en/players/ebb9eaa9/Cristian-Ledesma
+2012-2013,2013,Lazio,Serie A,Ederson,BRA,MF,26,1986.0,5.2,1.0,,5.0,,,0.96,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/14bf51f0/Ederson
+2012-2013,2013,Lazio,Serie A,Federico Marchetti,ITA,GK,29,1983.0,33.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f794b426/Federico-Marchetti
+2012-2013,2013,Lazio,Serie A,Giuseppe Biava,ITA,DF,35,1977.0,29.1,1.0,,5.0,,,0.17,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b799ee6/Giuseppe-Biava
+2012-2013,2013,Lazio,Serie A,Hernanes,BRA,MF,27,1985.0,28.3,11.0,,44.0,,,1.55,,0.2,,2.0,3.0,,,,,,,https://fbref.com/en/players/cfc2ee72/Hernanes
+2012-2013,2013,Lazio,Serie A,Libor Kozák,CZE,FW,23,1989.0,8.1,0.0,,7.0,,,0.87,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/979d0640/Libor-Kozak
+2012-2013,2013,Lazio,Serie A,Lionel Scaloni,ARG,"DF,MF",34,1978.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cc4990c/Lionel-Scaloni
+2012-2013,2013,Lazio,Serie A,Lorik Cana,ALB,"DF,MF",29,1983.0,15.9,0.0,,2.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/01ceeb0f/Lorik-Cana
+2012-2013,2013,Lazio,Serie A,Louis Saha,FRA,FW,33,1978.0,1.4,0.0,,2.0,,,1.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7106e4fe/Louis-Saha
+2012-2013,2013,Lazio,Serie A,Luca Crecco,ITA,MF,16,1995.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7f24d4b/Luca-Crecco
+2012-2013,2013,Lazio,Serie A,Luis Pedro Cavanda,BEL,"DF,MF",21,1991.0,8.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8a6bf56/Luis-Pedro-Cavanda
+2012-2013,2013,Lazio,Serie A,Marius Stankevičius,LTU,"DF,MF",31,1981.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c3a4a58/Marius-Stankevicius
+2012-2013,2013,Lazio,Serie A,Mauro Zárate,ARG,"FW,MF",25,1987.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc18ff4c/Mauro-Zarate
+2012-2013,2013,Lazio,Serie A,Michaël Ciani,FRA,DF,28,1984.0,13.3,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ce3dc98/Michael-Ciani
+2012-2013,2013,Lazio,Serie A,Miroslav Klose,GER,FW,34,1978.0,24.2,15.0,,21.0,,,0.87,,0.71,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e36a0dd/Miroslav-Klose
+2012-2013,2013,Lazio,Serie A,Ogenyi Onazi,NGA,MF,19,1992.0,9.2,1.0,,4.0,,,0.43,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/17310a6c/Ogenyi-Onazi
+2012-2013,2013,Lazio,Serie A,Senad Lulić,BIH,"DF,MF",26,1986.0,29.0,1.0,,9.0,,,0.31,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/7fd58fe3/Senad-Lulic
+2012-2013,2013,Lazio,Serie A,Sergio Floccari,ITA,FW,30,1981.0,13.0,5.0,,13.0,,,1.0,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/df301450/Sergio-Floccari
+2012-2013,2013,Lazio,Serie A,Stefano Mauri,ITA,"FW,MF",32,1980.0,21.2,3.0,,8.0,,,0.38,,0.25,,1.0,1.0,,,,,,,https://fbref.com/en/players/e3bb6738/Stefano-Mauri
+2012-2013,2013,Lazio,Serie A,Tommaso Rocchi,ITA,"FW,MF",34,1977.0,1.7,0.0,,2.0,,,1.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/928198e6/Tommaso-Rocchi
+2012-2013,2013,Lazio,Serie A,Álvaro González,URU,MF,27,1984.0,27.6,1.0,,4.0,,,0.15,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/873b892d/Alvaro-Gonzalez
+2012-2013,2013,Lazio,Serie A,Ștefan Radu,ROU,DF,25,1986.0,21.5,1.0,,3.0,,,0.14,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/53de807a/Stefan-Radu
+2012-2013,2013,Milan,Serie A,Alexandre Pato,BRA,"FW,MF",22,1989.0,2.3,0.0,,0.0,,,0.0,,,,0.0,1.0,,,,,,,https://fbref.com/en/players/7dd83c7d/Alexandre-Pato
+2012-2013,2013,Milan,Serie A,Antonio Nocerino,ITA,MF,27,1985.0,18.9,2.0,,6.0,,,0.32,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/07cf67f3/Antonio-Nocerino
+2012-2013,2013,Milan,Serie A,Bakaye Traoré,MLI,MF,27,1985.0,1.3,0.0,,1.0,,,0.77,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/84f75519/Bakaye-Traore
+2012-2013,2013,Milan,Serie A,Bojan Krkić,ESP,"FW,MF",21,1990.0,8.3,3.0,,13.0,,,1.57,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/9fa0a0b8/Bojan-Krkic
+2012-2013,2013,Milan,Serie A,Christian Abbiati,ITA,GK,35,1977.0,27.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/322421c2/Christian-Abbiati
+2012-2013,2013,Milan,Serie A,Cristian Zaccardo,ITA,DF,30,1981.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae2a7988/Cristian-Zaccardo
+2012-2013,2013,Milan,Serie A,Cristián Zapata,COL,DF,25,1986.0,21.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b1deecf8/Cristian-Zapata
+2012-2013,2013,Milan,Serie A,Daniele Bonera,ITA,DF,31,1981.0,12.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/13b0c150/Daniele-Bonera
+2012-2013,2013,Milan,Serie A,Djamel Mesbah,ALG,"DF,MF",27,1984.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/72158162/Djamel-Mesbah
+2012-2013,2013,Milan,Serie A,Francesco Acerbi,ITA,DF,24,1988.0,5.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b96b595c/Francesco-Acerbi
+2012-2013,2013,Milan,Serie A,Giampaolo Pazzini,ITA,FW,27,1984.0,18.1,15.0,,28.0,,,1.54,,0.43,,3.0,3.0,,,,,,,https://fbref.com/en/players/6ca663b4/Giampaolo-Pazzini
+2012-2013,2013,Milan,Serie A,Ignazio Abate,ITA,"DF,MF",25,1986.0,25.5,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c529186/Ignazio-Abate
+2012-2013,2013,Milan,Serie A,Kevin-Prince Boateng,GHA,"FW,MF",25,1987.0,23.6,2.0,,23.0,,,0.98,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4ec4fd0/Kevin-Prince-Boateng
+2012-2013,2013,Milan,Serie A,Kévin Constant,GUI,"DF,MF",25,1987.0,20.8,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/062b01b9/Kevin-Constant
+2012-2013,2013,Milan,Serie A,Luca Antonini,ITA,"DF,MF",29,1982.0,4.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/09952eb7/Luca-Antonini
+2012-2013,2013,Milan,Serie A,M'Baye Niang,SEN,"FW,MF",17,1994.0,9.7,0.0,,8.0,,,0.82,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2054d037/MBaye-Niang
+2012-2013,2013,Milan,Serie A,Marco Amelia,ITA,GK,30,1982.0,10.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/54da8e59/Marco-Amelia
+2012-2013,2013,Milan,Serie A,Mario Balotelli,ITA,FW,21,1990.0,12.7,12.0,,40.0,,,3.14,,0.15,,6.0,6.0,,,,,,,https://fbref.com/en/players/8ff07990/Mario-Balotelli
+2012-2013,2013,Milan,Serie A,Mario Yepes,COL,DF,36,1976.0,13.1,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a7562b55/Mario-Yepes
+2012-2013,2013,Milan,Serie A,Massimo Ambrosini,ITA,MF,35,1977.0,13.7,0.0,,4.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/26b20735/Massimo-Ambrosini
+2012-2013,2013,Milan,Serie A,Mathieu Flamini,FRA,MF,28,1984.0,14.3,4.0,,13.0,,,0.91,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/148d4105/Mathieu-Flamini
+2012-2013,2013,Milan,Serie A,Mattia De Sciglio,ITA,DF,19,1992.0,24.7,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae4e2852/Mattia-De-Sciglio
+2012-2013,2013,Milan,Serie A,Nigel de Jong,NED,MF,27,1984.0,9.9,1.0,,1.0,,,0.1,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a0e209bc/Nigel-de-Jong
+2012-2013,2013,Milan,Serie A,Philippe Mexès,FRA,DF,30,1982.0,24.3,1.0,,5.0,,,0.21,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5eb25eb/Philippe-Mexes
+2012-2013,2013,Milan,Serie A,Riccardo Montolivo,ITA,MF,27,1985.0,30.0,4.0,,19.0,,,0.63,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/b746d309/Riccardo-Montolivo
+2012-2013,2013,Milan,Serie A,Robinho,BRA,"FW,MF",28,1984.0,11.3,2.0,,11.0,,,0.97,,0.09,,1.0,1.0,,,,,,,https://fbref.com/en/players/f034613c/Robinho
+2012-2013,2013,Milan,Serie A,Stephan El Shaarawy,ITA,"FW,MF",19,1992.0,31.4,16.0,,50.0,,,1.59,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3aaad90/Stephan-El-Shaarawy
+2012-2013,2013,Milan,Serie A,Sulley Muntari,GHA,MF,27,1984.0,10.8,1.0,,8.0,,,0.74,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/e185aa52/Sulley-Muntari
+2012-2013,2013,Milan,Serie A,Urby Emanuelson,NED,"DF,FW",26,1986.0,8.2,1.0,,4.0,,,0.49,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/66e83563/Urby-Emanuelson
+2012-2013,2013,Napoli,Serie A,Alessandro Gamberini,ITA,DF,30,1981.0,21.0,1.0,,2.0,,,0.1,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ec95452/Alessandro-Gamberini
+2012-2013,2013,Napoli,Serie A,Andrea Dossena,ITA,"DF,MF",30,1981.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ae59b9c/Andrea-Dossena
+2012-2013,2013,Napoli,Serie A,Antonio Rosati,ITA,GK,29,1983.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/28a15394/Antonio-Rosati
+2012-2013,2013,Napoli,Serie A,Blerim Džemaili,SUI,MF,26,1986.0,21.8,7.0,,20.0,,,0.92,,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/756959aa/Blerim-Dzemaili
+2012-2013,2013,Napoli,Serie A,Christian Maggio,ITA,"DF,MF",30,1982.0,30.1,4.0,,8.0,,,0.27,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/31d7f557/Christian-Maggio
+2012-2013,2013,Napoli,Serie A,Edinson Cavani,URU,"FW,MF",25,1987.0,33.1,29.0,,71.0,,,2.14,,0.31,,7.0,10.0,,,,,,,https://fbref.com/en/players/527f063d/Edinson-Cavani
+2012-2013,2013,Napoli,Serie A,Eduardo Vargas,CHI,"FW,MF",22,1989.0,1.4,0.0,,5.0,,,3.49,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd603c00/Eduardo-Vargas
+2012-2013,2013,Napoli,Serie A,Emanuele Calaiò,ITA,FW,30,1982.0,1.3,0.0,,1.0,,,0.78,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e412488f/Emanuele-Calaio
+2012-2013,2013,Napoli,Serie A,Federico Fernández,ARG,DF,23,1989.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f25b010f/Federico-Fernandez
+2012-2013,2013,Napoli,Serie A,Giandomenico Mesto,ITA,"DF,MF",30,1982.0,8.2,1.0,,2.0,,,0.24,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6447938e/Giandomenico-Mesto
+2012-2013,2013,Napoli,Serie A,Gianluca Grava,ITA,DF,35,1977.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/df7d9a25/Gianluca-Grava
+2012-2013,2013,Napoli,Serie A,Goran Pandev,MKD,FW,29,1983.0,23.1,6.0,,27.0,,,1.17,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/d711d04f/Goran-Pandev
+2012-2013,2013,Napoli,Serie A,Gökhan Inler,SUI,MF,28,1984.0,24.2,6.0,,18.0,,,0.74,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/3200c583/Gokhan-Inler
+2012-2013,2013,Napoli,Serie A,Hugo Campagnaro,ARG,DF,32,1980.0,26.8,1.0,,3.0,,,0.11,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ac01901/Hugo-Campagnaro
+2012-2013,2013,Napoli,Serie A,Juan Zúñiga,COL,"DF,MF",26,1985.0,29.1,0.0,,4.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/06b34f37/Juan-Zuniga
+2012-2013,2013,Napoli,Serie A,Lorenzo Insigne,ITA,"FW,MF",21,1991.0,19.6,5.0,,26.0,,,1.33,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f557579/Lorenzo-Insigne
+2012-2013,2013,Napoli,Serie A,Marco Donadel,ITA,MF,29,1983.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3169af41/Marco-Donadel
+2012-2013,2013,Napoli,Serie A,Marek Hamšík,SVK,MF,25,1987.0,36.3,11.0,,38.0,,,1.05,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6ad16b2/Marek-Hamsik
+2012-2013,2013,Napoli,Serie A,Miguel Britos,URU,DF,27,1985.0,20.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/356a9a62/Miguel-Britos
+2012-2013,2013,Napoli,Serie A,Morgan De Sanctis,ITA,GK,35,1977.0,34.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/83228343/Morgan-De-Sanctis
+2012-2013,2013,Napoli,Serie A,Omar El Kaddouri,MAR,MF,21,1990.0,2.6,0.0,,2.0,,,0.78,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/92b17b2a/Omar-El-Kaddouri
+2012-2013,2013,Napoli,Serie A,Pablo Armero,COL,"DF,MF",25,1986.0,6.5,0.0,,2.0,,,0.31,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/afabf74e/Pablo-Armero
+2012-2013,2013,Napoli,Serie A,Paolo Cannavaro,ITA,DF,31,1981.0,31.6,1.0,,3.0,,,0.09,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/46ed55b6/Paolo-Cannavaro
+2012-2013,2013,Napoli,Serie A,Roberto Insigne,ITA,"FW,MF",18,1994.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8faf7b3c/Roberto-Insigne
+2012-2013,2013,Napoli,Serie A,Rolando,POR,DF,26,1985.0,4.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0eeafda5/Rolando
+2012-2013,2013,Napoli,Serie A,Salvatore Aronica,ITA,DF,34,1978.0,2.4,0.0,,2.0,,,0.83,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a060cd8e/Salvatore-Aronica
+2012-2013,2013,Napoli,Serie A,Valon Behrami,SUI,"DF,MF",27,1985.0,29.1,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3d758d8/Valon-Behrami
+2012-2013,2013,Palermo,Serie A,Abel Hernández,URU,FW,21,1990.0,7.4,1.0,,6.0,,,0.81,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/a36da810/Abel-Hernandez
+2012-2013,2013,Palermo,Serie A,Alejandro Faurlín,ARG,MF,25,1986.0,3.4,0.0,,1.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/594d286e/Alejandro-Faurlin
+2012-2013,2013,Palermo,Serie A,Andrea Dossena,ITA,"DF,MF",30,1981.0,8.9,0.0,,2.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ae59b9c/Andrea-Dossena
+2012-2013,2013,Palermo,Serie A,Andrea Mantovani,ITA,DF,28,1984.0,4.3,0.0,,1.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/edd0f995/Andrea-Mantovani
+2012-2013,2013,Palermo,Serie A,Anselmo de Moraes,BRA,MF,23,1989.0,2.1,1.0,,1.0,,,0.47,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2bb57ba0/Anselmo-de-Moraes
+2012-2013,2013,Palermo,Serie A,Carlos Labrín,CHI,DF,21,1990.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b8a2f77/Carlos-Labrin
+2012-2013,2013,Palermo,Serie A,Cephas Malele,SUI,FW,18,1994.0,0.4,0.0,,1.0,,,2.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2341e8e5/Cephas-Malele
+2012-2013,2013,Palermo,Serie A,Diego Fabbrini,ITA,"FW,MF",22,1990.0,4.7,1.0,,3.0,,,0.64,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/762cf8e4/Diego-Fabbrini
+2012-2013,2013,Palermo,Serie A,Egidio Arévalo,URU,MF,30,1982.0,22.4,2.0,,3.0,,,0.13,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb65c8f9/Egidio-Arevalo
+2012-2013,2013,Palermo,Serie A,Eran Zahavi,ISR,"FW,MF",25,1987.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/86b575a7/Eran-Zahavi
+2012-2013,2013,Palermo,Serie A,Eros Pisano,ITA,DF,25,1987.0,6.6,0.0,,4.0,,,0.61,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/81515841/Eros-Pisano
+2012-2013,2013,Palermo,Serie A,Ezequiel Muñoz,ARG,DF,21,1990.0,29.2,0.0,,4.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4b8c5b6/Ezequiel-Munoz
+2012-2013,2013,Palermo,Serie A,Fabrizio Miccoli,ITA,FW,33,1979.0,21.1,8.0,,40.0,,,1.9,,0.15,,2.0,2.0,,,,,,,https://fbref.com/en/players/80221e9b/Fabrizio-Miccoli
+2012-2013,2013,Palermo,Serie A,Francesco Benussi,ITA,GK,30,1981.0,4.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/42bcb825/Francesco-Benussi
+2012-2013,2013,Palermo,Serie A,Franco Brienza,ITA,"FW,MF",33,1979.0,11.1,1.0,,5.0,,,0.45,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/aff058a4/Franco-Brienza
+2012-2013,2013,Palermo,Serie A,Giulio Migliaccio,ITA,"DF,MF",31,1981.0,0.7,0.0,,1.0,,,1.45,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0d0587c/Giulio-Migliaccio
+2012-2013,2013,Palermo,Serie A,Giulio Sanseverino,ITA,MF,18,1994.0,1.9,0.0,,1.0,,,0.53,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d5cd1ac/Giulio-Sanseverino
+2012-2013,2013,Palermo,Serie A,Igor Budan,CRO,FW,32,1980.0,1.0,1.0,,1.0,,,1.03,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/61d0e7a8/Igor-Budan
+2012-2013,2013,Palermo,Serie A,Jasmin Kurtić,SVN,MF,23,1989.0,25.8,0.0,,15.0,,,0.58,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/144607cc/Jasmin-Kurtic
+2012-2013,2013,Palermo,Serie A,Josip Iličić,SVN,"FW,MF",24,1988.0,26.6,10.0,,37.0,,,1.39,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/68252d6d/Josip-Ilicic
+2012-2013,2013,Palermo,Serie A,Luigi Giorgi,ITA,MF,25,1987.0,5.4,2.0,,3.0,,,0.56,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2aa89f5/Luigi-Giorgi
+2012-2013,2013,Palermo,Serie A,Massimo Donati,ITA,MF,31,1981.0,24.1,0.0,,5.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/568d84b2/Massimo-Donati
+2012-2013,2013,Palermo,Serie A,Mauro Boselli,ARG,FW,27,1985.0,4.7,0.0,,5.0,,,1.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/284e865d/Mauro-Boselli
+2012-2013,2013,Palermo,Serie A,Mauro Cetto,ARG,DF,30,1982.0,2.3,0.0,,1.0,,,0.44,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d530ac16/Mauro-Cetto
+2012-2013,2013,Palermo,Serie A,Mauro Formica,ARG,MF,24,1988.0,3.1,1.0,,3.0,,,0.97,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd554256/Mauro-Formica
+2012-2013,2013,Palermo,Serie A,Michel Morganella,SUI,"DF,MF",23,1989.0,28.5,0.0,,4.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/02728546/Michel-Morganella
+2012-2013,2013,Palermo,Serie A,Nicolas Viola,ITA,MF,22,1989.0,1.6,0.0,,2.0,,,1.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/45392b06/Nicolas-Viola
+2012-2013,2013,Palermo,Serie A,Nicolás Bertolo,ARG,MF,26,1986.0,4.3,0.0,,2.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/089f82b2/Nicolas-Bertolo
+2012-2013,2013,Palermo,Serie A,Nélson Marcos,POR,DF,29,1983.0,5.2,1.0,,1.0,,,0.19,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0d41afb/Nelson-Marcos
+2012-2013,2013,Palermo,Serie A,Paulo Dybala,ARG,"FW,MF",18,1993.0,14.0,3.0,,11.0,,,0.79,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0921a4f/Paulo-Dybala
+2012-2013,2013,Palermo,Serie A,Salvatore Aronica,ITA,DF,34,1978.0,14.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a060cd8e/Salvatore-Aronica
+2012-2013,2013,Palermo,Serie A,Samir Ujkani,KVX,GK,24,1988.0,18.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/96640846/Samir-Ujkani
+2012-2013,2013,Palermo,Serie A,Santiago García,ARG,DF,24,1988.0,29.2,1.0,,4.0,,,0.14,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/0dca0fd9/Santiago-Garcia
+2012-2013,2013,Palermo,Serie A,Stefano Sorrentino,ITA,GK,33,1979.0,15.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/048877f5/Stefano-Sorrentino
+2012-2013,2013,Palermo,Serie A,Steve von Bergen,SUI,DF,29,1983.0,33.0,1.0,,2.0,,,0.06,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d0d1ec7/Steve-von-Bergen
+2012-2013,2013,Palermo,Serie A,Édgar Barreto,PAR,MF,28,1984.0,29.5,0.0,,9.0,,,0.31,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/43a1bea5/Edgar-Barreto
+2012-2013,2013,Parma,Serie A,Afriyie Acquah,GHA,MF,20,1992.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7403bd5/Afriyie-Acquah
+2012-2013,2013,Parma,Serie A,Alberto Cerri,ITA,FW,16,1996.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1079c685/Alberto-Cerri
+2012-2013,2013,Parma,Serie A,Aleandro Rosi,ITA,"DF,MF",25,1987.0,21.8,3.0,,8.0,,,0.37,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b729ba2/Aleandro-Rosi
+2012-2013,2013,Parma,Serie A,Alessandro Lucarelli,ITA,DF,35,1977.0,30.4,1.0,,6.0,,,0.2,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/25f438ad/Alessandro-Lucarelli
+2012-2013,2013,Parma,Serie A,Amauri,ITA,FW,32,1980.0,25.1,10.0,,49.0,,,1.95,,0.18,,1.0,1.0,,,,,,,https://fbref.com/en/players/b6d4bf9d/Amauri
+2012-2013,2013,Parma,Serie A,Andrea Coda,ITA,DF,27,1985.0,5.2,0.0,,1.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e110b50/Andrea-Coda
+2012-2013,2013,Parma,Serie A,Antonio Mirante,ITA,GK,29,1983.0,32.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/30223b33/Antonio-Mirante
+2012-2013,2013,Parma,Serie A,Cristian Zaccardo,ITA,DF,30,1981.0,13.9,1.0,,3.0,,,0.22,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae2a7988/Cristian-Zaccardo
+2012-2013,2013,Parma,Serie A,Daniele Galloppa,ITA,MF,27,1985.0,7.5,1.0,,2.0,,,0.27,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/370983a9/Daniele-Galloppa
+2012-2013,2013,Parma,Serie A,Djamel Mesbah,ALG,"DF,MF",27,1984.0,4.5,0.0,,1.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/72158162/Djamel-Mesbah
+2012-2013,2013,Parma,Serie A,Dorlan Pabón,COL,"FW,MF",24,1988.0,5.3,0.0,,3.0,,,0.57,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4eb45683/Dorlan-Pabon
+2012-2013,2013,Parma,Serie A,Fabiano Santacroce,ITA,DF,25,1986.0,4.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/99036505/Fabiano-Santacroce
+2012-2013,2013,Parma,Serie A,Filippo Boniperti,ITA,MF,20,1991.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/104f41dc/Filippo-Boniperti
+2012-2013,2013,Parma,Serie A,Gabriel Paletta,ITA,DF,26,1986.0,34.3,1.0,,1.0,,,0.03,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc3477f4/Gabriel-Paletta
+2012-2013,2013,Parma,Serie A,Gianluca Musacci,ITA,MF,25,1987.0,4.1,0.0,,2.0,,,0.49,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/64788877/Gianluca-Musacci
+2012-2013,2013,Parma,Serie A,Graziano Pellè,ITA,FW,27,1985.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9654d8de/Graziano-Pelle
+2012-2013,2013,Parma,Serie A,Ignacio Fideleff,ARG,DF,23,1989.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6490814/Ignacio-Fideleff
+2012-2013,2013,Parma,Serie A,Ishak Belfodil,ALG,"FW,MF",20,1992.0,22.3,8.0,,26.0,,,1.17,,0.31,,0.0,1.0,,,,,,,https://fbref.com/en/players/ff182fdc/Ishak-Belfodil
+2012-2013,2013,Parma,Serie A,Jaime Valdés,CHI,"FW,MF",31,1981.0,26.7,4.0,,9.0,,,0.34,,0.22,,2.0,3.0,,,,,,,https://fbref.com/en/players/77e6776f/Jaime-Valdes
+2012-2013,2013,Parma,Serie A,Jonathan Biabiany,FRA,"FW,MF",24,1988.0,29.1,2.0,,18.0,,,0.62,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b99d135/Jonathan-Biabiany
+2012-2013,2013,Parma,Serie A,Marco Marchionni,ITA,MF,32,1980.0,25.0,1.0,,3.0,,,0.12,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ebe475fc/Marco-Marchionni
+2012-2013,2013,Parma,Serie A,Marco Parolo,ITA,MF,27,1985.0,33.3,3.0,,24.0,,,0.72,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed5886d2/Marco-Parolo
+2012-2013,2013,Parma,Serie A,Massimo Gobbi,ITA,"DF,MF",31,1980.0,32.7,1.0,,5.0,,,0.15,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/635b0bae/Massimo-Gobbi
+2012-2013,2013,Parma,Serie A,McDonald Mariga,KEN,MF,25,1987.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e88e5e34/McDonald-Mariga
+2012-2013,2013,Parma,Serie A,Nicola Pavarini,ITA,GK,38,1974.0,5.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3a1f9d2d/Nicola-Pavarini
+2012-2013,2013,Parma,Serie A,Nicola Sansone,ITA,"FW,MF",20,1991.0,17.4,6.0,,15.0,,,0.86,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/7eb97a8e/Nicola-Sansone
+2012-2013,2013,Parma,Serie A,Pavol Bajza,SVK,GK,20,1991.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c285b2fc/Pavol-Bajza
+2012-2013,2013,Parma,Serie A,Raffaele Palladino,ITA,"FW,MF",28,1984.0,2.3,1.0,,2.0,,,0.88,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/961a4174/Raffaele-Palladino
+2012-2013,2013,Parma,Serie A,Rodney Strasser,SLE,MF,22,1990.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/83eff74e/Rodney-Strasser
+2012-2013,2013,Parma,Serie A,Sotiris Ninis,GRE,"FW,MF",22,1990.0,6.5,0.0,,6.0,,,0.92,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8356a8b/Sotiris-Ninis
+2012-2013,2013,Parma,Serie A,Stefano Morrone,ITA,MF,33,1978.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cbeee73/Stefano-Morrone
+2012-2013,2013,Parma,Serie A,Yohan Benalouane,TUN,DF,25,1987.0,16.4,1.0,,9.0,,,0.55,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/8309b068/Yohan-Benalouane
+2012-2013,2013,Parma,Serie A,Álvaro Ampuero,PER,"DF,MF",19,1992.0,3.3,0.0,,1.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b485136/Alvaro-Ampuero
+2012-2013,2013,Pescara,Serie A,Andrea Mancini,ITA,FW,16,1996.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f40bfd64/Andrea-Mancini
+2012-2013,2013,Pescara,Serie A,Ante Vukušić,CRO,"DF,FW",21,1991.0,12.2,1.0,,9.0,,,0.74,,0.11,,0.0,1.0,,,,,,,https://fbref.com/en/players/ecac8077/Ante-Vukusic
+2012-2013,2013,Pescara,Serie A,Antonio Balzano,ITA,DF,26,1986.0,23.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5a44641/Antonio-Balzano
+2012-2013,2013,Pescara,Serie A,Antonio Bocchetti,ITA,DF,32,1980.0,22.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/29e679e1/Antonio-Bocchetti
+2012-2013,2013,Pescara,Serie A,Birkir Bjarnason,ISL,MF,24,1988.0,18.0,2.0,,7.0,,,0.39,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/da13074e/Birkir-Bjarnason
+2012-2013,2013,Pescara,Serie A,Christian Terlizzi,ITA,DF,32,1979.0,10.0,2.0,,2.0,,,0.2,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/96e30d42/Christian-Terlizzi
+2012-2013,2013,Pescara,Serie A,Damiano Zanon,ITA,DF,29,1983.0,20.8,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f0adc44/Damiano-Zanon
+2012-2013,2013,Pescara,Serie A,Danilo Soddimo,ITA,MF,24,1987.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/098139eb/Danilo-Soddimo
+2012-2013,2013,Pescara,Serie A,David Mbodj Mbaye,SEN,DF,17,1994.0,0.1,0.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/e4aeb7e3/David-Mbodj-Mbaye
+2012-2013,2013,Pescara,Serie A,Elvis Abbruscato,ITA,FW,31,1981.0,12.8,2.0,,7.0,,,0.55,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b0bc99c/Elvis-Abbruscato
+2012-2013,2013,Pescara,Serie A,Emmanuel Cascione,ITA,MF,28,1983.0,24.4,2.0,,19.0,,,0.78,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/b206fa4d/Emmanuel-Cascione
+2012-2013,2013,Pescara,Serie A,Eugênio Rômulo Togni,BRA,MF,29,1982.0,15.5,2.0,,7.0,,,0.45,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/64c94dc4/Eugenio-Romulo-Togni
+2012-2013,2013,Pescara,Serie A,Federico Di Francesco,ITA,"FW,MF",18,1994.0,5.2,0.0,,2.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1fca9171/Federico-Di-Francesco
+2012-2013,2013,Pescara,Serie A,Ferdinando Sforzini,ITA,FW,27,1984.0,8.9,0.0,,3.0,,,0.34,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/985a64a7/Ferdinando-Sforzini
+2012-2013,2013,Pescara,Serie A,Francesco Modesto,ITA,"DF,MF",30,1982.0,17.9,0.0,,2.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9dd47fba/Francesco-Modesto
+2012-2013,2013,Pescara,Serie A,Gaetano D'Agostino,ITA,MF,30,1982.0,5.2,2.0,,3.0,,,0.58,,0.33,,1.0,1.0,,,,,,,https://fbref.com/en/players/7a469087/Gaetano-DAgostino
+2012-2013,2013,Pescara,Serie A,Gianluca Caprari,ITA,"FW,MF",19,1993.0,14.2,2.0,,15.0,,,1.05,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/54e53b7e/Gianluca-Caprari
+2012-2013,2013,Pescara,Serie A,Giovanbattista Catalano,ITA,MF,18,1994.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f5b9797/Giovanbattista-Catalano
+2012-2013,2013,Pescara,Serie A,Giuseppe Colucci,ITA,MF,31,1980.0,8.7,0.0,,3.0,,,0.35,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e41ba477/Giuseppe-Colucci
+2012-2013,2013,Pescara,Serie A,Giuseppe Rizzo,ITA,MF,21,1991.0,10.1,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ec096f03/Giuseppe-Rizzo
+2012-2013,2013,Pescara,Serie A,Giuseppe Sculli,ITA,"FW,MF",31,1981.0,7.4,1.0,,5.0,,,0.67,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/cef60dc5/Giuseppe-Sculli
+2012-2013,2013,Pescara,Serie A,Ivan Pelizzoli,ITA,GK,31,1980.0,10.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1679973/Ivan-Pelizzoli
+2012-2013,2013,Pescara,Serie A,Jonathas,BRA,FW,23,1989.0,6.9,1.0,,4.0,,,0.58,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/531807b3/Jonathas
+2012-2013,2013,Pescara,Serie A,Juan Quintero,COL,MF,19,1993.0,11.3,1.0,,12.0,,,1.06,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/540d0b37/Juan-Quintero
+2012-2013,2013,Pescara,Serie A,Luciano Zauri,ITA,DF,34,1978.0,6.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/96947b99/Luciano-Zauri
+2012-2013,2013,Pescara,Serie A,Manuele Blasi,ITA,MF,31,1980.0,9.1,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7aae335a/Manuele-Blasi
+2012-2013,2013,Pescara,Serie A,Marco Capuano,ITA,DF,20,1991.0,23.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/616aea37/Marco-Capuano
+2012-2013,2013,Pescara,Serie A,Marco Iannascoli,ITA,MF,17,1994.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9cc687e1/Marco-Iannascoli
+2012-2013,2013,Pescara,Serie A,Marco Vittiglio,ITA,,18,1994.0,0.2,1.0,,,,,,,,,0.0,,,,,,,,https://fbref.com/en/players/2e66b219/Marco-Vittiglio
+2012-2013,2013,Pescara,Serie A,Marco Vittiglio,,,,,0.3,1.0,,1.0,,,3.91,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players//Marco-Vittiglio
+2012-2013,2013,Pescara,Serie A,Matti Lund Nielsen,DEN,MF,24,1988.0,14.7,0.0,,2.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1978a39a/Matti-Lund-Nielsen
+2012-2013,2013,Pescara,Serie A,Mattia Perin,ITA,GK,19,1992.0,28.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c62d0c8/Mattia-Perin
+2012-2013,2013,Pescara,Serie A,Mervan Çelik,SWE,MF,22,1990.0,13.3,4.0,,7.0,,,0.52,,0.57,,0.0,0.0,,,,,,,https://fbref.com/en/players/5ab8d533/Mervan-Celik
+2012-2013,2013,Pescara,Serie A,Milton Caraglio,ARG,FW,23,1988.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/abc7b250/Milton-Caraglio
+2012-2013,2013,Pescara,Serie A,Nicolás Bianchi Arce,ARG,DF,25,1987.0,6.0,0.0,,1.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad502194/Nicolas-Bianchi-Arce
+2012-2013,2013,Pescara,Serie A,Per Krøldrup,DEN,DF,33,1979.0,4.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a65f0ff2/Per-Kroldrup
+2012-2013,2013,Pescara,Serie A,Simone Romagnoli,ITA,DF,22,1990.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/09899de8/Simone-Romagnoli
+2012-2013,2013,Pescara,Serie A,Uroš Ćosić,SRB,DF,19,1992.0,18.2,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/69960ac3/Uros-Cosic
+2012-2013,2013,Pescara,Serie A,Vladimír Weiss,SVK,"FW,MF",22,1989.0,16.1,4.0,,9.0,,,0.56,,0.33,,1.0,1.0,,,,,,,https://fbref.com/en/players/1e17dfc7/Vladimir-Weiss
+2012-2013,2013,Roma,Serie A,Alessandro Florenzi,ITA,"DF,FW",21,1991.0,23.8,3.0,,14.0,,,0.59,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/e288d4b3/Alessandro-Florenzi
+2012-2013,2013,Roma,Serie A,Alessio Romagnoli,ITA,DF,17,1995.0,1.1,1.0,,1.0,,,0.89,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ead85f9/Alessio-Romagnoli
+2012-2013,2013,Roma,Serie A,Bogdan Lobonț,ROU,GK,34,1978.0,4.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee5fc087/Bogdan-Lobont
+2012-2013,2013,Roma,Serie A,Dani Osvaldo,ITA,FW,26,1986.0,25.7,16.0,,36.0,,,1.4,,0.39,,2.0,3.0,,,,,,,https://fbref.com/en/players/3f0eba4f/Dani-Osvaldo
+2012-2013,2013,Roma,Serie A,Daniele De Rossi,ITA,"DF,MF",29,1983.0,19.5,0.0,,5.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/532d2690/Daniele-De-Rossi
+2012-2013,2013,Roma,Serie A,Dodô,BRA,DF,20,1992.0,7.0,0.0,,5.0,,,0.71,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/99931185/Dodo
+2012-2013,2013,Roma,Serie A,Federico Balzaretti,ITA,DF,30,1981.0,22.3,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbef4f9f/Federico-Balzaretti
+2012-2013,2013,Roma,Serie A,Francesco Totti,ITA,"FW,MF",35,1976.0,31.2,12.0,,52.0,,,1.66,,0.17,,3.0,4.0,,,,,,,https://fbref.com/en/players/ed75b6c7/Francesco-Totti
+2012-2013,2013,Roma,Serie A,Iván Piris,PAR,DF,23,1989.0,26.7,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/95ced740/Ivan-Piris
+2012-2013,2013,Roma,Serie A,Leandro Castán,BRA,DF,25,1986.0,29.8,1.0,,1.0,,,0.03,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/019f4d0d/Leandro-Castan
+2012-2013,2013,Roma,Serie A,Maarten Stekelenburg,NED,GK,29,1982.0,18.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fefce889/Maarten-Stekelenburg
+2012-2013,2013,Roma,Serie A,Marquinho,BRA,"DF,MF",26,1986.0,14.2,4.0,,12.0,,,0.85,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/949bdc36/Marquinho
+2012-2013,2013,Roma,Serie A,Marquinhos,BRA,"DF,MF",18,1994.0,23.2,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d5f2f82b/Marquinhos
+2012-2013,2013,Roma,Serie A,Mattia Destro,ITA,FW,21,1991.0,12.3,6.0,,23.0,,,1.87,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7d32194/Mattia-Destro
+2012-2013,2013,Roma,Serie A,Mauro Goicoechea,URU,GK,24,1988.0,14.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/132bb875/Mauro-Goicoechea
+2012-2013,2013,Roma,Serie A,Michael Bradley,USA,MF,25,1987.0,24.5,1.0,,7.0,,,0.29,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd5e3a73/Michael-Bradley
+2012-2013,2013,Roma,Serie A,Miralem Pjanić,BIH,MF,22,1990.0,19.0,3.0,,17.0,,,0.9,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad6df2d5/Miralem-Pjanic
+2012-2013,2013,Roma,Serie A,Nicolás Burdisso,ARG,DF,31,1981.0,25.0,1.0,,2.0,,,0.08,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9417f322/Nicolas-Burdisso
+2012-2013,2013,Roma,Serie A,Nicolás López,URU,"FW,MF",18,1993.0,0.7,1.0,,2.0,,,2.9,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d2ee5e2/Nicolas-Lopez
+2012-2013,2013,Roma,Serie A,Panagiotis Tachtsidis,GRE,MF,21,1991.0,16.0,1.0,,4.0,,,0.25,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/e26bd2f4/Panagiotis-Tachtsidis
+2012-2013,2013,Roma,Serie A,Rodrigo Taddei,BRA,"DF,FW",32,1980.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ec2042ad/Rodrigo-Taddei
+2012-2013,2013,Roma,Serie A,Simone Perrotta,ITA,MF,34,1977.0,6.5,2.0,,3.0,,,0.46,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/12fedefa/Simone-Perrotta
+2012-2013,2013,Roma,Serie A,Vasilis Torosidis,GRE,"DF,MF",27,1985.0,9.1,1.0,,1.0,,,0.11,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ea2c099/Vasilis-Torosidis
+2012-2013,2013,Roma,Serie A,Érik Lamela,ARG,"FW,MF",20,1992.0,28.9,15.0,,38.0,,,1.32,,0.39,,0.0,0.0,,,,,,,https://fbref.com/en/players/abe66106/Erik-Lamela
+2012-2013,2013,Sampdoria,Serie A,Andrea Costa,ITA,"DF,MF",26,1986.0,26.2,1.0,,2.0,,,0.08,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5e9a8bd/Andrea-Costa
+2012-2013,2013,Sampdoria,Serie A,Andrea Poli,ITA,MF,22,1989.0,27.7,3.0,,14.0,,,0.51,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/b3fd7075/Andrea-Poli
+2012-2013,2013,Sampdoria,Serie A,Angelo Palombo,ITA,MF,30,1981.0,14.7,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0bd8589/Angelo-Palombo
+2012-2013,2013,Sampdoria,Serie A,Angelo da Costa Júnior,BRA,GK,28,1983.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/18736214/Angelo-da-Costa-Junior
+2012-2013,2013,Sampdoria,Serie A,Anđelko Savić,SUI,FW,19,1993.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/85cb6519/Andjelko-Savic
+2012-2013,2013,Sampdoria,Serie A,Daniele Gastaldello,ITA,DF,29,1983.0,31.9,1.0,,4.0,,,0.13,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/13f89eaa/Daniele-Gastaldello
+2012-2013,2013,Sampdoria,Serie A,Enzo Maresca,ITA,MF,32,1980.0,12.6,3.0,,3.0,,,0.24,,0.67,,1.0,1.0,,,,,,,https://fbref.com/en/players/1a899d99/Enzo-Maresca
+2012-2013,2013,Sampdoria,Serie A,Fernando Tissone,ARG,MF,26,1986.0,6.8,0.0,,2.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e224238d/Fernando-Tissone
+2012-2013,2013,Sampdoria,Serie A,Gaetano Berardi,SUI,DF,23,1988.0,16.7,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5348aada/Gaetano-Berardi
+2012-2013,2013,Sampdoria,Serie A,Gianluca Sansone,ITA,FW,25,1987.0,7.6,2.0,,11.0,,,1.44,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/838a54e7/Gianluca-Sansone
+2012-2013,2013,Sampdoria,Serie A,Gianni Munari,ITA,MF,29,1983.0,16.1,3.0,,4.0,,,0.25,,0.75,,0.0,0.0,,,,,,,https://fbref.com/en/players/e50613bd/Gianni-Munari
+2012-2013,2013,Sampdoria,Serie A,Jonathan Rossini,SUI,DF,23,1989.0,24.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/adb08b03/Jonathan-Rossini
+2012-2013,2013,Sampdoria,Serie A,Juan Antonio,ARG,"FW,MF",24,1988.0,0.1,0.0,,1.0,,,9.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fca7c577/Juan-Antonio
+2012-2013,2013,Sampdoria,Serie A,Lorenzo De Silvestri,ITA,"DF,MF",24,1988.0,20.4,2.0,,9.0,,,0.44,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/e74f0e59/Lorenzo-De-Silvestri
+2012-2013,2013,Sampdoria,Serie A,Marcelo Estigarribia,PAR,"DF,MF",24,1987.0,26.9,2.0,,8.0,,,0.3,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/188a2362/Marcelo-Estigarribia
+2012-2013,2013,Sampdoria,Serie A,Matías Rodríguez,ARG,"DF,MF",26,1986.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b158ca9a/Matias-Rodriguez
+2012-2013,2013,Sampdoria,Serie A,Mauro Icardi,ARG,FW,19,1993.0,23.6,10.0,,24.0,,,1.02,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/43b78598/Mauro-Icardi
+2012-2013,2013,Sampdoria,Serie A,Maxi López,ARG,FW,28,1984.0,9.9,4.0,,13.0,,,1.32,,0.23,,1.0,1.0,,,,,,,https://fbref.com/en/players/ad469944/Maxi-Lopez
+2012-2013,2013,Sampdoria,Serie A,Nenad Krstičić,SRB,MF,22,1990.0,21.3,1.0,,7.0,,,0.33,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/5631b735/Nenad-Krsticic
+2012-2013,2013,Sampdoria,Serie A,Nicola Pozzi,ITA,FW,26,1986.0,1.5,1.0,,3.0,,,2.01,,0.0,,1.0,2.0,,,,,,,https://fbref.com/en/players/a594bbdd/Nicola-Pozzi
+2012-2013,2013,Sampdoria,Serie A,Paolo Castellini,ITA,DF,33,1979.0,4.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/be445f85/Paolo-Castellini
+2012-2013,2013,Sampdoria,Serie A,Pedro Obiang,EQG,MF,20,1992.0,32.2,1.0,,5.0,,,0.16,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba1e04b3/Pedro-Obiang
+2012-2013,2013,Sampdoria,Serie A,Renan Garcia,BRA,MF,26,1986.0,3.0,0.0,,2.0,,,0.66,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b5a5e775/Renan-Garcia
+2012-2013,2013,Sampdoria,Serie A,Roberto Soriano,ITA,MF,21,1991.0,11.1,0.0,,3.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d4c45d6/Roberto-Soriano
+2012-2013,2013,Sampdoria,Serie A,Sergio Romero,ARG,GK,25,1987.0,31.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e26e376/Sergio-Romero
+2012-2013,2013,Sampdoria,Serie A,Shkodran Mustafi,GER,DF,20,1992.0,12.2,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f2d59fe/Shkodran-Mustafi
+2012-2013,2013,Sampdoria,Serie A,Simon Poulsen,DEN,DF,27,1984.0,2.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e30623a/Simon-Poulsen
+2012-2013,2013,Sampdoria,Serie A,Tommaso Berni,ITA,GK,29,1983.0,2.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b8f85c7/Tommaso-Berni
+2012-2013,2013,Sampdoria,Serie A,Éder,ITA,FW,25,1986.0,22.7,7.0,,30.0,,,1.32,,0.13,,3.0,3.0,,,,,,,https://fbref.com/en/players/5a325298/Eder
+2012-2013,2013,Siena,Serie A,Adrián Calello,ARG,MF,25,1987.0,8.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f332fc1/Adrian-Calello
+2012-2013,2013,Siena,Serie A,Alessandro Rosina,ITA,MF,28,1984.0,24.8,5.0,,22.0,,,0.89,,0.09,,3.0,4.0,,,,,,,https://fbref.com/en/players/21fb0e40/Alessandro-Rosina
+2012-2013,2013,Siena,Serie A,Alessio Sestu,ITA,MF,28,1983.0,15.3,1.0,,13.0,,,0.85,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/02895818/Alessio-Sestu
+2012-2013,2013,Siena,Serie A,Christian Terlizzi,ITA,DF,32,1979.0,8.6,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/96e30d42/Christian-Terlizzi
+2012-2013,2013,Siena,Serie A,Claudio Terzi,ITA,DF,28,1984.0,8.0,1.0,,1.0,,,0.12,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5570e6fb/Claudio-Terzi
+2012-2013,2013,Siena,Serie A,Cristiano Del Grosso,ITA,DF,29,1983.0,14.9,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b0603a52/Cristiano-Del-Grosso
+2012-2013,2013,Siena,Serie A,Daniele Mannini,ITA,MF,28,1983.0,3.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bf1be8ff/Daniele-Mannini
+2012-2013,2013,Siena,Serie A,Emanuele Calaiò,ITA,FW,30,1982.0,17.9,4.0,,16.0,,,0.89,,0.25,,0.0,2.0,,,,,,,https://fbref.com/en/players/e412488f/Emanuele-Calaio
+2012-2013,2013,Siena,Serie A,Erjon Bogdani,ALB,FW,35,1977.0,5.7,2.0,,5.0,,,0.88,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7b545b5/Erjon-Bogdani
+2012-2013,2013,Siena,Serie A,Fabrizio Grillo,ITA,"DF,MF",25,1987.0,1.0,1.0,,1.0,,,1.0,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/73bb5069/Fabrizio-Grillo
+2012-2013,2013,Siena,Serie A,Felipe dal Belo,BRA,DF,28,1984.0,32.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cea6319/Felipe-dal-Belo
+2012-2013,2013,Siena,Serie A,Francesco Bolzoni,ITA,MF,23,1989.0,17.3,0.0,,5.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/96819ccd/Francesco-Bolzoni
+2012-2013,2013,Siena,Serie A,Francesco Della Rocca,ITA,MF,24,1987.0,16.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9fcd780/Francesco-Della-Rocca
+2012-2013,2013,Siena,Serie A,Francesco Valiani,ITA,MF,31,1980.0,13.4,2.0,,4.0,,,0.3,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/825f6296/Francesco-Valiani
+2012-2013,2013,Siena,Serie A,Gaetano D'Agostino,ITA,MF,30,1982.0,5.6,0.0,,2.0,,,0.35,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7a469087/Gaetano-DAgostino
+2012-2013,2013,Siena,Serie A,Gianluca Pegolo,ITA,GK,31,1981.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f058ed1f/Gianluca-Pegolo
+2012-2013,2013,Siena,Serie A,Innocent Emeghara,SUI,FW,23,1989.0,15.2,7.0,,16.0,,,1.05,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/692a8d3b/Innocent-Emeghara
+2012-2013,2013,Siena,Serie A,Jorge Teixeira,POR,DF,25,1986.0,9.0,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e54d4317/Jorge-Teixeira
+2012-2013,2013,Siena,Serie A,Luís Neto,POR,DF,24,1988.0,19.8,1.0,,1.0,,,0.05,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/953597a1/Luis-Neto
+2012-2013,2013,Siena,Serie A,Manuel Coppola,ITA,MF,30,1982.0,0.8,0.0,,1.0,,,1.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/829d5d0d/Manuel-Coppola
+2012-2013,2013,Siena,Serie A,Marcelo Larrondo,CHI,FW,23,1988.0,0.8,0.0,,1.0,,,1.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6c18f2a0/Marcelo-Larrondo
+2012-2013,2013,Siena,Serie A,Massimo Paci,ITA,DF,34,1978.0,20.3,2.0,,6.0,,,0.3,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/acd67755/Massimo-Paci
+2012-2013,2013,Siena,Serie A,Matteo Contini,ITA,DF,32,1980.0,9.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dec20583/Matteo-Contini
+2012-2013,2013,Siena,Serie A,Matteo Rubin,ITA,"DF,MF",25,1987.0,23.0,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0473469e/Matteo-Rubin
+2012-2013,2013,Siena,Serie A,Matías Campos,CHI,"DF,MF",23,1989.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ff6d25a/Matias-Campos
+2012-2013,2013,Siena,Serie A,Michele Paolucci,ITA,"FW,MF",26,1986.0,2.7,2.0,,4.0,,,1.46,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/51ea3db8/Michele-Paolucci
+2012-2013,2013,Siena,Serie A,Nicola Belmonte,ITA,DF,25,1987.0,5.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/279857a1/Nicola-Belmonte
+2012-2013,2013,Siena,Serie A,Nicola Pozzi,ITA,FW,26,1986.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a594bbdd/Nicola-Pozzi
+2012-2013,2013,Siena,Serie A,Paolo Dellafiore,ITA,DF,27,1985.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/30d6ed0b/Paolo-Dellafiore
+2012-2013,2013,Siena,Serie A,Reginaldo,BRA,FW,29,1983.0,7.3,3.0,,5.0,,,0.68,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/3836188b/Reginaldo
+2012-2013,2013,Siena,Serie A,Ribair Rodríguez,URU,MF,24,1987.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/70e5baf5/Ribair-Rodriguez
+2012-2013,2013,Siena,Serie A,Roberto Vitiello,ITA,DF,29,1983.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f918e2fb/Roberto-Vitiello
+2012-2013,2013,Siena,Serie A,Salvador Agra,POR,"FW,MF",20,1991.0,3.4,0.0,,1.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a130741a/Salvador-Agra
+2012-2013,2013,Siena,Serie A,Simone Vergassola,ITA,MF,36,1976.0,28.3,2.0,,6.0,,,0.21,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b690fc7/Simone-Vergassola
+2012-2013,2013,Siena,Serie A,Valerio Verre,ITA,"FW,MF",18,1994.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/33ecf462/Valerio-Verre
+2012-2013,2013,Siena,Serie A,Zé Eduardo,BRA,FW,24,1987.0,5.2,1.0,,2.0,,,0.38,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/ac87c70e/Ze-Eduardo
+2012-2013,2013,Siena,Serie A,Ângelo,BRA,"DF,MF",31,1981.0,24.3,1.0,,2.0,,,0.08,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/376fa7e6/Angelo
+2012-2013,2013,Torino,Serie A,Abou Diop,SEN,FW,18,1993.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/668602a5/Abou-Diop
+2012-2013,2013,Torino,Serie A,Alen Stevanović,SRB,"FW,MF",21,1991.0,7.5,2.0,,2.0,,,0.27,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d8e584b9/Alen-Stevanovic
+2012-2013,2013,Torino,Serie A,Alessandro Gazzi,ITA,MF,29,1983.0,31.9,2.0,,7.0,,,0.22,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/63d2a792/Alessandro-Gazzi
+2012-2013,2013,Torino,Serie A,Alessandro Sgrigna,ITA,"FW,MF",32,1980.0,6.2,1.0,,7.0,,,1.13,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/f96d5fdb/Alessandro-Sgrigna
+2012-2013,2013,Torino,Serie A,Alessio Cerci,ITA,"FW,MF",25,1987.0,30.3,8.0,,39.0,,,1.29,,0.18,,1.0,1.0,,,,,,,https://fbref.com/en/players/5370cba7/Alessio-Cerci
+2012-2013,2013,Torino,Serie A,Angelo Ogbonna,ITA,DF,24,1988.0,21.8,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/74b2cd7e/Angelo-Ogbonna
+2012-2013,2013,Torino,Serie A,Danilo D'Ambrosio,ITA,DF,23,1988.0,21.8,2.0,,3.0,,,0.14,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/44eb9093/Danilo-DAmbrosio
+2012-2013,2013,Torino,Serie A,Dolly Menga,ANG,FW,19,1993.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5a0ff5a/Dolly-Menga
+2012-2013,2013,Torino,Serie A,Ferdinando Coppola,ITA,GK,34,1978.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7feaf90b/Ferdinando-Coppola
+2012-2013,2013,Torino,Serie A,Gianluca Sansone,ITA,FW,25,1987.0,5.7,1.0,,7.0,,,1.22,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/838a54e7/Gianluca-Sansone
+2012-2013,2013,Torino,Serie A,Giuseppe Vives,ITA,MF,32,1980.0,19.5,0.0,,3.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/095867aa/Giuseppe-Vives
+2012-2013,2013,Torino,Serie A,Guillermo Daniel Rodríguez,URU,DF,28,1984.0,20.8,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6094fc83/Guillermo-Daniel-Rodriguez
+2012-2013,2013,Torino,Serie A,Jean-François Gillet,BEL,GK,33,1979.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee013fa5/Jean-Francois-Gillet
+2012-2013,2013,Torino,Serie A,Jonathas,BRA,FW,23,1989.0,2.4,2.0,,3.0,,,1.27,,0.33,,1.0,1.0,,,,,,,https://fbref.com/en/players/531807b3/Jonathas
+2012-2013,2013,Torino,Serie A,Kamil Glik,POL,"DF,MF",24,1988.0,29.9,1.0,,3.0,,,0.1,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6056d58/Kamil-Glik
+2012-2013,2013,Torino,Serie A,Mario Santana,ARG,MF,30,1981.0,19.5,4.0,,17.0,,,0.87,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/a48abd4a/Mario-Santana
+2012-2013,2013,Torino,Serie A,Marko Bakić,MNE,MF,18,1993.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/729d11a5/Marko-Bakic
+2012-2013,2013,Torino,Serie A,Matteo Brighi,ITA,MF,31,1981.0,18.6,2.0,,3.0,,,0.16,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/d417b306/Matteo-Brighi
+2012-2013,2013,Torino,Serie A,Matteo Darmian,ITA,"DF,MF",22,1989.0,29.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/96e0490d/Matteo-Darmian
+2012-2013,2013,Torino,Serie A,Migjen Basha,ALB,MF,25,1987.0,17.8,1.0,,5.0,,,0.28,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/81367f83/Migjen-Basha
+2012-2013,2013,Torino,Serie A,Pablo Cáceres,URU,DF,27,1985.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/781de8f2/Pablo-Caceres
+2012-2013,2013,Torino,Serie A,Paulo Vitor Barreto,BRA,FW,27,1985.0,11.7,3.0,,6.0,,,0.51,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/ecdd4a7e/Paulo-Vitor-Barreto
+2012-2013,2013,Torino,Serie A,Riccardo Meggiorini,ITA,FW,26,1985.0,17.7,3.0,,8.0,,,0.45,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ec0f902/Riccardo-Meggiorini
+2012-2013,2013,Torino,Serie A,Rolando Bianchi,ITA,FW,29,1983.0,25.6,11.0,,31.0,,,1.21,,0.26,,3.0,4.0,,,,,,,https://fbref.com/en/players/11fcbfe7/Rolando-Bianchi
+2012-2013,2013,Torino,Serie A,Salvatore Masiello,ITA,"DF,MF",30,1982.0,22.4,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f864c2a/Salvatore-Masiello
+2012-2013,2013,Torino,Serie A,Sergiu Suciu,ROU,MF,22,1990.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9179751/Sergiu-Suciu
+2012-2013,2013,Torino,Serie A,Simone Verdi,ITA,"FW,MF",20,1992.0,0.6,0.0,,1.0,,,1.64,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0375723e/Simone-Verdi
+2012-2013,2013,Torino,Serie A,Valerio Di Cesare,ITA,DF,29,1983.0,7.5,0.0,,1.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3cddfc7e/Valerio-Di-Cesare
+2012-2013,2013,Torino,Serie A,Valter Birsa,SVN,"FW,MF",25,1986.0,6.6,2.0,,3.0,,,0.45,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/455a2b79/Valter-Birsa
+2012-2013,2013,Udinese,Serie A,Alexander Merkel,KAZ,MF,20,1992.0,1.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5181e2cb/Alexander-Merkel
+2012-2013,2013,Udinese,Serie A,Allan,BRA,"DF,MF",21,1991.0,33.8,0.0,,5.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc700722/Allan
+2012-2013,2013,Udinese,Serie A,Andrea Coda,ITA,DF,27,1985.0,9.3,0.0,,2.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e110b50/Andrea-Coda
+2012-2013,2013,Udinese,Serie A,Andrea Lazzari,ITA,MF,27,1984.0,18.7,1.0,,10.0,,,0.54,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/2d6caaa7/Andrea-Lazzari
+2012-2013,2013,Udinese,Serie A,Antonio Di Natale,ITA,FW,34,1977.0,29.9,23.0,,63.0,,,2.11,,0.3,,4.0,6.0,,,,,,,https://fbref.com/en/players/45f26945/Antonio-Di-Natale
+2012-2013,2013,Udinese,Serie A,Cristian Battocchio,ITA,MF,20,1992.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f9b8301/Cristian-Battocchio
+2012-2013,2013,Udinese,Serie A,Daniele Padelli,ITA,GK,26,1985.0,8.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf1c23d8/Daniele-Padelli
+2012-2013,2013,Udinese,Serie A,Danilo Larangeira,BRA,DF,28,1984.0,31.3,2.0,,3.0,,,0.1,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/fed5f993/Danilo-Larangeira
+2012-2013,2013,Udinese,Serie A,Davide Faraoni,ITA,"DF,MF",20,1991.0,5.8,0.0,,1.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/aae9d04a/Davide-Faraoni
+2012-2013,2013,Udinese,Serie A,Diego Fabbrini,ITA,"FW,MF",22,1990.0,3.1,0.0,,2.0,,,0.65,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/762cf8e4/Diego-Fabbrini
+2012-2013,2013,Udinese,Serie A,Diego Rodríguez,URU,MF,22,1989.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f23be077/Diego-Rodriguez
+2012-2013,2013,Udinese,Serie A,Dušan Basta,SRB,"DF,MF",27,1984.0,26.9,1.0,,10.0,,,0.37,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b57f7f8/Dusan-Basta
+2012-2013,2013,Udinese,Serie A,Emmanuel Agyemang-Badu,GHA,MF,21,1990.0,17.1,0.0,,7.0,,,0.41,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe0b8f0e/Emmanuel-Agyemang-Badu
+2012-2013,2013,Udinese,Serie A,Gabriel Silva,BRA,"DF,MF",21,1991.0,13.7,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4914ed4a/Gabriel-Silva
+2012-2013,2013,Udinese,Serie A,Gabriele Angella,ITA,DF,23,1989.0,11.9,4.0,,7.0,,,0.59,,0.57,,0.0,0.0,,,,,,,https://fbref.com/en/players/0c971997/Gabriele-Angella
+2012-2013,2013,Udinese,Serie A,Giampiero Pinzi,ITA,MF,31,1981.0,15.4,3.0,,7.0,,,0.46,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/8857991f/Giampiero-Pinzi
+2012-2013,2013,Udinese,Serie A,Giovanni Pasquale,ITA,DF,30,1982.0,16.2,1.0,,5.0,,,0.31,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/9366f242/Giovanni-Pasquale
+2012-2013,2013,Udinese,Serie A,Luis Muriel,COL,FW,21,1991.0,15.4,11.0,,20.0,,,1.3,,0.55,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb2fe5b6/Luis-Muriel
+2012-2013,2013,Udinese,Serie A,Maicosuel,BRA,MF,26,1986.0,13.4,2.0,,5.0,,,0.37,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f5e5c13/Maicosuel
+2012-2013,2013,Udinese,Serie A,Mathias Ranégie,SWE,FW,28,1984.0,5.4,1.0,,5.0,,,0.93,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/064c523e/Mathias-Ranegie
+2012-2013,2013,Udinese,Serie A,Matías Campos,CHI,"DF,MF",23,1989.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ff6d25a/Matias-Campos
+2012-2013,2013,Udinese,Serie A,Maurizio Domizzi,ITA,DF,32,1980.0,28.4,2.0,,7.0,,,0.25,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/822aad0c/Maurizio-Domizzi
+2012-2013,2013,Udinese,Serie A,Medhi Benatia,MAR,DF,25,1987.0,18.0,2.0,,5.0,,,0.28,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b15ef2d/Medhi-Benatia
+2012-2013,2013,Udinese,Serie A,Pablo Armero,COL,"DF,MF",25,1986.0,8.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/afabf74e/Pablo-Armero
+2012-2013,2013,Udinese,Serie A,Paulo Vitor Barreto,BRA,FW,27,1985.0,1.7,0.0,,1.0,,,0.59,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ecdd4a7e/Paulo-Vitor-Barreto
+2012-2013,2013,Udinese,Serie A,Piotr Zieliński,POL,MF,18,1994.0,3.5,0.0,,1.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5296e55/Piotr-Zielinski
+2012-2013,2013,Udinese,Serie A,Roberto Pereyra,ARG,"FW,MF",21,1991.0,31.2,5.0,,8.0,,,0.26,,0.63,,0.0,0.0,,,,,,,https://fbref.com/en/players/75f2c59f/Roberto-Pereyra
+2012-2013,2013,Udinese,Serie A,Thomas Heurtaux,FRA,DF,24,1988.0,14.0,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/32d1c24f/Thomas-Heurtaux
+2012-2013,2013,Udinese,Serie A,Willians,BRA,MF,26,1986.0,1.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ac0ac9c/Willians
+2012-2013,2013,Udinese,Serie A,Željko Brkić,SRB,GK,26,1986.0,29.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b8e51a8/Zeljko-Brkic

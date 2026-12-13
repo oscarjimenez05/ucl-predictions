@@ -1,0 +1,562 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2018-2019,2019,Amiens,Ligue 1,Alexis Blin,FRA,MF,21,1996.0,22.1,1.0,7.0,1.0,14.3,0.32,0.05,0.14,1.0,19.4,0.0,0.0,0.0,0.4,0.4,0.06,0.6,0.6,https://fbref.com/en/players/c69ef855/Alexis-Blin
+2018-2019,2019,Amiens,Ligue 1,Bakaye Dibassy,MLI,DF,28,1989.0,32.7,1.0,11.0,2.0,18.2,0.34,0.06,0.09,0.5,17.3,0.0,0.0,0.0,1.3,1.3,0.12,-0.3,-0.3,https://fbref.com/en/players/247accfd/Bakaye-Dibassy
+2018-2019,2019,Amiens,Ligue 1,Bongani Zungu,RSA,MF,25,1992.0,2.6,0.0,1.0,0.0,0.0,0.39,0.0,0.0,,11.6,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/a8797cf1/Bongani-Zungu
+2018-2019,2019,Amiens,Ligue 1,Cheick Timite,CIV,"FW,MF",20,1997.0,16.2,1.0,35.0,8.0,22.9,2.16,0.49,0.03,0.13,17.4,0.0,0.0,0.0,2.7,2.7,0.08,-1.7,-1.7,https://fbref.com/en/players/2c92d3c0/Cheick-Timite
+2018-2019,2019,Amiens,Ligue 1,Eddy Gnahoré,FRA,MF,24,1993.0,24.9,4.0,30.0,14.0,46.7,1.2,0.56,0.13,0.29,16.8,0.0,0.0,1.0,4.3,4.3,0.14,-0.3,-0.3,https://fbref.com/en/players/a0434482/Eddy-Gnahore
+2018-2019,2019,Amiens,Ligue 1,Emil Krafth,SWE,DF,23,1994.0,33.0,1.0,10.0,5.0,50.0,0.3,0.15,0.1,0.2,22.5,0.0,0.0,0.0,0.7,0.7,0.07,0.3,0.3,https://fbref.com/en/players/77cf6852/Emil-Krafth
+2018-2019,2019,Amiens,Ligue 1,Erik Pieters,NED,DF,29,1988.0,14.0,1.0,12.0,2.0,16.7,0.86,0.14,0.08,0.5,22.4,0.0,0.0,0.0,1.1,1.1,0.09,-0.1,-0.1,https://fbref.com/en/players/1ef37668/Erik-Pieters
+2018-2019,2019,Amiens,Ligue 1,Ganso,BRA,"MF,FW",28,1989.0,5.8,0.0,3.0,0.0,0.0,0.52,0.0,0.0,,17.3,0.0,0.0,0.0,0.4,0.4,0.12,-0.4,-0.4,https://fbref.com/en/players/23593121/Ganso
+2018-2019,2019,Amiens,Ligue 1,Gaoussou Traoré,MLI,MF,18,1999.0,1.2,0.0,1.0,1.0,100.0,0.84,0.84,0.0,0.0,21.1,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/42e8eba2/Gaoussou-Traore
+2018-2019,2019,Amiens,Ligue 1,Guessouma Fofana,MTN,MF,25,1992.0,2.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9dafff2a/Guessouma-Fofana
+2018-2019,2019,Amiens,Ligue 1,Jordan Lefort,FRA,DF,24,1993.0,20.0,0.0,11.0,1.0,9.1,0.55,0.05,0.0,0.0,22.4,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/c3e4ecbb/Jordan-Lefort
+2018-2019,2019,Amiens,Ligue 1,Juan Ferney Otero,COL,"FW,MF",23,1995.0,24.2,2.0,54.0,14.0,25.9,2.23,0.58,0.04,0.14,21.6,0.0,0.0,3.0,3.0,3.0,0.06,-1.0,-1.0,https://fbref.com/en/players/05816e19/Juan-Ferney-Otero
+2018-2019,2019,Amiens,Ligue 1,Khaled Adénon,BEN,DF,33,1985.0,22.2,0.0,8.0,0.0,0.0,0.36,0.0,0.0,,10.8,0.0,0.0,0.0,0.7,0.7,0.09,-0.7,-0.7,https://fbref.com/en/players/16714a62/Khaled-Adenon
+2018-2019,2019,Amiens,Ligue 1,Mathieu Bodmer,FRA,"MF,FW",35,1982.0,11.9,1.0,13.0,5.0,38.5,1.09,0.42,0.08,0.2,18.3,0.0,0.0,0.0,0.9,0.9,0.07,0.1,0.1,https://fbref.com/en/players/f3642ba8/Mathieu-Bodmer
+2018-2019,2019,Amiens,Ligue 1,Moussa Konaté,SEN,FW,25,1993.0,20.8,7.0,45.0,14.0,31.1,2.16,0.67,0.11,0.36,17.2,2.0,3.0,0.0,8.3,6.0,0.13,-1.3,-1.0,https://fbref.com/en/players/fcbcbd94/Moussa-Konate
+2018-2019,2019,Amiens,Ligue 1,Oualid El Hajjam,MAR,"DF,MF",27,1991.0,6.0,0.0,1.0,0.0,0.0,0.17,0.0,0.0,,12.3,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/9f29c204/Oualid-El-Hajjam
+2018-2019,2019,Amiens,Ligue 1,Prince-Désir Gouano,FRA,DF,24,1993.0,29.1,1.0,7.0,3.0,42.9,0.24,0.1,0.14,0.33,16.8,0.0,0.0,0.0,0.5,0.5,0.08,0.5,0.5,https://fbref.com/en/players/7c6d6c96/Prince-Desir-Gouano
+2018-2019,2019,Amiens,Ligue 1,Quentin Cornette,FRA,"FW,MF",24,1994.0,2.3,0.0,5.0,1.0,20.0,2.15,0.43,0.0,0.0,18.7,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/5d42d487/Quentin-Cornette
+2018-2019,2019,Amiens,Ligue 1,Rafał Kurzawa,POL,FW,25,1993.0,2.7,1.0,2.0,1.0,50.0,0.75,0.38,0.5,1.0,12.9,0.0,0.0,0.0,0.4,0.4,0.21,0.6,0.6,https://fbref.com/en/players/3d3b0206/Rafal-Kurzawa
+2018-2019,2019,Amiens,Ligue 1,Régis Gurtner,FRA,GK,31,1986.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bc270726/Regis-Gurtner
+2018-2019,2019,Amiens,Ligue 1,Saman Ghoddos,IRN,"FW,MF",24,1993.0,20.3,4.0,43.0,18.0,41.9,2.12,0.89,0.09,0.22,24.3,0.0,0.0,9.0,2.6,2.6,0.06,1.4,1.4,https://fbref.com/en/players/f7b1d4e0/Saman-Ghoddos
+2018-2019,2019,Amiens,Ligue 1,Sanasi Sy,FRA,MF,19,1999.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/62a54183/Sanasi-Sy
+2018-2019,2019,Amiens,Ligue 1,Sehrou Guirassy,GUI,FW,22,1996.0,12.3,3.0,27.0,9.0,33.3,2.19,0.73,0.11,0.33,17.5,0.0,0.0,2.0,4.1,4.1,0.15,-1.1,-1.1,https://fbref.com/en/players/923f4dda/Sehrou-Guirassy
+2018-2019,2019,Amiens,Ligue 1,Stanley Segarel,FRA,FW,24,1994.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b2459674/Stanley-Segarel
+2018-2019,2019,Amiens,Ligue 1,Stiven Mendoza,COL,"FW,MF",26,1992.0,20.9,2.0,42.0,8.0,19.0,2.01,0.38,0.05,0.25,22.5,0.0,0.0,4.0,2.9,2.9,0.07,-0.9,-0.9,https://fbref.com/en/players/e68f2cb4/Stiven-Mendoza
+2018-2019,2019,Amiens,Ligue 1,Thomas Monconduit,FRA,MF,27,1991.0,31.3,0.0,17.0,5.0,29.4,0.54,0.16,0.0,0.0,27.7,0.0,0.0,0.0,0.6,0.6,0.03,-0.6,-0.6,https://fbref.com/en/players/84d94b91/Thomas-Monconduit
+2018-2019,2019,Angers,Ligue 1,Abdoulaye Bamba,CIV,DF,28,1990.0,28.6,0.0,7.0,0.0,0.0,0.24,0.0,0.0,,25.0,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/7fecbcdb/Abdoulaye-Bamba
+2018-2019,2019,Angers,Ligue 1,Angelo Fulgini,FRA,"MF,FW",21,1996.0,18.2,4.0,29.0,11.0,37.9,1.6,0.61,0.14,0.36,17.6,0.0,0.0,3.0,3.1,3.1,0.11,0.9,0.9,https://fbref.com/en/players/4b96c347/Angelo-Fulgini
+2018-2019,2019,Angers,Ligue 1,Baptiste Santamaria,FRA,MF,23,1995.0,36.1,1.0,24.0,5.0,20.8,0.67,0.14,0.04,0.2,24.5,0.0,0.0,1.0,1.4,1.4,0.06,-0.4,-0.4,https://fbref.com/en/players/5e22e2a4/Baptiste-Santamaria
+2018-2019,2019,Angers,Ligue 1,Cheikh N'Doye,SEN,MF,32,1986.0,25.9,0.0,39.0,4.0,10.3,1.5,0.15,0.0,0.0,17.8,0.0,0.0,0.0,2.8,2.3,0.06,-2.8,-2.3,https://fbref.com/en/players/f1b2365a/Cheikh-NDoye
+2018-2019,2019,Angers,Ligue 1,Cristian López,ESP,FW,29,1989.0,4.1,2.0,11.0,3.0,27.3,2.66,0.73,0.18,0.67,13.7,0.0,1.0,0.0,2.1,1.3,0.12,-0.1,0.7,https://fbref.com/en/players/c76577a0/Cristian-Lopez
+2018-2019,2019,Angers,Ligue 1,Elhadji Pape Diaw,SEN,DF,23,1994.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/51450467/Elhadji-Pape-Diaw
+2018-2019,2019,Angers,Ligue 1,Farid El Melali,ALG,"MF,FW",21,1997.0,3.6,0.0,8.0,1.0,12.5,2.2,0.27,0.0,0.0,18.9,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/d21e361a/Farid-El-Melali
+2018-2019,2019,Angers,Ligue 1,Flavien Tait,FRA,"MF,FW",25,1993.0,33.2,5.0,84.0,37.0,44.0,2.53,1.12,0.06,0.14,21.0,0.0,1.0,3.0,7.0,6.1,0.07,-2.0,-1.1,https://fbref.com/en/players/a0f9b535/Flavien-Tait
+2018-2019,2019,Angers,Ligue 1,Harrison Manzala,COD,"MF,FW",24,1994.0,0.8,0.0,2.0,0.0,0.0,2.43,0.0,0.0,,12.9,0.0,0.0,0.0,0.6,0.6,0.32,-0.6,-0.6,https://fbref.com/en/players/392d98fc/Harrison-Manzala
+2018-2019,2019,Angers,Ligue 1,Ismaël Traoré,CIV,DF,31,1986.0,29.3,3.0,15.0,6.0,40.0,0.51,0.2,0.2,0.5,10.5,0.0,0.0,0.0,3.6,3.6,0.24,-0.6,-0.6,https://fbref.com/en/players/b666421b/Ismael-Traore
+2018-2019,2019,Angers,Ligue 1,Jeff Reine-Adélaïde,FRA,"FW,MF",20,1998.0,28.4,3.0,36.0,14.0,38.9,1.27,0.49,0.08,0.21,18.7,0.0,1.0,0.0,5.5,4.7,0.13,-2.5,-1.7,https://fbref.com/en/players/d504b3e1/Jeff-Reine-Adelaide
+2018-2019,2019,Angers,Ligue 1,Ludovic Butelle,FRA,GK,35,1983.0,36.0,0.0,1.0,0.0,0.0,0.03,0.0,0.0,,6.9,0.0,0.0,0.0,0.2,0.2,0.23,-0.2,-0.2,https://fbref.com/en/players/26975a92/Ludovic-Butelle
+2018-2019,2019,Angers,Ligue 1,Mateo Pavlović,BIH,DF,28,1990.0,27.7,2.0,18.0,8.0,44.4,0.65,0.29,0.11,0.25,12.5,0.0,0.0,2.0,3.6,3.6,0.2,-1.6,-1.6,https://fbref.com/en/players/450e277f/Mateo-Pavlovic
+2018-2019,2019,Angers,Ligue 1,Pierrick Capelle,FRA,"DF,MF",31,1987.0,20.5,3.0,28.0,7.0,25.0,1.37,0.34,0.11,0.43,19.8,0.0,0.0,3.0,2.7,2.7,0.11,0.3,0.3,https://fbref.com/en/players/79b2399c/Pierrick-Capelle
+2018-2019,2019,Angers,Ligue 1,Rayan Aït Nouri,FRA,"DF,MF",17,2001.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9b398aea/Rayan-Ait-Nouri
+2018-2019,2019,Angers,Ligue 1,Romain Thomas,FRA,DF,30,1988.0,26.6,2.0,14.0,3.0,21.4,0.53,0.11,0.14,0.67,9.0,0.0,0.0,0.0,1.7,1.7,0.12,0.3,0.3,https://fbref.com/en/players/275e2c51/Romain-Thomas
+2018-2019,2019,Angers,Ligue 1,Stéphane Bahoken,CMR,FW,26,1992.0,27.4,11.0,64.0,30.0,46.9,2.33,1.09,0.14,0.3,17.3,2.0,3.0,2.0,9.5,7.1,0.11,1.5,1.9,https://fbref.com/en/players/5046b7d4/Stephane-Bahoken
+2018-2019,2019,Angers,Ligue 1,Thomas Mangani,FRA,MF,31,1987.0,17.8,3.0,16.0,5.0,31.3,0.9,0.28,0.0,0.0,29.9,3.0,4.0,5.0,3.9,0.8,0.05,-0.9,-0.8,https://fbref.com/en/players/c801616a/Thomas-Mangani
+2018-2019,2019,Angers,Ligue 1,Théo Pellenard,FRA,DF,24,1994.0,5.5,0.0,1.0,1.0,100.0,0.18,0.18,0.0,0.0,22.4,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/97fb4608/Theo-Pellenard
+2018-2019,2019,Angers,Ligue 1,Vincent Manceau,FRA,DF,29,1989.0,31.0,1.0,16.0,1.0,6.3,0.52,0.03,0.06,1.0,24.4,0.0,0.0,0.0,0.8,0.8,0.05,0.2,0.2,https://fbref.com/en/players/c26a3918/Vincent-Manceau
+2018-2019,2019,Angers,Ligue 1,Vincent Pajot,FRA,MF,27,1990.0,7.9,0.0,12.0,0.0,0.0,1.51,0.0,0.0,,19.4,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/f86ca403/Vincent-Pajot
+2018-2019,2019,Angers,Ligue 1,Wilfried Kanga,CIV,FW,20,1998.0,5.5,2.0,17.0,8.0,47.1,3.1,1.46,0.12,0.25,16.4,0.0,0.0,0.0,2.2,2.2,0.13,-0.2,-0.2,https://fbref.com/en/players/b4c816a9/Wilfried-Kanga
+2018-2019,2019,Angers,Ligue 1,Yoann Andreu,FRA,DF,29,1989.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/872cd68c/Yoann-Andreu
+2018-2019,2019,Angers,Ligue 1,Zacharie Boucher,FRA,GK,26,1992.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/249cdcff/Zacharie-Boucher
+2018-2019,2019,Bordeaux,Ligue 1,Albert Lottin,FRA,"MF,FW",16,2001.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/934a0957/Albert-Lottin
+2018-2019,2019,Bordeaux,Ligue 1,Alexandre Lauray,FRA,DF,21,1997.0,2.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ae6941ec/Alexandre-Lauray
+2018-2019,2019,Bordeaux,Ligue 1,Andreas Cornelius,DEN,FW,25,1993.0,8.8,3.0,22.0,9.0,40.9,2.5,1.02,0.14,0.33,14.2,0.0,0.0,0.0,2.3,2.3,0.11,0.7,0.7,https://fbref.com/en/players/c693347d/Andreas-Cornelius
+2018-2019,2019,Bordeaux,Ligue 1,Aurélien Tchouaméni,FRA,MF,18,2000.0,7.8,0.0,7.0,1.0,14.3,0.89,0.13,0.0,0.0,22.9,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/4f255115/Aurelien-Tchouameni
+2018-2019,2019,Bordeaux,Ligue 1,Benoît Costil,FRA,GK,31,1987.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2434f24a/Benoit-Costil
+2018-2019,2019,Bordeaux,Ligue 1,Driss Trichard,FRA,DF,23,1995.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6fea4e00/Driss-Trichard
+2018-2019,2019,Bordeaux,Ligue 1,François Kamano,GUI,"FW,MF",22,1996.0,28.5,10.0,78.0,29.0,37.2,2.74,1.02,0.08,0.21,22.1,4.0,4.0,3.0,9.8,6.5,0.09,0.2,-0.5,https://fbref.com/en/players/81d3318f/Francois-Kamano
+2018-2019,2019,Bordeaux,Ligue 1,Gaëtan Laborde,FRA,FW,24,1994.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7cdda3bf/Gaetan-Laborde
+2018-2019,2019,Bordeaux,Ligue 1,Gaëtan Poussin,FRA,GK,19,1999.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c252c705/Gaetan-Poussin
+2018-2019,2019,Bordeaux,Ligue 1,Igor Lewczuk,POL,DF,33,1985.0,5.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6b9f2f3e/Igor-Lewczuk
+2018-2019,2019,Bordeaux,Ligue 1,Jaroslav Plašil,CZE,MF,36,1982.0,16.0,0.0,14.0,2.0,14.3,0.87,0.12,0.0,0.0,21.8,0.0,0.0,0.0,1.3,1.3,0.09,-1.3,-1.3,https://fbref.com/en/players/516dc25b/Jaroslav-Plasil
+2018-2019,2019,Bordeaux,Ligue 1,Jimmy Briand,FRA,FW,32,1985.0,27.7,7.0,51.0,19.0,37.3,1.84,0.69,0.12,0.32,15.0,1.0,1.0,0.0,7.0,6.2,0.12,0.0,-0.2,https://fbref.com/en/players/f83c8d6c/Jimmy-Briand
+2018-2019,2019,Bordeaux,Ligue 1,Josh Maja,NGA,FW,19,1998.0,2.2,1.0,5.0,2.0,40.0,2.27,0.91,0.2,0.5,15.3,0.0,0.0,0.0,0.8,0.8,0.15,0.2,0.2,https://fbref.com/en/players/bc0bfc64/Josh-Maja
+2018-2019,2019,Bordeaux,Ligue 1,Jules Koundé,FRA,DF,19,1998.0,37.0,0.0,13.0,1.0,7.7,0.35,0.03,0.0,0.0,15.2,0.0,0.0,0.0,1.0,1.0,0.07,-1.0,-1.0,https://fbref.com/en/players/4d1666ff/Jules-Kounde
+2018-2019,2019,Bordeaux,Ligue 1,Lukas Lerager,DEN,MF,25,1993.0,14.4,0.0,11.0,3.0,27.3,0.76,0.21,0.0,0.0,22.9,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/1b82f8df/Lukas-Lerager
+2018-2019,2019,Bordeaux,Ligue 1,Maxime Poundjé,FRA,DF,25,1992.0,28.2,0.0,10.0,1.0,10.0,0.35,0.04,0.0,0.0,23.5,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/b92edde2/Maxime-Poundje
+2018-2019,2019,Bordeaux,Ligue 1,Milan Gajić,SRB,DF,22,1996.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9f6325f9/Milan-Gajic
+2018-2019,2019,Bordeaux,Ligue 1,Nicolas de Préville,FRA,"FW,MF",27,1991.0,14.1,3.0,32.0,11.0,34.4,2.27,0.78,0.09,0.27,21.3,0.0,0.0,5.0,2.3,2.3,0.07,0.7,0.7,https://fbref.com/en/players/b0547a87/Nicolas-de-Preville
+2018-2019,2019,Bordeaux,Ligue 1,Otávio,BRA,MF,24,1994.0,31.9,0.0,21.0,4.0,19.0,0.66,0.13,0.0,0.0,26.9,0.0,0.0,0.0,0.8,0.8,0.04,-0.8,-0.8,https://fbref.com/en/players/243f4a0b/Otavio
+2018-2019,2019,Bordeaux,Ligue 1,Pablo,BRA,DF,27,1991.0,21.5,1.0,11.0,2.0,18.2,0.51,0.09,0.09,0.5,11.3,0.0,0.0,0.0,1.2,1.2,0.11,-0.2,-0.2,https://fbref.com/en/players/29d8ad3f/Pablo
+2018-2019,2019,Bordeaux,Ligue 1,Paul Baysse,FRA,DF,30,1988.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2515040a/Paul-Baysse
+2018-2019,2019,Bordeaux,Ligue 1,Samuel Kalu,NGA,FW,20,1997.0,14.2,3.0,40.0,14.0,35.0,2.81,0.98,0.08,0.21,22.8,0.0,1.0,6.0,3.4,2.6,0.07,-0.4,0.4,https://fbref.com/en/players/b8d22478/Samuel-Kalu
+2018-2019,2019,Bordeaux,Ligue 1,Sergi Palencia,ESP,DF,22,1996.0,22.1,0.0,7.0,1.0,14.3,0.32,0.05,0.0,0.0,25.2,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/19f8e480/Sergi-Palencia
+2018-2019,2019,Bordeaux,Ligue 1,Till Cissokho,FRA,DF,18,2000.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e8b5ad37/Till-Cissokho
+2018-2019,2019,Bordeaux,Ligue 1,Toma Bašić,CRO,MF,21,1996.0,14.8,2.0,20.0,7.0,35.0,1.35,0.47,0.1,0.29,25.7,0.0,0.0,5.0,1.2,1.2,0.06,0.8,0.8,https://fbref.com/en/players/80556f08/Toma-Basic
+2018-2019,2019,Bordeaux,Ligue 1,Valentín Vada,ARG,MF,22,1996.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dcf7cf44/Valentin-Vada
+2018-2019,2019,Bordeaux,Ligue 1,Vukašin Jovanović,SRB,DF,22,1996.0,15.3,0.0,1.0,1.0,100.0,0.07,0.07,0.0,0.0,7.7,0.0,0.0,0.0,0.2,0.2,0.24,-0.2,-0.2,https://fbref.com/en/players/0eb03d5b/Vukasin-Jovanovic
+2018-2019,2019,Bordeaux,Ligue 1,Yacine Adli,FRA,MF,18,2000.0,2.4,0.0,1.0,0.0,0.0,0.42,0.0,0.0,,46.4,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/26777636/Yacine-Adli
+2018-2019,2019,Bordeaux,Ligue 1,Yann Karamoh,FRA,FW,20,1998.0,13.6,3.0,36.0,11.0,30.6,2.65,0.81,0.08,0.27,18.9,0.0,0.0,1.0,4.3,4.3,0.12,-1.3,-1.3,https://fbref.com/en/players/8b66d9cc/Yann-Karamoh
+2018-2019,2019,Bordeaux,Ligue 1,Yassine Benrahou,FRA,"MF,FW",19,1999.0,2.0,0.0,6.0,4.0,66.7,3.05,2.03,0.0,0.0,21.0,0.0,0.0,2.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/fbf76716/Yassine-Benrahou
+2018-2019,2019,Bordeaux,Ligue 1,Younousse Sankharé,SEN,MF,28,1989.0,16.4,1.0,17.0,3.0,17.6,1.04,0.18,0.06,0.33,17.3,0.0,0.0,0.0,2.0,2.0,0.12,-1.0,-1.0,https://fbref.com/en/players/c650629d/Younousse-Sankhare
+2018-2019,2019,Bordeaux,Ligue 1,Youssouf Sabaly,SEN,DF,25,1993.0,21.2,0.0,12.0,3.0,25.0,0.57,0.14,0.0,0.0,19.7,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/fbbb9269/Youssouf-Sabaly
+2018-2019,2019,Bordeaux,Ligue 1,Zaydou Youssouf,FRA,"MF,FW",19,1999.0,4.7,0.0,6.0,3.0,50.0,1.28,0.64,0.0,0.0,20.9,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/e2f9bb5f/Zaydou-Youssouf
+2018-2019,2019,Caen,Ligue 1,Adama Mbengue,SEN,DF,24,1993.0,8.2,0.0,9.0,1.0,11.1,1.1,0.12,0.0,0.0,40.0,0.0,0.0,0.0,0.2,0.2,0.02,-0.2,-0.2,https://fbref.com/en/players/b931d9d1/Adama-Mbengue
+2018-2019,2019,Caen,Ligue 1,Alexander Djiku,GHA,DF,23,1994.0,30.6,1.0,7.0,1.0,14.3,0.23,0.03,0.14,1.0,11.1,0.0,0.0,0.0,1.2,1.2,0.17,-0.2,-0.2,https://fbref.com/en/players/43e7a164/Alexander-Djiku
+2018-2019,2019,Caen,Ligue 1,Aly Ndom,FRA,MF,22,1996.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/df819670/Aly-Ndom
+2018-2019,2019,Caen,Ligue 1,Baissama Sankoh,GUI,"MF,FW",26,1992.0,7.2,0.0,4.0,0.0,0.0,0.55,0.0,0.0,,16.8,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/a8b4a643/Baissama-Sankoh
+2018-2019,2019,Caen,Ligue 1,Brice Samba,CGO,GK,24,1994.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/60d90c55/Brice-Samba
+2018-2019,2019,Caen,Ligue 1,Casimir Ninga,CHA,"FW,MF",25,1993.0,27.4,6.0,52.0,17.0,32.7,1.9,0.62,0.1,0.29,18.1,1.0,1.0,0.0,5.6,4.8,0.09,0.4,0.2,https://fbref.com/en/players/91f2da4c/Casimir-Ninga
+2018-2019,2019,Caen,Ligue 1,Claudio Beauvue,GLP,"FW,MF",30,1988.0,16.7,3.0,39.0,13.0,33.3,2.34,0.78,0.05,0.15,16.5,1.0,1.0,0.0,4.7,3.9,0.1,-1.7,-1.9,https://fbref.com/en/players/8ca253a3/Claudio-Beauvue
+2018-2019,2019,Caen,Ligue 1,Emmanuel Imorou,BEN,DF,29,1988.0,12.4,0.0,3.0,1.0,33.3,0.24,0.08,0.0,0.0,31.0,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/3e87d087/Emmanuel-Imorou
+2018-2019,2019,Caen,Ligue 1,Enzo Crivelli,FRA,FW,23,1995.0,25.1,6.0,21.0,10.0,47.6,0.84,0.4,0.29,0.6,11.3,0.0,0.0,0.0,5.1,5.1,0.24,0.9,0.9,https://fbref.com/en/players/06f33dc8/Enzo-Crivelli
+2018-2019,2019,Caen,Ligue 1,Evens Joseph,FRA,"MF,FW",19,1999.0,3.8,0.0,3.0,1.0,33.3,0.79,0.26,0.0,0.0,16.7,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/acde3581/Evens-Joseph
+2018-2019,2019,Caen,Ligue 1,Fayçal Fajr,MAR,MF,29,1988.0,36.0,5.0,49.0,14.0,28.6,1.36,0.39,0.08,0.29,27.1,1.0,1.0,16.0,3.2,2.4,0.05,1.8,1.6,https://fbref.com/en/players/79135368/Faycal-Fajr
+2018-2019,2019,Caen,Ligue 1,Frederic Guilbert,FRA,DF,23,1994.0,32.4,1.0,11.0,1.0,9.1,0.34,0.03,0.09,1.0,26.0,0.0,0.0,0.0,0.3,0.3,0.03,0.7,0.7,https://fbref.com/en/players/5d8d7454/Frederic-Guilbert
+2018-2019,2019,Caen,Ligue 1,Herman Moussaki,FRA,"MF,FW",19,1999.0,2.3,0.0,3.0,0.0,0.0,1.32,0.0,0.0,,13.1,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/63a10528/Herman-Moussaki
+2018-2019,2019,Caen,Ligue 1,Ismaël Diomandé,CIV,"MF,DF",25,1992.0,14.4,0.0,9.0,0.0,0.0,0.63,0.0,0.0,,32.6,0.0,0.0,0.0,0.2,0.2,0.02,-0.2,-0.2,https://fbref.com/en/players/10650926/Ismael-Diomande
+2018-2019,2019,Caen,Ligue 1,Jessy Deminguet,FRA,MF,20,1998.0,14.1,0.0,7.0,1.0,14.3,0.5,0.07,0.0,0.0,25.0,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/a6138e4a/Jessy-Deminguet
+2018-2019,2019,Caen,Ligue 1,Jonathan Gradit,FRA,DF,25,1992.0,22.3,0.0,2.0,0.0,0.0,0.09,0.0,0.0,,28.3,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/06c48679/Jonathan-Gradit
+2018-2019,2019,Caen,Ligue 1,Malik Tchokounté,FRA,"FW,MF",29,1988.0,16.4,0.0,22.0,6.0,27.3,1.34,0.37,0.0,0.0,12.7,0.0,0.0,0.0,1.8,1.8,0.08,-1.8,-1.8,https://fbref.com/en/players/ed0c3318/Malik-Tchokounte
+2018-2019,2019,Caen,Ligue 1,Paul Baysse,FRA,DF,30,1988.0,19.9,0.0,9.0,3.0,33.3,0.45,0.15,0.0,0.0,13.1,0.0,0.0,0.0,0.8,0.8,0.09,-0.8,-0.8,https://fbref.com/en/players/2515040a/Paul-Baysse
+2018-2019,2019,Caen,Ligue 1,Prince Oniangué,CGO,MF,29,1988.0,26.0,2.0,23.0,5.0,21.7,0.88,0.19,0.09,0.4,14.5,0.0,0.0,0.0,3.6,3.6,0.16,-1.6,-1.6,https://fbref.com/en/players/9e27e5de/Prince-Oniangue
+2018-2019,2019,Caen,Ligue 1,Romain Genevois,HAI,DF,30,1987.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1040e783/Romain-Genevois
+2018-2019,2019,Caen,Ligue 1,Saîf-Eddine Khaoui,TUN,"MF,FW",23,1995.0,15.0,3.0,26.0,11.0,42.3,1.73,0.73,0.12,0.27,21.9,0.0,0.0,0.0,1.7,1.7,0.07,1.3,1.3,https://fbref.com/en/players/796b1c41/Saif-Eddine-Khaoui
+2018-2019,2019,Caen,Ligue 1,Stef Peeters,BEL,MF,26,1992.0,4.5,0.0,5.0,0.0,0.0,1.11,0.0,0.0,,23.9,0.0,0.0,1.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/2f8f43f3/Stef-Peeters
+2018-2019,2019,Caen,Ligue 1,Timo Stavitski,FIN,"MF,FW",19,1999.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6fb7edd3/Timo-Stavitski
+2018-2019,2019,Caen,Ligue 1,Yacine Bammou,MAR,"FW,MF",26,1991.0,10.3,2.0,16.0,4.0,25.0,1.56,0.39,0.06,0.25,23.5,1.0,1.0,0.0,1.4,0.6,0.04,0.6,0.4,https://fbref.com/en/players/a1d04509/Yacine-Bammou
+2018-2019,2019,Caen,Ligue 1,Younn Zahary,COM,DF,19,1998.0,8.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/28129034/Younn-Zahary
+2018-2019,2019,Caen,Ligue 1,Yoël Armougom,FRA,DF,20,1998.0,20.6,0.0,11.0,1.0,9.1,0.53,0.05,0.0,0.0,29.9,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/9dd5da03/Yoel-Armougom
+2018-2019,2019,Dijon,Ligue 1,Arnold Bouka Moutou,CGO,"DF,FW",29,1988.0,0.7,0.0,1.0,0.0,0.0,1.36,0.0,0.0,,33.8,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/f3085377/Arnold-Bouka-Moutou
+2018-2019,2019,Dijon,Ligue 1,Benjamin Jeannot,FRA,"FW,MF",26,1992.0,16.0,2.0,45.0,12.0,26.7,2.82,0.75,0.04,0.17,18.2,0.0,0.0,0.0,3.5,3.5,0.08,-1.5,-1.5,https://fbref.com/en/players/2e52206e/Benjamin-Jeannot
+2018-2019,2019,Dijon,Ligue 1,Bobby Allain,FRA,GK,26,1991.0,13.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8870154f/Bobby-Allain
+2018-2019,2019,Dijon,Ligue 1,Cédric Yamberé,CTA,DF,27,1990.0,31.2,0.0,22.0,4.0,18.2,0.71,0.13,0.0,0.0,13.6,0.0,0.0,0.0,2.3,2.3,0.1,-2.3,-2.3,https://fbref.com/en/players/1c344204/Cedric-Yambere
+2018-2019,2019,Dijon,Ligue 1,Enzo Loiodice,FRA,MF,17,2000.0,9.4,0.0,5.0,2.0,40.0,0.53,0.21,0.0,0.0,27.5,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/6bca20fe/Enzo-Loiodice
+2018-2019,2019,Dijon,Ligue 1,Florent Balmont,FRA,MF,38,1980.0,12.0,0.0,5.0,0.0,0.0,0.42,0.0,0.0,,32.3,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/4e7bfc23/Florent-Balmont
+2018-2019,2019,Dijon,Ligue 1,Fouad Chafik,MAR,DF,31,1986.0,20.5,0.0,9.0,3.0,33.3,0.44,0.15,0.0,0.0,24.2,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/edd1466a/Fouad-Chafik
+2018-2019,2019,Dijon,Ligue 1,Frédéric Sammaritano,FRA,"FW,MF",32,1986.0,6.0,0.0,10.0,5.0,50.0,1.67,0.84,0.0,0.0,17.9,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/8802c1d5/Frederic-Sammaritano
+2018-2019,2019,Dijon,Ligue 1,Jordan Marié,FRA,MF,26,1991.0,20.0,1.0,15.0,7.0,46.7,0.75,0.35,0.07,0.14,24.3,0.0,0.0,0.0,1.1,1.1,0.07,-0.1,-0.1,https://fbref.com/en/players/0d2158d5/Jordan-Marie
+2018-2019,2019,Dijon,Ligue 1,Jules Keita,GUI,"FW,MF",20,1998.0,5.1,2.0,16.0,4.0,25.0,3.16,0.79,0.13,0.5,17.2,0.0,0.0,0.0,2.1,2.1,0.13,-0.1,-0.1,https://fbref.com/en/players/8c955557/Jules-Keita
+2018-2019,2019,Dijon,Ligue 1,Júlio Tavares,CPV,FW,29,1988.0,31.2,5.0,59.0,19.0,32.2,1.89,0.61,0.07,0.21,13.7,1.0,1.0,0.0,9.5,8.7,0.15,-4.5,-4.7,https://fbref.com/en/players/d520120b/Julio-Tavares
+2018-2019,2019,Dijon,Ligue 1,Kwon Chang-hoon,KOR,"FW,MF",24,1994.0,10.4,2.0,20.0,6.0,30.0,1.92,0.58,0.1,0.33,17.7,0.0,0.0,1.0,1.7,1.7,0.09,0.3,0.3,https://fbref.com/en/players/7961f7aa/Kwon-Chang-hoon
+2018-2019,2019,Dijon,Ligue 1,Laurent Ciman,BEL,DF,32,1985.0,8.0,0.0,9.0,2.0,22.2,1.13,0.25,0.0,0.0,22.5,0.0,0.0,2.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/5113d9a7/Laurent-Ciman
+2018-2019,2019,Dijon,Ligue 1,Mehdi Abeid,ALG,MF,25,1992.0,22.5,3.0,36.0,10.0,27.8,1.6,0.44,0.06,0.2,24.9,1.0,1.0,0.0,2.9,2.1,0.06,0.1,-0.1,https://fbref.com/en/players/a4c3f7af/Mehdi-Abeid
+2018-2019,2019,Dijon,Ligue 1,Mickaël Alphonse,GLP,DF,29,1989.0,6.3,1.0,3.0,1.0,33.3,0.47,0.16,0.33,1.0,24.7,0.0,0.0,0.0,0.3,0.3,0.1,0.7,0.7,https://fbref.com/en/players/0a63446f/Mickael-Alphonse
+2018-2019,2019,Dijon,Ligue 1,Nayef Aguerd,MAR,DF,22,1996.0,11.7,3.0,10.0,4.0,40.0,0.86,0.34,0.3,0.75,14.0,0.0,0.0,0.0,1.5,1.5,0.15,1.5,1.5,https://fbref.com/en/players/288e1e13/Nayef-Aguerd
+2018-2019,2019,Dijon,Ligue 1,Naïm Sliti,TUN,"MF,FW",26,1992.0,25.4,3.0,62.0,19.0,30.6,2.44,0.75,0.03,0.11,24.5,1.0,1.0,19.0,5.2,4.4,0.07,-2.2,-2.4,https://fbref.com/en/players/2e0367a6/Naim-Sliti
+2018-2019,2019,Dijon,Ligue 1,Oussama Haddadi,TUN,DF,26,1992.0,29.7,2.0,10.0,4.0,40.0,0.34,0.13,0.2,0.5,19.4,0.0,0.0,0.0,0.6,0.6,0.06,1.4,1.4,https://fbref.com/en/players/ec400194/Oussama-Haddadi
+2018-2019,2019,Dijon,Ligue 1,Romain Amalfitano,FRA,"MF,FW",28,1989.0,28.0,0.0,19.0,4.0,21.1,0.68,0.14,0.0,0.0,25.9,0.0,0.0,0.0,0.7,0.7,0.03,-0.7,-0.7,https://fbref.com/en/players/d7bf3d19/Romain-Amalfitano
+2018-2019,2019,Dijon,Ligue 1,Rúnar Alex Rúnarsson,ISL,GK,23,1995.0,25.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8fa8f8d2/Runar-Alex-Runarsson
+2018-2019,2019,Dijon,Ligue 1,Senou Coulibaly,MLI,DF,23,1994.0,4.6,1.0,2.0,1.0,50.0,0.44,0.22,0.5,1.0,10.7,0.0,0.0,0.0,0.2,0.2,0.11,0.8,0.8,https://fbref.com/en/players/67b7357e/Senou-Coulibaly
+2018-2019,2019,Dijon,Ligue 1,Sory Kaba,GUI,"FW,MF",23,1995.0,2.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d29202c2/Sory-Kaba
+2018-2019,2019,Dijon,Ligue 1,Valentin Rosier,FRA,"DF,MF",21,1996.0,16.2,0.0,14.0,3.0,21.4,0.86,0.18,0.0,0.0,23.4,0.0,0.0,0.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/9b6d9b53/Valentin-Rosier
+2018-2019,2019,Dijon,Ligue 1,Wesley Lautoa,NCL,"DF,MF",30,1987.0,33.6,0.0,14.0,2.0,14.3,0.42,0.06,0.0,0.0,16.7,0.0,0.0,0.0,0.8,0.8,0.06,-0.8,-0.8,https://fbref.com/en/players/6e5b5a45/Wesley-Lautoa
+2018-2019,2019,Dijon,Ligue 1,Wesley Saïd,FRA,"FW,MF",23,1995.0,25.0,4.0,58.0,25.0,43.1,2.32,1.0,0.07,0.16,18.9,0.0,1.0,2.0,5.1,4.3,0.07,-1.1,-0.3,https://fbref.com/en/players/90fcf472/Wesley-Said
+2018-2019,2019,Dijon,Ligue 1,Yoann Gourcuff,FRA,"MF,FW",32,1986.0,1.5,0.0,7.0,1.0,14.3,4.7,0.67,0.0,0.0,19.8,0.0,0.0,1.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/3acddfdd/Yoann-Gourcuff
+2018-2019,2019,Guingamp,Ligue 1,Alexandre Mendy,GNB,FW,24,1994.0,8.5,3.0,22.0,7.0,31.8,2.58,0.82,0.14,0.43,13.2,0.0,0.0,0.0,3.0,3.0,0.13,0.0,0.0,https://fbref.com/en/players/e067808c/Alexandre-Mendy
+2018-2019,2019,Guingamp,Ligue 1,Cheick Traoré,MLI,DF,23,1995.0,16.8,0.0,8.0,2.0,25.0,0.48,0.12,0.0,0.0,22.8,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/bfcef334/Cheick-Traore
+2018-2019,2019,Guingamp,Ligue 1,Christophe Kerbrat,FRA,DF,31,1986.0,23.3,0.0,2.0,0.0,0.0,0.09,0.0,0.0,,10.3,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/0515a4cb/Christophe-Kerbrat
+2018-2019,2019,Guingamp,Ligue 1,Didier Ibrahim Ndong,GAB,MF,24,1994.0,8.3,0.0,3.0,1.0,33.3,0.36,0.12,0.0,0.0,27.2,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/885b7aa7/Didier-Ibrahim-Ndong
+2018-2019,2019,Guingamp,Ligue 1,Djégui Koita,FRA,DF,18,1999.0,1.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b1adaefa/Djegui-Koita
+2018-2019,2019,Guingamp,Ligue 1,Franck Tabanou,FRA,DF,29,1989.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/15e1afd5/Franck-Tabanou
+2018-2019,2019,Guingamp,Ligue 1,Félix Eboa Eboa,CMR,DF,21,1997.0,27.0,3.0,12.0,5.0,41.7,0.45,0.19,0.25,0.6,9.2,0.0,0.0,0.0,1.7,1.7,0.15,1.3,1.3,https://fbref.com/en/players/167d5018/Felix-Eboa-Eboa
+2018-2019,2019,Guingamp,Ligue 1,Guessouma Fofana,MTN,MF,25,1992.0,5.3,0.0,6.0,0.0,0.0,1.13,0.0,0.0,,18.8,0.0,0.0,0.0,0.8,0.8,0.13,-0.8,-0.8,https://fbref.com/en/players/9dafff2a/Guessouma-Fofana
+2018-2019,2019,Guingamp,Ligue 1,Johan Larsson,SWE,DF,28,1990.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fe006f82/Johan-Larsson
+2018-2019,2019,Guingamp,Ligue 1,Jordan Ikoko,COD,DF,24,1994.0,19.0,0.0,4.0,1.0,25.0,0.21,0.05,0.0,0.0,19.3,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/8ff4872e/Jordan-Ikoko
+2018-2019,2019,Guingamp,Ligue 1,Jérémy Sorbon,FRA,DF,34,1983.0,29.4,1.0,6.0,1.0,16.7,0.2,0.03,0.17,1.0,8.5,0.0,0.0,0.0,0.9,0.9,0.16,0.1,0.1,https://fbref.com/en/players/7768df30/Jeremy-Sorbon
+2018-2019,2019,Guingamp,Ligue 1,Karl-Johan Johnsson,SWE,GK,28,1990.0,17.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a56bd2ee/Karl-Johan-Johnsson
+2018-2019,2019,Guingamp,Ligue 1,Lebogang Phiri,RSA,MF,23,1994.0,21.4,0.0,12.0,3.0,25.0,0.56,0.14,0.0,0.0,25.6,0.0,0.0,0.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/b6dac747/Lebogang-Phiri
+2018-2019,2019,Guingamp,Ligue 1,Louis Carnot,FRA,MF,17,2001.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2384dbed/Louis-Carnot
+2018-2019,2019,Guingamp,Ligue 1,Lucas Deaux,FRA,MF,29,1988.0,13.2,3.0,18.0,7.0,38.9,1.36,0.53,0.17,0.43,19.8,0.0,0.0,0.0,1.9,1.9,0.11,1.1,1.1,https://fbref.com/en/players/44f8c299/Lucas-Deaux
+2018-2019,2019,Guingamp,Ligue 1,Ludovic Blas,FRA,"MF,FW",20,1997.0,26.4,1.0,41.0,8.0,19.5,1.56,0.3,0.0,0.0,23.2,1.0,1.0,0.0,3.3,2.5,0.06,-2.3,-2.5,https://fbref.com/en/players/6191093d/Ludovic-Blas
+2018-2019,2019,Guingamp,Ligue 1,Marc-Aurèle Caillard,FRA,GK,24,1994.0,21.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5ee6e943/Marc-Aurele-Caillard
+2018-2019,2019,Guingamp,Ligue 1,Marcus Coco,FRA,"FW,MF",22,1996.0,20.4,1.0,26.0,7.0,26.9,1.27,0.34,0.04,0.14,18.0,0.0,0.0,0.0,2.8,2.8,0.11,-1.8,-1.8,https://fbref.com/en/players/3010aefb/Marcus-Coco
+2018-2019,2019,Guingamp,Ligue 1,Marcus Thuram,FRA,"FW,MF",20,1997.0,28.6,9.0,57.0,18.0,31.6,2.0,0.63,0.09,0.28,15.1,4.0,5.0,0.0,10.0,6.0,0.11,-1.0,-1.0,https://fbref.com/en/players/6f8cd6d0/Marcus-Thuram
+2018-2019,2019,Guingamp,Ligue 1,Matthias Phaeton,GLP,"FW,MF",18,2000.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/42c8ede1/Matthias-Phaeton
+2018-2019,2019,Guingamp,Ligue 1,Mehdi Merghem,FRA,"FW,MF",21,1997.0,8.0,0.0,24.0,4.0,16.7,3.0,0.5,0.0,0.0,26.0,0.0,0.0,1.0,1.6,1.6,0.07,-1.6,-1.6,https://fbref.com/en/players/49000148/Mehdi-Merghem
+2018-2019,2019,Guingamp,Ligue 1,Nathaël Julan,FRA,"FW,MF",22,1996.0,4.8,0.0,15.0,6.0,40.0,3.11,1.24,0.0,0.0,14.4,0.0,0.0,0.0,1.9,1.9,0.12,-1.9,-1.9,https://fbref.com/en/players/39901146/Nathael-Julan
+2018-2019,2019,Guingamp,Ligue 1,Nicolas Benezet,FRA,"MF,FW",27,1991.0,18.5,3.0,28.0,8.0,28.6,1.51,0.43,0.11,0.38,15.9,0.0,0.0,3.0,3.1,3.1,0.11,-0.1,-0.1,https://fbref.com/en/players/30395d3b/Nicolas-Benezet
+2018-2019,2019,Guingamp,Ligue 1,Nolan Roux,FRA,FW,30,1988.0,17.1,2.0,38.0,9.0,23.7,2.23,0.53,0.05,0.22,15.9,0.0,0.0,0.0,4.6,4.6,0.12,-2.6,-2.6,https://fbref.com/en/players/3071a619/Nolan-Roux
+2018-2019,2019,Guingamp,Ligue 1,Papy Djilobodji,SEN,DF,29,1988.0,1.9,0.0,2.0,0.0,0.0,1.03,0.0,0.0,,17.6,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/083525e5/Papy-Djilobodji
+2018-2019,2019,Guingamp,Ligue 1,Pedro Rebocho,POR,DF,23,1995.0,36.0,0.0,18.0,5.0,27.8,0.5,0.14,0.0,0.0,23.9,0.0,0.0,4.0,0.8,0.8,0.04,-0.8,-0.8,https://fbref.com/en/players/276cce2e/Pedro-Rebocho
+2018-2019,2019,Guingamp,Ligue 1,Ronny Rodelin,FRA,"MF,FW",28,1989.0,8.8,0.0,27.0,7.0,25.9,3.08,0.8,0.0,0.0,22.1,0.0,0.0,4.0,1.6,1.6,0.06,-1.6,-1.6,https://fbref.com/en/players/1f8c7aa9/Ronny-Rodelin
+2018-2019,2019,Guingamp,Ligue 1,Yannis Salibur,FRA,MF,27,1991.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bb4a42be/Yannis-Salibur
+2018-2019,2019,Guingamp,Ligue 1,Yeni Ngbakoto,COD,"MF,FW",26,1992.0,6.3,1.0,18.0,7.0,38.9,2.86,1.11,0.06,0.14,17.8,0.0,0.0,4.0,1.6,1.6,0.09,-0.6,-0.6,https://fbref.com/en/players/813aae2f/Yeni-Ngbakoto
+2018-2019,2019,Guingamp,Ligue 1,Étienne Didot,FRA,MF,35,1983.0,23.4,1.0,24.0,2.0,8.3,1.03,0.09,0.04,0.5,26.9,0.0,0.0,1.0,0.8,0.8,0.03,0.2,0.2,https://fbref.com/en/players/d2aa8ac0/Etienne-Didot
+2018-2019,2019,Lille,Ligue 1,Adama Soumaoro,FRA,DF,26,1992.0,19.1,0.0,6.0,0.0,0.0,0.31,0.0,0.0,,11.8,0.0,0.0,0.0,0.5,0.5,0.09,-0.5,-0.5,https://fbref.com/en/players/7b075c75/Adama-Soumaoro
+2018-2019,2019,Lille,Ligue 1,Arton Zekaj,KVX,FW,18,2000.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0bd57eb0/Arton-Zekaj
+2018-2019,2019,Lille,Ligue 1,Boubakary Soumaré,FRA,MF,19,1999.0,6.3,1.0,3.0,1.0,33.3,0.48,0.16,0.33,1.0,16.2,0.0,0.0,0.0,0.4,0.4,0.15,0.6,0.6,https://fbref.com/en/players/ae59b359/Boubakary-Soumare
+2018-2019,2019,Lille,Ligue 1,Edgar Ié,POR,DF,24,1994.0,2.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3767b3b7/Edgar-Ie
+2018-2019,2019,Lille,Ligue 1,Fodé Ballo-Touré,SEN,DF,21,1997.0,17.7,0.0,4.0,2.0,50.0,0.23,0.11,0.0,0.0,20.2,0.0,0.0,0.0,0.4,0.4,0.1,-0.4,-0.4,https://fbref.com/en/players/f449640d/Fode-Ballo-Toure
+2018-2019,2019,Lille,Ligue 1,Gabriel Dos Santos,BRA,DF,20,1997.0,11.8,1.0,10.0,3.0,30.0,0.84,0.25,0.1,0.33,16.4,0.0,0.0,1.0,0.8,0.8,0.08,0.2,0.2,https://fbref.com/en/players/67ac5bb8/Gabriel-Dos-Santos
+2018-2019,2019,Lille,Ligue 1,Jonathan Bamba,FRA,"FW,MF",22,1996.0,33.4,13.0,66.0,27.0,40.9,1.98,0.81,0.18,0.44,20.1,1.0,1.0,1.0,8.4,7.6,0.12,4.6,4.4,https://fbref.com/en/players/b2bd0f6c/Jonathan-Bamba
+2018-2019,2019,Lille,Ligue 1,Jonathan Ikone,FRA,"MF,FW",20,1998.0,31.1,3.0,51.0,17.0,33.3,1.64,0.55,0.06,0.18,19.9,0.0,0.0,5.0,5.1,5.1,0.1,-2.1,-2.1,https://fbref.com/en/players/42eaa028/Jonathan-Ikone
+2018-2019,2019,Lille,Ligue 1,José Fonte,POR,DF,34,1983.0,34.6,3.0,34.0,12.0,35.3,0.98,0.35,0.09,0.25,11.3,0.0,0.0,0.0,4.6,4.6,0.14,-1.6,-1.6,https://fbref.com/en/players/90f87966/Jose-Fonte
+2018-2019,2019,Lille,Ligue 1,Jérémy Pied,FRA,DF,29,1989.0,5.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a634b9d2/Jeremy-Pied
+2018-2019,2019,Lille,Ligue 1,Kouadio-Yves Dabila,CIV,DF,21,1997.0,8.7,0.0,2.0,0.0,0.0,0.23,0.0,0.0,,12.3,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/3067cbef/Kouadio-Yves-Dabila
+2018-2019,2019,Lille,Ligue 1,Lebo Mothiba,RSA,FW,22,1996.0,2.8,1.0,1.0,1.0,100.0,0.36,0.36,1.0,1.0,13.8,0.0,0.0,0.0,0.1,0.1,0.07,0.9,0.9,https://fbref.com/en/players/3eaf8817/Lebo-Mothiba
+2018-2019,2019,Lille,Ligue 1,Loïc Rémy,FRA,FW,31,1987.0,13.4,7.0,32.0,14.0,43.8,2.39,1.05,0.19,0.43,15.2,1.0,2.0,1.0,6.4,4.9,0.15,0.6,1.1,https://fbref.com/en/players/5c2da10f/Loic-Remy
+2018-2019,2019,Lille,Ligue 1,Luiz Araújo,BRA,"FW,MF",22,1996.0,8.7,3.0,24.0,7.0,29.2,2.77,0.81,0.13,0.43,24.1,0.0,0.0,2.0,2.1,2.1,0.09,0.9,0.9,https://fbref.com/en/players/fa18c72e/Luiz-Araujo
+2018-2019,2019,Lille,Ligue 1,Mike Maignan,FRA,GK,23,1995.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fcb38f57/Mike-Maignan
+2018-2019,2019,Lille,Ligue 1,Nicolas Pépé,CIV,"FW,MF",23,1995.0,36.9,22.0,108.0,51.0,47.2,2.92,1.38,0.12,0.25,20.3,9.0,10.0,9.0,21.1,13.3,0.12,0.9,-0.3,https://fbref.com/en/players/57e3f0c7/Nicolas-Pepe
+2018-2019,2019,Lille,Ligue 1,Rafael Leão,POR,FW,19,1999.0,14.3,8.0,37.0,20.0,54.1,2.59,1.4,0.22,0.4,14.7,0.0,0.0,0.0,4.3,4.3,0.12,3.7,3.7,https://fbref.com/en/players/20730eae/Rafael-Leao
+2018-2019,2019,Lille,Ligue 1,Reinildo Mandava,MOZ,DF,24,1994.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c20bdcd7/Reinildo-Mandava
+2018-2019,2019,Lille,Ligue 1,Rui Fonte,POR,"FW,MF",28,1990.0,7.0,1.0,13.0,4.0,30.8,1.87,0.57,0.08,0.25,17.6,0.0,0.0,0.0,0.6,0.6,0.05,0.4,0.4,https://fbref.com/en/players/6ff8ef56/Rui-Fonte
+2018-2019,2019,Lille,Ligue 1,Thiago Maia,BRA,MF,21,1997.0,11.3,0.0,2.0,1.0,50.0,0.18,0.09,0.0,0.0,6.2,0.0,0.0,0.0,0.7,0.5,0.26,-0.7,-0.5,https://fbref.com/en/players/91e58f66/Thiago-Maia
+2018-2019,2019,Lille,Ligue 1,Thiago Mendes,BRA,MF,26,1992.0,34.2,0.0,32.0,4.0,12.5,0.94,0.12,0.0,0.0,27.5,0.0,0.0,5.0,1.5,1.5,0.05,-1.5,-1.5,https://fbref.com/en/players/c6e5d20f/Thiago-Mendes
+2018-2019,2019,Lille,Ligue 1,Xeka,POR,MF,23,1994.0,25.1,2.0,34.0,11.0,32.4,1.35,0.44,0.06,0.18,23.2,0.0,0.0,1.0,1.7,1.7,0.05,0.3,0.3,https://fbref.com/en/players/f3600c02/Xeka
+2018-2019,2019,Lille,Ligue 1,Yassine Benzia,ALG,MF,23,1994.0,1.8,0.0,6.0,1.0,16.7,3.38,0.56,0.0,0.0,25.0,0.0,0.0,1.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/6fbde63a/Yassine-Benzia
+2018-2019,2019,Lille,Ligue 1,Youssouf Koné,MLI,DF,23,1995.0,19.0,0.0,5.0,0.0,0.0,0.26,0.0,0.0,,29.2,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/e6eadfb8/Youssouf-Kone
+2018-2019,2019,Lille,Ligue 1,Zeki Çelik,TUR,DF,21,1997.0,33.0,1.0,15.0,4.0,26.7,0.45,0.12,0.07,0.25,19.6,0.0,0.0,0.0,1.1,1.1,0.08,-0.1,-0.1,https://fbref.com/en/players/31a62dc7/Zeki-Celik
+2018-2019,2019,Lyon,Ligue 1,Anthony Lopes,POR,GK,27,1990.0,34.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f00de885/Anthony-Lopes
+2018-2019,2019,Lyon,Ligue 1,Bertrand Traoré,BFA,FW,22,1995.0,23.5,7.0,66.0,28.0,42.4,2.81,1.19,0.11,0.25,17.2,0.0,0.0,2.0,6.0,6.0,0.09,1.0,1.0,https://fbref.com/en/players/c47541e0/Bertrand-Traore
+2018-2019,2019,Lyon,Ligue 1,Ferland Mendy,FRA,DF,23,1995.0,28.1,2.0,23.0,7.0,30.4,0.82,0.25,0.09,0.29,21.9,0.0,0.0,0.0,0.9,0.9,0.04,1.1,1.1,https://fbref.com/en/players/3cefcaef/Ferland-Mendy
+2018-2019,2019,Lyon,Ligue 1,Fernando Marçal,BRA,DF,29,1989.0,9.8,0.0,5.0,1.0,20.0,0.51,0.1,0.0,0.0,26.0,0.0,0.0,1.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/9ae9eaea/Fernando-Marcal
+2018-2019,2019,Lyon,Ligue 1,Houssem Aouar,FRA,MF,20,1998.0,34.0,7.0,71.0,22.0,31.0,2.09,0.65,0.1,0.32,17.8,0.0,0.0,1.0,6.8,6.8,0.1,0.2,0.2,https://fbref.com/en/players/a5db0bec/Houssem-Aouar
+2018-2019,2019,Lyon,Ligue 1,Jason Denayer,BEL,DF,23,1995.0,30.6,2.0,15.0,6.0,40.0,0.49,0.2,0.13,0.33,11.6,0.0,0.0,0.0,1.7,1.7,0.11,0.3,0.3,https://fbref.com/en/players/47af88b8/Jason-Denayer
+2018-2019,2019,Lyon,Ligue 1,Jordan Ferri,FRA,MF,26,1992.0,1.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/375622c5/Jordan-Ferri
+2018-2019,2019,Lyon,Ligue 1,Jérémy Morel,MAD,DF,34,1984.0,11.8,0.0,3.0,0.0,0.0,0.25,0.0,0.0,,28.7,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/e97150c0/Jeremy-Morel
+2018-2019,2019,Lyon,Ligue 1,Kenny Tete,NED,DF,22,1995.0,11.6,0.0,8.0,2.0,25.0,0.69,0.17,0.0,0.0,18.7,0.0,0.0,0.0,0.7,0.7,0.09,-0.7,-0.7,https://fbref.com/en/players/77d7c96f/Kenny-Tete
+2018-2019,2019,Lyon,Ligue 1,Lenny Pintor,FRA,FW,17,2000.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6453830e/Lenny-Pintor
+2018-2019,2019,Lyon,Ligue 1,Leo Dubois,FRA,DF,23,1994.0,22.7,1.0,18.0,6.0,33.3,0.79,0.26,0.06,0.17,20.3,0.0,0.0,0.0,0.9,0.9,0.05,0.1,0.1,https://fbref.com/en/players/ff0ab48c/Leo-Dubois
+2018-2019,2019,Lyon,Ligue 1,Lucas Tousart,FRA,MF,21,1997.0,19.2,0.0,24.0,5.0,20.8,1.25,0.26,0.0,0.0,23.9,0.0,0.0,0.0,0.9,0.9,0.04,-0.9,-0.9,https://fbref.com/en/players/71ec39ef/Lucas-Tousart
+2018-2019,2019,Lyon,Ligue 1,Marcelo,BRA,DF,31,1987.0,32.0,0.0,25.0,4.0,16.0,0.78,0.13,0.0,0.0,10.3,0.0,0.0,0.0,2.3,2.3,0.09,-2.3,-2.3,https://fbref.com/en/players/e3d0b0c4/Marcelo
+2018-2019,2019,Lyon,Ligue 1,Mariano,DOM,FW,24,1993.0,1.6,0.0,3.0,0.0,0.0,1.89,0.0,0.0,,14.7,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/5c4dc0ff/Mariano
+2018-2019,2019,Lyon,Ligue 1,Martin Terrier,FRA,FW,21,1997.0,16.5,9.0,36.0,16.0,44.4,2.18,0.97,0.25,0.56,15.2,0.0,0.0,0.0,4.1,4.1,0.11,4.9,4.9,https://fbref.com/en/players/5148dcc5/Martin-Terrier
+2018-2019,2019,Lyon,Ligue 1,Mathieu Gorgelin,FRA,GK,27,1990.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4d3e9033/Mathieu-Gorgelin
+2018-2019,2019,Lyon,Ligue 1,Maxwel Cornet,CIV,FW,21,1996.0,14.2,7.0,47.0,22.0,46.8,3.3,1.55,0.15,0.32,15.5,0.0,0.0,2.0,7.4,7.4,0.16,-0.4,-0.4,https://fbref.com/en/players/beb391dd/Maxwel-Cornet
+2018-2019,2019,Lyon,Ligue 1,Memphis,NED,"FW,MF",24,1994.0,30.4,10.0,108.0,38.0,35.2,3.55,1.25,0.09,0.26,21.3,0.0,2.0,24.0,14.3,12.7,0.12,-4.3,-2.7,https://fbref.com/en/players/8f696594/Memphis
+2018-2019,2019,Lyon,Ligue 1,Moussa Dembélé,FRA,FW,22,1996.0,22.4,15.0,88.0,37.0,42.0,3.93,1.65,0.16,0.38,12.9,1.0,2.0,1.0,17.1,15.5,0.18,-2.1,-1.5,https://fbref.com/en/players/e7986081/Moussa-Dembele
+2018-2019,2019,Lyon,Ligue 1,Nabil Fekir,FRA,MF,25,1993.0,22.1,9.0,85.0,38.0,44.7,3.85,1.72,0.06,0.13,21.6,4.0,6.0,17.0,10.2,5.5,0.07,-1.2,-0.5,https://fbref.com/en/players/bece776f/Nabil-Fekir
+2018-2019,2019,Lyon,Ligue 1,Oumar Solet,FRA,DF,18,2000.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0670ee51/Oumar-Solet
+2018-2019,2019,Lyon,Ligue 1,Pape Cheikh Diop,SEN,MF,20,1997.0,5.0,0.0,4.0,1.0,25.0,0.79,0.2,0.0,0.0,13.2,0.0,0.0,0.0,0.4,0.4,0.1,-0.4,-0.4,https://fbref.com/en/players/873ce3a2/Pape-Cheikh-Diop
+2018-2019,2019,Lyon,Ligue 1,Rafael,BRA,DF,28,1990.0,11.4,0.0,2.0,1.0,50.0,0.18,0.09,0.0,0.0,24.2,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/9a1f2e1c/Rafael
+2018-2019,2019,Lyon,Ligue 1,Tanguy Ndombele,FRA,MF,21,1996.0,29.9,1.0,31.0,7.0,22.6,1.04,0.23,0.03,0.14,21.4,0.0,0.0,0.0,1.9,1.9,0.06,-0.9,-0.9,https://fbref.com/en/players/5cdddffa/Tanguy-Ndombele
+2018-2019,2019,Lyon,Ligue 1,Yassin Fekir,FRA,FW,21,1997.0,0.1,0.0,1.0,0.0,0.0,7.5,0.0,0.0,,29.9,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/6644712a/Yassin-Fekir
+2018-2019,2019,Marseille,Ligue 1,Adil Rami,FRA,DF,32,1985.0,15.7,1.0,14.0,2.0,14.3,0.89,0.13,0.07,0.5,9.2,0.0,0.0,0.0,1.6,1.6,0.12,-0.6,-0.6,https://fbref.com/en/players/8dbff17c/Adil-Rami
+2018-2019,2019,Marseille,Ligue 1,Boubacar Kamara,FRA,DF,18,1999.0,26.8,1.0,11.0,4.0,36.4,0.41,0.15,0.09,0.25,13.6,0.0,0.0,0.0,1.0,1.0,0.09,0.0,0.0,https://fbref.com/en/players/cc77354e/Boubacar-Kamara
+2018-2019,2019,Marseille,Ligue 1,Bouna Sarr,SEN,"DF,MF",26,1992.0,24.9,1.0,19.0,2.0,10.5,0.76,0.08,0.05,0.5,20.8,0.0,0.0,0.0,1.4,1.4,0.07,-0.4,-0.4,https://fbref.com/en/players/1a4b9094/Bouna-Sarr
+2018-2019,2019,Marseille,Ligue 1,Christopher Rocchia,FRA,DF,20,1998.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/aa21406e/Christopher-Rocchia
+2018-2019,2019,Marseille,Ligue 1,Clinton N'Jie,CMR,FW,24,1993.0,4.0,3.0,7.0,5.0,71.4,1.73,1.24,0.43,0.6,16.2,0.0,0.0,0.0,1.0,1.0,0.14,2.0,2.0,https://fbref.com/en/players/77f278a0/Clinton-NJie
+2018-2019,2019,Marseille,Ligue 1,Dimitri Payet,FRA,"MF,FW",31,1987.0,21.2,4.0,37.0,12.0,32.4,1.75,0.57,0.05,0.17,24.2,2.0,3.0,7.0,5.6,3.2,0.09,-1.6,-1.2,https://fbref.com/en/players/58ae47b2/Dimitri-Payet
+2018-2019,2019,Marseille,Ligue 1,Duje Ćaleta-Car,CRO,DF,21,1996.0,17.2,0.0,9.0,4.0,44.4,0.52,0.23,0.0,0.0,14.8,0.0,0.0,0.0,0.8,0.8,0.09,-0.8,-0.8,https://fbref.com/en/players/94f8d10c/Duje-Caleta-Car
+2018-2019,2019,Marseille,Ligue 1,Florian Thauvin,FRA,"FW,MF",25,1993.0,29.0,16.0,99.0,33.0,33.3,3.41,1.14,0.14,0.42,17.0,2.0,2.0,8.0,11.3,9.8,0.1,4.7,4.2,https://fbref.com/en/players/2b9fdeea/Florian-Thauvin
+2018-2019,2019,Marseille,Ligue 1,Grégory Sertic,FRA,MF,28,1989.0,1.2,0.0,1.0,0.0,0.0,0.83,0.0,0.0,,13.5,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/c4527123/Gregory-Sertic
+2018-2019,2019,Marseille,Ligue 1,Hiroki Sakai,JPN,DF,28,1990.0,26.4,1.0,6.0,3.0,50.0,0.23,0.11,0.17,0.33,18.1,0.0,0.0,0.0,0.4,0.4,0.06,0.6,0.6,https://fbref.com/en/players/d63e2912/Hiroki-Sakai
+2018-2019,2019,Marseille,Ligue 1,Jordan Amavi,FRA,DF,24,1994.0,24.2,0.0,24.0,3.0,12.5,0.99,0.12,0.0,0.0,24.3,0.0,0.0,0.0,0.8,0.8,0.03,-0.8,-0.8,https://fbref.com/en/players/22721b88/Jordan-Amavi
+2018-2019,2019,Marseille,Ligue 1,Kevin Strootman,NED,MF,28,1990.0,21.6,1.0,16.0,4.0,25.0,0.74,0.19,0.06,0.25,15.7,0.0,0.0,0.0,2.0,2.0,0.13,-1.0,-1.0,https://fbref.com/en/players/ef2e5e1a/Kevin-Strootman
+2018-2019,2019,Marseille,Ligue 1,Kostas Mitroglou,GRE,FW,30,1988.0,6.4,3.0,19.0,9.0,47.4,2.95,1.4,0.16,0.33,10.0,0.0,0.0,0.0,4.4,4.4,0.23,-1.4,-1.4,https://fbref.com/en/players/c6ac6579/Kostas-Mitroglou
+2018-2019,2019,Marseille,Ligue 1,Lucas Ocampos,ARG,"FW,MF",24,1994.0,30.1,4.0,62.0,23.0,37.1,2.06,0.76,0.06,0.17,17.1,0.0,0.0,0.0,5.7,5.7,0.09,-1.7,-1.7,https://fbref.com/en/players/a08b974a/Lucas-Ocampos
+2018-2019,2019,Marseille,Ligue 1,Luiz Gustavo,BRA,"MF,DF",31,1987.0,27.1,2.0,31.0,7.0,22.6,1.15,0.26,0.06,0.29,21.4,0.0,0.0,2.0,2.2,2.2,0.07,-0.2,-0.2,https://fbref.com/en/players/82671804/Luiz-Gustavo
+2018-2019,2019,Marseille,Ligue 1,Mario Balotelli,ITA,FW,27,1990.0,10.4,8.0,43.0,16.0,37.2,4.15,1.54,0.19,0.5,19.3,0.0,0.0,3.0,5.5,5.5,0.13,2.5,2.5,https://fbref.com/en/players/8ff07990/Mario-Balotelli
+2018-2019,2019,Marseille,Ligue 1,Maxime Lopez,FRA,MF,20,1997.0,24.2,1.0,13.0,4.0,30.8,0.54,0.17,0.08,0.25,27.3,0.0,0.0,1.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/20094685/Maxime-Lopez
+2018-2019,2019,Marseille,Ligue 1,Morgan Sanson,FRA,MF,23,1994.0,26.7,5.0,36.0,11.0,30.6,1.35,0.41,0.14,0.45,22.9,0.0,0.0,0.0,2.3,2.3,0.06,2.7,2.7,https://fbref.com/en/players/6e7f1353/Morgan-Sanson
+2018-2019,2019,Marseille,Ligue 1,Nemanja Radonjić,SRB,"FW,MF",22,1996.0,7.6,0.0,16.0,2.0,12.5,2.11,0.26,0.0,0.0,18.6,0.0,0.0,0.0,1.1,1.1,0.07,-1.1,-1.1,https://fbref.com/en/players/0630eb63/Nemanja-Radonjic
+2018-2019,2019,Marseille,Ligue 1,Rolando,POR,DF,32,1985.0,8.9,0.0,8.0,1.0,12.5,0.9,0.11,0.0,0.0,9.9,0.0,0.0,0.0,1.1,1.1,0.13,-1.1,-1.1,https://fbref.com/en/players/0eeafda5/Rolando
+2018-2019,2019,Marseille,Ligue 1,Steve Mandanda,FRA,GK,33,1985.0,30.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1d2d5cc8/Steve-Mandanda
+2018-2019,2019,Marseille,Ligue 1,Tomáš Hubočan,SVK,DF,32,1985.0,0.8,0.0,1.0,0.0,0.0,1.3,0.0,0.0,,34.5,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/97b87472/Tomas-Hubocan
+2018-2019,2019,Marseille,Ligue 1,Valère Germain,FRA,FW,28,1990.0,24.1,8.0,53.0,19.0,35.8,2.2,0.79,0.15,0.42,12.6,0.0,0.0,0.0,4.8,4.8,0.09,3.2,3.2,https://fbref.com/en/players/ea0ff634/Valere-Germain
+2018-2019,2019,Marseille,Ligue 1,Yohann Pelé,FRA,GK,35,1982.0,7.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/76806215/Yohann-Pele
+2018-2019,2019,Monaco,Ligue 1,Adama Traoré,MLI,MF,23,1995.0,2.7,0.0,6.0,1.0,16.7,2.25,0.37,0.0,0.0,21.1,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/1a6f2a66/Adama-Traore
+2018-2019,2019,Monaco,Ligue 1,Adrien Silva,POR,MF,29,1989.0,13.2,0.0,9.0,3.0,33.3,0.68,0.23,0.0,0.0,26.6,0.0,0.0,1.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/d6f88a1d/Adrien-Silva
+2018-2019,2019,Monaco,Ligue 1,Aleksandr Golovin,RUS,"MF,FW",22,1996.0,25.4,3.0,49.0,16.0,32.7,1.93,0.63,0.06,0.19,19.3,0.0,0.0,0.0,4.3,4.3,0.09,-1.3,-1.3,https://fbref.com/en/players/3708e9fa/Aleksandr-Golovin
+2018-2019,2019,Monaco,Ligue 1,Almamy Touré,MLI,DF,22,1996.0,3.8,0.0,2.0,0.0,0.0,0.52,0.0,0.0,,10.8,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/c8c60119/Almamy-Toure
+2018-2019,2019,Monaco,Ligue 1,Andrea Raggi,ITA,DF,34,1984.0,5.5,0.0,1.0,0.0,0.0,0.18,0.0,0.0,,8.2,0.0,0.0,0.0,0.1,0.1,0.11,-0.1,-0.1,https://fbref.com/en/players/bd4f5f94/Andrea-Raggi
+2018-2019,2019,Monaco,Ligue 1,Antonio Barreca,ITA,DF,23,1995.0,6.6,0.0,5.0,1.0,20.0,0.76,0.15,0.0,0.0,24.2,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/6a189491/Antonio-Barreca
+2018-2019,2019,Monaco,Ligue 1,Benjamin Henrichs,GER,"DF,MF",21,1997.0,20.3,1.0,10.0,2.0,20.0,0.49,0.1,0.1,0.5,18.9,0.0,0.0,0.0,0.4,0.4,0.04,0.6,0.6,https://fbref.com/en/players/0a89e877/Benjamin-Henrichs
+2018-2019,2019,Monaco,Ligue 1,Benoît Badiashile,FRA,DF,17,2001.0,19.6,1.0,6.0,2.0,33.3,0.31,0.1,0.17,0.5,12.3,0.0,0.0,0.0,0.8,0.8,0.13,0.2,0.2,https://fbref.com/en/players/06df8256/Benoit-Badiashile
+2018-2019,2019,Monaco,Ligue 1,Carlos Vinícius,BRA,"FW,MF",23,1995.0,5.8,2.0,15.0,5.0,33.3,2.58,0.86,0.13,0.4,13.3,0.0,0.0,0.0,2.7,2.7,0.18,-0.7,-0.7,https://fbref.com/en/players/8b529245/Carlos-Vinicius
+2018-2019,2019,Monaco,Ligue 1,Cesc Fàbregas,ESP,MF,31,1987.0,10.7,1.0,10.0,5.0,50.0,0.93,0.47,0.1,0.2,17.6,0.0,0.0,1.0,1.5,1.5,0.15,-0.5,-0.5,https://fbref.com/en/players/33508c78/Cesc-Fabregas
+2018-2019,2019,Monaco,Ligue 1,Danijel Subašić,CRO,GK,33,1984.0,12.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f6db3bd5/Danijel-Subasic
+2018-2019,2019,Monaco,Ligue 1,Diego Benaglio,SUI,GK,34,1983.0,22.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b7e7937d/Diego-Benaglio
+2018-2019,2019,Monaco,Ligue 1,Djibril Sidibé,FRA,"DF,MF",26,1992.0,23.1,0.0,18.0,3.0,16.7,0.78,0.13,0.0,0.0,19.0,0.0,0.0,1.0,1.3,1.3,0.07,-1.3,-1.3,https://fbref.com/en/players/4c5b714f/Djibril-Sidibe
+2018-2019,2019,Monaco,Ligue 1,Fodé Ballo-Touré,SEN,DF,21,1997.0,17.7,0.0,4.0,1.0,25.0,0.23,0.06,0.0,0.0,14.8,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/f449640d/Fode-Ballo-Toure
+2018-2019,2019,Monaco,Ligue 1,Gelson Martins,POR,"FW,MF",23,1995.0,15.4,4.0,30.0,16.0,53.3,1.94,1.04,0.13,0.25,16.8,0.0,0.0,0.0,3.3,3.3,0.11,0.7,0.7,https://fbref.com/en/players/3ef0fa48/Gelson-Martins
+2018-2019,2019,Monaco,Ligue 1,Georges-Kévin N'Koudou,CMR,FW,23,1995.0,0.3,0.0,1.0,0.0,0.0,3.91,0.0,0.0,,12.7,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/76c131da/Georges-Kevin-NKoudou
+2018-2019,2019,Monaco,Ligue 1,Giulian Biancone,FRA,DF,18,2000.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,26.8,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/de40e38c/Giulian-Biancone
+2018-2019,2019,Monaco,Ligue 1,Han-Noah Massengo,FRA,MF,17,2001.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/eba1e557/Han-Noah-Massengo
+2018-2019,2019,Monaco,Ligue 1,Jean-Eudes Aholou,CIV,MF,24,1994.0,11.9,0.0,13.0,3.0,23.1,1.09,0.25,0.0,0.0,18.8,0.0,0.0,0.0,0.8,0.8,0.06,-0.8,-0.8,https://fbref.com/en/players/48b28bfd/Jean-Eudes-Aholou
+2018-2019,2019,Monaco,Ligue 1,Jemerson,BRA,"DF,MF",25,1992.0,24.7,0.0,7.0,0.0,0.0,0.28,0.0,0.0,,14.8,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/7cab69b5/Jemerson
+2018-2019,2019,Monaco,Ligue 1,Jordi Mboula,ESP,"FW,MF",19,1999.0,3.1,0.0,9.0,2.0,22.2,2.93,0.65,0.0,0.0,14.1,0.0,0.0,0.0,1.2,1.2,0.13,-1.2,-1.2,https://fbref.com/en/players/4887118d/Jordi-Mboula
+2018-2019,2019,Monaco,Ligue 1,Julien Serrano,FRA,"MF,DF",20,1998.0,1.3,0.0,1.0,0.0,0.0,0.76,0.0,0.0,,7.7,0.0,0.0,0.0,0.3,0.3,0.31,-0.3,-0.3,https://fbref.com/en/players/7fb301af/Julien-Serrano
+2018-2019,2019,Monaco,Ligue 1,Kamil Glik,POL,DF,30,1988.0,33.0,1.0,16.0,3.0,18.8,0.48,0.09,0.06,0.33,11.4,0.0,0.0,0.0,1.4,1.4,0.09,-0.4,-0.4,https://fbref.com/en/players/c6056d58/Kamil-Glik
+2018-2019,2019,Monaco,Ligue 1,Kévin N'Doram,FRA,"DF,MF",22,1996.0,2.2,0.0,1.0,1.0,100.0,0.46,0.46,0.0,0.0,4.8,0.0,0.0,0.0,0.2,0.2,0.19,-0.2,-0.2,https://fbref.com/en/players/e50623a0/Kevin-NDoram
+2018-2019,2019,Monaco,Ligue 1,Moussa Sylla,FRA,"FW,MF",18,1999.0,8.5,0.0,16.0,4.0,25.0,1.87,0.47,0.0,0.0,14.0,0.0,0.0,0.0,2.2,2.2,0.14,-2.2,-2.2,https://fbref.com/en/players/d8b97bb3/Moussa-Sylla
+2018-2019,2019,Monaco,Ligue 1,Nacer Chadli,BEL,"MF,DF",28,1989.0,7.7,0.0,2.0,1.0,50.0,0.26,0.13,0.0,0.0,23.0,0.0,0.0,1.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/5b54bf3b/Nacer-Chadli
+2018-2019,2019,Monaco,Ligue 1,Naldo,BRA,DF,35,1982.0,3.3,0.0,3.0,0.0,0.0,0.9,0.0,0.0,,17.8,0.0,0.0,1.0,0.6,0.6,0.18,-0.6,-0.6,https://fbref.com/en/players/03bd0bf4/Naldo
+2018-2019,2019,Monaco,Ligue 1,Pelé,GNB,MF,26,1991.0,5.2,0.0,3.0,1.0,33.3,0.58,0.19,0.0,0.0,23.0,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/743fdcd3/Pele
+2018-2019,2019,Monaco,Ligue 1,Pietro Pellegri,ITA,"FW,MF",17,2001.0,0.9,1.0,1.0,1.0,100.0,1.1,1.1,1.0,1.0,14.6,0.0,0.0,0.0,0.1,0.1,0.05,0.9,0.9,https://fbref.com/en/players/a44d3a3c/Pietro-Pellegri
+2018-2019,2019,Monaco,Ligue 1,Radamel Falcao,COL,FW,32,1986.0,28.4,15.0,90.0,37.0,41.1,3.17,1.3,0.13,0.32,16.2,3.0,4.0,7.0,15.2,12.0,0.13,-0.2,0.0,https://fbref.com/en/players/66116290/Radamel-Falcao
+2018-2019,2019,Monaco,Ligue 1,Romain Faivre,FRA,MF,20,1998.0,1.0,0.0,2.0,0.0,0.0,2.0,0.0,0.0,,13.8,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/745ca0a3/Romain-Faivre
+2018-2019,2019,Monaco,Ligue 1,Ronaël Pierre-Gabriel,FRA,DF,20,1998.0,3.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/64ba07c0/Ronael-Pierre-Gabriel
+2018-2019,2019,Monaco,Ligue 1,Rony Lopes,POR,"FW,MF",22,1995.0,20.5,2.0,51.0,24.0,47.1,2.48,1.17,0.04,0.08,19.7,0.0,0.0,6.0,4.0,4.0,0.08,-2.0,-2.0,https://fbref.com/en/players/7c2965bb/Rony-Lopes
+2018-2019,2019,Monaco,Ligue 1,Samuel Grandsir,FRA,"FW,MF",21,1996.0,5.2,0.0,6.0,1.0,16.7,1.15,0.19,0.0,0.0,23.5,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/d2448564/Samuel-Grandsir
+2018-2019,2019,Monaco,Ligue 1,Seydou Sy,SEN,GK,22,1995.0,2.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8417953b/Seydou-Sy
+2018-2019,2019,Monaco,Ligue 1,Sofiane Diop,FRA,"MF,FW",18,2000.0,8.2,0.0,10.0,2.0,20.0,1.21,0.24,0.0,0.0,22.8,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/19053e31/Sofiane-Diop
+2018-2019,2019,Monaco,Ligue 1,Stevan Jovetić,MNE,"MF,FW",28,1989.0,4.4,2.0,20.0,7.0,35.0,4.51,1.58,0.1,0.29,21.3,0.0,0.0,3.0,2.2,2.2,0.11,-0.2,-0.2,https://fbref.com/en/players/f36c432f/Stevan-Jovetic
+2018-2019,2019,Monaco,Ligue 1,Willem Geubbels,FRA,MF,16,2001.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9836e892/Willem-Geubbels
+2018-2019,2019,Monaco,Ligue 1,William Vainqueur,FRA,MF,29,1988.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/92cd4bef/William-Vainqueur
+2018-2019,2019,Monaco,Ligue 1,Wilson Isidor,FRA,FW,17,2000.0,0.5,0.0,2.0,0.0,0.0,4.29,0.0,0.0,,23.2,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/a671316d/Wilson-Isidor
+2018-2019,2019,Monaco,Ligue 1,Youri Tielemans,BEL,MF,21,1997.0,18.7,5.0,34.0,6.0,17.6,1.82,0.32,0.12,0.67,24.1,1.0,1.0,4.0,2.6,1.8,0.05,2.4,2.2,https://fbref.com/en/players/56f7a928/Youri-Tielemans
+2018-2019,2019,Monaco,Ligue 1,Youssef Aït Bennasser,MAR,MF,22,1996.0,11.9,0.0,8.0,1.0,12.5,0.67,0.08,0.0,0.0,28.1,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/c46fa34c/Youssef-Ait-Bennasser
+2018-2019,2019,Montpellier,Ligue 1,Ambroise Oyongo,CMR,DF,27,1991.0,23.7,2.0,12.0,3.0,25.0,0.51,0.13,0.17,0.67,19.7,0.0,0.0,0.0,1.1,1.1,0.09,0.9,0.9,https://fbref.com/en/players/e3e05edf/Ambroise-Oyongo
+2018-2019,2019,Montpellier,Ligue 1,Andy Delort,ALG,FW,26,1991.0,34.6,14.0,116.0,33.0,28.4,3.35,0.95,0.09,0.33,20.2,3.0,3.0,5.0,15.2,12.8,0.11,-1.2,-1.8,https://fbref.com/en/players/d33c706e/Andy-Delort
+2018-2019,2019,Montpellier,Ligue 1,Benjamin Lecomte,FRA,GK,27,1991.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2fa2a875/Benjamin-Lecomte
+2018-2019,2019,Montpellier,Ligue 1,Bilal Boutobba,FRA,"FW,MF",19,1998.0,0.4,0.0,3.0,0.0,0.0,8.44,0.0,0.0,,25.4,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/e8a65bc8/Bilal-Boutobba
+2018-2019,2019,Montpellier,Ligue 1,Damien Le Tallec,FRA,MF,28,1990.0,31.2,3.0,34.0,13.0,38.2,1.09,0.42,0.09,0.23,17.3,0.0,0.0,0.0,4.1,4.1,0.12,-1.1,-1.1,https://fbref.com/en/players/8f4d116f/Damien-Le-Tallec
+2018-2019,2019,Montpellier,Ligue 1,Daniel Congré,FRA,DF,33,1985.0,36.6,2.0,15.0,5.0,33.3,0.41,0.14,0.13,0.4,11.3,0.0,0.0,0.0,2.3,2.3,0.16,-0.3,-0.3,https://fbref.com/en/players/3f5b4635/Daniel-Congre
+2018-2019,2019,Montpellier,Ligue 1,Dimitry Bertaud,FRA,GK,20,1998.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/380a15e2/Dimitry-Bertaud
+2018-2019,2019,Montpellier,Ligue 1,Ellyes Skhiri,TUN,MF,23,1995.0,34.3,3.0,25.0,5.0,20.0,0.73,0.15,0.12,0.6,24.5,0.0,0.0,0.0,1.2,1.2,0.05,1.8,1.8,https://fbref.com/en/players/c2211709/Ellyes-Skhiri
+2018-2019,2019,Montpellier,Ligue 1,Facundo Píriz,URU,"MF,FW",28,1990.0,1.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fca455cc/Facundo-Piriz
+2018-2019,2019,Montpellier,Ligue 1,Florent Mollet,FRA,MF,26,1991.0,28.5,6.0,84.0,33.0,39.3,2.95,1.16,0.07,0.18,25.0,0.0,0.0,18.0,3.9,3.9,0.05,2.1,2.1,https://fbref.com/en/players/7e82a78f/Florent-Mollet
+2018-2019,2019,Montpellier,Ligue 1,Gaëtan Laborde,FRA,"FW,MF",24,1994.0,32.2,11.0,86.0,27.0,31.4,2.67,0.84,0.13,0.41,16.0,0.0,0.0,0.0,9.8,9.8,0.11,1.2,1.2,https://fbref.com/en/players/7cdda3bf/Gaetan-Laborde
+2018-2019,2019,Montpellier,Ligue 1,Giovanni Sio,CIV,FW,29,1989.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0fe7f7bc/Giovanni-Sio
+2018-2019,2019,Montpellier,Ligue 1,Junior Sambia,FRA,"MF,FW",21,1996.0,10.3,0.0,23.0,6.0,26.1,2.24,0.58,0.0,0.0,21.9,0.0,0.0,6.0,2.1,2.1,0.09,-2.1,-2.1,https://fbref.com/en/players/24eb7ed6/Junior-Sambia
+2018-2019,2019,Montpellier,Ligue 1,Keagan Dolly,RSA,FW,25,1993.0,1.0,0.0,1.0,0.0,0.0,1.02,0.0,0.0,,26.4,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/ccb1c3af/Keagan-Dolly
+2018-2019,2019,Montpellier,Ligue 1,Mathías Suárez,URU,DF,22,1996.0,6.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0c291a1a/Mathias-Suarez
+2018-2019,2019,Montpellier,Ligue 1,Mihailo Ristić,SRB,"DF,MF",22,1995.0,3.6,1.0,5.0,2.0,40.0,1.38,0.55,0.2,0.5,22.3,0.0,0.0,0.0,1.0,1.0,0.21,0.0,0.0,https://fbref.com/en/players/ea0aa7e0/Mihailo-Ristic
+2018-2019,2019,Montpellier,Ligue 1,Morgan Poaty,CGO,MF,21,1997.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,26.1,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/7add56e1/Morgan-Poaty
+2018-2019,2019,Montpellier,Ligue 1,Nicolas Cozza,FRA,DF,19,1999.0,10.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8f325097/Nicolas-Cozza
+2018-2019,2019,Montpellier,Ligue 1,Paul Lasne,FRA,"MF,DF",29,1989.0,19.9,2.0,23.0,8.0,34.8,1.16,0.4,0.09,0.25,23.2,0.0,0.0,0.0,1.4,1.4,0.06,0.6,0.6,https://fbref.com/en/players/542cc80f/Paul-Lasne
+2018-2019,2019,Montpellier,Ligue 1,Pedro Mendes,POR,DF,27,1990.0,29.6,1.0,8.0,2.0,25.0,0.27,0.07,0.13,0.5,20.1,0.0,0.0,0.0,0.9,0.9,0.11,0.1,0.1,https://fbref.com/en/players/6690ef25/Pedro-Mendes
+2018-2019,2019,Montpellier,Ligue 1,Petar Škuletić,SRB,FW,28,1990.0,6.7,1.0,33.0,13.0,39.4,4.93,1.94,0.03,0.08,16.0,0.0,0.0,0.0,3.8,3.8,0.12,-2.8,-2.8,https://fbref.com/en/players/d9a66c60/Petar-Skuletic
+2018-2019,2019,Montpellier,Ligue 1,Ruben Aguilar,FRA,DF,25,1993.0,28.1,1.0,13.0,4.0,30.8,0.46,0.14,0.08,0.25,20.1,0.0,0.0,0.0,0.9,0.9,0.07,0.1,0.1,https://fbref.com/en/players/3dd738a1/Ruben-Aguilar
+2018-2019,2019,Montpellier,Ligue 1,Souleymane Camara,SEN,"FW,MF",35,1982.0,1.5,3.0,9.0,6.0,66.7,5.91,3.94,0.33,0.5,14.1,0.0,0.0,0.0,0.9,0.9,0.1,2.1,2.1,https://fbref.com/en/players/c58270f8/Souleymane-Camara
+2018-2019,2019,Montpellier,Ligue 1,Vitorino Hilton,BRA,DF,40,1977.0,35.9,0.0,16.0,3.0,18.8,0.45,0.08,0.0,0.0,10.2,0.0,0.0,0.0,2.2,2.2,0.14,-2.2,-2.2,https://fbref.com/en/players/c4bbea9f/Vitorino-Hilton
+2018-2019,2019,Montpellier,Ligue 1,Yanis Ammour,FRA,MF,19,1999.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/aeed036d/Yanis-Ammour
+2018-2019,2019,Nantes,Ligue 1,Abdoulaye Dabo,FRA,FW,17,2001.0,1.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/797f6070/Abdoulaye-Dabo
+2018-2019,2019,Nantes,Ligue 1,Abdoulaye Touré,FRA,MF,24,1994.0,30.5,3.0,55.0,14.0,25.5,1.8,0.46,0.05,0.21,26.8,0.0,0.0,0.0,2.2,2.2,0.04,0.8,0.8,https://fbref.com/en/players/ef7cd87a/Abdoulaye-Toure
+2018-2019,2019,Nantes,Ligue 1,Abdul Majeed Waris,GHA,"FW,MF",26,1991.0,25.0,5.0,39.0,13.0,33.3,1.56,0.52,0.1,0.31,18.4,1.0,1.0,0.0,5.7,4.9,0.13,-0.7,-0.9,https://fbref.com/en/players/46907171/Abdul-Majeed-Waris
+2018-2019,2019,Nantes,Ligue 1,Alexandre Olliero,FRA,GK,22,1996.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c977ef13/Alexandre-Olliero
+2018-2019,2019,Nantes,Ligue 1,Alexis Alegue,FRA,FW,21,1996.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0f4c0bad/Alexis-Alegue
+2018-2019,2019,Nantes,Ligue 1,Andrei Girotto,BRA,MF,26,1992.0,16.4,2.0,20.0,5.0,25.0,1.22,0.31,0.1,0.4,24.4,0.0,0.0,2.0,1.1,1.1,0.05,0.9,0.9,https://fbref.com/en/players/3befc2b6/Andrei-Girotto
+2018-2019,2019,Nantes,Ligue 1,Anthony Limbombe,BEL,FW,24,1994.0,13.7,1.0,42.0,12.0,28.6,3.06,0.87,0.02,0.08,19.4,0.0,0.0,1.0,2.5,2.5,0.06,-1.5,-1.5,https://fbref.com/en/players/ccee698e/Anthony-Limbombe
+2018-2019,2019,Nantes,Ligue 1,Anthony Walongwa,COD,DF,24,1993.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,7.8,0.0,0.0,0.0,0.1,0.1,0.14,-0.1,-0.1,https://fbref.com/en/players/eb78322b/Anthony-Walongwa
+2018-2019,2019,Nantes,Ligue 1,Antonio Mance,CRO,FW,22,1995.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/171bf11d/Antonio-Mance
+2018-2019,2019,Nantes,Ligue 1,Charles Traore,MLI,"DF,FW",26,1992.0,12.9,0.0,7.0,3.0,42.9,0.54,0.23,0.0,0.0,27.5,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/de488e56/Charles-Traore
+2018-2019,2019,Nantes,Ligue 1,Ciprian Tătărușanu,ROU,GK,32,1986.0,26.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b056e3da/Ciprian-Tatarusanu
+2018-2019,2019,Nantes,Ligue 1,Diego Carlos,BRA,DF,25,1993.0,35.0,1.0,31.0,4.0,12.9,0.89,0.11,0.03,0.25,18.9,0.0,0.0,3.0,2.0,2.0,0.06,-1.0,-1.0,https://fbref.com/en/players/b4a014b1/Diego-Carlos
+2018-2019,2019,Nantes,Ligue 1,Edgar Ié,POR,DF,24,1994.0,8.6,0.0,3.0,0.0,0.0,0.35,0.0,0.0,,18.6,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/3767b3b7/Edgar-Ie
+2018-2019,2019,Nantes,Ligue 1,Elie Youan,FRA,FW,19,1999.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/698b37b8/Elie-Youan
+2018-2019,2019,Nantes,Ligue 1,Emiliano Sala,ARG,FW,27,1990.0,15.2,12.0,34.0,16.0,47.1,2.24,1.05,0.29,0.63,16.6,2.0,2.0,0.0,6.5,4.9,0.14,5.5,5.1,https://fbref.com/en/players/5d59e0df/Emiliano-Sala
+2018-2019,2019,Nantes,Ligue 1,Enock Kwateng,FRA,DF,21,1997.0,22.7,0.0,5.0,0.0,0.0,0.22,0.0,0.0,,16.6,0.0,0.0,0.0,0.5,0.5,0.09,-0.5,-0.5,https://fbref.com/en/players/4bf69118/Enock-Kwateng
+2018-2019,2019,Nantes,Ligue 1,Fábio,BRA,"DF,FW",28,1990.0,14.2,0.0,3.0,0.0,0.0,0.21,0.0,0.0,,24.6,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/bc7b4580/Fabio
+2018-2019,2019,Nantes,Ligue 1,Gabriel Boschilia,BRA,"FW,MF",22,1996.0,14.7,4.0,40.0,17.0,42.5,2.73,1.16,0.1,0.24,22.3,0.0,0.0,8.0,4.4,4.4,0.11,-0.4,-0.4,https://fbref.com/en/players/e90af77c/Gabriel-Boschilia
+2018-2019,2019,Nantes,Ligue 1,Imran Louza,MAR,MF,19,1999.0,1.0,0.0,1.0,0.0,0.0,1.02,0.0,0.0,,29.7,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/e1df6989/Imran-Louza
+2018-2019,2019,Nantes,Ligue 1,Kalifa Coulibaly,MLI,FW,26,1991.0,19.5,8.0,55.0,17.0,30.9,2.83,0.87,0.13,0.41,13.3,1.0,1.0,0.0,9.5,8.7,0.16,-1.5,-1.7,https://fbref.com/en/players/9980269a/Kalifa-Coulibaly
+2018-2019,2019,Nantes,Ligue 1,Kara Mbodji,SEN,DF,28,1989.0,5.6,0.0,5.0,1.0,20.0,0.89,0.18,0.0,0.0,20.1,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/8325870c/Kara-Mbodji
+2018-2019,2019,Nantes,Ligue 1,Koffi Djidji,CIV,DF,25,1992.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/933d3b51/Koffi-Djidji
+2018-2019,2019,Nantes,Ligue 1,Lucas Evangelista,BRA,"FW,MF",23,1995.0,8.0,1.0,14.0,4.0,28.6,1.75,0.5,0.07,0.25,21.7,0.0,0.0,0.0,0.8,0.8,0.06,0.2,0.2,https://fbref.com/en/players/5f4ce4b6/Lucas-Evangelista
+2018-2019,2019,Nantes,Ligue 1,Lucas Lima,BRA,"DF,FW",26,1991.0,27.7,0.0,21.0,4.0,19.0,0.76,0.14,0.0,0.0,23.5,0.0,0.0,5.0,1.0,1.0,0.05,-1.0,-1.0,https://fbref.com/en/players/0f52f925/Lucas-Lima
+2018-2019,2019,Nantes,Ligue 1,Matt Miazga,USA,DF,23,1995.0,8.0,0.0,4.0,0.0,0.0,0.5,0.0,0.0,,10.0,0.0,0.0,0.0,0.3,0.3,0.08,-0.3,-0.3,https://fbref.com/en/players/9fc0f253/Matt-Miazga
+2018-2019,2019,Nantes,Ligue 1,Maxime Dupé,FRA,GK,25,1993.0,10.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0e12089d/Maxime-Dupe
+2018-2019,2019,Nantes,Ligue 1,Nicolas Pallois,FRA,DF,30,1987.0,24.0,2.0,19.0,7.0,36.8,0.79,0.29,0.11,0.29,15.6,0.0,0.0,0.0,1.3,1.3,0.07,0.7,0.7,https://fbref.com/en/players/779847d6/Nicolas-Pallois
+2018-2019,2019,Nantes,Ligue 1,Randal Kolo Muani,FRA,FW,19,1998.0,1.4,0.0,3.0,1.0,33.3,2.21,0.74,0.0,0.0,14.8,0.0,0.0,0.0,0.5,0.5,0.16,-0.5,-0.5,https://fbref.com/en/players/c0b3669f/Randal-Kolo-Muani
+2018-2019,2019,Nantes,Ligue 1,Rene Krhin,SVN,MF,28,1990.0,11.7,0.0,6.0,1.0,16.7,0.51,0.09,0.0,0.0,15.6,0.0,0.0,0.0,0.4,0.4,0.07,-0.4,-0.4,https://fbref.com/en/players/9a506145/Rene-Krhin
+2018-2019,2019,Nantes,Ligue 1,Samuel Moutoussamy,COD,"MF,FW",21,1996.0,18.3,2.0,26.0,9.0,34.6,1.42,0.49,0.08,0.22,18.9,0.0,0.0,0.0,2.3,2.3,0.09,-0.3,-0.3,https://fbref.com/en/players/af0c835b/Samuel-Moutoussamy
+2018-2019,2019,Nantes,Ligue 1,Thomas Basila,FRA,DF,19,1999.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/65391fa7/Thomas-Basila
+2018-2019,2019,Nantes,Ligue 1,Valentin Eysseric,FRA,"MF,FW",26,1992.0,2.3,1.0,4.0,0.0,0.0,1.72,0.0,0.0,,20.3,1.0,2.0,0.0,1.9,0.4,0.09,-0.9,-0.4,https://fbref.com/en/players/ae82fa48/Valentin-Eysseric
+2018-2019,2019,Nantes,Ligue 1,Valentin Rongier,FRA,MF,23,1994.0,35.8,4.0,71.0,15.0,21.1,1.98,0.42,0.04,0.2,24.0,1.0,2.0,4.0,6.0,4.4,0.06,-2.0,-1.4,https://fbref.com/en/players/ed45c4a5/Valentin-Rongier
+2018-2019,2019,Nice,Ligue 1,Adrien Tameze,CMR,MF,24,1994.0,32.7,0.0,19.0,4.0,21.1,0.58,0.12,0.0,0.0,19.8,0.0,0.0,0.0,1.0,1.0,0.05,-1.0,-1.0,https://fbref.com/en/players/8da74c05/Adrien-Tameze
+2018-2019,2019,Nice,Ligue 1,Allan Saint-Maximin,FRA,FW,21,1997.0,32.2,6.0,73.0,16.0,21.9,2.27,0.5,0.07,0.31,20.5,1.0,2.0,1.0,7.8,6.3,0.09,-1.8,-1.3,https://fbref.com/en/players/2b16cb1a/Allan-Saint-Maximin
+2018-2019,2019,Nice,Ligue 1,Andy Pelmard,FRA,DF,18,2000.0,3.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f18d7ab2/Andy-Pelmard
+2018-2019,2019,Nice,Ligue 1,Assil Jaziri,TUN,FW,18,1999.0,0.4,0.0,4.0,2.0,50.0,9.73,4.86,0.0,0.0,21.2,0.0,0.0,0.0,0.3,0.3,0.08,-0.3,-0.3,https://fbref.com/en/players/dd73120f/Assil-Jaziri
+2018-2019,2019,Nice,Ligue 1,Bassem Srarfi,TUN,"FW,MF",21,1997.0,9.1,1.0,11.0,3.0,27.3,1.21,0.33,0.09,0.33,19.4,0.0,0.0,0.0,1.6,1.6,0.15,-0.6,-0.6,https://fbref.com/en/players/84549a07/Bassem-Srarfi
+2018-2019,2019,Nice,Ligue 1,Christophe Hérelle,MTQ,DF,25,1992.0,32.6,0.0,17.0,2.0,11.8,0.52,0.06,0.0,0.0,9.9,0.0,0.0,0.0,2.2,2.2,0.13,-2.2,-2.2,https://fbref.com/en/players/3681cfff/Christophe-Herelle
+2018-2019,2019,Nice,Ligue 1,Christophe Jallet,FRA,DF,34,1983.0,9.8,1.0,4.0,3.0,75.0,0.41,0.31,0.25,0.33,13.6,0.0,0.0,0.0,0.5,0.5,0.11,0.5,0.5,https://fbref.com/en/players/46d50339/Christophe-Jallet
+2018-2019,2019,Nice,Ligue 1,Danilo Barbosa,BRA,MF,22,1996.0,17.2,0.0,22.0,6.0,27.3,1.28,0.35,0.0,0.0,22.3,0.0,0.0,5.0,1.9,1.9,0.08,-1.9,-1.9,https://fbref.com/en/players/0557ff4f/Danilo-Barbosa
+2018-2019,2019,Nice,Ligue 1,Dante,BRA,DF,34,1983.0,35.8,1.0,21.0,3.0,14.3,0.59,0.08,0.05,0.33,11.1,0.0,0.0,0.0,1.8,1.8,0.08,-0.8,-0.8,https://fbref.com/en/players/fd2bc67d/Dante
+2018-2019,2019,Nice,Ligue 1,Eddy Sylvestre,FRA,"FW,MF",18,1999.0,3.0,0.0,2.0,1.0,50.0,0.68,0.34,0.0,0.0,10.5,0.0,0.0,0.0,0.6,0.6,0.29,-0.6,-0.6,https://fbref.com/en/players/ff3a6a60/Eddy-Sylvestre
+2018-2019,2019,Nice,Ligue 1,Ignatius Ganago,CMR,FW,19,1999.0,11.5,2.0,27.0,10.0,37.0,2.35,0.87,0.07,0.2,11.5,0.0,0.0,0.0,2.9,2.9,0.11,-0.9,-0.9,https://fbref.com/en/players/23c63b7f/Ignatius-Ganago
+2018-2019,2019,Nice,Ligue 1,Ihsan Sacko,FRA,FW,21,1997.0,4.9,0.0,6.0,1.0,16.7,1.22,0.2,0.0,0.0,13.8,0.0,0.0,0.0,0.8,0.7,0.11,-0.8,-0.7,https://fbref.com/en/players/68a87d66/Ihsan-Sacko
+2018-2019,2019,Nice,Ligue 1,Jean-Victor Makengo,FRA,"MF,FW",20,1998.0,11.4,1.0,13.0,5.0,38.5,1.14,0.44,0.08,0.2,17.4,0.0,0.0,0.0,1.4,1.4,0.11,-0.4,-0.4,https://fbref.com/en/players/22bfb57e/Jean-Victor-Makengo
+2018-2019,2019,Nice,Ligue 1,Malang Sarr,FRA,DF,19,1999.0,33.3,1.0,9.0,1.0,11.1,0.27,0.03,0.11,1.0,21.1,0.0,0.0,3.0,1.0,1.0,0.11,0.0,0.0,https://fbref.com/en/players/4315f30d/Malang-Sarr
+2018-2019,2019,Nice,Ligue 1,Mario Balotelli,ITA,FW,27,1990.0,8.4,0.0,33.0,8.0,24.2,3.95,0.96,0.0,0.0,23.3,0.0,0.0,5.0,3.1,3.1,0.09,-3.1,-3.1,https://fbref.com/en/players/8ff07990/Mario-Balotelli
+2018-2019,2019,Nice,Ligue 1,Maxime Pélican,FRA,"FW,MF",20,1998.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/09f24df6/Maxime-Pelican
+2018-2019,2019,Nice,Ligue 1,Mickaël Le Bihan,FRA,FW,28,1990.0,2.3,1.0,4.0,2.0,50.0,1.76,0.88,0.0,0.0,18.9,1.0,1.0,0.0,1.3,0.5,0.12,-0.3,-0.5,https://fbref.com/en/players/d512db65/Mickael-Le-Bihan
+2018-2019,2019,Nice,Ligue 1,Mohamed Lamine Diaby,FRA,FW,17,2001.0,1.8,0.0,2.0,0.0,0.0,1.11,0.0,0.0,,11.1,0.0,0.0,0.0,0.2,0.2,0.1,-0.2,-0.2,https://fbref.com/en/players/15e99107/Mohamed-Lamine-Diaby
+2018-2019,2019,Nice,Ligue 1,Myziane Maolida,FRA,FW,19,1999.0,10.6,0.0,18.0,7.0,38.9,1.7,0.66,0.0,0.0,15.1,0.0,0.0,0.0,2.5,2.5,0.14,-2.5,-2.5,https://fbref.com/en/players/706a60e1/Myziane-Maolida
+2018-2019,2019,Nice,Ligue 1,Olivier Boscagli,FRA,DF,20,1997.0,9.6,0.0,4.0,0.0,0.0,0.42,0.0,0.0,,25.0,0.0,0.0,0.0,0.3,0.3,0.07,-0.3,-0.3,https://fbref.com/en/players/403f5d20/Olivier-Boscagli
+2018-2019,2019,Nice,Ligue 1,Patrick Burner,MTQ,DF,22,1996.0,15.0,0.0,8.0,0.0,0.0,0.53,0.0,0.0,,24.6,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/8746d5d0/Patrick-Burner
+2018-2019,2019,Nice,Ligue 1,Paul Wade,FRA,MF,18,2000.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cfd41fad/Paul-Wade
+2018-2019,2019,Nice,Ligue 1,Pedro Brazão,POR,"MF,FW",15,2002.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0589c701/Pedro-Brazao
+2018-2019,2019,Nice,Ligue 1,Pierre Lees-Melou,FRA,MF,25,1993.0,26.6,2.0,39.0,11.0,28.2,1.47,0.41,0.05,0.18,19.8,0.0,0.0,0.0,3.3,3.3,0.08,-1.3,-1.3,https://fbref.com/en/players/f5044e54/Pierre-Lees-Melou
+2018-2019,2019,Nice,Ligue 1,Racine Coly,SEN,"DF,MF",22,1995.0,5.6,0.0,4.0,0.0,0.0,0.72,0.0,0.0,,18.0,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/166a981d/Racine-Coly
+2018-2019,2019,Nice,Ligue 1,Rémi Walter,FRA,MF,23,1995.0,9.3,2.0,6.0,3.0,50.0,0.65,0.32,0.0,0.0,32.6,2.0,3.0,0.0,2.6,0.2,0.03,-0.6,-0.2,https://fbref.com/en/players/0984c5d5/Remi-Walter
+2018-2019,2019,Nice,Ligue 1,Walter Benítez,ARG,GK,25,1993.0,35.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8a2248b4/Walter-Benitez
+2018-2019,2019,Nice,Ligue 1,Wylan Cyprien,FRA,MF,23,1995.0,26.2,4.0,51.0,19.0,37.3,1.94,0.72,0.06,0.16,27.7,1.0,2.0,17.0,5.2,3.6,0.07,-1.2,-0.6,https://fbref.com/en/players/3e092724/Wylan-Cyprien
+2018-2019,2019,Nice,Ligue 1,Yoan Cardinale,FRA,GK,24,1994.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/950ff24d/Yoan-Cardinale
+2018-2019,2019,Nice,Ligue 1,Youcef Atal,ALG,"DF,FW",22,1996.0,25.1,6.0,35.0,14.0,40.0,1.39,0.56,0.17,0.43,17.1,0.0,1.0,0.0,4.6,3.9,0.11,1.4,2.1,https://fbref.com/en/players/6a827d8e/Youcef-Atal
+2018-2019,2019,Nîmes,Ligue 1,Anthony Briançon,FRA,DF,23,1994.0,32.5,2.0,20.0,8.0,40.0,0.62,0.25,0.1,0.25,12.2,0.0,0.0,0.0,3.1,3.1,0.15,-1.1,-1.1,https://fbref.com/en/players/16324e1d/Anthony-Briancon
+2018-2019,2019,Nîmes,Ligue 1,Antonin Bobichon,FRA,MF,22,1995.0,23.9,7.0,36.0,11.0,30.6,1.5,0.46,0.19,0.64,23.3,0.0,0.0,5.0,1.9,1.9,0.05,5.1,5.1,https://fbref.com/en/players/7d937aa1/Antonin-Bobichon
+2018-2019,2019,Nîmes,Ligue 1,Baptiste Guillaume,BEL,FW,23,1995.0,13.1,2.0,17.0,9.0,52.9,1.29,0.68,0.12,0.22,11.3,0.0,0.0,0.0,3.3,3.3,0.19,-1.3,-1.3,https://fbref.com/en/players/9453d2f4/Baptiste-Guillaume
+2018-2019,2019,Nîmes,Ligue 1,Clément Depres,FRA,FW,23,1994.0,4.9,4.0,28.0,9.0,32.1,5.71,1.84,0.14,0.44,14.0,0.0,0.0,0.0,2.3,2.3,0.08,1.7,1.7,https://fbref.com/en/players/e53ab10b/Clement-Depres
+2018-2019,2019,Nîmes,Ligue 1,Denis Bouanga,GAB,"MF,FW",23,1994.0,29.3,8.0,86.0,32.0,37.2,2.94,1.09,0.09,0.25,19.4,0.0,0.0,0.0,7.8,7.8,0.09,0.2,0.2,https://fbref.com/en/players/0b0cbe5b/Denis-Bouanga
+2018-2019,2019,Nîmes,Ligue 1,Faitout Maouassa,FRA,DF,20,1998.0,23.7,0.0,8.0,3.0,37.5,0.34,0.13,0.0,0.0,21.7,0.0,0.0,0.0,0.7,0.7,0.09,-0.7,-0.7,https://fbref.com/en/players/e54a9890/Faitout-Maouassa
+2018-2019,2019,Nîmes,Ligue 1,Florian Miguel,FRA,DF,21,1996.0,12.4,0.0,4.0,1.0,25.0,0.32,0.08,0.0,0.0,6.6,0.0,0.0,0.0,1.2,1.2,0.29,-1.2,-1.2,https://fbref.com/en/players/b66d1d8a/Florian-Miguel
+2018-2019,2019,Nîmes,Ligue 1,Féthi Harek,ALG,DF,35,1982.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d880dc16/Fethi-Harek
+2018-2019,2019,Nîmes,Ligue 1,Gaëtan Paquiez,FRA,DF,24,1994.0,14.8,0.0,3.0,3.0,100.0,0.2,0.2,0.0,0.0,20.9,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/475583ff/Gaetan-Paquiez
+2018-2019,2019,Nîmes,Ligue 1,Hervé Lybohy,NIG,DF,35,1983.0,16.4,2.0,4.0,2.0,50.0,0.24,0.12,0.5,1.0,10.0,0.0,0.0,0.0,0.5,0.5,0.12,1.5,1.5,https://fbref.com/en/players/dc709ab5/Herve-Lybohy
+2018-2019,2019,Nîmes,Ligue 1,Jordan Ferri,FRA,MF,26,1992.0,20.8,2.0,15.0,3.0,20.0,0.72,0.14,0.13,0.67,21.7,0.0,0.0,0.0,0.7,0.7,0.04,1.3,1.3,https://fbref.com/en/players/375622c5/Jordan-Ferri
+2018-2019,2019,Nîmes,Ligue 1,Loïck Landre,FRA,DF,26,1992.0,17.7,3.0,7.0,3.0,42.9,0.4,0.17,0.43,1.0,9.2,0.0,0.0,0.0,1.6,1.6,0.23,1.4,1.4,https://fbref.com/en/players/08082af0/Loick-Landre
+2018-2019,2019,Nîmes,Ligue 1,Mustapha Diallo,SEN,MF,32,1986.0,5.1,0.0,6.0,0.0,0.0,1.19,0.0,0.0,,18.9,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/6c6ecdd4/Mustapha-Diallo
+2018-2019,2019,Nîmes,Ligue 1,Paul Bernardoni,FRA,GK,21,1997.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/28dabd43/Paul-Bernardoni
+2018-2019,2019,Nîmes,Ligue 1,Pierrick Valdivia,FRA,MF,30,1988.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e562a02e/Pierrick-Valdivia
+2018-2019,2019,Nîmes,Ligue 1,Rachid Alioui,MAR,FW,26,1992.0,13.9,5.0,52.0,20.0,38.5,3.74,1.44,0.1,0.25,21.0,0.0,0.0,4.0,5.4,5.4,0.1,-0.4,-0.4,https://fbref.com/en/players/bdedd861/Rachid-Alioui
+2018-2019,2019,Nîmes,Ligue 1,Renaud Ripart,FRA,"FW,DF",25,1993.0,33.4,8.0,68.0,23.0,33.8,2.04,0.69,0.12,0.35,14.0,0.0,0.0,0.0,6.8,6.8,0.1,1.2,1.2,https://fbref.com/en/players/beae3a73/Renaud-Ripart
+2018-2019,2019,Nîmes,Ligue 1,Sada Thioub,SEN,"MF,FW",23,1995.0,27.5,3.0,35.0,15.0,42.9,1.27,0.55,0.09,0.2,16.4,0.0,0.0,0.0,3.8,3.8,0.11,-0.8,-0.8,https://fbref.com/en/players/f4bc42b1/Sada-Thioub
+2018-2019,2019,Nîmes,Ligue 1,Sofiane Alakouch,MAR,DF,20,1998.0,21.1,1.0,13.0,3.0,23.1,0.62,0.14,0.08,0.33,22.3,0.0,0.0,0.0,0.5,0.5,0.04,0.5,0.5,https://fbref.com/en/players/5314e067/Sofiane-Alakouch
+2018-2019,2019,Nîmes,Ligue 1,Theo Valls,FRA,MF,22,1995.0,19.7,0.0,21.0,4.0,19.0,1.07,0.2,0.0,0.0,22.0,0.0,0.0,0.0,1.2,1.2,0.06,-1.2,-1.2,https://fbref.com/en/players/c8090cb3/Theo-Valls
+2018-2019,2019,Nîmes,Ligue 1,Théo Sainte-Luce,FRA,MF,19,1998.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/93c942fb/Theo-Sainte-Luce
+2018-2019,2019,Nîmes,Ligue 1,Téji Savanier,FRA,MF,26,1991.0,31.8,6.0,63.0,17.0,27.0,1.98,0.53,0.03,0.12,29.4,4.0,4.0,17.0,5.6,2.4,0.04,0.4,-0.4,https://fbref.com/en/players/6bde367b/Teji-Savanier
+2018-2019,2019,Nîmes,Ligue 1,Umut Bozok,TUR,FW,21,1996.0,13.7,2.0,28.0,9.0,32.1,2.04,0.66,0.07,0.22,19.8,0.0,2.0,0.0,4.3,2.7,0.1,-2.3,-0.7,https://fbref.com/en/players/6e2c94ad/Umut-Bozok
+2018-2019,2019,Paris S-G,Ligue 1,Adrien Rabiot,FRA,MF,23,1995.0,11.8,2.0,7.0,3.0,42.9,0.59,0.25,0.29,0.67,15.8,0.0,0.0,0.0,1.5,1.5,0.22,0.5,0.5,https://fbref.com/en/players/8794e251/Adrien-Rabiot
+2018-2019,2019,Paris S-G,Ligue 1,Alphonse Areola,FRA,GK,25,1993.0,21.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2f965a72/Alphonse-Areola
+2018-2019,2019,Paris S-G,Ligue 1,Antoine Bernede,FRA,MF,19,1999.0,1.9,0.0,1.0,1.0,100.0,0.53,0.53,0.0,0.0,28.3,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/07a821e4/Antoine-Bernede
+2018-2019,2019,Paris S-G,Ligue 1,Christopher Nkunku,FRA,"MF,FW",20,1997.0,12.8,3.0,23.0,5.0,21.7,1.79,0.39,0.13,0.6,20.0,0.0,0.0,0.0,2.6,2.6,0.11,0.4,0.4,https://fbref.com/en/players/7c56da38/Christopher-Nkunku
+2018-2019,2019,Paris S-G,Ligue 1,Colin Dagba,FRA,"DF,MF",19,1998.0,10.2,0.0,3.0,2.0,66.7,0.29,0.2,0.0,0.0,23.8,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/29c02c9f/Colin-Dagba
+2018-2019,2019,Paris S-G,Ligue 1,Dani Alves,BRA,"MF,DF",35,1983.0,18.0,1.0,27.0,6.0,22.2,1.5,0.33,0.04,0.17,22.0,0.0,0.0,3.0,1.8,1.8,0.07,-0.8,-0.8,https://fbref.com/en/players/c9e99e49/Dani-Alves
+2018-2019,2019,Paris S-G,Ligue 1,Edinson Cavani,URU,FW,31,1987.0,18.6,18.0,47.0,17.0,36.2,2.53,0.92,0.3,0.82,14.2,4.0,5.0,2.0,14.5,10.6,0.22,3.5,3.4,https://fbref.com/en/players/527f063d/Edinson-Cavani
+2018-2019,2019,Paris S-G,Ligue 1,Eric Maxim Choupo-Moting,CMR,FW,29,1989.0,8.9,3.0,25.0,7.0,28.0,2.81,0.79,0.12,0.43,13.7,0.0,0.0,0.0,4.2,4.2,0.17,-1.2,-1.2,https://fbref.com/en/players/0e6bc38c/Eric-Maxim-Choupo-Moting
+2018-2019,2019,Paris S-G,Ligue 1,Gianluigi Buffon,ITA,GK,40,1978.0,17.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e40d028b/Gianluigi-Buffon
+2018-2019,2019,Paris S-G,Ligue 1,Giovani Lo Celso,ARG,MF,22,1996.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d7553721/Giovani-Lo-Celso
+2018-2019,2019,Paris S-G,Ligue 1,Juan Bernat,ESP,"DF,MF",25,1993.0,20.4,1.0,5.0,1.0,20.0,0.25,0.05,0.2,1.0,11.1,0.0,0.0,0.0,0.8,0.8,0.16,0.2,0.2,https://fbref.com/en/players/433dc9a2/Juan-Bernat
+2018-2019,2019,Paris S-G,Ligue 1,Julian Draxler,GER,"MF,FW",24,1993.0,22.7,3.0,31.0,16.0,51.6,1.36,0.7,0.1,0.19,17.4,0.0,0.0,1.0,4.1,4.1,0.13,-1.1,-1.1,https://fbref.com/en/players/1a992676/Julian-Draxler
+2018-2019,2019,Paris S-G,Ligue 1,Kylian Mbappé,FRA,FW,19,1998.0,26.0,33.0,123.0,68.0,55.3,4.72,2.61,0.26,0.47,14.4,1.0,2.0,1.0,28.0,26.4,0.21,5.0,5.6,https://fbref.com/en/players/42fd9c7f/Kylian-Mbappe
+2018-2019,2019,Paris S-G,Ligue 1,Kévin Rimane,GUF,MF,27,1991.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7a137df4/Kevin-Rimane
+2018-2019,2019,Paris S-G,Ligue 1,Lassana Diarra,FRA,MF,33,1985.0,1.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/79584585/Lassana-Diarra
+2018-2019,2019,Paris S-G,Ligue 1,Layvin Kurzawa,FRA,"DF,MF",25,1992.0,11.2,1.0,6.0,2.0,33.3,0.53,0.18,0.17,0.5,10.8,0.0,0.0,0.0,1.0,1.0,0.18,0.0,0.0,https://fbref.com/en/players/41e7ef1c/Layvin-Kurzawa
+2018-2019,2019,Paris S-G,Ligue 1,Leandro Paredes,ARG,MF,24,1994.0,13.9,0.0,14.0,2.0,14.3,1.01,0.14,0.0,0.0,28.8,0.0,0.0,4.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/dff153a4/Leandro-Paredes
+2018-2019,2019,Paris S-G,Ligue 1,Loïc Mbe Soh,FRA,DF,17,2001.0,2.0,0.0,1.0,0.0,0.0,0.5,0.0,0.0,,3.2,0.0,0.0,0.0,0.2,0.2,0.2,-0.2,-0.2,https://fbref.com/en/players/8f534f8e/Loic-Mbe-Soh
+2018-2019,2019,Paris S-G,Ligue 1,Marco Verratti,ITA,MF,25,1992.0,20.9,0.0,3.0,0.0,0.0,0.14,0.0,0.0,,22.1,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/1467af0d/Marco-Verratti
+2018-2019,2019,Paris S-G,Ligue 1,Marquinhos,BRA,"DF,MF",24,1994.0,29.9,3.0,11.0,3.0,27.3,0.37,0.1,0.27,1.0,10.1,0.0,0.0,0.0,2.0,2.0,0.19,1.0,1.0,https://fbref.com/en/players/d5f2f82b/Marquinhos
+2018-2019,2019,Paris S-G,Ligue 1,Metehan Güçlü,TUR,MF,19,1999.0,0.2,1.0,2.0,2.0,100.0,10.59,10.59,0.5,0.5,13.0,0.0,0.0,0.0,0.2,0.2,0.09,0.8,0.8,https://fbref.com/en/players/0ee664db/Metehan-Guclu
+2018-2019,2019,Paris S-G,Ligue 1,Moussa Diaby,FRA,"MF,DF",19,1999.0,12.7,2.0,23.0,7.0,30.4,1.81,0.55,0.09,0.29,17.7,0.0,0.0,0.0,2.2,2.2,0.1,-0.2,-0.2,https://fbref.com/en/players/aeed5c06/Moussa-Diaby
+2018-2019,2019,Paris S-G,Ligue 1,Neymar,BRA,"MF,FW",26,1992.0,16.0,15.0,49.0,20.0,40.8,3.06,1.25,0.2,0.5,19.3,5.0,5.0,9.0,11.0,7.1,0.15,4.0,2.9,https://fbref.com/en/players/69384e5d/Neymar
+2018-2019,2019,Paris S-G,Ligue 1,Presnel Kimpembe,FRA,DF,22,1995.0,22.3,0.0,4.0,1.0,25.0,0.18,0.04,0.0,0.0,20.5,0.0,0.0,0.0,0.4,0.4,0.11,-0.4,-0.4,https://fbref.com/en/players/aef6e670/Presnel-Kimpembe
+2018-2019,2019,Paris S-G,Ligue 1,Stanley N'Soki,FRA,DF,19,1999.0,7.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/61590953/Stanley-NSoki
+2018-2019,2019,Paris S-G,Ligue 1,Thiago Silva,BRA,DF,33,1984.0,23.1,0.0,12.0,0.0,0.0,0.52,0.0,0.0,,11.9,0.0,0.0,0.0,1.0,1.0,0.08,-1.0,-1.0,https://fbref.com/en/players/86e7deaf/Thiago-Silva
+2018-2019,2019,Paris S-G,Ligue 1,Thilo Kehrer,GER,DF,21,1996.0,21.1,1.0,14.0,4.0,28.6,0.66,0.19,0.07,0.25,11.5,0.0,0.0,0.0,2.2,2.2,0.16,-1.2,-1.2,https://fbref.com/en/players/51dbeea9/Thilo-Kehrer
+2018-2019,2019,Paris S-G,Ligue 1,Thomas Meunier,BEL,DF,26,1991.0,17.9,3.0,19.0,7.0,36.8,1.06,0.39,0.16,0.43,14.5,0.0,0.0,0.0,2.5,2.5,0.13,0.5,0.5,https://fbref.com/en/players/e162b013/Thomas-Meunier
+2018-2019,2019,Paris S-G,Ligue 1,Timothy Weah,USA,FW,18,2000.0,0.6,1.0,2.0,2.0,100.0,3.33,3.33,0.5,0.5,6.8,0.0,0.0,0.0,1.0,1.0,0.49,0.0,0.0,https://fbref.com/en/players/8eec784d/Timothy-Weah
+2018-2019,2019,Paris S-G,Ligue 1,Ángel Di María,ARG,"FW,MF",30,1988.0,25.8,12.0,97.0,30.0,30.9,3.76,1.16,0.12,0.4,19.6,0.0,0.0,9.0,8.7,8.7,0.09,3.3,3.3,https://fbref.com/en/players/19cda00b/Angel-Di-Maria
+2018-2019,2019,Reims,Ligue 1,Alaixys Romao,TOG,MF,34,1984.0,35.1,0.0,15.0,1.0,6.7,0.43,0.03,0.0,0.0,12.2,0.0,0.0,0.0,1.7,1.7,0.12,-1.7,-1.7,https://fbref.com/en/players/0aa874f4/Alaixys-Romao
+2018-2019,2019,Reims,Ligue 1,Aly Ndom,FRA,MF,22,1996.0,4.0,0.0,3.0,1.0,33.3,0.74,0.25,0.0,0.0,23.9,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/df819670/Aly-Ndom
+2018-2019,2019,Reims,Ligue 1,Arber Zeneli,KVX,FW,23,1995.0,9.0,3.0,24.0,6.0,25.0,2.67,0.67,0.04,0.17,21.6,2.0,2.0,0.0,3.1,1.6,0.07,-0.1,-0.6,https://fbref.com/en/players/095e4199/Arber-Zeneli
+2018-2019,2019,Reims,Ligue 1,Axel Disasi,FRA,DF,20,1998.0,1.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ad82197c/Axel-Disasi
+2018-2019,2019,Reims,Ligue 1,Baba Rahman,GHA,DF,24,1994.0,10.7,1.0,5.0,1.0,20.0,0.47,0.09,0.2,1.0,19.6,0.0,0.0,0.0,0.2,0.2,0.04,0.8,0.8,https://fbref.com/en/players/e4086af3/Baba-Rahman
+2018-2019,2019,Reims,Ligue 1,Björn Engels,BEL,DF,23,1994.0,33.0,1.0,9.0,4.0,44.4,0.27,0.12,0.11,0.25,8.5,0.0,0.0,0.0,1.1,1.1,0.12,-0.1,-0.1,https://fbref.com/en/players/4fdf1fd9/Bjorn-Engels
+2018-2019,2019,Reims,Ligue 1,Boulaye Dia,SEN,FW,21,1996.0,8.3,3.0,20.0,9.0,45.0,2.41,1.08,0.15,0.33,14.3,0.0,0.0,0.0,3.7,3.7,0.18,-0.7,-0.7,https://fbref.com/en/players/244bc2c8/Boulaye-Dia
+2018-2019,2019,Reims,Ligue 1,Edouard Mendy,SEN,GK,26,1992.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/33887998/Edouard-Mendy
+2018-2019,2019,Reims,Ligue 1,Ghislain Konan,CIV,DF,22,1995.0,20.0,0.0,1.0,0.0,0.0,0.05,0.0,0.0,,27.1,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/6b2c894b/Ghislain-Konan
+2018-2019,2019,Reims,Ligue 1,Grejohn Kyei,FRA,FW,22,1995.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/397ba086/Grejohn-Kyei
+2018-2019,2019,Reims,Ligue 1,Hassane Kamara,CIV,"DF,FW",24,1994.0,10.3,0.0,9.0,1.0,11.1,0.87,0.1,0.0,0.0,21.2,0.0,0.0,0.0,0.9,0.9,0.1,-0.9,-0.9,https://fbref.com/en/players/19a12bed/Hassane-Kamara
+2018-2019,2019,Reims,Ligue 1,Marvin Martin,FRA,MF,30,1988.0,6.9,0.0,7.0,1.0,14.3,1.01,0.14,0.0,0.0,23.9,0.0,0.0,1.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/f4319ee8/Marvin-Martin
+2018-2019,2019,Reims,Ligue 1,Mathieu Cafaro,FRA,"FW,MF",21,1997.0,23.3,7.0,70.0,22.0,31.4,3.01,0.95,0.1,0.32,24.5,0.0,0.0,11.0,3.6,3.6,0.05,3.4,3.4,https://fbref.com/en/players/2a657da0/Mathieu-Cafaro
+2018-2019,2019,Reims,Ligue 1,Moreto Cassamã,GNB,MF,20,1998.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f54d2149/Moreto-Cassama
+2018-2019,2019,Reims,Ligue 1,Moussa Doumbia,MLI,"FW,MF",23,1994.0,17.8,3.0,29.0,14.0,48.3,1.63,0.79,0.1,0.21,21.6,0.0,0.0,1.0,1.4,1.4,0.05,1.6,1.6,https://fbref.com/en/players/6481421d/Moussa-Doumbia
+2018-2019,2019,Reims,Ligue 1,Nolan Mbemba,CGO,"MF,DF",23,1995.0,4.0,0.0,4.0,0.0,0.0,1.01,0.0,0.0,,28.1,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/6c9642ae/Nolan-Mbemba
+2018-2019,2019,Reims,Ligue 1,Pablo Chavarría,ARG,FW,30,1988.0,21.9,5.0,43.0,18.0,41.9,1.96,0.82,0.12,0.28,12.8,0.0,0.0,0.0,5.8,5.8,0.13,-0.8,-0.8,https://fbref.com/en/players/4207e578/Pablo-Chavarria
+2018-2019,2019,Reims,Ligue 1,Remi Oudin,FRA,"FW,MF",21,1996.0,29.0,10.0,78.0,24.0,30.8,2.69,0.83,0.13,0.42,16.5,0.0,0.0,1.0,8.5,8.5,0.11,1.5,1.5,https://fbref.com/en/players/ea02beaf/Remi-Oudin
+2018-2019,2019,Reims,Ligue 1,Romain Métanire,MAD,DF,28,1990.0,3.5,0.0,1.0,1.0,100.0,0.29,0.29,0.0,0.0,10.9,0.0,0.0,0.0,0.5,0.5,0.47,-0.5,-0.5,https://fbref.com/en/players/0fb21da9/Romain-Metanire
+2018-2019,2019,Reims,Ligue 1,Sheyi Ojo,ENG,"FW,MF",21,1997.0,5.2,0.0,14.0,7.0,50.0,2.69,1.35,0.0,0.0,19.5,0.0,0.0,0.0,1.3,1.3,0.09,-1.3,-1.3,https://fbref.com/en/players/7b9a86e6/Sheyi-Ojo
+2018-2019,2019,Reims,Ligue 1,Suk Hyun-jun,KOR,FW,27,1991.0,8.8,3.0,21.0,7.0,33.3,2.38,0.79,0.14,0.43,11.8,0.0,0.0,0.0,3.3,3.3,0.16,-0.3,-0.3,https://fbref.com/en/players/7ffaf233/Suk-Hyun-jun
+2018-2019,2019,Reims,Ligue 1,Thomas Foket,BEL,DF,23,1994.0,32.0,0.0,2.0,1.0,50.0,0.06,0.03,0.0,0.0,10.5,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/90eb507d/Thomas-Foket
+2018-2019,2019,Reims,Ligue 1,Thomas Fontaine,MAD,"DF,MF",27,1991.0,4.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9f90c06b/Thomas-Fontaine
+2018-2019,2019,Reims,Ligue 1,Tristan Dingomé,CMR,MF,27,1991.0,14.9,1.0,8.0,3.0,37.5,0.54,0.2,0.13,0.33,20.4,0.0,0.0,0.0,0.4,0.4,0.05,0.6,0.6,https://fbref.com/en/players/92b56413/Tristan-Dingome
+2018-2019,2019,Reims,Ligue 1,Virgile Pinson,FRA,MF,22,1996.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/43af5b1b/Virgile-Pinson
+2018-2019,2019,Reims,Ligue 1,Xavier Chavalerin,FRA,MF,27,1991.0,36.0,2.0,22.0,7.0,31.8,0.61,0.19,0.09,0.29,24.6,0.0,0.0,0.0,1.0,1.0,0.05,1.0,1.0,https://fbref.com/en/players/279ddf6a/Xavier-Chavalerin
+2018-2019,2019,Reims,Ligue 1,Yunis Abdelhamid,MAR,DF,30,1987.0,38.0,0.0,19.0,4.0,21.1,0.5,0.11,0.0,0.0,15.4,0.0,0.0,0.0,1.6,1.6,0.09,-1.6,-1.6,https://fbref.com/en/players/32c2d95f/Yunis-Abdelhamid
+2018-2019,2019,Rennes,Ligue 1,Abdoulaye Diallo,SEN,GK,26,1992.0,5.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/26383ea5/Abdoulaye-Diallo
+2018-2019,2019,Rennes,Ligue 1,Adrien Hunou,FRA,"FW,MF",24,1994.0,13.8,7.0,26.0,14.0,53.8,1.89,1.02,0.27,0.5,11.0,0.0,0.0,0.0,7.7,7.6,0.29,-0.7,-0.6,https://fbref.com/en/players/d14229f3/Adrien-Hunou
+2018-2019,2019,Rennes,Ligue 1,Armand Lauriente,FRA,MF,19,1998.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2d22cea7/Armand-Lauriente
+2018-2019,2019,Rennes,Ligue 1,Benjamin André,FRA,MF,27,1990.0,27.7,3.0,28.0,9.0,32.1,1.01,0.32,0.11,0.33,14.4,0.0,0.0,0.0,3.0,3.0,0.11,0.0,0.0,https://fbref.com/en/players/ef9c1c95/Benjamin-Andre
+2018-2019,2019,Rennes,Ligue 1,Benjamin Bourigeaud,FRA,"MF,FW",24,1994.0,26.9,6.0,44.0,14.0,31.8,1.63,0.52,0.09,0.29,22.9,2.0,3.0,8.0,6.5,4.2,0.1,-0.5,-0.2,https://fbref.com/en/players/20e73fac/Benjamin-Bourigeaud
+2018-2019,2019,Rennes,Ligue 1,Clément Grenier,FRA,MF,27,1991.0,29.6,2.0,48.0,13.0,27.1,1.62,0.44,0.04,0.15,26.9,0.0,1.0,29.0,3.8,2.9,0.06,-1.8,-0.9,https://fbref.com/en/players/8b298f56/Clement-Grenier
+2018-2019,2019,Rennes,Ligue 1,Damien Da Silva,FRA,DF,30,1988.0,31.9,2.0,14.0,3.0,21.4,0.44,0.09,0.14,0.67,9.7,0.0,0.0,0.0,2.1,2.1,0.15,-0.1,-0.1,https://fbref.com/en/players/1ec7e1c5/Damien-Da-Silva
+2018-2019,2019,Rennes,Ligue 1,Denis-Will Poha,FRA,MF,21,1997.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/854a2041/Denis-Will-Poha
+2018-2019,2019,Rennes,Ligue 1,Diafra Sakho,SEN,FW,28,1989.0,1.6,0.0,1.0,0.0,0.0,0.62,0.0,0.0,,13.8,0.0,0.0,0.0,0.1,0.1,0.08,-0.1,-0.1,https://fbref.com/en/players/57c433c8/Diafra-Sakho
+2018-2019,2019,Rennes,Ligue 1,Eduardo Camavinga,FRA,MF,15,2002.0,4.0,0.0,2.0,1.0,50.0,0.49,0.25,0.0,0.0,21.1,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/7b9c2d84/Eduardo-Camavinga
+2018-2019,2019,Rennes,Ligue 1,Gerzino Nyamsi,FRA,DF,21,1997.0,6.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6043997c/Gerzino-Nyamsi
+2018-2019,2019,Rennes,Ligue 1,Hamari Traoré,MLI,DF,26,1992.0,33.0,0.0,29.0,9.0,31.0,0.88,0.27,0.0,0.0,22.2,0.0,0.0,0.0,2.0,2.0,0.07,-2.0,-2.0,https://fbref.com/en/players/a4b1028a/Hamari-Traore
+2018-2019,2019,Rennes,Ligue 1,Hatem Ben Arfa,FRA,"FW,MF",31,1987.0,22.6,7.0,51.0,13.0,25.5,2.26,0.58,0.1,0.38,22.6,2.0,3.0,10.0,7.0,4.6,0.09,0.0,0.4,https://fbref.com/en/players/74dc806c/Hatem-Ben-Arfa
+2018-2019,2019,Rennes,Ligue 1,Ismaila Sarr,SEN,"FW,MF",20,1998.0,31.0,8.0,53.0,19.0,35.8,1.71,0.61,0.13,0.37,17.1,1.0,1.0,0.0,6.0,5.2,0.1,2.0,1.8,https://fbref.com/en/players/bfdb33aa/Ismaila-Sarr
+2018-2019,2019,Rennes,Ligue 1,Jakob Johansson,SWE,MF,28,1990.0,7.9,1.0,5.0,2.0,40.0,0.63,0.25,0.2,0.5,23.4,0.0,0.0,0.0,0.6,0.6,0.11,0.4,0.4,https://fbref.com/en/players/e4a26a91/Jakob-Johansson
+2018-2019,2019,Rennes,Ligue 1,James Lea Siliki,CMR,"MF,FW",22,1996.0,13.6,0.0,21.0,4.0,19.0,1.55,0.3,0.0,0.0,23.2,0.0,0.0,1.0,1.5,1.5,0.07,-1.5,-1.5,https://fbref.com/en/players/7cf431a5/James-Lea-Siliki
+2018-2019,2019,Rennes,Ligue 1,Jordan Pefok,USA,FW,22,1996.0,6.8,3.0,20.0,10.0,50.0,2.96,1.48,0.15,0.3,10.6,0.0,0.0,0.0,4.2,4.2,0.21,-1.2,-1.2,https://fbref.com/en/players/b684a484/Jordan-Pefok
+2018-2019,2019,Rennes,Ligue 1,Jérémy Gélin,FRA,"DF,MF",21,1997.0,14.2,0.0,7.0,2.0,28.6,0.49,0.14,0.0,0.0,19.5,0.0,0.0,0.0,0.9,0.9,0.12,-0.9,-0.9,https://fbref.com/en/players/4c700f46/Jeremy-Gelin
+2018-2019,2019,Rennes,Ligue 1,Ludovic Baal,GUF,DF,32,1986.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d3ce9f1f/Ludovic-Baal
+2018-2019,2019,Rennes,Ligue 1,M'Baye Niang,SEN,"FW,MF",23,1994.0,19.9,11.0,62.0,23.0,37.1,3.11,1.15,0.15,0.39,15.4,2.0,2.0,0.0,7.8,6.3,0.1,3.2,2.7,https://fbref.com/en/players/2054d037/MBaye-Niang
+2018-2019,2019,Rennes,Ligue 1,Mehdi Zeffane,ALG,"DF,MF",26,1992.0,13.5,1.0,6.0,1.0,16.7,0.44,0.07,0.17,1.0,26.0,0.0,0.0,0.0,0.6,0.6,0.1,0.4,0.4,https://fbref.com/en/players/c8c02ac7/Mehdi-Zeffane
+2018-2019,2019,Rennes,Ligue 1,Mexer,MOZ,DF,29,1988.0,27.4,0.0,7.0,1.0,14.3,0.26,0.04,0.0,0.0,12.7,0.0,0.0,0.0,0.6,0.6,0.09,-0.6,-0.6,https://fbref.com/en/players/ce492295/Mexer
+2018-2019,2019,Rennes,Ligue 1,Nicolas Janvier,FRA,MF,19,1998.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/22a62523/Nicolas-Janvier
+2018-2019,2019,Rennes,Ligue 1,Ramy Bensebaini,ALG,DF,23,1995.0,23.9,1.0,17.0,3.0,17.6,0.71,0.13,0.06,0.33,18.5,0.0,0.0,0.0,1.2,1.2,0.07,-0.2,-0.2,https://fbref.com/en/players/378825c7/Ramy-Bensebaini
+2018-2019,2019,Rennes,Ligue 1,Romain Del Castillo,FRA,"MF,FW",22,1996.0,14.9,0.0,20.0,6.0,30.0,1.34,0.4,0.0,0.0,21.5,0.0,0.0,0.0,0.8,0.8,0.04,-0.8,-0.8,https://fbref.com/en/players/0be95d34/Romain-Del-Castillo
+2018-2019,2019,Rennes,Ligue 1,Sacha Boey,FRA,DF,17,2000.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6c8ddd52/Sacha-Boey
+2018-2019,2019,Rennes,Ligue 1,Souleyman Doumbia,CIV,DF,21,1996.0,6.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9daeac61/Souleyman-Doumbia
+2018-2019,2019,Rennes,Ligue 1,Tomáš Koubek,CZE,GK,25,1992.0,32.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dc366c36/Tomas-Koubek
+2018-2019,2019,Saint-Étienne,Ligue 1,Arnaud Nordin,FRA,"FW,MF",20,1998.0,11.7,3.0,41.0,18.0,43.9,3.51,1.54,0.07,0.17,17.3,0.0,0.0,0.0,3.7,3.7,0.09,-0.7,-0.7,https://fbref.com/en/players/7b9a9e25/Arnaud-Nordin
+2018-2019,2019,Saint-Étienne,Ligue 1,Assane Dioussé,SEN,MF,20,1997.0,2.4,0.0,2.0,0.0,0.0,0.83,0.0,0.0,,30.2,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/7f622eef/Assane-Diousse
+2018-2019,2019,Saint-Étienne,Ligue 1,Charles Abi,FRA,"DF,FW",18,2000.0,0.4,0.0,1.0,0.0,0.0,2.81,0.0,0.0,,15.5,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/469d3d84/Charles-Abi
+2018-2019,2019,Saint-Étienne,Ligue 1,Gabriel Silva,BRA,DF,27,1991.0,15.9,0.0,5.0,1.0,20.0,0.31,0.06,0.0,0.0,20.9,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/4914ed4a/Gabriel-Silva
+2018-2019,2019,Saint-Étienne,Ligue 1,Jessy Moulin,FRA,GK,32,1986.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/28a65a2c/Jessy-Moulin
+2018-2019,2019,Saint-Étienne,Ligue 1,Kenny Rocha Santos,CPV,MF,18,2000.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/86df8ac0/Kenny-Rocha-Santos
+2018-2019,2019,Saint-Étienne,Ligue 1,Kévin Monnet-Paquet,FRA,"DF,MF",29,1988.0,16.5,1.0,20.0,8.0,40.0,1.21,0.49,0.05,0.13,18.1,0.0,0.0,0.0,1.8,1.8,0.09,-0.8,-0.8,https://fbref.com/en/players/4a57580c/Kevin-Monnet-Paquet
+2018-2019,2019,Saint-Étienne,Ligue 1,Lamine Ghezali,FRA,"FW,MF",19,1999.0,0.5,1.0,1.0,1.0,100.0,2.05,2.05,1.0,1.0,9.8,0.0,0.0,0.0,0.3,0.3,0.35,0.7,0.7,https://fbref.com/en/players/ce84946a/Lamine-Ghezali
+2018-2019,2019,Saint-Étienne,Ligue 1,Lois Diony,FRA,FW,25,1992.0,17.7,5.0,39.0,18.0,46.2,2.21,1.02,0.13,0.28,11.4,0.0,0.0,0.0,8.1,8.1,0.21,-3.1,-3.1,https://fbref.com/en/players/4be0b467/Lois-Diony
+2018-2019,2019,Saint-Étienne,Ligue 1,Loïc Perrin,FRA,DF,32,1985.0,30.0,1.0,13.0,3.0,23.1,0.43,0.1,0.08,0.33,13.3,0.0,0.0,0.0,1.4,1.4,0.11,-0.4,-0.4,https://fbref.com/en/players/6b200d45/Loic-Perrin
+2018-2019,2019,Saint-Étienne,Ligue 1,Mahdi Camara,FRA,FW,20,1998.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8577e60a/Mahdi-Camara
+2018-2019,2019,Saint-Étienne,Ligue 1,Makhtar Gueye,SEN,"FW,MF",20,1997.0,0.6,1.0,2.0,1.0,50.0,3.6,1.8,0.5,1.0,13.5,0.0,0.0,0.0,0.2,0.2,0.09,0.8,0.8,https://fbref.com/en/players/92b1763b/Makhtar-Gueye
+2018-2019,2019,Saint-Étienne,Ligue 1,Mathieu Debuchy,FRA,DF,33,1985.0,21.6,4.0,14.0,9.0,64.3,0.65,0.42,0.29,0.44,10.0,0.0,0.0,0.0,2.3,2.3,0.16,1.7,1.7,https://fbref.com/en/players/92232aad/Mathieu-Debuchy
+2018-2019,2019,Saint-Étienne,Ligue 1,Mickaël Panos,FRA,DF,21,1997.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d8fc044e/Mickael-Panos
+2018-2019,2019,Saint-Étienne,Ligue 1,Neven Subotić,SRB,DF,29,1988.0,23.9,1.0,13.0,2.0,15.4,0.54,0.08,0.08,0.5,12.4,0.0,0.0,0.0,2.0,2.0,0.15,-1.0,-1.0,https://fbref.com/en/players/821233cc/Neven-Subotic
+2018-2019,2019,Saint-Étienne,Ligue 1,Ole Selnæs,NOR,MF,24,1994.0,18.5,0.0,12.0,3.0,25.0,0.65,0.16,0.0,0.0,26.3,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/4db2157a/Ole-Selnaes
+2018-2019,2019,Saint-Étienne,Ligue 1,Pierre-Yves Polomat,FRA,DF,24,1993.0,10.6,0.0,5.0,2.0,40.0,0.47,0.19,0.0,0.0,22.5,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/2ef637bd/Pierre-Yves-Polomat
+2018-2019,2019,Saint-Étienne,Ligue 1,Robert Berić,SVN,FW,27,1991.0,13.1,9.0,37.0,19.0,51.4,2.83,1.46,0.24,0.47,10.9,0.0,0.0,0.0,7.5,7.5,0.2,1.5,1.5,https://fbref.com/en/players/9001138b/Robert-Beric
+2018-2019,2019,Saint-Étienne,Ligue 1,Romain Hamouma,FRA,"FW,MF",31,1987.0,17.6,4.0,34.0,11.0,32.4,1.93,0.62,0.12,0.36,17.8,0.0,0.0,0.0,3.2,3.2,0.09,0.8,0.8,https://fbref.com/en/players/0b4d8274/Romain-Hamouma
+2018-2019,2019,Saint-Étienne,Ligue 1,Rémy Cabella,FRA,"MF,FW",28,1990.0,33.3,8.0,81.0,24.0,29.6,2.43,0.72,0.09,0.29,18.9,1.0,1.0,1.0,9.9,9.1,0.12,-1.9,-2.1,https://fbref.com/en/players/148e136f/Remy-Cabella
+2018-2019,2019,Saint-Étienne,Ligue 1,Stéphane Ruffier,FRA,GK,31,1986.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cac76a72/Stephane-Ruffier
+2018-2019,2019,Saint-Étienne,Ligue 1,Timothée Kolodziejczak,FRA,DF,26,1991.0,35.4,3.0,17.0,6.0,35.3,0.48,0.17,0.18,0.5,8.6,0.0,0.0,0.0,2.5,2.5,0.15,0.5,0.5,https://fbref.com/en/players/ab096c6f/Timothee-Kolodziejczak
+2018-2019,2019,Saint-Étienne,Ligue 1,Valentín Vada,ARG,MF,22,1996.0,4.5,1.0,7.0,1.0,14.3,1.56,0.22,0.14,1.0,20.8,0.0,0.0,0.0,0.3,0.3,0.04,0.7,0.7,https://fbref.com/en/players/dcf7cf44/Valentin-Vada
+2018-2019,2019,Saint-Étienne,Ligue 1,Wahbi Khazri,TUN,"FW,MF",27,1991.0,31.3,13.0,90.0,32.0,35.6,2.88,1.02,0.1,0.28,23.3,4.0,4.0,13.0,12.4,9.2,0.1,0.6,-0.2,https://fbref.com/en/players/2677a1de/Wahbi-Khazri
+2018-2019,2019,Saint-Étienne,Ligue 1,Wesley Fofana,FRA,DF,17,2000.0,1.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/132a82f1/Wesley-Fofana
+2018-2019,2019,Saint-Étienne,Ligue 1,William Saliba,FRA,DF,17,2001.0,14.2,0.0,4.0,0.0,0.0,0.28,0.0,0.0,,13.1,0.0,0.0,0.0,0.3,0.3,0.08,-0.3,-0.3,https://fbref.com/en/players/972aeb2a/William-Saliba
+2018-2019,2019,Saint-Étienne,Ligue 1,Yann M'Vila,FRA,MF,28,1990.0,36.2,0.0,14.0,2.0,14.3,0.39,0.06,0.0,0.0,26.5,0.0,0.0,0.0,0.4,0.4,0.03,-0.4,-0.4,https://fbref.com/en/players/d4133fa1/Yann-MVila
+2018-2019,2019,Saint-Étienne,Ligue 1,Yannis Salibur,FRA,"FW,MF",27,1991.0,9.8,1.0,34.0,4.0,11.8,3.46,0.41,0.03,0.25,22.7,0.0,0.0,4.0,2.1,2.1,0.06,-1.1,-1.1,https://fbref.com/en/players/bb4a42be/Yannis-Salibur
+2018-2019,2019,Saint-Étienne,Ligue 1,Youssef Aït Bennasser,MAR,MF,22,1996.0,10.4,0.0,7.0,1.0,14.3,0.67,0.1,0.0,0.0,27.4,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/c46fa34c/Youssef-Ait-Bennasser
+2018-2019,2019,Strasbourg,Ligue 1,Abdallah N'dour,SEN,DF,24,1993.0,3.2,0.0,1.0,0.0,0.0,0.31,0.0,0.0,,28.2,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/4749367a/Abdallah-Ndour
+2018-2019,2019,Strasbourg,Ligue 1,Adrien Thomasson,FRA,"MF,FW",24,1993.0,27.5,5.0,53.0,17.0,32.1,1.92,0.62,0.09,0.29,18.7,0.0,0.0,0.0,4.5,4.4,0.08,0.5,0.6,https://fbref.com/en/players/c76b7567/Adrien-Thomasson
+2018-2019,2019,Strasbourg,Ligue 1,Anthony Caci,FRA,DF,21,1997.0,25.5,0.0,6.0,0.0,0.0,0.23,0.0,0.0,,27.3,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/0118c54c/Anthony-Caci
+2018-2019,2019,Strasbourg,Ligue 1,Anthony Gonçalves,FRA,"MF,FW",32,1986.0,11.8,5.0,14.0,10.0,71.4,1.19,0.85,0.36,0.5,18.9,0.0,0.0,0.0,1.5,1.5,0.1,3.5,3.5,https://fbref.com/en/players/c27dfb82/Anthony-Goncalves
+2018-2019,2019,Strasbourg,Ligue 1,Benjamin Corgnet,FRA,"MF,FW",31,1987.0,7.5,1.0,19.0,8.0,42.1,2.55,1.07,0.05,0.13,17.5,0.0,0.0,0.0,1.6,1.6,0.09,-0.6,-0.6,https://fbref.com/en/players/cfd8dde3/Benjamin-Corgnet
+2018-2019,2019,Strasbourg,Ligue 1,Dimitri Liénard,FRA,"MF,DF",30,1988.0,14.3,0.0,22.0,7.0,31.8,1.53,0.49,0.0,0.0,26.1,0.0,0.0,5.0,1.0,1.0,0.05,-1.0,-1.0,https://fbref.com/en/players/f7691f63/Dimitri-Lienard
+2018-2019,2019,Strasbourg,Ligue 1,Eiji Kawashima,JPN,GK,35,1983.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a4527d33/Eiji-Kawashima
+2018-2019,2019,Strasbourg,Ligue 1,Ibrahima Sissoko,FRA,MF,20,1997.0,29.6,3.0,28.0,8.0,28.6,0.95,0.27,0.11,0.38,22.5,0.0,0.0,0.0,1.5,1.5,0.05,1.5,1.5,https://fbref.com/en/players/0f8418aa/Ibrahima-Sissoko
+2018-2019,2019,Strasbourg,Ligue 1,Idriss Saadi,ALG,"FW,MF",26,1992.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/17f29fb0/Idriss-Saadi
+2018-2019,2019,Strasbourg,Ligue 1,Ismael Aaneba,FRA,DF,19,1999.0,2.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a7e4760c/Ismael-Aaneba
+2018-2019,2019,Strasbourg,Ligue 1,Jonas Martin,FRA,MF,28,1990.0,22.9,3.0,17.0,8.0,47.1,0.74,0.35,0.06,0.13,21.9,2.0,3.0,0.0,3.9,1.5,0.09,-0.9,-0.5,https://fbref.com/en/players/468fdbad/Jonas-Martin
+2018-2019,2019,Strasbourg,Ligue 1,Jérémy Grimm,FRA,MF,31,1987.0,1.9,0.0,2.0,1.0,50.0,1.07,0.54,0.0,0.0,29.5,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/53283127/Jeremy-Grimm
+2018-2019,2019,Strasbourg,Ligue 1,Kenny Lala,FRA,"DF,FW",26,1991.0,34.0,5.0,21.0,8.0,38.1,0.62,0.24,0.19,0.5,24.5,1.0,2.0,3.0,3.1,1.3,0.06,1.9,2.7,https://fbref.com/en/players/770d7eb8/Kenny-Lala
+2018-2019,2019,Strasbourg,Ligue 1,Kévin Zohi,MLI,"FW,MF",21,1996.0,7.0,1.0,17.0,5.0,29.4,2.44,0.72,0.06,0.2,18.8,0.0,0.0,0.0,1.0,1.0,0.06,0.0,0.0,https://fbref.com/en/players/775185ae/Kevin-Zohi
+2018-2019,2019,Strasbourg,Ligue 1,Lamine Koné,CIV,DF,29,1989.0,23.9,1.0,7.0,2.0,28.6,0.29,0.08,0.14,0.5,11.1,0.0,0.0,0.0,0.7,0.7,0.1,0.3,0.3,https://fbref.com/en/players/a46472d0/Lamine-Kone
+2018-2019,2019,Strasbourg,Ligue 1,Lebo Mothiba,RSA,FW,22,1996.0,19.7,9.0,34.0,17.0,50.0,1.73,0.86,0.24,0.47,14.5,1.0,1.0,0.0,7.0,6.2,0.18,2.0,1.8,https://fbref.com/en/players/3eaf8817/Lebo-Mothiba
+2018-2019,2019,Strasbourg,Ligue 1,Lionel Carole,FRA,"DF,FW",27,1991.0,19.2,0.0,8.0,2.0,25.0,0.42,0.1,0.0,0.0,19.2,0.0,0.0,0.0,0.5,0.5,0.06,-0.5,-0.5,https://fbref.com/en/players/5b5724d2/Lionel-Carole
+2018-2019,2019,Strasbourg,Ligue 1,Ludovic Ajorque,FRA,FW,24,1994.0,17.0,9.0,46.0,17.0,37.0,2.7,1.0,0.2,0.53,15.5,0.0,0.0,2.0,5.7,5.7,0.12,3.3,3.3,https://fbref.com/en/players/462475ed/Ludovic-Ajorque
+2018-2019,2019,Strasbourg,Ligue 1,Matz Sels,BEL,GK,26,1992.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/834b5c4c/Matz-Sels
+2018-2019,2019,Strasbourg,Ligue 1,Mootaz Zemzemi,TUN,"FW,MF",18,1999.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/242b350c/Mootaz-Zemzemi
+2018-2019,2019,Strasbourg,Ligue 1,Nuno da Costa,CPV,FW,27,1991.0,22.8,8.0,45.0,17.0,37.8,1.97,0.75,0.16,0.41,17.1,1.0,1.0,0.0,5.4,4.7,0.1,2.6,2.3,https://fbref.com/en/players/909222de/Nuno-da-Costa
+2018-2019,2019,Strasbourg,Ligue 1,Pablo Martinez,FRA,DF,29,1989.0,31.3,3.0,14.0,6.0,42.9,0.45,0.19,0.21,0.5,20.3,0.0,0.0,0.0,1.3,1.3,0.09,1.7,1.7,https://fbref.com/en/players/1ad8cb67/Pablo-Martinez
+2018-2019,2019,Strasbourg,Ligue 1,Samuel Grandsir,FRA,"MF,FW",21,1996.0,2.6,0.0,1.0,1.0,100.0,0.38,0.38,0.0,0.0,19.4,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/d2448564/Samuel-Grandsir
+2018-2019,2019,Strasbourg,Ligue 1,Sanjin Prcić,BIH,MF,24,1993.0,11.7,2.0,15.0,4.0,26.7,1.28,0.34,0.13,0.5,27.2,0.0,0.0,1.0,0.5,0.5,0.03,1.5,1.5,https://fbref.com/en/players/51c30111/Sanjin-Prcic
+2018-2019,2019,Strasbourg,Ligue 1,Stefan Mitrović,SRB,DF,28,1990.0,33.6,0.0,14.0,3.0,21.4,0.42,0.09,0.0,0.0,9.0,0.0,0.0,0.0,1.3,1.3,0.1,-1.3,-1.3,https://fbref.com/en/players/e6777e6b/Stefan-Mitrovic
+2018-2019,2019,Strasbourg,Ligue 1,Youssouf Fofana,FRA,MF,19,1999.0,10.1,2.0,12.0,3.0,25.0,1.18,0.3,0.17,0.67,24.4,0.0,0.0,0.0,1.2,1.2,0.1,0.8,0.8,https://fbref.com/en/players/822d51d7/Youssouf-Fofana
+2018-2019,2019,Toulouse,Ligue 1,Aaron Leya Iseka,BEL,FW,20,1997.0,16.0,4.0,28.0,11.0,39.3,1.75,0.69,0.14,0.36,14.4,0.0,0.0,0.0,3.9,3.9,0.14,0.1,0.1,https://fbref.com/en/players/29ef0f49/Aaron-Leya-Iseka
+2018-2019,2019,Toulouse,Ligue 1,Bafodé Diakité,FRA,DF,17,2001.0,7.0,1.0,1.0,1.0,100.0,0.14,0.14,1.0,1.0,16.6,0.0,0.0,0.0,0.1,0.1,0.06,0.9,0.9,https://fbref.com/en/players/1bfb6fef/Bafode-Diakite
+2018-2019,2019,Toulouse,Ligue 1,Baptiste Reynet,FRA,GK,27,1990.0,30.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bcf1b2e9/Baptiste-Reynet
+2018-2019,2019,Toulouse,Ligue 1,Christopher Jullien,FRA,DF,25,1993.0,33.5,1.0,25.0,4.0,16.0,0.75,0.12,0.04,0.25,9.6,0.0,0.0,0.0,3.1,3.1,0.13,-2.1,-2.1,https://fbref.com/en/players/f323d995/Christopher-Jullien
+2018-2019,2019,Toulouse,Ligue 1,Clément Michelin,FRA,DF,21,1997.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cb9ec45d/Clement-Michelin
+2018-2019,2019,Toulouse,Ligue 1,Corentin Jean,FRA,"FW,MF",23,1995.0,7.0,0.0,14.0,6.0,42.9,2.0,0.86,0.0,0.0,18.8,0.0,0.0,1.0,1.5,1.5,0.1,-1.5,-1.5,https://fbref.com/en/players/7d9b37bf/Corentin-Jean
+2018-2019,2019,Toulouse,Ligue 1,François Moubandje,SUI,DF,28,1990.0,21.5,0.0,7.0,3.0,42.9,0.33,0.14,0.0,0.0,20.0,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/6ca88b2a/Francois-Moubandje
+2018-2019,2019,Toulouse,Ligue 1,Gen Shoji,JPN,DF,25,1992.0,18.0,0.0,2.0,0.0,0.0,0.11,0.0,0.0,,33.0,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/8b28686a/Gen-Shoji
+2018-2019,2019,Toulouse,Ligue 1,Hakim El Mokeddem,BRA,"FW,MF",19,1999.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e493cff8/Hakim-El-Mokeddem
+2018-2019,2019,Toulouse,Ligue 1,Ibrahim Sangaré,CIV,MF,20,1997.0,27.4,1.0,37.0,6.0,16.2,1.35,0.22,0.03,0.17,23.7,0.0,0.0,1.0,2.3,2.3,0.06,-1.3,-1.3,https://fbref.com/en/players/bced0375/Ibrahim-Sangare
+2018-2019,2019,Toulouse,Ligue 1,Issiaga Sylla,GUI,"DF,MF",24,1994.0,22.2,2.0,16.0,5.0,31.3,0.72,0.23,0.13,0.4,13.2,0.0,0.0,0.0,2.0,2.0,0.12,0.0,0.0,https://fbref.com/en/players/b99bec05/Issiaga-Sylla
+2018-2019,2019,Toulouse,Ligue 1,Jean-Clair Todibo,FRA,DF,18,1999.0,9.3,1.0,2.0,2.0,100.0,0.22,0.22,0.5,0.5,9.2,0.0,0.0,0.0,0.2,0.2,0.1,0.8,0.8,https://fbref.com/en/players/88f130ed/Jean-Clair-Todibo
+2018-2019,2019,Toulouse,Ligue 1,Jimmy Durmaz,SWE,"MF,FW",29,1989.0,21.1,4.0,39.0,7.0,17.9,1.85,0.33,0.05,0.29,24.5,2.0,2.0,4.0,4.4,2.8,0.07,-0.4,-0.8,https://fbref.com/en/players/f09a8b75/Jimmy-Durmaz
+2018-2019,2019,Toulouse,Ligue 1,John Bostock,TRI,MF,26,1992.0,10.9,0.0,7.0,0.0,0.0,0.64,0.0,0.0,,27.9,0.0,0.0,1.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/46291841/John-Bostock
+2018-2019,2019,Toulouse,Ligue 1,Kalidou Sidibé,FRA,MF,19,1999.0,14.0,1.0,4.0,2.0,50.0,0.29,0.14,0.25,0.5,19.7,0.0,0.0,0.0,0.3,0.3,0.06,0.7,0.7,https://fbref.com/en/players/ea540835/Kalidou-Sidibe
+2018-2019,2019,Toulouse,Ligue 1,Kelvin Amian,FRA,DF,20,1998.0,32.0,0.0,18.0,4.0,22.2,0.56,0.12,0.0,0.0,26.7,0.0,0.0,0.0,0.6,0.6,0.03,-0.6,-0.6,https://fbref.com/en/players/bcc81786/Kelvin-Amian
+2018-2019,2019,Toulouse,Ligue 1,Kouadio Koné,FRA,MF,17,2001.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/86574238/Kouadio-Kone
+2018-2019,2019,Toulouse,Ligue 1,Manu García,ESP,MF,20,1998.0,20.5,0.0,18.0,3.0,16.7,0.88,0.15,0.0,0.0,23.7,0.0,0.0,0.0,0.8,0.8,0.04,-0.8,-0.8,https://fbref.com/en/players/6ed1a2a2/Manu-Garcia
+2018-2019,2019,Toulouse,Ligue 1,Mathieu Dossevi,TOG,"FW,MF",30,1988.0,27.4,4.0,23.0,9.0,39.1,0.84,0.33,0.17,0.44,16.5,0.0,0.0,0.0,2.5,2.5,0.11,1.5,1.5,https://fbref.com/en/players/6421dd73/Mathieu-Dossevi
+2018-2019,2019,Toulouse,Ligue 1,Mauro Goicoechea,URU,GK,30,1988.0,7.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/132bb875/Mauro-Goicoechea
+2018-2019,2019,Toulouse,Ligue 1,Max Gradel,CIV,"FW,MF",30,1987.0,36.0,11.0,112.0,34.0,30.4,3.11,0.94,0.06,0.21,19.8,4.0,8.0,12.0,14.8,8.5,0.08,-3.8,-1.5,https://fbref.com/en/players/c5a500ca/Max-Gradel
+2018-2019,2019,Toulouse,Ligue 1,Nathan N'Goumou,FRA,FW,18,2000.0,0.8,0.0,1.0,0.0,0.0,1.29,0.0,0.0,,22.2,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/e110ea4b/Nathan-NGoumou
+2018-2019,2019,Toulouse,Ligue 1,Ndombe Mubele,COD,FW,24,1994.0,5.2,1.0,12.0,3.0,25.0,2.32,0.58,0.08,0.33,17.7,0.0,0.0,0.0,0.9,0.9,0.08,0.1,0.1,https://fbref.com/en/players/176674ab/Ndombe-Mubele
+2018-2019,2019,Toulouse,Ligue 1,Steven Fortes,CPV,DF,26,1992.0,1.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/574aa9ec/Steven-Fortes
+2018-2019,2019,Toulouse,Ligue 1,Steven Moreira,FRA,"DF,MF",23,1994.0,9.6,0.0,7.0,1.0,14.3,0.73,0.1,0.0,0.0,18.9,0.0,0.0,0.0,0.5,0.5,0.07,-0.5,-0.5,https://fbref.com/en/players/f10983ae/Steven-Moreira
+2018-2019,2019,Toulouse,Ligue 1,Stéphane Mbia,CMR,"DF,MF",32,1986.0,5.0,0.0,1.0,0.0,0.0,0.2,0.0,0.0,,20.3,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/c39d9657/Stephane-Mbia
+2018-2019,2019,Toulouse,Ligue 1,Yann Bodiger,FRA,MF,23,1995.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8c2c48a9/Yann-Bodiger
+2018-2019,2019,Toulouse,Ligue 1,Yannick Cahuzac,FRA,"MF,DF",33,1985.0,15.9,1.0,3.0,1.0,33.3,0.19,0.06,0.33,1.0,16.6,0.0,0.0,0.0,0.3,0.3,0.11,0.7,0.7,https://fbref.com/en/players/677ee102/Yannick-Cahuzac
+2018-2019,2019,Toulouse,Ligue 1,Yaya Sanogo,FRA,FW,25,1993.0,13.8,3.0,45.0,17.0,37.8,3.26,1.23,0.04,0.12,11.6,1.0,1.0,0.0,7.9,7.1,0.16,-4.9,-5.1,https://fbref.com/en/players/11ced928/Yaya-Sanogo

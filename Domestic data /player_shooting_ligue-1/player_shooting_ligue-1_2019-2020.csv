@@ -1,0 +1,543 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2019-2020,2020,Amiens,Ligue 1,Alexis Blin,FRA,MF,22,1996.0,20.5,0.0,2.0,0.0,0.0,0.1,0.0,0.0,,17.9,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/c69ef855/Alexis-Blin
+2019-2020,2020,Amiens,Ligue 1,Arturo Calabresi,ITA,DF,23,1996.0,20.9,1.0,6.0,1.0,16.7,0.29,0.05,0.17,1.0,16.9,0.0,0.0,0.0,0.8,0.8,0.14,0.2,0.2,https://fbref.com/en/players/34bb6fbd/Arturo-Calabresi
+2019-2020,2020,Amiens,Ligue 1,Aurélien Chedjou,CMR,DF,34,1985.0,21.9,0.0,8.0,2.0,25.0,0.37,0.09,0.0,0.0,10.3,0.0,0.0,0.0,0.7,0.7,0.08,-0.7,-0.7,https://fbref.com/en/players/80e4c841/Aurelien-Chedjou
+2019-2020,2020,Amiens,Ligue 1,Bakaye Dibassy,MLI,DF,29,1989.0,20.8,2.0,5.0,4.0,80.0,0.24,0.19,0.4,0.5,9.8,0.0,0.0,0.0,1.2,1.2,0.23,0.8,0.8,https://fbref.com/en/players/247accfd/Bakaye-Dibassy
+2019-2020,2020,Amiens,Ligue 1,Bongani Zungu,RSA,MF,26,1992.0,11.0,0.0,7.0,1.0,14.3,0.64,0.09,0.0,0.0,24.1,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/a8797cf1/Bongani-Zungu
+2019-2020,2020,Amiens,Ligue 1,Chadrac Akolo,COD,"FW,MF",24,1995.0,6.0,2.0,9.0,4.0,44.4,1.49,0.66,0.22,0.5,19.1,0.0,0.0,0.0,1.1,1.1,0.13,0.9,0.9,https://fbref.com/en/players/debc2f28/Chadrac-Akolo
+2019-2020,2020,Amiens,Ligue 1,Cheick Timite,CIV,"MF,FW",21,1997.0,1.3,0.0,3.0,1.0,33.3,2.35,0.78,0.0,0.0,21.0,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/2c92d3c0/Cheick-Timite
+2019-2020,2020,Amiens,Ligue 1,Christophe Jallet,FRA,DF,35,1983.0,9.5,1.0,3.0,1.0,33.3,0.32,0.11,0.33,1.0,27.8,0.0,0.0,1.0,0.1,0.1,0.03,0.9,0.9,https://fbref.com/en/players/46d50339/Christophe-Jallet
+2019-2020,2020,Amiens,Ligue 1,Eddy Gnahoré,FRA,MF,25,1993.0,12.6,0.0,7.0,0.0,0.0,0.56,0.0,0.0,,17.0,0.0,0.0,0.0,0.9,0.9,0.12,-0.9,-0.9,https://fbref.com/en/players/a0434482/Eddy-Gnahore
+2019-2020,2020,Amiens,Ligue 1,Fousseni Diabaté,MLI,"FW,MF",23,1995.0,13.2,1.0,7.0,2.0,28.6,0.53,0.15,0.14,0.5,16.9,0.0,0.0,0.0,0.6,0.6,0.09,0.4,0.4,https://fbref.com/en/players/d07e3b41/Fousseni-Diabate
+2019-2020,2020,Amiens,Ligue 1,Gaël Kakuta,COD,"MF,FW",28,1991.0,22.2,2.0,43.0,11.0,25.6,1.93,0.49,0.05,0.18,22.4,0.0,0.0,6.0,2.8,2.8,0.07,-0.8,-0.8,https://fbref.com/en/players/5b1bf5e3/Gael-Kakuta
+2019-2020,2020,Amiens,Ligue 1,Haitam Aleesami,NOR,DF,28,1991.0,21.3,1.0,2.0,1.0,50.0,0.09,0.05,0.5,1.0,12.6,0.0,0.0,0.0,0.4,0.4,0.18,0.6,0.6,https://fbref.com/en/players/4085f08e/Haitam-Aleesami
+2019-2020,2020,Amiens,Ligue 1,Isaac Mbenza,BEL,FW,23,1996.0,0.9,0.0,4.0,1.0,25.0,4.29,1.07,0.0,0.0,23.9,0.0,0.0,1.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/aa1a8c7e/Isaac-Mbenza
+2019-2020,2020,Amiens,Ligue 1,Jack Lahne,SWE,FW,17,2001.0,0.1,1.0,1.0,1.0,100.0,10.0,10.0,1.0,1.0,6.7,0.0,0.0,0.0,0.4,0.4,0.37,0.6,0.6,https://fbref.com/en/players/07f73a4f/Jack-Lahne
+2019-2020,2020,Amiens,Ligue 1,Jordan Lefort,FRA,DF,25,1993.0,9.4,0.0,3.0,1.0,33.3,0.32,0.11,0.0,0.0,23.6,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/c3e4ecbb/Jordan-Lefort
+2019-2020,2020,Amiens,Ligue 1,Juan Ferney Otero,COL,"FW,MF",24,1995.0,13.4,1.0,19.0,6.0,31.6,1.42,0.45,0.05,0.17,20.1,0.0,0.0,1.0,2.0,2.0,0.1,-1.0,-1.0,https://fbref.com/en/players/05816e19/Juan-Ferney-Otero
+2019-2020,2020,Amiens,Ligue 1,Mahdi Talal,FRA,FW,21,1997.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/814ac171/Mahdi-Talal
+2019-2020,2020,Amiens,Ligue 1,Mathieu Bodmer,FRA,"MF,FW",36,1982.0,1.0,1.0,4.0,2.0,50.0,4.09,2.05,0.25,0.5,14.1,0.0,0.0,0.0,0.3,0.3,0.07,0.7,0.7,https://fbref.com/en/players/f3642ba8/Mathieu-Bodmer
+2019-2020,2020,Amiens,Ligue 1,Moussa Konaté,SEN,FW,26,1993.0,6.8,2.0,12.0,7.0,58.3,1.76,1.03,0.17,0.29,13.7,0.0,1.0,0.0,1.6,0.8,0.07,0.4,1.2,https://fbref.com/en/players/fcbcbd94/Moussa-Konate
+2019-2020,2020,Amiens,Ligue 1,Nicholas Opoku,GHA,DF,21,1997.0,7.0,0.0,1.0,0.0,0.0,0.14,0.0,0.0,,22.4,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/b871bf55/Nicholas-Opoku
+2019-2020,2020,Amiens,Ligue 1,Prince-Désir Gouano,FRA,DF,25,1993.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7c6d6c96/Prince-Desir-Gouano
+2019-2020,2020,Amiens,Ligue 1,Quentin Cornette,FRA,"FW,MF",25,1994.0,3.9,0.0,2.0,1.0,50.0,0.52,0.26,0.0,0.0,22.1,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/5d42d487/Quentin-Cornette
+2019-2020,2020,Amiens,Ligue 1,Régis Gurtner,FRA,GK,32,1986.0,28.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bc270726/Regis-Gurtner
+2019-2020,2020,Amiens,Ligue 1,Saman Ghoddos,IRN,FW,25,1993.0,2.6,1.0,6.0,3.0,50.0,2.34,1.17,0.17,0.33,20.1,0.0,0.0,1.0,0.7,0.7,0.12,0.3,0.3,https://fbref.com/en/players/f7b1d4e0/Saman-Ghoddos
+2019-2020,2020,Amiens,Ligue 1,Sehrou Guirassy,GUI,FW,23,1996.0,21.3,9.0,41.0,15.0,36.6,1.92,0.7,0.15,0.4,18.1,3.0,4.0,2.0,8.9,5.7,0.14,0.1,0.3,https://fbref.com/en/players/923f4dda/Sehrou-Guirassy
+2019-2020,2020,Amiens,Ligue 1,Stiven Mendoza,COL,"FW,MF",27,1992.0,12.2,5.0,23.0,10.0,43.5,1.88,0.82,0.22,0.5,19.6,0.0,0.0,1.0,3.6,3.6,0.16,1.4,1.4,https://fbref.com/en/players/e68f2cb4/Stiven-Mendoza
+2019-2020,2020,Amiens,Ligue 1,Thomas Monconduit,FRA,MF,28,1991.0,15.2,0.0,11.0,2.0,18.2,0.73,0.13,0.0,0.0,25.3,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/84d94b91/Thomas-Monconduit
+2019-2020,2020,Angers,Ligue 1,Abdoulaye Bamba,CIV,DF,29,1990.0,6.2,0.0,1.0,0.0,0.0,0.16,0.0,0.0,,25.2,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/7fecbcdb/Abdoulaye-Bamba
+2019-2020,2020,Angers,Ligue 1,Angelo Fulgini,FRA,MF,22,1996.0,17.5,1.0,35.0,16.0,45.7,1.99,0.91,0.03,0.06,19.0,0.0,0.0,0.0,3.1,3.1,0.09,-2.1,-2.1,https://fbref.com/en/players/4b96c347/Angelo-Fulgini
+2019-2020,2020,Angers,Ligue 1,Antonin Bobichon,FRA,MF,23,1995.0,7.2,2.0,20.0,5.0,25.0,2.77,0.69,0.1,0.4,21.4,0.0,0.0,1.0,1.0,1.0,0.05,1.0,1.0,https://fbref.com/en/players/7d937aa1/Antonin-Bobichon
+2019-2020,2020,Angers,Ligue 1,Baptiste Santamaria,FRA,MF,24,1995.0,27.8,1.0,35.0,11.0,31.4,1.26,0.4,0.03,0.09,25.3,0.0,0.0,0.0,1.6,1.6,0.05,-0.6,-0.6,https://fbref.com/en/players/5e22e2a4/Baptiste-Santamaria
+2019-2020,2020,Angers,Ligue 1,Casimir Ninga,CHA,"MF,FW",26,1993.0,7.6,3.0,31.0,7.0,22.6,4.08,0.92,0.1,0.43,14.7,0.0,0.0,0.0,3.2,3.2,0.1,-0.2,-0.2,https://fbref.com/en/players/91f2da4c/Casimir-Ninga
+2019-2020,2020,Angers,Ligue 1,Danijel Petković,MNE,GK,26,1993.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b98cea65/Danijel-Petkovic
+2019-2020,2020,Angers,Ligue 1,Farid El Melali,ALG,"MF,FW",22,1997.0,3.4,3.0,6.0,5.0,83.3,1.76,1.47,0.5,0.6,14.7,0.0,0.0,0.0,1.4,1.4,0.23,1.6,1.6,https://fbref.com/en/players/d21e361a/Farid-El-Melali
+2019-2020,2020,Angers,Ligue 1,Ibrahim Cissé,SEN,DF,23,1996.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0f87f8c2/Ibrahim-Cisse
+2019-2020,2020,Angers,Ligue 1,Ismaël Traoré,CIV,DF,32,1986.0,22.8,0.0,9.0,0.0,0.0,0.39,0.0,0.0,,12.5,0.0,0.0,0.0,0.8,0.8,0.09,-0.8,-0.8,https://fbref.com/en/players/b666421b/Ismael-Traore
+2019-2020,2020,Angers,Ligue 1,Jeff Reine-Adélaïde,FRA,MF,21,1998.0,0.9,1.0,2.0,1.0,50.0,2.28,1.14,0.5,1.0,11.3,0.0,0.0,0.0,0.8,0.8,0.38,0.2,0.2,https://fbref.com/en/players/d504b3e1/Jeff-Reine-Adelaide
+2019-2020,2020,Angers,Ligue 1,Ludovic Butelle,FRA,GK,36,1983.0,26.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/26975a92/Ludovic-Butelle
+2019-2020,2020,Angers,Ligue 1,Mateo Pavlović,BIH,DF,29,1990.0,9.0,0.0,7.0,3.0,42.9,0.78,0.33,0.0,0.0,9.5,0.0,0.0,0.0,0.8,0.8,0.12,-0.8,-0.8,https://fbref.com/en/players/450e277f/Mateo-Pavlovic
+2019-2020,2020,Angers,Ligue 1,Mathias Pereira Lage,POR,MF,22,1996.0,17.1,1.0,35.0,9.0,25.7,2.04,0.53,0.03,0.11,19.3,0.0,0.0,0.0,1.7,1.7,0.05,-0.7,-0.7,https://fbref.com/en/players/8846a40f/Mathias-Pereira-Lage
+2019-2020,2020,Angers,Ligue 1,Pierrick Capelle,FRA,"MF,DF",32,1987.0,19.4,1.0,36.0,11.0,30.6,1.85,0.57,0.03,0.09,19.4,0.0,0.0,0.0,2.6,2.6,0.07,-1.6,-1.6,https://fbref.com/en/players/79b2399c/Pierrick-Capelle
+2019-2020,2020,Angers,Ligue 1,Rachid Alioui,MAR,FW,27,1992.0,17.4,6.0,58.0,22.0,37.9,3.34,1.27,0.1,0.27,20.7,0.0,0.0,11.0,5.2,5.2,0.09,0.8,0.8,https://fbref.com/en/players/bdedd861/Rachid-Alioui
+2019-2020,2020,Angers,Ligue 1,Rayan Aït Nouri,FRA,DF,18,2001.0,14.2,0.0,4.0,0.0,0.0,0.28,0.0,0.0,,17.9,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/9b398aea/Rayan-Ait-Nouri
+2019-2020,2020,Angers,Ligue 1,Romain Thomas,FRA,DF,31,1988.0,26.0,1.0,8.0,2.0,25.0,0.31,0.08,0.13,0.5,9.1,0.0,0.0,0.0,0.7,0.7,0.09,0.3,0.3,https://fbref.com/en/players/275e2c51/Romain-Thomas
+2019-2020,2020,Angers,Ligue 1,Sada Thioub,SEN,"MF,FW",24,1995.0,16.8,1.0,14.0,5.0,35.7,0.84,0.3,0.07,0.2,18.4,0.0,0.0,0.0,1.0,1.0,0.07,0.0,0.0,https://fbref.com/en/players/f4bc42b1/Sada-Thioub
+2019-2020,2020,Angers,Ligue 1,Souleyman Doumbia,CIV,DF,22,1996.0,5.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9daeac61/Souleyman-Doumbia
+2019-2020,2020,Angers,Ligue 1,Stéphane Bahoken,CMR,FW,27,1992.0,10.1,4.0,18.0,8.0,44.4,1.79,0.79,0.17,0.38,16.5,1.0,1.0,0.0,3.4,2.6,0.14,0.6,0.4,https://fbref.com/en/players/5046b7d4/Stephane-Bahoken
+2019-2020,2020,Angers,Ligue 1,Thomas Mangani,FRA,MF,32,1987.0,20.8,2.0,30.0,6.0,20.0,1.44,0.29,0.07,0.33,23.0,0.0,0.0,4.0,1.7,1.7,0.06,0.3,0.3,https://fbref.com/en/players/c801616a/Thomas-Mangani
+2019-2020,2020,Angers,Ligue 1,Théo Pellenard,FRA,DF,25,1994.0,5.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/97fb4608/Theo-Pellenard
+2019-2020,2020,Angers,Ligue 1,Vincent Manceau,FRA,DF,30,1989.0,22.0,0.0,8.0,2.0,25.0,0.36,0.09,0.0,0.0,20.9,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/c26a3918/Vincent-Manceau
+2019-2020,2020,Angers,Ligue 1,Vincent Pajot,FRA,MF,28,1990.0,1.3,0.0,3.0,0.0,0.0,2.39,0.0,0.0,,22.8,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/f86ca403/Vincent-Pajot
+2019-2020,2020,Angers,Ligue 1,Wilfried Kanga,CIV,FW,21,1998.0,0.8,0.0,3.0,0.0,0.0,3.97,0.0,0.0,,9.7,0.0,0.0,0.0,0.4,0.4,0.13,-0.4,-0.4,https://fbref.com/en/players/b4c816a9/Wilfried-Kanga
+2019-2020,2020,Angers,Ligue 1,Zinédine Ould Khaled,FRA,MF,19,2000.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6b4436ba/Zinedine-Ould-Khaled
+2019-2020,2020,Bordeaux,Ligue 1,Albert Lottin,FRA,MF,17,2001.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/934a0957/Albert-Lottin
+2019-2020,2020,Bordeaux,Ligue 1,Aurélien Tchouaméni,FRA,MF,19,2000.0,12.3,0.0,12.0,5.0,41.7,0.97,0.41,0.0,0.0,21.6,0.0,0.0,0.0,0.7,0.7,0.06,-0.7,-0.7,https://fbref.com/en/players/4f255115/Aurelien-Tchouameni
+2019-2020,2020,Bordeaux,Ligue 1,Benoît Costil,FRA,GK,32,1987.0,28.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2434f24a/Benoit-Costil
+2019-2020,2020,Bordeaux,Ligue 1,Enock Kwateng,FRA,DF,22,1997.0,10.9,0.0,4.0,2.0,50.0,0.37,0.18,0.0,0.0,15.5,0.0,0.0,0.0,0.4,0.4,0.1,-0.4,-0.4,https://fbref.com/en/players/4bf69118/Enock-Kwateng
+2019-2020,2020,Bordeaux,Ligue 1,François Kamano,GUI,"DF,MF",23,1996.0,7.2,1.0,5.0,2.0,40.0,0.69,0.28,0.2,0.5,18.2,0.0,0.0,0.0,0.8,0.8,0.15,0.2,0.2,https://fbref.com/en/players/81d3318f/Francois-Kamano
+2019-2020,2020,Bordeaux,Ligue 1,Hwang Ui-jo,KOR,"FW,MF",26,1992.0,18.1,6.0,36.0,13.0,36.1,1.98,0.72,0.17,0.46,18.0,0.0,0.0,0.0,4.0,4.0,0.11,2.0,2.0,https://fbref.com/en/players/a2d873dd/Hwang-Ui-jo
+2019-2020,2020,Bordeaux,Ligue 1,Jimmy Briand,FRA,FW,33,1985.0,16.9,7.0,27.0,10.0,37.0,1.59,0.59,0.22,0.6,14.2,1.0,1.0,0.0,5.2,4.5,0.17,1.8,1.5,https://fbref.com/en/players/f83c8d6c/Jimmy-Briand
+2019-2020,2020,Bordeaux,Ligue 1,Jonathan Cafu,BRA,DF,28,1991.0,2.2,0.0,1.0,0.0,0.0,0.45,0.0,0.0,,22.8,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/8d043f1d/Jonathan-Cafu
+2019-2020,2020,Bordeaux,Ligue 1,Josh Maja,NGA,FW,20,1998.0,8.2,6.0,18.0,12.0,66.7,2.2,1.47,0.33,0.5,16.4,0.0,0.0,0.0,3.6,3.6,0.2,2.4,2.4,https://fbref.com/en/players/bc0bfc64/Josh-Maja
+2019-2020,2020,Bordeaux,Ligue 1,Laurent Koscielny,FRA,DF,33,1985.0,24.3,0.0,3.0,0.0,0.0,0.12,0.0,0.0,,8.1,0.0,0.0,0.0,0.4,0.4,0.12,-0.4,-0.4,https://fbref.com/en/players/f5efb153/Laurent-Koscielny
+2019-2020,2020,Bordeaux,Ligue 1,Loris Benito,SUI,DF,27,1992.0,21.1,1.0,12.0,2.0,16.7,0.57,0.09,0.08,0.5,14.8,0.0,0.0,0.0,0.8,0.8,0.07,0.2,0.2,https://fbref.com/en/players/f5b6fb78/Loris-Benito
+2019-2020,2020,Bordeaux,Ligue 1,Maxime Poundjé,FRA,DF,26,1992.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b92edde2/Maxime-Poundje
+2019-2020,2020,Bordeaux,Ligue 1,Mexer,MOZ,DF,30,1988.0,16.5,0.0,9.0,0.0,0.0,0.54,0.0,0.0,,23.1,0.0,0.0,0.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/ce492295/Mexer
+2019-2020,2020,Bordeaux,Ligue 1,Nicolas de Préville,FRA,"MF,FW",28,1991.0,22.2,6.0,45.0,19.0,42.2,2.03,0.86,0.11,0.26,22.5,1.0,1.0,13.0,5.0,4.3,0.09,1.0,0.7,https://fbref.com/en/players/b0547a87/Nicolas-de-Preville
+2019-2020,2020,Bordeaux,Ligue 1,Otávio,BRA,MF,25,1994.0,24.6,2.0,22.0,7.0,31.8,0.9,0.28,0.09,0.29,26.9,0.0,0.0,0.0,0.8,0.8,0.03,1.2,1.2,https://fbref.com/en/players/243f4a0b/Otavio
+2019-2020,2020,Bordeaux,Ligue 1,Pablo,BRA,DF,28,1991.0,24.1,4.0,17.0,7.0,41.2,0.7,0.29,0.24,0.57,10.3,0.0,0.0,0.0,1.9,1.9,0.11,2.1,2.1,https://fbref.com/en/players/29d8ad3f/Pablo
+2019-2020,2020,Bordeaux,Ligue 1,Raoul Bellanova,ITA,DF,19,2000.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e3756e72/Raoul-Bellanova
+2019-2020,2020,Bordeaux,Ligue 1,Remi Oudin,FRA,"FW,MF",22,1996.0,6.2,1.0,12.0,3.0,25.0,1.92,0.48,0.08,0.33,16.8,0.0,0.0,0.0,1.7,1.7,0.14,-0.7,-0.7,https://fbref.com/en/players/ea02beaf/Remi-Oudin
+2019-2020,2020,Bordeaux,Ligue 1,Rubén Pardo,ESP,MF,26,1992.0,2.1,1.0,2.0,2.0,100.0,0.96,0.96,0.5,0.5,19.5,0.0,0.0,0.0,0.1,0.1,0.07,0.9,0.9,https://fbref.com/en/players/2306bfde/Ruben-Pardo
+2019-2020,2020,Bordeaux,Ligue 1,Samuel Kalu,NGA,"DF,FW",21,1997.0,15.1,1.0,39.0,11.0,28.2,2.59,0.73,0.03,0.09,21.0,0.0,0.0,1.0,2.7,2.7,0.07,-1.7,-1.7,https://fbref.com/en/players/b8d22478/Samuel-Kalu
+2019-2020,2020,Bordeaux,Ligue 1,Toma Bašić,CRO,MF,22,1996.0,11.0,1.0,17.0,4.0,23.5,1.54,0.36,0.06,0.25,26.8,0.0,0.0,4.0,0.8,0.8,0.05,0.2,0.2,https://fbref.com/en/players/80556f08/Toma-Basic
+2019-2020,2020,Bordeaux,Ligue 1,Vukašin Jovanović,SRB,DF,23,1996.0,6.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0eb03d5b/Vukasin-Jovanovic
+2019-2020,2020,Bordeaux,Ligue 1,Yacine Adli,FRA,MF,19,2000.0,11.3,3.0,17.0,6.0,35.3,1.5,0.53,0.18,0.5,23.8,0.0,0.0,1.0,0.8,0.8,0.04,2.2,2.2,https://fbref.com/en/players/26777636/Yacine-Adli
+2019-2020,2020,Bordeaux,Ligue 1,Yassine Benrahou,FRA,"FW,MF",20,1999.0,1.9,0.0,3.0,0.0,0.0,1.61,0.0,0.0,,23.8,0.0,0.0,2.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/fbf76716/Yassine-Benrahou
+2019-2020,2020,Bordeaux,Ligue 1,Youssef Aït Bennasser,MAR,MF,23,1996.0,6.0,0.0,2.0,0.0,0.0,0.34,0.0,0.0,,30.5,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/c46fa34c/Youssef-Ait-Bennasser
+2019-2020,2020,Bordeaux,Ligue 1,Youssouf Sabaly,SEN,DF,26,1993.0,10.1,0.0,5.0,1.0,20.0,0.49,0.1,0.0,0.0,16.7,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/fbbb9269/Youssouf-Sabaly
+2019-2020,2020,Brest,Ligue 1,Alexandre Mendy,GNB,FW,25,1994.0,10.0,3.0,28.0,9.0,32.1,2.8,0.9,0.11,0.33,13.8,0.0,1.0,0.0,3.9,3.2,0.11,-0.9,-0.2,https://fbref.com/en/players/e067808c/Alexandre-Mendy
+2019-2020,2020,Brest,Ligue 1,Brendan Chardonnet,FRA,DF,24,1994.0,9.1,0.0,4.0,0.0,0.0,0.44,0.0,0.0,,19.6,0.0,0.0,0.0,0.3,0.3,0.08,-0.3,-0.3,https://fbref.com/en/players/16aa7d4c/Brendan-Chardonnet
+2019-2020,2020,Brest,Ligue 1,Cristian Battocchio,ITA,MF,27,1992.0,15.5,3.0,19.0,6.0,31.6,1.23,0.39,0.16,0.5,28.1,0.0,1.0,4.0,1.7,1.0,0.05,1.3,2.0,https://fbref.com/en/players/0f9b8301/Cristian-Battocchio
+2019-2020,2020,Brest,Ligue 1,Donovan Léon,GUF,GK,26,1992.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/51c83a90/Donovan-Leon
+2019-2020,2020,Brest,Ligue 1,Dénys Bain,FRA,DF,26,1993.0,14.1,1.0,3.0,1.0,33.3,0.21,0.07,0.33,1.0,6.9,0.0,0.0,0.0,0.7,0.7,0.23,0.3,0.3,https://fbref.com/en/players/5065d67d/Denys-Bain
+2019-2020,2020,Brest,Ligue 1,Ferris N'Goma,FRA,"MF,FW",26,1993.0,0.3,1.0,1.0,0.0,0.0,3.6,0.0,0.0,,40.6,1.0,1.0,0.0,0.8,0.0,0.05,0.2,0.0,https://fbref.com/en/players/2b3d9aad/Ferris-NGoma
+2019-2020,2020,Brest,Ligue 1,Gautier Larsonneur,FRA,GK,22,1997.0,26.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b49729cb/Gautier-Larsonneur
+2019-2020,2020,Brest,Ligue 1,Gaëtan Belaud,FRA,DF,32,1986.0,6.4,0.0,3.0,0.0,0.0,0.47,0.0,0.0,,25.0,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/3f1a7191/Gaetan-Belaud
+2019-2020,2020,Brest,Ligue 1,Gaëtan Charbonnier,FRA,"FW,MF",30,1988.0,22.9,4.0,49.0,14.0,28.6,2.14,0.61,0.08,0.29,18.5,0.0,2.0,0.0,7.1,5.5,0.11,-3.1,-1.5,https://fbref.com/en/players/18ebca4b/Gaetan-Charbonnier
+2019-2020,2020,Brest,Ligue 1,Haris Belkebla,ALG,MF,25,1994.0,20.2,0.0,7.0,3.0,42.9,0.35,0.15,0.0,0.0,23.0,0.0,0.0,0.0,0.7,0.7,0.1,-0.7,-0.7,https://fbref.com/en/players/2b1bed19/Haris-Belkebla
+2019-2020,2020,Brest,Ligue 1,Hianga Mananga Mbock,FRA,MF,19,1999.0,1.6,1.0,4.0,1.0,25.0,2.55,0.64,0.25,1.0,23.5,0.0,0.0,0.0,0.2,0.2,0.05,0.8,0.8,https://fbref.com/en/players/0f86995c/Hianga-Mananga-Mbock
+2019-2020,2020,Brest,Ligue 1,Hugo Magnetti,FRA,MF,21,1998.0,2.6,0.0,6.0,2.0,33.3,2.29,0.76,0.0,0.0,23.7,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/d4d35152/Hugo-Magnetti
+2019-2020,2020,Brest,Ligue 1,Ibrahima Diallo,FRA,MF,20,1999.0,17.3,0.0,5.0,2.0,40.0,0.29,0.12,0.0,0.0,28.2,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/11ff3d56/Ibrahima-Diallo
+2019-2020,2020,Brest,Ligue 1,Irvin Cardona,FRA,"FW,MF",21,1997.0,16.1,6.0,50.0,14.0,28.0,3.1,0.87,0.12,0.43,15.3,0.0,0.0,0.0,5.5,5.5,0.11,0.5,0.5,https://fbref.com/en/players/5e080f73/Irvin-Cardona
+2019-2020,2020,Brest,Ligue 1,Jean-Charles Castelletto,CMR,DF,24,1995.0,20.4,1.0,3.0,1.0,33.3,0.15,0.05,0.33,1.0,7.1,0.0,0.0,0.0,0.5,0.5,0.17,0.5,0.5,https://fbref.com/en/players/e0f3a1f6/Jean-Charles-Castelletto
+2019-2020,2020,Brest,Ligue 1,Jean-Kevin Duverne,FRA,DF,22,1997.0,13.1,0.0,2.0,1.0,50.0,0.15,0.08,0.0,0.0,16.1,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/0cbc8baa/Jean-Kevin-Duverne
+2019-2020,2020,Brest,Ligue 1,Julien Faussurier,FRA,DF,32,1987.0,22.0,2.0,10.0,5.0,50.0,0.45,0.23,0.2,0.4,15.3,0.0,0.0,0.0,0.8,0.8,0.08,1.2,1.2,https://fbref.com/en/players/767212e6/Julien-Faussurier
+2019-2020,2020,Brest,Ligue 1,Kévin Mayi,GAB,"FW,MF",26,1993.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6a26e528/Kevin-Mayi
+2019-2020,2020,Brest,Ligue 1,Ludovic Baal,GUF,DF,33,1986.0,9.2,0.0,2.0,0.0,0.0,0.22,0.0,0.0,,11.7,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/d3ce9f1f/Ludovic-Baal
+2019-2020,2020,Brest,Ligue 1,Mathias Autret,FRA,"MF,FW",28,1991.0,13.6,2.0,27.0,9.0,33.3,1.99,0.66,0.07,0.22,22.1,0.0,0.0,0.0,1.8,1.8,0.07,0.2,0.2,https://fbref.com/en/players/7dfbba27/Mathias-Autret
+2019-2020,2020,Brest,Ligue 1,Paul Lasne,FRA,"MF,FW",30,1989.0,13.6,2.0,13.0,5.0,38.5,0.96,0.37,0.15,0.4,19.2,0.0,0.0,0.0,0.8,0.8,0.06,1.2,1.2,https://fbref.com/en/players/542cc80f/Paul-Lasne
+2019-2020,2020,Brest,Ligue 1,Romain Perraud,FRA,DF,21,1997.0,18.6,0.0,22.0,4.0,18.2,1.19,0.22,0.0,0.0,24.0,0.0,0.0,1.0,1.1,1.1,0.05,-1.1,-1.1,https://fbref.com/en/players/6dfd8f05/Romain-Perraud
+2019-2020,2020,Brest,Ligue 1,Samuel Grandsir,FRA,"FW,MF",22,1996.0,16.6,3.0,28.0,9.0,32.1,1.69,0.54,0.11,0.33,15.8,0.0,0.0,0.0,2.4,2.4,0.09,0.6,0.6,https://fbref.com/en/players/d2448564/Samuel-Grandsir
+2019-2020,2020,Brest,Ligue 1,Yoann Court,FRA,"FW,MF",29,1990.0,16.3,3.0,34.0,11.0,32.4,2.09,0.68,0.09,0.27,22.2,0.0,0.0,2.0,1.8,1.8,0.05,1.2,1.2,https://fbref.com/en/players/26e4447b/Yoann-Court
+2019-2020,2020,Dijon,Ligue 1,Ahmad Ngouyamsa,CMR,DF,18,2000.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8413ceb1/Ahmad-Ngouyamsa
+2019-2020,2020,Dijon,Ligue 1,Alfred Gomis,SEN,GK,25,1993.0,18.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cecbce23/Alfred-Gomis
+2019-2020,2020,Dijon,Ligue 1,Benjamin Jeannot,FRA,"MF,FW",27,1992.0,1.9,0.0,5.0,3.0,60.0,2.69,1.62,0.0,0.0,22.2,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/2e52206e/Benjamin-Jeannot
+2019-2020,2020,Dijon,Ligue 1,Bruno Ecuele Manga,GAB,DF,31,1988.0,28.0,0.0,18.0,0.0,0.0,0.64,0.0,0.0,,13.7,0.0,0.0,0.0,1.7,1.7,0.09,-1.7,-1.7,https://fbref.com/en/players/72a0fb65/Bruno-Ecuele-Manga
+2019-2020,2020,Dijon,Ligue 1,Bryan Soumaré,FRA,"MF,FW",20,1999.0,4.3,0.0,6.0,4.0,66.7,1.41,0.94,0.0,0.0,22.0,0.0,0.0,0.0,0.5,0.5,0.08,-0.5,-0.5,https://fbref.com/en/players/85e2d218/Bryan-Soumare
+2019-2020,2020,Dijon,Ligue 1,Didier Ibrahim Ndong,GAB,MF,25,1994.0,26.5,0.0,19.0,6.0,31.6,0.72,0.23,0.0,0.0,26.1,0.0,0.0,0.0,0.7,0.7,0.04,-0.7,-0.7,https://fbref.com/en/players/885b7aa7/Didier-Ibrahim-Ndong
+2019-2020,2020,Dijon,Ligue 1,Enzo Loiodice,FRA,MF,18,2000.0,2.1,0.0,3.0,1.0,33.3,1.41,0.47,0.0,0.0,25.6,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/6bca20fe/Enzo-Loiodice
+2019-2020,2020,Dijon,Ligue 1,Florent Balmont,FRA,MF,39,1980.0,4.5,0.0,7.0,3.0,42.9,1.57,0.67,0.0,0.0,30.8,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/4e7bfc23/Florent-Balmont
+2019-2020,2020,Dijon,Ligue 1,Fouad Chafik,MAR,DF,32,1986.0,17.0,0.0,7.0,1.0,14.3,0.41,0.06,0.0,0.0,26.9,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/edd1466a/Fouad-Chafik
+2019-2020,2020,Dijon,Ligue 1,Frédéric Sammaritano,FRA,"MF,FW",33,1986.0,5.8,1.0,9.0,2.0,22.2,1.56,0.35,0.11,0.5,23.7,0.0,0.0,3.0,0.6,0.6,0.07,0.4,0.4,https://fbref.com/en/players/8802c1d5/Frederic-Sammaritano
+2019-2020,2020,Dijon,Ligue 1,Hamza Mendyl,MAR,DF,21,1997.0,16.0,1.0,10.0,1.0,10.0,0.62,0.06,0.1,1.0,20.6,0.0,0.0,1.0,0.5,0.5,0.05,0.5,0.5,https://fbref.com/en/players/f99fe221/Hamza-Mendyl
+2019-2020,2020,Dijon,Ligue 1,Jhonder Cádiz,VEN,"FW,MF",24,1995.0,8.9,2.0,31.0,13.0,41.9,3.49,1.46,0.06,0.15,14.8,0.0,0.0,0.0,3.2,3.2,0.1,-1.2,-1.2,https://fbref.com/en/players/e8edfdc9/Jhonder-Cadiz
+2019-2020,2020,Dijon,Ligue 1,Jordan Marié,FRA,"MF,FW",27,1991.0,2.2,0.0,1.0,0.0,0.0,0.45,0.0,0.0,,30.3,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/0d2158d5/Jordan-Marie
+2019-2020,2020,Dijon,Ligue 1,Jules Keita,GUI,"MF,FW",21,1998.0,1.8,0.0,3.0,0.0,0.0,1.71,0.0,0.0,,18.7,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/8c955557/Jules-Keita
+2019-2020,2020,Dijon,Ligue 1,Júlio Tavares,CPV,FW,30,1988.0,22.2,5.0,49.0,18.0,36.7,2.21,0.81,0.08,0.22,15.2,1.0,1.0,0.0,7.1,6.4,0.13,-2.1,-2.4,https://fbref.com/en/players/d520120b/Julio-Tavares
+2019-2020,2020,Dijon,Ligue 1,Mama Samba Baldé,GNB,"FW,MF",23,1995.0,18.6,6.0,50.0,16.0,32.0,2.68,0.86,0.12,0.38,16.9,0.0,0.0,0.0,6.0,6.0,0.12,0.0,0.0,https://fbref.com/en/players/fb14aa28/Mama-Samba-Balde
+2019-2020,2020,Dijon,Ligue 1,Matheus Pereira da Silva,BRA,"MF,FW",21,1998.0,5.2,0.0,12.0,3.0,25.0,2.32,0.58,0.0,0.0,23.5,0.0,0.0,0.0,0.8,0.8,0.07,-0.8,-0.8,https://fbref.com/en/players/bef22bc4/Matheus-Pereira-da-Silva
+2019-2020,2020,Dijon,Ligue 1,Mickaël Alphonse,GLP,DF,30,1989.0,15.3,0.0,6.0,0.0,0.0,0.39,0.0,0.0,,23.4,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/0a63446f/Mickael-Alphonse
+2019-2020,2020,Dijon,Ligue 1,Mounir Chouiar,FRA,"MF,FW",20,1999.0,16.7,4.0,39.0,17.0,43.6,2.33,1.02,0.1,0.24,17.5,0.0,0.0,6.0,3.6,3.6,0.09,0.4,0.4,https://fbref.com/en/players/45c1c326/Mounir-Chouiar
+2019-2020,2020,Dijon,Ligue 1,Muzinga Ngonda,COD,DF,24,1994.0,6.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b748968d/Muzinga-Ngonda
+2019-2020,2020,Dijon,Ligue 1,Nayef Aguerd,MAR,DF,23,1996.0,10.6,1.0,4.0,1.0,25.0,0.38,0.09,0.25,1.0,22.0,0.0,0.0,1.0,0.3,0.3,0.08,0.7,0.7,https://fbref.com/en/players/288e1e13/Nayef-Aguerd
+2019-2020,2020,Dijon,Ligue 1,Rayan Philippe,FRA,FW,18,2000.0,0.3,0.0,1.0,0.0,0.0,3.0,0.0,0.0,,11.8,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/a046fc35/Rayan-Philippe
+2019-2020,2020,Dijon,Ligue 1,Romain Amalfitano,FRA,MF,29,1989.0,18.8,1.0,11.0,2.0,18.2,0.58,0.11,0.09,0.5,26.4,0.0,0.0,0.0,0.4,0.4,0.04,0.6,0.6,https://fbref.com/en/players/d7bf3d19/Romain-Amalfitano
+2019-2020,2020,Dijon,Ligue 1,Rúnar Alex Rúnarsson,ISL,GK,24,1995.0,10.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8fa8f8d2/Runar-Alex-Runarsson
+2019-2020,2020,Dijon,Ligue 1,Senou Coulibaly,MLI,DF,24,1994.0,7.4,0.0,5.0,0.0,0.0,0.68,0.0,0.0,,10.4,0.0,0.0,0.0,0.6,0.6,0.12,-0.6,-0.6,https://fbref.com/en/players/67b7357e/Senou-Coulibaly
+2019-2020,2020,Dijon,Ligue 1,Stephy Mavididi,ENG,"FW,MF",21,1998.0,15.5,5.0,26.0,9.0,34.6,1.68,0.58,0.19,0.56,16.1,0.0,0.0,0.0,2.9,2.9,0.11,2.1,2.1,https://fbref.com/en/players/30144daa/Stephy-Mavididi
+2019-2020,2020,Dijon,Ligue 1,Wesley Lautoa,NCL,"MF,DF",31,1987.0,20.8,0.0,9.0,0.0,0.0,0.43,0.0,0.0,,18.2,0.0,0.0,0.0,0.6,0.6,0.07,-0.6,-0.6,https://fbref.com/en/players/6e5b5a45/Wesley-Lautoa
+2019-2020,2020,Dijon,Ligue 1,Yassine Benzia,ALG,MF,24,1994.0,1.9,0.0,4.0,0.0,0.0,2.08,0.0,0.0,,26.9,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/6fbde63a/Yassine-Benzia
+2019-2020,2020,Lille,Ligue 1,Abou Ouattara,BFA,FW,19,1999.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6578600f/Abou-Ouattara
+2019-2020,2020,Lille,Ligue 1,Adama Soumaoro,FRA,DF,27,1992.0,4.6,1.0,4.0,2.0,50.0,0.87,0.43,0.25,0.5,7.7,0.0,0.0,0.0,0.8,0.8,0.2,0.2,0.2,https://fbref.com/en/players/7b075c75/Adama-Soumaoro
+2019-2020,2020,Lille,Ligue 1,Benjamin André,FRA,MF,28,1990.0,22.8,2.0,14.0,3.0,21.4,0.61,0.13,0.14,0.67,15.8,0.0,0.0,0.0,0.9,0.9,0.07,1.1,1.1,https://fbref.com/en/players/ef9c1c95/Benjamin-Andre
+2019-2020,2020,Lille,Ligue 1,Boubakary Soumaré,FRA,MF,20,1999.0,13.5,0.0,1.0,0.0,0.0,0.07,0.0,0.0,,12.5,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/ae59b359/Boubakary-Soumare
+2019-2020,2020,Lille,Ligue 1,Cheikh Niasse,SEN,MF,19,2000.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ff20acfe/Cheikh-Niasse
+2019-2020,2020,Lille,Ligue 1,Domagoj Bradarić,CRO,DF,19,1999.0,15.8,0.0,5.0,0.0,0.0,0.32,0.0,0.0,,29.3,0.0,0.0,1.0,0.4,0.4,0.09,-0.4,-0.4,https://fbref.com/en/players/8bbe2df5/Domagoj-Bradaric
+2019-2020,2020,Lille,Ligue 1,Gabriel Dos Santos,BRA,DF,21,1997.0,23.2,1.0,17.0,4.0,23.5,0.73,0.17,0.06,0.25,12.0,0.0,0.0,0.0,1.3,1.3,0.08,-0.3,-0.3,https://fbref.com/en/players/67ac5bb8/Gabriel-Dos-Santos
+2019-2020,2020,Lille,Ligue 1,Jean Onana,CMR,MF,19,2000.0,0.9,0.0,1.0,0.0,0.0,1.14,0.0,0.0,,31.0,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/b5bb8188/Jean-Onana
+2019-2020,2020,Lille,Ligue 1,Jonathan Bamba,FRA,"FW,MF",23,1996.0,21.5,1.0,45.0,23.0,51.1,2.09,1.07,0.0,0.0,22.6,1.0,3.0,0.0,5.6,3.3,0.07,-4.6,-3.3,https://fbref.com/en/players/b2bd0f6c/Jonathan-Bamba
+2019-2020,2020,Lille,Ligue 1,Jonathan Ikone,FRA,"MF,FW",21,1998.0,22.9,3.0,35.0,13.0,37.1,1.53,0.57,0.06,0.15,19.5,1.0,1.0,1.0,4.1,3.3,0.09,-1.1,-1.3,https://fbref.com/en/players/42eaa028/Jonathan-Ikone
+2019-2020,2020,Lille,Ligue 1,José Fonte,POR,DF,35,1983.0,24.5,1.0,16.0,4.0,25.0,0.65,0.16,0.06,0.25,11.8,0.0,0.0,0.0,1.6,1.6,0.1,-0.6,-0.6,https://fbref.com/en/players/90f87966/Jose-Fonte
+2019-2020,2020,Lille,Ligue 1,Jérémy Pied,FRA,DF,30,1989.0,5.0,0.0,2.0,1.0,50.0,0.4,0.2,0.0,0.0,24.2,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/a634b9d2/Jeremy-Pied
+2019-2020,2020,Lille,Ligue 1,Loïc Rémy,FRA,FW,32,1987.0,10.7,7.0,28.0,11.0,39.3,2.62,1.03,0.25,0.64,16.7,0.0,0.0,1.0,4.6,4.6,0.17,2.4,2.4,https://fbref.com/en/players/5c2da10f/Loic-Remy
+2019-2020,2020,Lille,Ligue 1,Luiz Araújo,BRA,"FW,MF",23,1996.0,9.2,2.0,24.0,11.0,45.8,2.61,1.2,0.08,0.18,24.8,0.0,0.0,0.0,1.0,1.0,0.04,1.0,1.0,https://fbref.com/en/players/fa18c72e/Luiz-Araujo
+2019-2020,2020,Lille,Ligue 1,Mike Maignan,FRA,GK,24,1995.0,28.0,0.0,1.0,0.0,0.0,0.04,0.0,0.0,,13.5,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/fcb38f57/Mike-Maignan
+2019-2020,2020,Lille,Ligue 1,Nicolás Gaitán,ARG,"MF,FW",31,1988.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7ebfac0f/Nicolas-Gaitan
+2019-2020,2020,Lille,Ligue 1,Reinildo Mandava,MOZ,"DF,MF",25,1994.0,12.3,0.0,2.0,0.0,0.0,0.16,0.0,0.0,,27.3,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/c20bdcd7/Reinildo-Mandava
+2019-2020,2020,Lille,Ligue 1,Renato Sanches,POR,"MF,FW",21,1997.0,16.5,3.0,30.0,10.0,33.3,1.82,0.61,0.1,0.3,25.2,0.0,0.0,4.0,1.6,1.4,0.05,1.4,1.6,https://fbref.com/en/players/032f894e/Renato-Sanches
+2019-2020,2020,Lille,Ligue 1,Thiago Maia,BRA,MF,22,1997.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/91e58f66/Thiago-Maia
+2019-2020,2020,Lille,Ligue 1,Tiago Djaló,POR,DF,19,2000.0,7.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b2336681/Tiago-Djalo
+2019-2020,2020,Lille,Ligue 1,Timothy Weah,USA,"MF,FW",19,2000.0,0.9,0.0,1.0,0.0,0.0,1.06,0.0,0.0,,21.1,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/8eec784d/Timothy-Weah
+2019-2020,2020,Lille,Ligue 1,Victor Osimhen,NGA,FW,20,1998.0,25.4,13.0,83.0,32.0,38.6,3.27,1.26,0.13,0.34,14.2,2.0,3.0,0.0,15.5,13.2,0.16,-2.5,-2.2,https://fbref.com/en/players/8c90fd7a/Victor-Osimhen
+2019-2020,2020,Lille,Ligue 1,Xeka,POR,MF,24,1994.0,7.9,0.0,9.0,3.0,33.3,1.14,0.38,0.0,0.0,15.3,0.0,0.0,0.0,1.2,1.2,0.13,-1.2,-1.2,https://fbref.com/en/players/f3600c02/Xeka
+2019-2020,2020,Lille,Ligue 1,Yusuf Yazıcı,TUR,"MF,FW",22,1997.0,9.4,1.0,20.0,3.0,15.0,2.12,0.32,0.0,0.0,24.1,1.0,1.0,3.0,2.2,1.4,0.07,-1.2,-1.4,https://fbref.com/en/players/f5c8b425/Yusuf-Yazici
+2019-2020,2020,Lille,Ligue 1,Zeki Çelik,TUR,DF,22,1997.0,23.0,0.0,4.0,1.0,25.0,0.17,0.04,0.0,0.0,21.5,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/31a62dc7/Zeki-Celik
+2019-2020,2020,Lyon,Ligue 1,Amine Gouiri,FRA,FW,19,2000.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/aad56ca3/Amine-Gouiri
+2019-2020,2020,Lyon,Ligue 1,Anthony Lopes,POR,GK,28,1990.0,26.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f00de885/Anthony-Lopes
+2019-2020,2020,Lyon,Ligue 1,Bertrand Traoré,BFA,"FW,MF",23,1995.0,13.9,1.0,36.0,11.0,30.6,2.59,0.79,0.03,0.09,16.4,0.0,0.0,2.0,3.7,3.7,0.1,-2.7,-2.7,https://fbref.com/en/players/c47541e0/Bertrand-Traore
+2019-2020,2020,Lyon,Ligue 1,Bruno Guimarães,BRA,MF,21,1997.0,3.0,0.0,2.0,0.0,0.0,0.67,0.0,0.0,,22.9,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/82518f62/Bruno-Guimaraes
+2019-2020,2020,Lyon,Ligue 1,Ciprian Tătărușanu,ROU,GK,33,1986.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b056e3da/Ciprian-Tatarusanu
+2019-2020,2020,Lyon,Ligue 1,Fernando Marçal,BRA,DF,30,1989.0,9.2,0.0,4.0,1.0,25.0,0.43,0.11,0.0,0.0,25.7,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/9ae9eaea/Fernando-Marcal
+2019-2020,2020,Lyon,Ligue 1,Houssem Aouar,FRA,"MF,FW",21,1998.0,21.7,3.0,46.0,18.0,39.1,2.12,0.83,0.07,0.17,20.0,0.0,0.0,2.0,3.7,3.7,0.08,-0.7,-0.7,https://fbref.com/en/players/a5db0bec/Houssem-Aouar
+2019-2020,2020,Lyon,Ligue 1,Jason Denayer,BEL,DF,24,1995.0,23.7,0.0,5.0,2.0,40.0,0.21,0.08,0.0,0.0,8.7,0.0,0.0,0.0,0.7,0.7,0.15,-0.7,-0.7,https://fbref.com/en/players/47af88b8/Jason-Denayer
+2019-2020,2020,Lyon,Ligue 1,Jean Lucas,BRA,MF,21,1998.0,2.2,1.0,6.0,2.0,33.3,2.7,0.9,0.17,0.5,26.4,0.0,0.0,0.0,0.4,0.4,0.07,0.6,0.6,https://fbref.com/en/players/a99138af/Jean-Lucas
+2019-2020,2020,Lyon,Ligue 1,Jeff Reine-Adélaïde,FRA,"MF,FW",21,1998.0,8.7,2.0,4.0,3.0,75.0,0.46,0.34,0.5,0.67,12.4,0.0,0.0,0.0,1.0,1.0,0.25,1.0,1.0,https://fbref.com/en/players/d504b3e1/Jeff-Reine-Adelaide
+2019-2020,2020,Lyon,Ligue 1,Joachim Andersen,DEN,DF,23,1996.0,17.0,1.0,10.0,1.0,10.0,0.59,0.06,0.1,1.0,16.1,0.0,0.0,0.0,0.9,0.9,0.09,0.1,0.1,https://fbref.com/en/players/e34fc66d/Joachim-Andersen
+2019-2020,2020,Lyon,Ligue 1,Karl Toko Ekambi,CMR,"FW,MF",26,1992.0,6.0,2.0,13.0,7.0,53.8,2.17,1.17,0.15,0.29,14.8,0.0,0.0,0.0,2.2,2.2,0.17,-0.2,-0.2,https://fbref.com/en/players/5ceba7fc/Karl-Toko-Ekambi
+2019-2020,2020,Lyon,Ligue 1,Kenny Tete,NED,DF,23,1995.0,11.9,0.0,7.0,2.0,28.6,0.59,0.17,0.0,0.0,16.0,0.0,0.0,0.0,0.7,0.7,0.1,-0.7,-0.7,https://fbref.com/en/players/77d7c96f/Kenny-Tete
+2019-2020,2020,Lyon,Ligue 1,Leo Dubois,FRA,DF,24,1994.0,15.0,0.0,5.0,0.0,0.0,0.33,0.0,0.0,,24.4,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/ff0ab48c/Leo-Dubois
+2019-2020,2020,Lyon,Ligue 1,Lucas Tousart,FRA,MF,22,1997.0,19.6,2.0,28.0,11.0,39.3,1.43,0.56,0.07,0.18,23.8,0.0,0.0,0.0,2.1,2.1,0.07,-0.1,-0.1,https://fbref.com/en/players/71ec39ef/Lucas-Tousart
+2019-2020,2020,Lyon,Ligue 1,Marcelo,BRA,DF,32,1987.0,16.7,0.0,8.0,2.0,25.0,0.48,0.12,0.0,0.0,10.4,0.0,0.0,0.0,0.7,0.7,0.08,-0.7,-0.7,https://fbref.com/en/players/e3d0b0c4/Marcelo
+2019-2020,2020,Lyon,Ligue 1,Martin Terrier,FRA,"FW,MF",22,1997.0,13.3,1.0,17.0,8.0,47.1,1.28,0.6,0.06,0.13,18.6,0.0,0.0,1.0,1.6,1.6,0.09,-0.6,-0.6,https://fbref.com/en/players/5148dcc5/Martin-Terrier
+2019-2020,2020,Lyon,Ligue 1,Maxence Caqueret,FRA,MF,19,2000.0,6.3,0.0,4.0,2.0,50.0,0.63,0.32,0.0,0.0,23.7,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/f81ef10d/Maxence-Caqueret
+2019-2020,2020,Lyon,Ligue 1,Maxwel Cornet,CIV,"FW,DF",22,1996.0,14.8,4.0,24.0,13.0,54.2,1.62,0.88,0.17,0.31,17.2,0.0,0.0,3.0,2.1,2.1,0.09,1.9,1.9,https://fbref.com/en/players/beb391dd/Maxwel-Cornet
+2019-2020,2020,Lyon,Ligue 1,Melvin Bard,FRA,DF,18,2000.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1ddbc7ca/Melvin-Bard
+2019-2020,2020,Lyon,Ligue 1,Memphis,NED,"FW,MF",25,1994.0,11.3,9.0,47.0,20.0,42.6,4.16,1.77,0.17,0.4,21.1,1.0,1.0,7.0,4.7,3.9,0.08,4.3,4.1,https://fbref.com/en/players/8f696594/Memphis
+2019-2020,2020,Lyon,Ligue 1,Moussa Dembélé,FRA,FW,23,1996.0,24.3,16.0,51.0,21.0,41.2,2.1,0.86,0.24,0.57,14.6,4.0,5.0,0.0,11.5,7.5,0.15,4.5,4.5,https://fbref.com/en/players/e7986081/Moussa-Dembele
+2019-2020,2020,Lyon,Ligue 1,Oumar Solet,FRA,DF,19,2000.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0670ee51/Oumar-Solet
+2019-2020,2020,Lyon,Ligue 1,Rafael,BRA,DF,29,1990.0,7.8,0.0,5.0,1.0,20.0,0.64,0.13,0.0,0.0,26.6,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/9a1f2e1c/Rafael
+2019-2020,2020,Lyon,Ligue 1,Rayan Cherki,FRA,"MF,FW",15,2003.0,1.6,0.0,3.0,2.0,66.7,1.89,1.26,0.0,0.0,23.5,0.0,0.0,0.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/b34c63a5/Rayan-Cherki
+2019-2020,2020,Lyon,Ligue 1,Thiago Mendes,BRA,MF,27,1992.0,20.1,0.0,26.0,3.0,11.5,1.29,0.15,0.0,0.0,26.0,0.0,0.0,0.0,1.2,1.2,0.05,-1.2,-1.2,https://fbref.com/en/players/c6e5d20f/Thiago-Mendes
+2019-2020,2020,Lyon,Ligue 1,Youssouf Koné,MLI,DF,24,1995.0,9.1,0.0,3.0,0.0,0.0,0.33,0.0,0.0,,30.6,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/e6eadfb8/Youssouf-Kone
+2019-2020,2020,Marseille,Ligue 1,Boubacar Kamara,FRA,"DF,MF",19,1999.0,23.8,1.0,15.0,3.0,20.0,0.63,0.13,0.07,0.33,25.1,0.0,0.0,0.0,0.8,0.8,0.05,0.2,0.2,https://fbref.com/en/players/cc77354e/Boubacar-Kamara
+2019-2020,2020,Marseille,Ligue 1,Bouna Sarr,SEN,"DF,FW",27,1992.0,24.0,1.0,28.0,4.0,14.3,1.16,0.17,0.04,0.25,19.5,0.0,0.0,1.0,2.4,2.4,0.09,-1.4,-1.4,https://fbref.com/en/players/1a4b9094/Bouna-Sarr
+2019-2020,2020,Marseille,Ligue 1,Darío Benedetto,ARG,FW,29,1990.0,23.3,11.0,60.0,27.0,45.0,2.57,1.16,0.18,0.41,16.5,0.0,1.0,3.0,9.6,8.8,0.15,1.4,2.2,https://fbref.com/en/players/bef0a7ac/Dario-Benedetto
+2019-2020,2020,Marseille,Ligue 1,Dimitri Payet,FRA,"FW,MF",32,1987.0,21.4,9.0,60.0,23.0,38.3,2.8,1.07,0.1,0.26,23.3,3.0,3.0,16.0,6.4,4.1,0.07,2.6,1.9,https://fbref.com/en/players/58ae47b2/Dimitri-Payet
+2019-2020,2020,Marseille,Ligue 1,Duje Ćaleta-Car,CRO,DF,22,1996.0,21.0,1.0,15.0,5.0,33.3,0.72,0.24,0.07,0.2,15.5,0.0,0.0,0.0,1.4,1.4,0.09,-0.4,-0.4,https://fbref.com/en/players/94f8d10c/Duje-Caleta-Car
+2019-2020,2020,Marseille,Ligue 1,Florian Chabrolle,FRA,MF,21,1998.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5d9577aa/Florian-Chabrolle
+2019-2020,2020,Marseille,Ligue 1,Florian Thauvin,FRA,FW,26,1993.0,0.2,0.0,3.0,1.0,33.3,12.27,4.09,0.0,0.0,16.9,0.0,0.0,0.0,0.3,0.3,0.1,-0.3,-0.3,https://fbref.com/en/players/2b9fdeea/Florian-Thauvin
+2019-2020,2020,Marseille,Ligue 1,Hiroki Sakai,JPN,DF,29,1990.0,18.0,0.0,2.0,0.0,0.0,0.11,0.0,0.0,,21.7,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/d63e2912/Hiroki-Sakai
+2019-2020,2020,Marseille,Ligue 1,Isaac Lihadji,FRA,MF,17,2002.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/57a46f3f/Isaac-Lihadji
+2019-2020,2020,Marseille,Ligue 1,Jordan Amavi,FRA,DF,25,1994.0,24.0,1.0,16.0,4.0,25.0,0.67,0.17,0.06,0.25,21.9,0.0,0.0,0.0,0.7,0.7,0.05,0.3,0.3,https://fbref.com/en/players/22721b88/Jordan-Amavi
+2019-2020,2020,Marseille,Ligue 1,Kevin Strootman,NED,MF,29,1990.0,15.7,2.0,10.0,1.0,10.0,0.64,0.06,0.1,1.0,19.4,1.0,1.0,0.0,1.8,1.0,0.1,0.2,0.0,https://fbref.com/en/players/ef2e5e1a/Kevin-Strootman
+2019-2020,2020,Marseille,Ligue 1,Lucas Perrin,FRA,DF,20,1998.0,4.0,0.0,3.0,1.0,33.3,0.75,0.25,0.0,0.0,9.2,0.0,0.0,0.0,0.5,0.5,0.17,-0.5,-0.5,https://fbref.com/en/players/49070d66/Lucas-Perrin
+2019-2020,2020,Marseille,Ligue 1,Luiz Gustavo,BRA,MF,32,1987.0,2.1,0.0,2.0,0.0,0.0,0.95,0.0,0.0,,12.6,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/82671804/Luiz-Gustavo
+2019-2020,2020,Marseille,Ligue 1,Marley Aké,FRA,"FW,MF",18,2001.0,1.1,0.0,3.0,0.0,0.0,2.73,0.0,0.0,,24.3,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/414e1f69/Marley-Ake
+2019-2020,2020,Marseille,Ligue 1,Maxime Lopez,FRA,"MF,FW",21,1997.0,12.3,0.0,10.0,2.0,20.0,0.81,0.16,0.0,0.0,19.2,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/20094685/Maxime-Lopez
+2019-2020,2020,Marseille,Ligue 1,Morgan Sanson,FRA,MF,24,1994.0,24.1,5.0,39.0,12.0,30.8,1.62,0.5,0.13,0.42,20.8,0.0,0.0,0.0,3.8,3.8,0.1,1.2,1.2,https://fbref.com/en/players/6e7f1353/Morgan-Sanson
+2019-2020,2020,Marseille,Ligue 1,Nemanja Radonjić,SRB,"FW,MF",23,1996.0,9.8,5.0,30.0,14.0,46.7,3.07,1.43,0.17,0.36,18.3,0.0,0.0,0.0,3.3,3.3,0.11,1.7,1.7,https://fbref.com/en/players/0630eb63/Nemanja-Radonjic
+2019-2020,2020,Marseille,Ligue 1,Saîf-Eddine Khaoui,TUN,"MF,FW",24,1995.0,1.2,0.0,5.0,2.0,40.0,4.25,1.7,0.0,0.0,23.1,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/796b1c41/Saif-Eddine-Khaoui
+2019-2020,2020,Marseille,Ligue 1,Steve Mandanda,FRA,GK,34,1985.0,26.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1d2d5cc8/Steve-Mandanda
+2019-2020,2020,Marseille,Ligue 1,Valentin Rongier,FRA,MF,24,1994.0,19.9,0.0,36.0,9.0,25.0,1.81,0.45,0.0,0.0,23.7,0.0,1.0,0.0,2.3,1.6,0.04,-2.3,-1.6,https://fbref.com/en/players/ed45c4a5/Valentin-Rongier
+2019-2020,2020,Marseille,Ligue 1,Valère Germain,FRA,FW,29,1990.0,15.0,2.0,20.0,4.0,20.0,1.33,0.27,0.1,0.5,13.3,0.0,0.0,0.0,1.3,1.3,0.07,0.7,0.7,https://fbref.com/en/players/ea0ff634/Valere-Germain
+2019-2020,2020,Marseille,Ligue 1,Yohann Pelé,FRA,GK,36,1982.0,1.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/76806215/Yohann-Pele
+2019-2020,2020,Marseille,Ligue 1,Álvaro González,ESP,DF,29,1990.0,18.1,0.0,13.0,3.0,23.1,0.72,0.17,0.0,0.0,13.6,0.0,0.0,0.0,1.0,1.0,0.07,-1.0,-1.0,https://fbref.com/en/players/42dcf26d/Alvaro-Gonzalez
+2019-2020,2020,Metz,Ligue 1,Adama Traoré,MLI,"FW,MF",24,1995.0,11.2,1.0,17.0,4.0,23.5,1.52,0.36,0.06,0.25,25.3,0.0,0.0,7.0,1.3,1.3,0.08,-0.3,-0.3,https://fbref.com/en/players/1a6f2a66/Adama-Traore
+2019-2020,2020,Metz,Ligue 1,Alexandre Oukidja,ALG,GK,31,1988.0,26.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ae7d0ecd/Alexandre-Oukidja
+2019-2020,2020,Metz,Ligue 1,Dylan Bronn,TUN,DF,24,1995.0,9.0,0.0,2.0,1.0,50.0,0.22,0.11,0.0,0.0,11.6,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/edd81e2a/Dylan-Bronn
+2019-2020,2020,Metz,Ligue 1,Fabien Centonze,FRA,DF,23,1996.0,28.0,0.0,9.0,3.0,33.3,0.32,0.11,0.0,0.0,24.0,0.0,0.0,0.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/3c6bbbab/Fabien-Centonze
+2019-2020,2020,Metz,Ligue 1,Farid Boulaya,ALG,FW,26,1993.0,9.1,2.0,24.0,9.0,37.5,2.63,0.99,0.08,0.22,21.9,0.0,0.0,7.0,1.8,1.8,0.07,0.2,0.2,https://fbref.com/en/players/a0791826/Farid-Boulaya
+2019-2020,2020,Metz,Ligue 1,Georges Mikautadze,GEO,FW,18,2000.0,0.1,0.0,1.0,0.0,0.0,11.25,0.0,0.0,,24.9,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/4788cb6b/Georges-Mikautadze
+2019-2020,2020,Metz,Ligue 1,Habib Diallo,SEN,FW,24,1995.0,24.4,12.0,73.0,28.0,38.4,2.99,1.15,0.15,0.39,19.6,1.0,3.0,1.0,9.6,7.2,0.1,2.4,3.8,https://fbref.com/en/players/6605d143/Habib-Diallo
+2019-2020,2020,Metz,Ligue 1,Habib Maïga,CIV,MF,23,1996.0,25.2,1.0,29.0,9.0,31.0,1.15,0.36,0.03,0.11,22.5,0.0,0.0,0.0,1.6,1.6,0.05,-0.6,-0.6,https://fbref.com/en/players/e768de1f/Habib-Maiga
+2019-2020,2020,Metz,Ligue 1,Ibrahima Niane,SEN,FW,20,1999.0,10.6,3.0,29.0,11.0,37.9,2.74,1.04,0.07,0.18,21.6,1.0,1.0,1.0,2.5,1.7,0.06,0.5,0.3,https://fbref.com/en/players/46faabfa/Ibrahima-Niane
+2019-2020,2020,Metz,Ligue 1,John Boye,GHA,DF,32,1987.0,23.5,2.0,7.0,2.0,28.6,0.3,0.09,0.29,1.0,6.0,0.0,0.0,0.0,2.3,2.3,0.33,-0.3,-0.3,https://fbref.com/en/players/861227d2/John-Boye
+2019-2020,2020,Metz,Ligue 1,Kévin N'Doram,FRA,MF,23,1996.0,18.3,0.0,9.0,2.0,22.2,0.49,0.11,0.0,0.0,26.2,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/e50623a0/Kevin-NDoram
+2019-2020,2020,Metz,Ligue 1,Mamadou Fofana,MLI,"DF,MF",21,1998.0,17.6,0.0,10.0,0.0,0.0,0.57,0.0,0.0,,23.2,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/4c4ffacc/Mamadou-Fofana
+2019-2020,2020,Metz,Ligue 1,Manuel Cabit,MTQ,DF,26,1993.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/38568467/Manuel-Cabit
+2019-2020,2020,Metz,Ligue 1,Marvin Gakpa,FRA,"MF,FW",25,1993.0,5.2,0.0,14.0,2.0,14.3,2.69,0.38,0.0,0.0,23.2,0.0,0.0,2.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/c1b16364/Marvin-Gakpa
+2019-2020,2020,Metz,Ligue 1,Matthieu Udol,FRA,DF,23,1996.0,12.2,0.0,3.0,1.0,33.3,0.25,0.08,0.0,0.0,19.2,0.0,0.0,0.0,0.7,0.7,0.23,-0.7,-0.7,https://fbref.com/en/players/cc41f558/Matthieu-Udol
+2019-2020,2020,Metz,Ligue 1,Opa Nguette,SEN,FW,25,1994.0,20.3,5.0,27.0,10.0,37.0,1.33,0.49,0.19,0.5,17.3,0.0,0.0,0.0,2.9,2.9,0.11,2.1,2.1,https://fbref.com/en/players/75a63397/Opa-Nguette
+2019-2020,2020,Metz,Ligue 1,Papa Ndiaga Yade,SEN,FW,19,2000.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/87e9c7cd/Papa-Ndiaga-Yade
+2019-2020,2020,Metz,Ligue 1,Paul Delecroix,GNB,GK,30,1988.0,1.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2ee1b96b/Paul-Delecroix
+2019-2020,2020,Metz,Ligue 1,Renaud Cohade,FRA,MF,34,1984.0,8.5,1.0,8.0,4.0,50.0,0.94,0.47,0.13,0.25,20.5,0.0,0.0,1.0,0.4,0.4,0.05,0.6,0.6,https://fbref.com/en/players/4e7d66f8/Renaud-Cohade
+2019-2020,2020,Metz,Ligue 1,Stoppila Sunzu,ZAM,DF,30,1989.0,15.0,0.0,4.0,0.0,0.0,0.27,0.0,0.0,,8.9,0.0,0.0,0.0,0.6,0.6,0.14,-0.6,-0.6,https://fbref.com/en/players/1bab7b66/Stoppila-Sunzu
+2019-2020,2020,Metz,Ligue 1,Thierry Ambrose,GLP,FW,22,1997.0,6.1,0.0,23.0,4.0,17.4,3.78,0.66,0.0,0.0,20.0,0.0,0.0,0.0,1.2,1.2,0.05,-1.2,-1.2,https://fbref.com/en/players/2945f4b7/Thierry-Ambrose
+2019-2020,2020,Metz,Ligue 1,Thomas Delaine,FRA,DF,27,1992.0,13.9,0.0,7.0,4.0,57.1,0.5,0.29,0.0,0.0,18.9,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/8332db56/Thomas-Delaine
+2019-2020,2020,Metz,Ligue 1,Victorien Angban,CIV,MF,22,1996.0,11.4,0.0,4.0,0.0,0.0,0.35,0.0,0.0,,30.2,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/d8992b84/Victorien-Angban
+2019-2020,2020,Metz,Ligue 1,Vincent Pajot,FRA,MF,28,1990.0,5.8,0.0,6.0,2.0,33.3,1.04,0.35,0.0,0.0,23.8,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/f86ca403/Vincent-Pajot
+2019-2020,2020,Monaco,Ligue 1,Adama Traoré,MLI,MF,24,1995.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1a6f2a66/Adama-Traore
+2019-2020,2020,Monaco,Ligue 1,Adrien Silva,POR,MF,30,1989.0,13.6,0.0,14.0,3.0,21.4,1.03,0.22,0.0,0.0,26.5,0.0,0.0,4.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/d6f88a1d/Adrien-Silva
+2019-2020,2020,Monaco,Ligue 1,Aleksandr Golovin,RUS,MF,23,1996.0,22.9,3.0,38.0,14.0,36.8,1.66,0.61,0.08,0.21,21.3,0.0,0.0,1.0,3.4,3.4,0.09,-0.4,-0.4,https://fbref.com/en/players/3708e9fa/Aleksandr-Golovin
+2019-2020,2020,Monaco,Ligue 1,Aurélien Tchouaméni,FRA,MF,19,2000.0,0.7,0.0,2.0,1.0,50.0,2.77,1.38,0.0,0.0,17.2,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/4f255115/Aurelien-Tchouameni
+2019-2020,2020,Monaco,Ligue 1,Benjamin Henrichs,GER,"DF,MF",22,1997.0,9.9,0.0,10.0,1.0,10.0,1.01,0.1,0.0,0.0,20.1,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/0a89e877/Benjamin-Henrichs
+2019-2020,2020,Monaco,Ligue 1,Benjamin Lecomte,FRA,GK,28,1991.0,28.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2fa2a875/Benjamin-Lecomte
+2019-2020,2020,Monaco,Ligue 1,Benoît Badiashile,FRA,DF,18,2001.0,15.7,0.0,10.0,3.0,30.0,0.64,0.19,0.0,0.0,14.7,0.0,0.0,0.0,0.7,0.7,0.07,-0.7,-0.7,https://fbref.com/en/players/06df8256/Benoit-Badiashile
+2019-2020,2020,Monaco,Ligue 1,Cesc Fàbregas,ESP,MF,32,1987.0,10.3,0.0,10.0,2.0,20.0,0.97,0.19,0.0,0.0,21.5,0.0,0.0,1.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/33508c78/Cesc-Fabregas
+2019-2020,2020,Monaco,Ligue 1,Fodé Ballo-Touré,SEN,DF,22,1997.0,18.7,0.0,5.0,2.0,40.0,0.27,0.11,0.0,0.0,13.0,0.0,0.0,0.0,0.9,0.9,0.19,-0.9,-0.9,https://fbref.com/en/players/f449640d/Fode-Ballo-Toure
+2019-2020,2020,Monaco,Ligue 1,Gabriel Boschilia,BRA,"MF,FW",23,1996.0,1.4,0.0,5.0,0.0,0.0,3.46,0.0,0.0,,26.3,0.0,0.0,1.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/e90af77c/Gabriel-Boschilia
+2019-2020,2020,Monaco,Ligue 1,Gelson Martins,POR,"DF,FW",24,1995.0,18.6,4.0,28.0,10.0,35.7,1.51,0.54,0.14,0.4,15.5,0.0,0.0,0.0,5.0,5.0,0.18,-1.0,-1.0,https://fbref.com/en/players/3ef0fa48/Gelson-Martins
+2019-2020,2020,Monaco,Ligue 1,Gil Bastião Dias,POR,"DF,MF",22,1996.0,11.7,0.0,17.0,5.0,29.4,1.45,0.43,0.0,0.0,19.7,0.0,0.0,0.0,1.0,1.0,0.06,-1.0,-1.0,https://fbref.com/en/players/e61bdd69/Gil-Bastiao-Dias
+2019-2020,2020,Monaco,Ligue 1,Guillermo Maripán,CHI,DF,25,1994.0,19.5,2.0,12.0,4.0,33.3,0.62,0.21,0.17,0.5,13.8,0.0,0.0,0.0,1.9,1.9,0.16,0.1,0.1,https://fbref.com/en/players/d9764034/Guillermo-Maripan
+2019-2020,2020,Monaco,Ligue 1,Henry Onyekuru,NGA,"MF,FW",22,1997.0,1.8,0.0,1.0,0.0,0.0,0.56,0.0,0.0,,14.2,0.0,0.0,0.0,0.1,0.1,0.1,-0.1,-0.1,https://fbref.com/en/players/e90dc1d5/Henry-Onyekuru
+2019-2020,2020,Monaco,Ligue 1,Islam Slimani,ALG,FW,31,1988.0,14.3,9.0,52.0,19.0,36.5,3.64,1.33,0.15,0.42,11.9,1.0,1.0,0.0,9.0,8.2,0.16,0.0,-0.2,https://fbref.com/en/players/ffec9769/Islam-Slimani
+2019-2020,2020,Monaco,Ligue 1,Jean-Kévin Augustin,FRA,FW,22,1997.0,3.0,0.0,7.0,3.0,42.9,2.37,1.02,0.0,0.0,13.8,0.0,0.0,0.0,0.5,0.5,0.07,-0.5,-0.5,https://fbref.com/en/players/97bfa797/Jean-Kevin-Augustin
+2019-2020,2020,Monaco,Ligue 1,Jemerson,BRA,"DF,MF",26,1992.0,11.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7cab69b5/Jemerson
+2019-2020,2020,Monaco,Ligue 1,Jonathan Panzo,ENG,DF,18,2000.0,1.2,0.0,1.0,0.0,0.0,0.84,0.0,0.0,,13.1,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/c795c408/Jonathan-Panzo
+2019-2020,2020,Monaco,Ligue 1,Kamil Glik,POL,DF,31,1988.0,23.0,1.0,12.0,3.0,25.0,0.52,0.13,0.08,0.33,8.1,0.0,0.0,0.0,2.2,2.2,0.19,-1.2,-1.2,https://fbref.com/en/players/c6056d58/Kamil-Glik
+2019-2020,2020,Monaco,Ligue 1,Keita Baldé,SEN,"FW,MF",24,1995.0,9.5,4.0,28.0,13.0,46.4,2.94,1.36,0.14,0.31,16.1,0.0,0.0,0.0,4.0,4.0,0.14,0.0,0.0,https://fbref.com/en/players/509a4ccb/Keita-Balde
+2019-2020,2020,Monaco,Ligue 1,Lyle Foster,RSA,FW,18,2000.0,0.7,0.0,2.0,0.0,0.0,2.9,0.0,0.0,,17.6,0.0,0.0,0.0,0.3,0.3,0.14,-0.3,-0.3,https://fbref.com/en/players/f84a807c/Lyle-Foster
+2019-2020,2020,Monaco,Ligue 1,Moussa Sylla,FRA,FW,19,1999.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d8b97bb3/Moussa-Sylla
+2019-2020,2020,Monaco,Ligue 1,Rony Lopes,POR,FW,23,1995.0,0.9,0.0,2.0,0.0,0.0,2.25,0.0,0.0,,12.7,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/7c2965bb/Rony-Lopes
+2019-2020,2020,Monaco,Ligue 1,Ruben Aguilar,FRA,DF,26,1993.0,11.9,0.0,6.0,2.0,33.3,0.5,0.17,0.0,0.0,22.6,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/3dd738a1/Ruben-Aguilar
+2019-2020,2020,Monaco,Ligue 1,Stevan Jovetić,MNE,"FW,MF",29,1989.0,5.3,2.0,22.0,8.0,36.4,4.19,1.52,0.09,0.25,21.3,0.0,0.0,2.0,1.3,1.3,0.06,0.7,0.7,https://fbref.com/en/players/f36c432f/Stevan-Jovetic
+2019-2020,2020,Monaco,Ligue 1,Tiemoué Bakayoko,FRA,MF,24,1994.0,19.1,1.0,24.0,7.0,29.2,1.26,0.37,0.04,0.14,18.5,0.0,0.0,0.0,2.1,2.1,0.09,-1.1,-1.1,https://fbref.com/en/players/59bf127b/Tiemoue-Bakayoko
+2019-2020,2020,Monaco,Ligue 1,Wissam Ben Yedder,FRA,FW,28,1990.0,24.0,18.0,61.0,33.0,54.1,2.54,1.37,0.25,0.45,14.2,3.0,3.0,7.0,14.4,12.0,0.2,3.6,3.0,https://fbref.com/en/players/942b4f90/Wissam-Ben-Yedder
+2019-2020,2020,Monaco,Ligue 1,Youssouf Fofana,FRA,MF,20,1999.0,6.8,0.0,7.0,2.0,28.6,1.03,0.3,0.0,0.0,26.5,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/822d51d7/Youssouf-Fofana
+2019-2020,2020,Montpellier,Ligue 1,Ambroise Oyongo,CMR,"DF,FW",28,1991.0,20.2,0.0,10.0,0.0,0.0,0.49,0.0,0.0,,21.2,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/e3e05edf/Ambroise-Oyongo
+2019-2020,2020,Montpellier,Ligue 1,Andy Delort,ALG,FW,27,1991.0,25.3,9.0,82.0,28.0,34.1,3.24,1.11,0.11,0.32,18.0,0.0,2.0,2.0,11.4,9.9,0.12,-2.4,-0.9,https://fbref.com/en/players/d33c706e/Andy-Delort
+2019-2020,2020,Montpellier,Ligue 1,Arnaud Souquet,FRA,"DF,FW",27,1992.0,22.4,2.0,14.0,4.0,28.6,0.62,0.18,0.14,0.5,21.3,0.0,0.0,0.0,0.6,0.5,0.03,1.4,1.5,https://fbref.com/en/players/4e0afc5d/Arnaud-Souquet
+2019-2020,2020,Montpellier,Ligue 1,Bastian Badu,FRA,FW,19,2000.0,0.1,0.0,1.0,1.0,100.0,10.0,10.0,0.0,0.0,13.6,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/3deb2342/Bastian-Badu
+2019-2020,2020,Montpellier,Ligue 1,Bilal Boutobba,FRA,MF,20,1998.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e8a65bc8/Bilal-Boutobba
+2019-2020,2020,Montpellier,Ligue 1,Clément Vidal,FRA,DF,19,2000.0,1.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,,8.5,0.0,0.0,0.0,0.1,0.1,0.12,-0.1,-0.1,https://fbref.com/en/players/b2791a55/Clement-Vidal
+2019-2020,2020,Montpellier,Ligue 1,Damien Le Tallec,FRA,"MF,DF",29,1990.0,27.3,2.0,15.0,7.0,46.7,0.55,0.26,0.13,0.29,15.1,0.0,0.0,0.0,1.0,1.0,0.07,1.0,1.0,https://fbref.com/en/players/8f4d116f/Damien-Le-Tallec
+2019-2020,2020,Montpellier,Ligue 1,Daniel Congré,FRA,DF,34,1985.0,21.6,0.0,9.0,2.0,22.2,0.42,0.09,0.0,0.0,10.4,0.0,0.0,0.0,1.2,1.2,0.14,-1.2,-1.2,https://fbref.com/en/players/3f5b4635/Daniel-Congre
+2019-2020,2020,Montpellier,Ligue 1,Dimitry Bertaud,FRA,GK,21,1998.0,2.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/380a15e2/Dimitry-Bertaud
+2019-2020,2020,Montpellier,Ligue 1,Florent Mollet,FRA,"MF,FW",27,1991.0,18.7,6.0,46.0,20.0,43.5,2.46,1.07,0.13,0.3,23.5,0.0,0.0,11.0,3.0,3.0,0.07,3.0,3.0,https://fbref.com/en/players/7e82a78f/Florent-Mollet
+2019-2020,2020,Montpellier,Ligue 1,Gaëtan Laborde,FRA,FW,25,1994.0,24.9,6.0,64.0,22.0,34.4,2.57,0.89,0.09,0.27,14.6,0.0,0.0,0.0,8.3,8.3,0.13,-2.3,-2.3,https://fbref.com/en/players/7cdda3bf/Gaetan-Laborde
+2019-2020,2020,Montpellier,Ligue 1,Gerónimo Rulli,ARG,GK,27,1992.0,25.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/625c144a/Geronimo-Rulli
+2019-2020,2020,Montpellier,Ligue 1,Jordan Ferri,FRA,MF,27,1992.0,12.8,0.0,11.0,4.0,36.4,0.86,0.31,0.0,0.0,23.6,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/375622c5/Jordan-Ferri
+2019-2020,2020,Montpellier,Ligue 1,Joris Chotard,FRA,MF,17,2001.0,13.9,0.0,9.0,2.0,22.2,0.65,0.14,0.0,0.0,32.3,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/7909ffa4/Joris-Chotard
+2019-2020,2020,Montpellier,Ligue 1,Junior Sambia,FRA,"DF,MF",22,1996.0,6.5,1.0,13.0,5.0,38.5,1.99,0.77,0.08,0.2,22.6,0.0,0.0,2.0,0.6,0.6,0.05,0.4,0.4,https://fbref.com/en/players/24eb7ed6/Junior-Sambia
+2019-2020,2020,Montpellier,Ligue 1,Keagan Dolly,RSA,MF,26,1993.0,1.6,0.0,4.0,3.0,75.0,2.43,1.82,0.0,0.0,29.0,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/ccb1c3af/Keagan-Dolly
+2019-2020,2020,Montpellier,Ligue 1,Mathías Suárez,URU,DF,23,1996.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0c291a1a/Mathias-Suarez
+2019-2020,2020,Montpellier,Ligue 1,Matis Carvalho,POR,GK,20,1999.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8608f269/Matis-Carvalho
+2019-2020,2020,Montpellier,Ligue 1,Mihailo Ristić,SRB,"DF,MF",23,1995.0,9.0,0.0,8.0,1.0,12.5,0.89,0.11,0.0,0.0,23.0,0.0,0.0,0.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/ea0aa7e0/Mihailo-Ristic
+2019-2020,2020,Montpellier,Ligue 1,Nicolas Cozza,FRA,DF,20,1999.0,6.2,0.0,1.0,0.0,0.0,0.16,0.0,0.0,,4.0,0.0,0.0,0.0,0.2,0.2,0.23,-0.2,-0.2,https://fbref.com/en/players/8f325097/Nicolas-Cozza
+2019-2020,2020,Montpellier,Ligue 1,Pedro Mendes,POR,DF,28,1990.0,15.3,1.0,9.0,3.0,33.3,0.59,0.2,0.11,0.33,13.5,0.0,0.0,0.0,1.7,1.7,0.19,-0.7,-0.7,https://fbref.com/en/players/6690ef25/Pedro-Mendes
+2019-2020,2020,Montpellier,Ligue 1,Petar Škuletić,SRB,"FW,MF",29,1990.0,1.2,0.0,4.0,1.0,25.0,3.4,0.85,0.0,0.0,17.5,0.0,1.0,0.0,1.1,0.3,0.07,-1.1,-0.3,https://fbref.com/en/players/d9a66c60/Petar-Skuletic
+2019-2020,2020,Montpellier,Ligue 1,Souleymane Camara,SEN,FW,36,1982.0,1.8,0.0,3.0,2.0,66.7,1.66,1.1,0.0,0.0,11.8,0.0,0.0,0.0,0.3,0.3,0.1,-0.3,-0.3,https://fbref.com/en/players/c58270f8/Souleymane-Camara
+2019-2020,2020,Montpellier,Ligue 1,Thibaut Vargas,FRA,"DF,MF",19,2000.0,1.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e9743d8a/Thibaut-Vargas
+2019-2020,2020,Montpellier,Ligue 1,Téji Savanier,FRA,MF,27,1991.0,16.9,6.0,29.0,7.0,24.1,1.71,0.41,0.14,0.57,28.8,2.0,2.0,7.0,2.7,1.1,0.04,3.3,2.9,https://fbref.com/en/players/6bde367b/Teji-Savanier
+2019-2020,2020,Montpellier,Ligue 1,Vitorino Hilton,BRA,DF,41,1977.0,27.9,0.0,13.0,0.0,0.0,0.47,0.0,0.0,,8.3,0.0,0.0,0.0,1.5,1.5,0.11,-1.5,-1.5,https://fbref.com/en/players/c4bbea9f/Vitorino-Hilton
+2019-2020,2020,Montpellier,Ligue 1,Yun Il-lok,KOR,"MF,FW",27,1992.0,1.3,0.0,2.0,0.0,0.0,1.49,0.0,0.0,,8.2,0.0,0.0,0.0,0.5,0.5,0.26,-0.5,-0.5,https://fbref.com/en/players/23bf644d/Yun-Il-lok
+2019-2020,2020,Nantes,Ligue 1,Abdoul Kader Bamba,FRA,"FW,MF",25,1994.0,16.3,1.0,19.0,9.0,47.4,1.16,0.55,0.05,0.11,20.1,0.0,0.0,0.0,2.0,2.0,0.11,-1.0,-1.0,https://fbref.com/en/players/32f3d97e/Abdoul-Kader-Bamba
+2019-2020,2020,Nantes,Ligue 1,Abdoulaye Touré,FRA,MF,25,1994.0,24.7,3.0,32.0,8.0,25.0,1.3,0.32,0.03,0.13,26.6,2.0,2.0,0.0,3.1,1.5,0.05,-0.1,-0.5,https://fbref.com/en/players/ef7cd87a/Abdoulaye-Toure
+2019-2020,2020,Nantes,Ligue 1,Alban Lafont,FRA,GK,20,1999.0,27.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4e7db402/Alban-Lafont
+2019-2020,2020,Nantes,Ligue 1,Andrei Girotto,BRA,DF,27,1992.0,24.2,1.0,22.0,5.0,22.7,0.91,0.21,0.05,0.2,19.8,0.0,0.0,0.0,1.3,1.3,0.06,-0.3,-0.3,https://fbref.com/en/players/3befc2b6/Andrei-Girotto
+2019-2020,2020,Nantes,Ligue 1,Anthony Limbombe,BEL,"FW,MF",25,1994.0,1.7,1.0,2.0,1.0,50.0,1.19,0.6,0.5,1.0,11.2,0.0,0.0,0.0,0.4,0.4,0.22,0.6,0.6,https://fbref.com/en/players/ccee698e/Anthony-Limbombe
+2019-2020,2020,Nantes,Ligue 1,Charles Traore,MLI,DF,27,1992.0,19.3,0.0,5.0,0.0,0.0,0.26,0.0,0.0,,28.1,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/de488e56/Charles-Traore
+2019-2020,2020,Nantes,Ligue 1,Cristian Benavente,PER,"MF,FW",25,1994.0,3.9,0.0,4.0,3.0,75.0,1.03,0.77,0.0,0.0,21.2,0.0,0.0,0.0,0.4,0.4,0.1,-0.4,-0.4,https://fbref.com/en/players/3b5cd50d/Cristian-Benavente
+2019-2020,2020,Nantes,Ligue 1,Denis Petrić,SRB,GK,31,1988.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dab1b8dc/Denis-Petric
+2019-2020,2020,Nantes,Ligue 1,Dennis Appiah,FRA,DF,27,1992.0,17.8,0.0,1.0,0.0,0.0,0.06,0.0,0.0,,17.1,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/feb5d3ab/Dennis-Appiah
+2019-2020,2020,Nantes,Ligue 1,Elie Youan,FRA,"FW,MF",20,1999.0,1.8,0.0,3.0,2.0,66.7,1.66,1.1,0.0,0.0,10.7,0.0,0.0,0.0,0.3,0.3,0.11,-0.3,-0.3,https://fbref.com/en/players/698b37b8/Elie-Youan
+2019-2020,2020,Nantes,Ligue 1,Fábio,BRA,DF,29,1990.0,9.3,0.0,3.0,0.0,0.0,0.32,0.0,0.0,,28.0,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/bc7b4580/Fabio
+2019-2020,2020,Nantes,Ligue 1,Imran Louza,MAR,"MF,FW",20,1999.0,22.3,2.0,35.0,14.0,40.0,1.57,0.63,0.06,0.14,25.7,0.0,0.0,3.0,1.7,1.7,0.05,0.3,0.3,https://fbref.com/en/players/e1df6989/Imran-Louza
+2019-2020,2020,Nantes,Ligue 1,Josué Homawoo,FRA,DF,21,1997.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fa060e71/Josue-Homawoo
+2019-2020,2020,Nantes,Ligue 1,Kalifa Coulibaly,MLI,FW,27,1991.0,18.0,4.0,48.0,19.0,39.6,2.67,1.06,0.08,0.21,13.1,0.0,0.0,0.0,6.1,6.1,0.13,-2.1,-2.1,https://fbref.com/en/players/9980269a/Kalifa-Coulibaly
+2019-2020,2020,Nantes,Ligue 1,Lucas Lima,BRA,"FW,DF",27,1991.0,3.0,0.0,4.0,1.0,25.0,1.33,0.33,0.0,0.0,29.7,0.0,0.0,2.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/0f52f925/Lucas-Lima
+2019-2020,2020,Nantes,Ligue 1,Ludovic Blas,FRA,"FW,MF",21,1997.0,20.5,5.0,46.0,19.0,41.3,2.24,0.93,0.11,0.26,22.3,0.0,0.0,0.0,4.0,4.0,0.09,1.0,1.0,https://fbref.com/en/players/6191093d/Ludovic-Blas
+2019-2020,2020,Nantes,Ligue 1,Marcus Coco,FRA,FW,23,1996.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3010aefb/Marcus-Coco
+2019-2020,2020,Nantes,Ligue 1,Mehdi Abeid,ALG,MF,26,1992.0,20.2,1.0,33.0,7.0,21.2,1.63,0.35,0.03,0.14,25.1,0.0,0.0,3.0,1.5,1.5,0.04,-0.5,-0.5,https://fbref.com/en/players/a4c3f7af/Mehdi-Abeid
+2019-2020,2020,Nantes,Ligue 1,Molla Wagué,MLI,DF,28,1991.0,7.6,0.0,2.0,0.0,0.0,0.26,0.0,0.0,,10.2,0.0,0.0,0.0,0.2,0.2,0.1,-0.2,-0.2,https://fbref.com/en/players/a440d8ca/Molla-Wague
+2019-2020,2020,Nantes,Ligue 1,Moses Simon,NGA,"FW,MF",24,1995.0,24.2,5.0,43.0,18.0,41.9,1.78,0.74,0.12,0.28,15.5,0.0,0.0,0.0,6.6,6.6,0.15,-1.6,-1.6,https://fbref.com/en/players/5f3eaaf5/Moses-Simon
+2019-2020,2020,Nantes,Ligue 1,Nicolas Pallois,FRA,DF,31,1987.0,21.0,0.0,14.0,3.0,21.4,0.67,0.14,0.0,0.0,14.0,0.0,0.0,1.0,1.3,1.3,0.09,-1.3,-1.3,https://fbref.com/en/players/779847d6/Nicolas-Pallois
+2019-2020,2020,Nantes,Ligue 1,Percy Prado,PER,DF,23,1996.0,2.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9bb0b9f1/Percy-Prado
+2019-2020,2020,Nantes,Ligue 1,Renaud Emond,BEL,FW,27,1991.0,3.2,0.0,4.0,1.0,25.0,1.23,0.31,0.0,0.0,11.7,0.0,0.0,0.0,0.6,0.6,0.16,-0.6,-0.6,https://fbref.com/en/players/5c9ac7f0/Renaud-Emond
+2019-2020,2020,Nantes,Ligue 1,Rene Krhin,SVN,"DF,MF",29,1990.0,3.6,0.0,1.0,0.0,0.0,0.28,0.0,0.0,,7.6,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/9a506145/Rene-Krhin
+2019-2020,2020,Nantes,Ligue 1,Roli Pereira de Sa,FRA,MF,22,1996.0,0.1,0.0,1.0,0.0,0.0,15.0,0.0,0.0,,28.2,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/60f58477/Roli-Pereira-de-Sa
+2019-2020,2020,Nantes,Ligue 1,Samuel Moutoussamy,COD,"DF,MF",22,1996.0,5.8,0.0,5.0,1.0,20.0,0.86,0.17,0.0,0.0,18.7,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/af0c835b/Samuel-Moutoussamy
+2019-2020,2020,Nantes,Ligue 1,Thomas Basila,FRA,DF,20,1999.0,4.6,0.0,1.0,0.0,0.0,0.22,0.0,0.0,,8.1,0.0,0.0,0.0,0.1,0.1,0.11,-0.1,-0.1,https://fbref.com/en/players/65391fa7/Thomas-Basila
+2019-2020,2020,Nantes,Ligue 1,Valentin Rongier,FRA,MF,24,1994.0,3.0,0.0,4.0,1.0,25.0,1.33,0.33,0.0,0.0,17.3,0.0,0.0,0.0,0.3,0.3,0.07,-0.3,-0.3,https://fbref.com/en/players/ed45c4a5/Valentin-Rongier
+2019-2020,2020,Nantes,Ligue 1,Wesley Moustache,FRA,DF,20,1999.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4c93a97f/Wesley-Moustache
+2019-2020,2020,Nice,Ligue 1,Adam Ounas,ALG,"FW,MF",22,1996.0,12.5,2.0,21.0,9.0,42.9,1.68,0.72,0.1,0.22,17.9,0.0,0.0,1.0,2.0,2.0,0.1,0.0,0.0,https://fbref.com/en/players/ed90babd/Adam-Ounas
+2019-2020,2020,Nice,Ligue 1,Adrien Tameze,CMR,MF,25,1994.0,5.8,1.0,5.0,1.0,20.0,0.87,0.17,0.2,1.0,14.8,0.0,0.0,0.0,0.8,0.8,0.15,0.2,0.2,https://fbref.com/en/players/8da74c05/Adrien-Tameze
+2019-2020,2020,Nice,Ligue 1,Alexis Claude-Maurice,FRA,"FW,MF",21,1998.0,18.1,1.0,38.0,10.0,26.3,2.1,0.55,0.03,0.1,18.3,0.0,0.0,0.0,3.2,3.2,0.08,-2.2,-2.2,https://fbref.com/en/players/741418c3/Alexis-Claude-Maurice
+2019-2020,2020,Nice,Ligue 1,Andy Pelmard,FRA,DF,19,2000.0,8.5,0.0,2.0,0.0,0.0,0.23,0.0,0.0,,27.6,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/f18d7ab2/Andy-Pelmard
+2019-2020,2020,Nice,Ligue 1,Arnaud Lusamba,COD,"MF,FW",22,1997.0,10.9,1.0,6.0,3.0,50.0,0.55,0.27,0.17,0.33,18.2,0.0,0.0,0.0,0.4,0.4,0.07,0.6,0.6,https://fbref.com/en/players/54131505/Arnaud-Lusamba
+2019-2020,2020,Nice,Ligue 1,Bassem Srarfi,TUN,"FW,MF",22,1997.0,1.5,0.0,2.0,0.0,0.0,1.35,0.0,0.0,,16.8,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/84549a07/Bassem-Srarfi
+2019-2020,2020,Nice,Ligue 1,Christophe Hérelle,MTQ,DF,26,1992.0,12.3,3.0,6.0,3.0,50.0,0.49,0.24,0.5,1.0,16.6,0.0,0.0,0.0,1.2,1.2,0.21,1.8,1.8,https://fbref.com/en/players/3681cfff/Christophe-Herelle
+2019-2020,2020,Nice,Ligue 1,Danilo Barbosa,BRA,"DF,MF",23,1996.0,12.5,0.0,5.0,1.0,20.0,0.4,0.08,0.0,0.0,19.7,0.0,0.0,2.0,0.5,0.5,0.09,-0.5,-0.5,https://fbref.com/en/players/0557ff4f/Danilo-Barbosa
+2019-2020,2020,Nice,Ligue 1,Dante,BRA,DF,35,1983.0,21.0,1.0,18.0,6.0,33.3,0.86,0.29,0.06,0.17,10.4,0.0,0.0,1.0,1.7,1.7,0.09,-0.7,-0.7,https://fbref.com/en/players/fd2bc67d/Dante
+2019-2020,2020,Nice,Ligue 1,Eddy Sylvestre,FRA,MF,19,1999.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ff3a6a60/Eddy-Sylvestre
+2019-2020,2020,Nice,Ligue 1,Gautier Lloris,FRA,DF,24,1995.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ac89503b/Gautier-Lloris
+2019-2020,2020,Nice,Ligue 1,Hicham Boudaoui,ALG,"MF,FW",19,1999.0,5.4,1.0,4.0,4.0,100.0,0.73,0.73,0.25,0.25,12.1,0.0,0.0,0.0,1.0,1.0,0.25,0.0,0.0,https://fbref.com/en/players/f9d5908e/Hicham-Boudaoui
+2019-2020,2020,Nice,Ligue 1,Ibrahim Cissé,CIV,DF,20,1999.0,0.6,0.0,1.0,1.0,100.0,1.8,1.8,0.0,0.0,8.5,0.0,0.0,0.0,0.1,0.1,0.11,-0.1,-0.1,https://fbref.com/en/players/9cebd6ce/Ibrahim-Cisse
+2019-2020,2020,Nice,Ligue 1,Ignatius Ganago,CMR,"FW,MF",20,1999.0,13.8,3.0,17.0,5.0,29.4,1.23,0.36,0.18,0.6,18.0,0.0,0.0,0.0,1.9,1.9,0.11,1.1,1.1,https://fbref.com/en/players/23c63b7f/Ignatius-Ganago
+2019-2020,2020,Nice,Ligue 1,Ihsan Sacko,FRA,FW,22,1997.0,1.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/68a87d66/Ihsan-Sacko
+2019-2020,2020,Nice,Ligue 1,Kasper Dolberg,DEN,FW,21,1997.0,21.0,11.0,42.0,25.0,59.5,2.0,1.19,0.26,0.44,13.9,0.0,0.0,0.0,8.1,8.1,0.19,2.9,2.9,https://fbref.com/en/players/cc83b74d/Kasper-Dolberg
+2019-2020,2020,Nice,Ligue 1,Khéphren Thuram-Ulie,FRA,MF,18,2001.0,6.6,0.0,1.0,0.0,0.0,0.15,0.0,0.0,,17.4,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/7d9397f8/Khephren-Thuram-Ulie
+2019-2020,2020,Nice,Ligue 1,Malang Sarr,FRA,DF,20,1999.0,16.2,1.0,4.0,1.0,25.0,0.25,0.06,0.25,1.0,21.1,0.0,0.0,0.0,0.2,0.2,0.06,0.8,0.8,https://fbref.com/en/players/4315f30d/Malang-Sarr
+2019-2020,2020,Nice,Ligue 1,Mickaël Le Bihan,FRA,"FW,DF",29,1990.0,1.1,0.0,2.0,0.0,0.0,1.8,0.0,0.0,,13.4,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/d512db65/Mickael-Le-Bihan
+2019-2020,2020,Nice,Ligue 1,Moussa Wagué,SEN,"DF,MF",20,1998.0,2.2,0.0,1.0,0.0,0.0,0.45,0.0,0.0,,15.5,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/808df563/Moussa-Wague
+2019-2020,2020,Nice,Ligue 1,Myziane Maolida,FRA,"FW,MF",20,1999.0,7.5,1.0,15.0,5.0,33.3,2.0,0.67,0.07,0.2,16.4,0.0,0.0,0.0,1.5,1.5,0.1,-0.5,-0.5,https://fbref.com/en/players/706a60e1/Myziane-Maolida
+2019-2020,2020,Nice,Ligue 1,Patrick Burner,MTQ,DF,23,1996.0,15.9,1.0,7.0,1.0,14.3,0.44,0.06,0.14,1.0,22.7,0.0,0.0,0.0,0.3,0.3,0.05,0.7,0.7,https://fbref.com/en/players/8746d5d0/Patrick-Burner
+2019-2020,2020,Nice,Ligue 1,Pierre Lees-Melou,FRA,MF,26,1993.0,25.0,5.0,54.0,21.0,38.9,2.16,0.84,0.09,0.24,21.4,0.0,0.0,0.0,4.2,4.2,0.08,0.8,0.8,https://fbref.com/en/players/f5044e54/Pierre-Lees-Melou
+2019-2020,2020,Nice,Ligue 1,Racine Coly,SEN,"DF,FW",23,1995.0,7.2,1.0,6.0,4.0,66.7,0.83,0.55,0.17,0.25,10.1,0.0,0.0,0.0,0.9,0.9,0.17,0.1,0.1,https://fbref.com/en/players/166a981d/Racine-Coly
+2019-2020,2020,Nice,Ligue 1,Riza Durmisi,DEN,"DF,MF",25,1994.0,1.8,0.0,1.0,1.0,100.0,0.56,0.56,0.0,0.0,27.1,0.0,0.0,1.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/e5cd9da6/Riza-Durmisi
+2019-2020,2020,Nice,Ligue 1,Rémi Walter,FRA,MF,24,1995.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0984c5d5/Remi-Walter
+2019-2020,2020,Nice,Ligue 1,Stanley N'Soki,FRA,DF,20,1999.0,14.1,0.0,4.0,1.0,25.0,0.28,0.07,0.0,0.0,9.9,0.0,0.0,0.0,0.4,0.4,0.09,-0.4,-0.4,https://fbref.com/en/players/61590953/Stanley-NSoki
+2019-2020,2020,Nice,Ligue 1,Walter Benítez,ARG,GK,26,1993.0,26.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8a2248b4/Walter-Benitez
+2019-2020,2020,Nice,Ligue 1,Wylan Cyprien,FRA,MF,24,1995.0,19.7,7.0,53.0,14.0,26.4,2.69,0.71,0.04,0.14,27.8,5.0,5.0,20.0,6.5,2.6,0.05,0.5,-0.6,https://fbref.com/en/players/3e092724/Wylan-Cyprien
+2019-2020,2020,Nice,Ligue 1,Yannis Clementia,MTQ,GK,22,1997.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7800bdb8/Yannis-Clementia
+2019-2020,2020,Nice,Ligue 1,Youcef Atal,ALG,"FW,DF",23,1996.0,11.1,1.0,19.0,9.0,47.4,1.7,0.81,0.05,0.11,18.1,0.0,0.0,0.0,1.4,1.4,0.07,-0.4,-0.4,https://fbref.com/en/players/6a827d8e/Youcef-Atal
+2019-2020,2020,Nîmes,Ligue 1,Anthony Briançon,FRA,DF,24,1994.0,19.3,1.0,18.0,3.0,16.7,0.93,0.16,0.06,0.33,18.4,0.0,0.0,0.0,2.0,2.0,0.11,-1.0,-1.0,https://fbref.com/en/players/16324e1d/Anthony-Briancon
+2019-2020,2020,Nîmes,Ligue 1,Antoine Valerio,FRA,MF,19,1999.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/95981861/Antoine-Valerio
+2019-2020,2020,Nîmes,Ligue 1,Antonin Bobichon,FRA,MF,23,1995.0,2.0,0.0,2.0,0.0,0.0,1.0,0.0,0.0,,31.1,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/7d937aa1/Antonin-Bobichon
+2019-2020,2020,Nîmes,Ligue 1,Florian Miguel,FRA,DF,22,1996.0,22.8,1.0,18.0,2.0,11.1,0.79,0.09,0.06,0.5,17.8,0.0,0.0,0.0,1.3,1.3,0.07,-0.3,-0.3,https://fbref.com/en/players/b66d1d8a/Florian-Miguel
+2019-2020,2020,Nîmes,Ligue 1,Gaëtan Paquiez,FRA,DF,25,1994.0,17.0,0.0,5.0,0.0,0.0,0.29,0.0,0.0,,21.7,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/475583ff/Gaetan-Paquiez
+2019-2020,2020,Nîmes,Ligue 1,Haris Duljević,BIH,"FW,MF",25,1993.0,5.8,0.0,14.0,4.0,28.6,2.42,0.69,0.0,0.0,24.3,0.0,0.0,0.0,0.6,0.6,0.04,-0.6,-0.6,https://fbref.com/en/players/9b6556d2/Haris-Duljevic
+2019-2020,2020,Nîmes,Ligue 1,Kevin Denkey,TOG,FW,18,2000.0,6.7,3.0,20.0,7.0,35.0,2.99,1.04,0.15,0.43,17.3,0.0,0.0,0.0,2.0,2.0,0.1,1.0,1.0,https://fbref.com/en/players/0d3585b5/Kevin-Denkey
+2019-2020,2020,Nîmes,Ligue 1,Lamine Fomba,FRA,MF,21,1998.0,15.3,0.0,15.0,2.0,13.3,0.98,0.13,0.0,0.0,20.2,0.0,0.0,0.0,1.4,1.4,0.1,-1.4,-1.4,https://fbref.com/en/players/2145368f/Lamine-Fomba
+2019-2020,2020,Nîmes,Ligue 1,Loïck Landre,FRA,DF,27,1992.0,10.3,1.0,6.0,2.0,33.3,0.58,0.19,0.17,0.5,17.6,0.0,0.0,0.0,0.8,0.8,0.14,0.2,0.2,https://fbref.com/en/players/08082af0/Loick-Landre
+2019-2020,2020,Nîmes,Ligue 1,Luca Valls,FRA,MF,20,1998.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/254c927d/Luca-Valls
+2019-2020,2020,Nîmes,Ligue 1,Lucas Buadés,FRA,"MF,FW",21,1997.0,1.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f9921b7f/Lucas-Buades
+2019-2020,2020,Nîmes,Ligue 1,Lucas Deaux,FRA,MF,30,1988.0,14.8,2.0,15.0,5.0,33.3,1.01,0.34,0.13,0.4,20.9,0.0,0.0,0.0,1.3,1.3,0.09,0.7,0.7,https://fbref.com/en/players/44f8c299/Lucas-Deaux
+2019-2020,2020,Nîmes,Ligue 1,Lucas Dias,FRA,GK,20,1999.0,3.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d83f8f69/Lucas-Dias
+2019-2020,2020,Nîmes,Ligue 1,Moussa Koné,SEN,"FW,MF",22,1996.0,1.6,2.0,7.0,3.0,42.9,4.5,1.93,0.29,0.67,13.7,0.0,0.0,0.0,1.3,1.3,0.19,0.7,0.7,https://fbref.com/en/players/3ef68782/Moussa-Kone
+2019-2020,2020,Nîmes,Ligue 1,Nolan Roux,FRA,FW,31,1988.0,6.5,2.0,18.0,7.0,38.9,2.77,1.08,0.11,0.29,14.5,0.0,0.0,0.0,1.4,1.4,0.08,0.6,0.6,https://fbref.com/en/players/3071a619/Nolan-Roux
+2019-2020,2020,Nîmes,Ligue 1,Pablo Martinez,FRA,DF,30,1989.0,26.0,2.0,13.0,3.0,23.1,0.5,0.12,0.15,0.67,15.6,0.0,0.0,0.0,1.1,1.1,0.08,0.9,0.9,https://fbref.com/en/players/1ad8cb67/Pablo-Martinez
+2019-2020,2020,Nîmes,Ligue 1,Paul Bernardoni,FRA,GK,22,1997.0,24.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/28dabd43/Paul-Bernardoni
+2019-2020,2020,Nîmes,Ligue 1,Pierrick Valdivia,FRA,MF,31,1988.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e562a02e/Pierrick-Valdivia
+2019-2020,2020,Nîmes,Ligue 1,Renaud Ripart,FRA,"FW,DF",26,1993.0,22.5,4.0,47.0,13.0,27.7,2.09,0.58,0.04,0.15,17.4,2.0,2.0,0.0,5.1,3.6,0.08,-1.1,-1.6,https://fbref.com/en/players/beae3a73/Renaud-Ripart
+2019-2020,2020,Nîmes,Ligue 1,Romain Philippoteaux,FRA,"FW,MF",31,1988.0,22.2,5.0,31.0,12.0,38.7,1.4,0.54,0.16,0.42,19.6,0.0,0.0,0.0,2.4,2.4,0.08,2.6,2.6,https://fbref.com/en/players/f98b15f0/Romain-Philippoteaux
+2019-2020,2020,Nîmes,Ligue 1,Sami Ben Amar,MAR,FW,21,1998.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c05d65d1/Sami-Ben-Amar
+2019-2020,2020,Nîmes,Ligue 1,Sidy Sarr,SEN,MF,23,1996.0,12.9,0.0,22.0,6.0,27.3,1.7,0.46,0.0,0.0,22.5,0.0,0.0,2.0,1.6,1.6,0.07,-1.6,-1.6,https://fbref.com/en/players/a0b65401/Sidy-Sarr
+2019-2020,2020,Nîmes,Ligue 1,Sofiane Alakouch,MAR,DF,21,1998.0,15.6,0.0,9.0,4.0,44.4,0.58,0.26,0.0,0.0,21.8,0.0,0.0,0.0,0.9,0.9,0.1,-0.9,-0.9,https://fbref.com/en/players/5314e067/Sofiane-Alakouch
+2019-2020,2020,Nîmes,Ligue 1,Theo Valls,FRA,MF,23,1995.0,18.1,1.0,25.0,7.0,28.0,1.38,0.39,0.04,0.14,24.9,0.0,0.0,2.0,1.0,1.0,0.04,0.0,0.0,https://fbref.com/en/players/c8090cb3/Theo-Valls
+2019-2020,2020,Nîmes,Ligue 1,Théo Sainte-Luce,FRA,"MF,DF",20,1998.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/93c942fb/Theo-Sainte-Luce
+2019-2020,2020,Nîmes,Ligue 1,Vlatko Stojanovski,MKD,FW,22,1997.0,1.4,0.0,2.0,2.0,100.0,1.46,1.46,0.0,0.0,13.8,0.0,0.0,0.0,0.4,0.4,0.2,-0.4,-0.4,https://fbref.com/en/players/bb67bff1/Vlatko-Stojanovski
+2019-2020,2020,Nîmes,Ligue 1,Yassine Benrahou,FRA,"MF,FW",20,1999.0,8.5,2.0,23.0,10.0,43.5,2.72,1.18,0.09,0.2,20.7,0.0,0.0,5.0,2.0,2.0,0.09,0.0,0.0,https://fbref.com/en/players/fbf76716/Yassine-Benrahou
+2019-2020,2020,Nîmes,Ligue 1,Zinedine Ferhat,ALG,"FW,MF",26,1993.0,25.0,3.0,45.0,13.0,28.9,1.8,0.52,0.07,0.23,19.2,0.0,0.0,3.0,4.1,4.1,0.09,-1.1,-1.1,https://fbref.com/en/players/005c0807/Zinedine-Ferhat
+2019-2020,2020,Paris S-G,Ligue 1,Abdou Diallo,SEN,DF,23,1996.0,13.3,0.0,5.0,2.0,40.0,0.37,0.15,0.0,0.0,7.4,0.0,0.0,0.0,1.2,1.2,0.24,-1.2,-1.2,https://fbref.com/en/players/fc62f087/Abdou-Diallo
+2019-2020,2020,Paris S-G,Ligue 1,Adil Aouchiche,FRA,MF,17,2002.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b94b8be1/Adil-Aouchiche
+2019-2020,2020,Paris S-G,Ligue 1,Alphonse Areola,FRA,GK,26,1993.0,3.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/2f965a72/Alphonse-Areola
+2019-2020,2020,Paris S-G,Ligue 1,Ander Herrera,ESP,"MF,DF",29,1989.0,6.1,1.0,6.0,2.0,33.3,0.99,0.33,0.17,0.5,20.5,0.0,0.0,0.0,0.3,0.3,0.06,0.7,0.7,https://fbref.com/en/players/436a9dd0/Ander-Herrera
+2019-2020,2020,Paris S-G,Ligue 1,Arthur Zagre,FRA,MF,17,2001.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3225654e/Arthur-Zagre
+2019-2020,2020,Paris S-G,Ligue 1,Colin Dagba,FRA,DF,20,1998.0,7.4,0.0,2.0,0.0,0.0,0.27,0.0,0.0,,17.5,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/29c02c9f/Colin-Dagba
+2019-2020,2020,Paris S-G,Ligue 1,Edinson Cavani,URU,FW,32,1987.0,6.7,4.0,27.0,10.0,37.0,4.02,1.49,0.11,0.3,10.5,1.0,1.0,1.0,8.7,7.9,0.29,-4.7,-4.9,https://fbref.com/en/players/527f063d/Edinson-Cavani
+2019-2020,2020,Paris S-G,Ligue 1,Eric Maxim Choupo-Moting,CMR,"FW,MF",30,1989.0,5.0,3.0,18.0,8.0,44.4,3.59,1.6,0.17,0.38,12.0,0.0,0.0,0.0,2.6,2.6,0.14,0.4,0.4,https://fbref.com/en/players/0e6bc38c/Eric-Maxim-Choupo-Moting
+2019-2020,2020,Paris S-G,Ligue 1,Idrissa Gana Gueye,SEN,MF,29,1989.0,18.4,1.0,11.0,3.0,27.3,0.6,0.16,0.09,0.33,18.0,0.0,0.0,0.0,1.3,1.3,0.12,-0.3,-0.3,https://fbref.com/en/players/72c812f3/Idrissa-Gana-Gueye
+2019-2020,2020,Paris S-G,Ligue 1,Jesé,ESP,FW,26,1993.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4a537185/Jese
+2019-2020,2020,Paris S-G,Ligue 1,Juan Bernat,ESP,"DF,MF",26,1993.0,15.4,0.0,6.0,1.0,16.7,0.39,0.06,0.0,0.0,14.2,0.0,0.0,0.0,0.4,0.4,0.07,-0.4,-0.4,https://fbref.com/en/players/433dc9a2/Juan-Bernat
+2019-2020,2020,Paris S-G,Ligue 1,Julian Draxler,GER,MF,25,1993.0,7.6,0.0,13.0,5.0,38.5,1.71,0.66,0.0,0.0,18.5,0.0,0.0,0.0,1.1,1.1,0.08,-1.1,-1.1,https://fbref.com/en/players/1a992676/Julian-Draxler
+2019-2020,2020,Paris S-G,Ligue 1,Keylor Navas,CRC,GK,32,1986.0,21.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ecada4fc/Keylor-Navas
+2019-2020,2020,Paris S-G,Ligue 1,Kylian Mbappé,FRA,FW,20,1998.0,16.8,18.0,87.0,49.0,56.3,5.18,2.91,0.21,0.37,14.2,0.0,0.0,0.0,15.6,15.6,0.18,2.4,2.4,https://fbref.com/en/players/42fd9c7f/Kylian-Mbappe
+2019-2020,2020,Paris S-G,Ligue 1,Layvin Kurzawa,FRA,DF,26,1992.0,9.5,1.0,6.0,3.0,50.0,0.63,0.31,0.17,0.33,10.4,0.0,0.0,0.0,0.8,0.8,0.15,0.2,0.2,https://fbref.com/en/players/41e7ef1c/Layvin-Kurzawa
+2019-2020,2020,Paris S-G,Ligue 1,Leandro Paredes,ARG,MF,25,1994.0,9.0,0.0,18.0,4.0,22.2,1.99,0.44,0.0,0.0,28.1,0.0,0.0,2.0,0.6,0.6,0.03,-0.6,-0.6,https://fbref.com/en/players/dff153a4/Leandro-Paredes
+2019-2020,2020,Paris S-G,Ligue 1,Loïc Mbe Soh,FRA,DF,18,2001.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8f534f8e/Loic-Mbe-Soh
+2019-2020,2020,Paris S-G,Ligue 1,Marcin Bułka,POL,GK,19,1999.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/db87a2c4/Marcin-Bulka
+2019-2020,2020,Paris S-G,Ligue 1,Marco Verratti,ITA,MF,26,1992.0,16.5,0.0,2.0,0.0,0.0,0.12,0.0,0.0,,6.3,0.0,0.0,0.0,0.3,0.3,0.15,-0.3,-0.3,https://fbref.com/en/players/1467af0d/Marco-Verratti
+2019-2020,2020,Paris S-G,Ligue 1,Marquinhos,BRA,"MF,DF",25,1994.0,16.4,3.0,11.0,3.0,27.3,0.67,0.18,0.27,1.0,10.0,0.0,0.0,0.0,1.9,1.9,0.17,1.1,1.1,https://fbref.com/en/players/d5f2f82b/Marquinhos
+2019-2020,2020,Paris S-G,Ligue 1,Mauro Icardi,ARG,FW,26,1993.0,14.1,12.0,36.0,20.0,55.6,2.56,1.42,0.33,0.6,9.8,0.0,0.0,0.0,11.7,11.7,0.33,0.3,0.3,https://fbref.com/en/players/43b78598/Mauro-Icardi
+2019-2020,2020,Paris S-G,Ligue 1,Mitchel Bakker,NED,DF,19,2000.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a8567629/Mitchel-Bakker
+2019-2020,2020,Paris S-G,Ligue 1,Neymar,BRA,"MF,FW",27,1992.0,14.6,13.0,66.0,32.0,48.5,4.51,2.19,0.14,0.28,17.8,4.0,5.0,10.0,14.7,10.7,0.17,-1.7,-1.7,https://fbref.com/en/players/69384e5d/Neymar
+2019-2020,2020,Paris S-G,Ligue 1,Pablo Sarabia,ESP,"FW,MF",27,1992.0,12.9,4.0,33.0,10.0,30.3,2.55,0.77,0.12,0.4,16.0,0.0,0.0,0.0,3.2,3.2,0.1,0.8,0.8,https://fbref.com/en/players/9744ff80/Pablo-Sarabia
+2019-2020,2020,Paris S-G,Ligue 1,Presnel Kimpembe,FRA,DF,23,1995.0,13.6,0.0,6.0,2.0,33.3,0.44,0.15,0.0,0.0,14.0,0.0,0.0,0.0,0.7,0.7,0.12,-0.7,-0.7,https://fbref.com/en/players/aef6e670/Presnel-Kimpembe
+2019-2020,2020,Paris S-G,Ligue 1,Sergio Rico,ESP,GK,25,1993.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5f0241b2/Sergio-Rico
+2019-2020,2020,Paris S-G,Ligue 1,Tanguy Nianzou,FRA,"DF,MF",17,2002.0,5.0,2.0,3.0,3.0,100.0,0.6,0.6,0.67,0.67,6.6,0.0,0.0,0.0,0.9,0.9,0.28,1.1,1.1,https://fbref.com/en/players/5853ac44/Tanguy-Nianzou
+2019-2020,2020,Paris S-G,Ligue 1,Thiago Silva,BRA,DF,34,1984.0,17.5,0.0,6.0,2.0,33.3,0.34,0.11,0.0,0.0,12.8,0.0,0.0,0.0,0.4,0.4,0.06,-0.4,-0.4,https://fbref.com/en/players/86e7deaf/Thiago-Silva
+2019-2020,2020,Paris S-G,Ligue 1,Thilo Kehrer,GER,DF,22,1996.0,5.3,1.0,3.0,3.0,100.0,0.56,0.56,0.33,0.33,12.4,0.0,0.0,0.0,0.5,0.5,0.15,0.5,0.5,https://fbref.com/en/players/51dbeea9/Thilo-Kehrer
+2019-2020,2020,Paris S-G,Ligue 1,Thomas Meunier,BEL,DF,27,1991.0,13.8,0.0,4.0,2.0,50.0,0.29,0.14,0.0,0.0,15.0,0.0,0.0,0.0,0.4,0.4,0.11,-0.4,-0.4,https://fbref.com/en/players/e162b013/Thomas-Meunier
+2019-2020,2020,Paris S-G,Ligue 1,Ángel Di María,ARG,"FW,MF",31,1988.0,22.2,8.0,72.0,22.0,30.6,3.24,0.99,0.1,0.32,21.0,1.0,2.0,8.0,8.3,6.7,0.09,-0.3,0.3,https://fbref.com/en/players/19cda00b/Angel-Di-Maria
+2019-2020,2020,Reims,Ligue 1,Alaixys Romao,TOG,MF,35,1984.0,19.8,0.0,12.0,2.0,16.7,0.61,0.1,0.0,0.0,18.9,0.0,0.0,0.0,0.6,0.6,0.05,-0.6,-0.6,https://fbref.com/en/players/0aa874f4/Alaixys-Romao
+2019-2020,2020,Reims,Ligue 1,Anastasios Donis,GRE,FW,22,1996.0,6.8,0.0,16.0,7.0,43.8,2.36,1.03,0.0,0.0,21.5,0.0,0.0,0.0,1.4,1.4,0.09,-1.4,-1.4,https://fbref.com/en/players/0f26fd24/Anastasios-Donis
+2019-2020,2020,Reims,Ligue 1,Arber Zeneli,KVX,MF,24,1995.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/095e4199/Arber-Zeneli
+2019-2020,2020,Reims,Ligue 1,Axel Disasi,FRA,DF,21,1998.0,27.0,1.0,15.0,2.0,13.3,0.56,0.07,0.07,0.5,11.5,0.0,0.0,0.0,2.8,2.8,0.19,-1.8,-1.8,https://fbref.com/en/players/ad82197c/Axel-Disasi
+2019-2020,2020,Reims,Ligue 1,Boulaye Dia,SEN,FW,22,1996.0,20.1,7.0,38.0,17.0,44.7,1.89,0.84,0.16,0.35,14.7,1.0,1.0,0.0,5.7,5.0,0.13,1.3,1.0,https://fbref.com/en/players/244bc2c8/Boulaye-Dia
+2019-2020,2020,Reims,Ligue 1,Dario Maresic,AUT,DF,19,1999.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5d93ccee/Dario-Maresic
+2019-2020,2020,Reims,Ligue 1,Dereck Kutesa,SUI,"FW,MF",21,1997.0,5.9,1.0,5.0,2.0,40.0,0.85,0.34,0.2,0.5,21.2,0.0,0.0,0.0,0.3,0.3,0.06,0.7,0.7,https://fbref.com/en/players/1b6862e8/Dereck-Kutesa
+2019-2020,2020,Reims,Ligue 1,El Bilal Touré,MLI,FW,17,2001.0,5.0,3.0,9.0,4.0,44.4,1.79,0.79,0.11,0.25,13.8,2.0,2.0,0.0,3.3,1.8,0.2,-0.3,-0.8,https://fbref.com/en/players/47c609d5/El-Bilal-Toure
+2019-2020,2020,Reims,Ligue 1,Ghislain Konan,CIV,DF,23,1995.0,14.8,0.0,2.0,0.0,0.0,0.14,0.0,0.0,,30.3,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/6b2c894b/Ghislain-Konan
+2019-2020,2020,Reims,Ligue 1,Hassane Kamara,CIV,"DF,FW",25,1994.0,19.0,2.0,31.0,7.0,22.6,1.63,0.37,0.06,0.29,21.7,0.0,0.0,1.0,1.9,1.9,0.06,0.1,0.1,https://fbref.com/en/players/19a12bed/Hassane-Kamara
+2019-2020,2020,Reims,Ligue 1,Kaj Sierhuis,NED,FW,21,1998.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9c2b1f11/Kaj-Sierhuis
+2019-2020,2020,Reims,Ligue 1,Marshall Munetsi,ZIM,MF,23,1996.0,9.3,0.0,4.0,0.0,0.0,0.43,0.0,0.0,,26.1,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/2acf0cd7/Marshall-Munetsi
+2019-2020,2020,Reims,Ligue 1,Mathieu Cafaro,FRA,"FW,MF",22,1997.0,10.3,1.0,38.0,12.0,31.6,3.7,1.17,0.0,0.0,24.6,1.0,1.0,7.0,2.7,1.9,0.05,-1.7,-1.9,https://fbref.com/en/players/2a657da0/Mathieu-Cafaro
+2019-2020,2020,Reims,Ligue 1,Moreto Cassamã,GNB,MF,21,1998.0,6.6,1.0,4.0,1.0,25.0,0.61,0.15,0.25,1.0,28.1,0.0,0.0,1.0,0.2,0.2,0.04,0.8,0.8,https://fbref.com/en/players/f54d2149/Moreto-Cassama
+2019-2020,2020,Reims,Ligue 1,Moussa Doumbia,MLI,"FW,MF",24,1994.0,19.1,2.0,44.0,9.0,20.5,2.31,0.47,0.02,0.11,22.8,1.0,1.0,3.0,3.4,2.6,0.06,-1.4,-1.6,https://fbref.com/en/players/6481421d/Moussa-Doumbia
+2019-2020,2020,Reims,Ligue 1,Nathanael Mbuku,FRA,"FW,MF",17,2002.0,4.4,0.0,8.0,1.0,12.5,1.82,0.23,0.0,0.0,15.6,0.0,0.0,0.0,0.5,0.5,0.06,-0.5,-0.5,https://fbref.com/en/players/46750e9c/Nathanael-Mbuku
+2019-2020,2020,Reims,Ligue 1,Nicolas Lemaître,FRA,GK,22,1997.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/586ef3a3/Nicolas-Lemaitre
+2019-2020,2020,Reims,Ligue 1,Predrag Rajković,SRB,GK,23,1995.0,27.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/58ad9383/Predrag-Rajkovic
+2019-2020,2020,Reims,Ligue 1,Remi Oudin,FRA,"FW,MF",22,1996.0,15.5,3.0,36.0,10.0,27.8,2.32,0.64,0.08,0.3,17.3,0.0,0.0,1.0,3.2,3.2,0.09,-0.2,-0.2,https://fbref.com/en/players/ea02beaf/Remi-Oudin
+2019-2020,2020,Reims,Ligue 1,Sambou Sissoko,FRA,"MF,FW",20,1999.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e4bb1f08/Sambou-Sissoko
+2019-2020,2020,Reims,Ligue 1,Suk Hyun-jun,KOR,"FW,MF",28,1991.0,2.9,1.0,12.0,3.0,25.0,4.12,1.03,0.08,0.33,15.5,0.0,0.0,0.0,1.0,1.0,0.08,0.0,0.0,https://fbref.com/en/players/7ffaf233/Suk-Hyun-jun
+2019-2020,2020,Reims,Ligue 1,Thomas Foket,BEL,DF,24,1994.0,27.0,0.0,8.0,1.0,12.5,0.3,0.04,0.0,0.0,18.6,0.0,0.0,0.0,0.5,0.5,0.06,-0.5,-0.5,https://fbref.com/en/players/90eb507d/Thomas-Foket
+2019-2020,2020,Reims,Ligue 1,Timothée Nkada,FRA,FW,20,1999.0,1.6,0.0,2.0,0.0,0.0,1.22,0.0,0.0,,15.0,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/80d1adb3/Timothee-Nkada
+2019-2020,2020,Reims,Ligue 1,Tristan Dingomé,CMR,MF,28,1991.0,9.9,0.0,9.0,1.0,11.1,0.91,0.1,0.0,0.0,20.3,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/92b56413/Tristan-Dingome
+2019-2020,2020,Reims,Ligue 1,Xavier Chavalerin,FRA,MF,28,1991.0,23.9,1.0,21.0,3.0,14.3,0.88,0.13,0.05,0.33,21.5,0.0,0.0,1.0,0.9,0.9,0.04,0.1,0.1,https://fbref.com/en/players/279ddf6a/Xavier-Chavalerin
+2019-2020,2020,Reims,Ligue 1,Yunis Abdelhamid,MAR,DF,31,1987.0,28.0,3.0,19.0,5.0,26.3,0.68,0.18,0.16,0.6,13.3,0.0,0.0,0.0,1.7,1.7,0.09,1.3,1.3,https://fbref.com/en/players/32c2d95f/Yunis-Abdelhamid
+2019-2020,2020,Rennes,Ligue 1,Adrien Hunou,FRA,"FW,MF",25,1994.0,13.4,8.0,27.0,14.0,51.9,2.01,1.04,0.26,0.5,11.7,1.0,1.0,0.0,7.9,7.2,0.29,0.1,-0.2,https://fbref.com/en/players/d14229f3/Adrien-Hunou
+2019-2020,2020,Rennes,Ligue 1,Benjamin Bourigeaud,FRA,MF,25,1994.0,21.1,2.0,42.0,10.0,23.8,1.99,0.47,0.05,0.2,25.9,0.0,0.0,12.0,2.5,2.5,0.06,-0.5,-0.5,https://fbref.com/en/players/20e73fac/Benjamin-Bourigeaud
+2019-2020,2020,Rennes,Ligue 1,Clément Grenier,FRA,MF,28,1991.0,9.3,1.0,7.0,2.0,28.6,0.75,0.21,0.14,0.5,30.7,0.0,0.0,5.0,0.7,0.7,0.1,0.3,0.3,https://fbref.com/en/players/8b298f56/Clement-Grenier
+2019-2020,2020,Rennes,Ligue 1,Damien Da Silva,FRA,DF,31,1988.0,24.9,1.0,5.0,2.0,40.0,0.2,0.08,0.2,0.5,14.0,0.0,0.0,0.0,0.4,0.4,0.08,0.6,0.6,https://fbref.com/en/players/1ec7e1c5/Damien-Da-Silva
+2019-2020,2020,Rennes,Ligue 1,Edouard Mendy,SEN,GK,27,1992.0,24.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/33887998/Edouard-Mendy
+2019-2020,2020,Rennes,Ligue 1,Eduardo Camavinga,FRA,MF,16,2002.0,23.4,1.0,15.0,4.0,26.7,0.64,0.17,0.07,0.25,22.6,0.0,0.0,0.0,0.9,0.9,0.06,0.1,0.1,https://fbref.com/en/players/7b9c2d84/Eduardo-Camavinga
+2019-2020,2020,Rennes,Ligue 1,Faitout Maouassa,FRA,DF,21,1998.0,20.0,3.0,12.0,7.0,58.3,0.6,0.35,0.25,0.43,22.9,0.0,0.0,0.0,0.6,0.6,0.05,2.4,2.4,https://fbref.com/en/players/e54a9890/Faitout-Maouassa
+2019-2020,2020,Rennes,Ligue 1,Flavien Tait,FRA,"MF,FW",26,1993.0,9.8,2.0,14.0,4.0,28.6,1.42,0.41,0.14,0.5,19.2,0.0,0.0,1.0,1.2,1.2,0.09,0.8,0.8,https://fbref.com/en/players/a0f9b535/Flavien-Tait
+2019-2020,2020,Rennes,Ligue 1,Gerzino Nyamsi,FRA,DF,22,1997.0,1.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6043997c/Gerzino-Nyamsi
+2019-2020,2020,Rennes,Ligue 1,Hamari Traoré,MLI,DF,27,1992.0,26.8,0.0,22.0,5.0,22.7,0.82,0.19,0.0,0.0,21.3,0.0,0.0,0.0,1.4,1.4,0.06,-1.4,-1.4,https://fbref.com/en/players/a4b1028a/Hamari-Traore
+2019-2020,2020,Rennes,Ligue 1,James Lea Siliki,CMR,MF,23,1996.0,12.0,0.0,15.0,3.0,20.0,1.25,0.25,0.0,0.0,21.9,0.0,0.0,1.0,0.9,0.9,0.06,-0.9,-0.9,https://fbref.com/en/players/7cf431a5/James-Lea-Siliki
+2019-2020,2020,Rennes,Ligue 1,Jonas Martin,FRA,MF,29,1990.0,1.3,0.0,1.0,0.0,0.0,0.8,0.0,0.0,,10.9,0.0,0.0,0.0,0.1,0.1,0.1,-0.1,-0.1,https://fbref.com/en/players/468fdbad/Jonas-Martin
+2019-2020,2020,Rennes,Ligue 1,Jordan Pefok,USA,FW,23,1996.0,4.9,0.0,10.0,1.0,10.0,2.05,0.2,0.0,0.0,11.7,0.0,0.0,0.0,0.8,0.8,0.08,-0.8,-0.8,https://fbref.com/en/players/b684a484/Jordan-Pefok
+2019-2020,2020,Rennes,Ligue 1,Joris Gnagnon,FRA,DF,22,1997.0,14.2,0.0,9.0,1.0,11.1,0.63,0.07,0.0,0.0,12.5,0.0,0.0,0.0,0.6,0.6,0.07,-0.6,-0.6,https://fbref.com/en/players/1232e1dc/Joris-Gnagnon
+2019-2020,2020,Rennes,Ligue 1,Jérémy Gélin,FRA,"DF,MF",22,1997.0,10.3,0.0,3.0,0.0,0.0,0.29,0.0,0.0,,9.3,0.0,0.0,0.0,0.5,0.5,0.15,-0.5,-0.5,https://fbref.com/en/players/4c700f46/Jeremy-Gelin
+2019-2020,2020,Rennes,Ligue 1,Jérémy Morel,MAD,DF,35,1984.0,20.1,1.0,13.0,3.0,23.1,0.65,0.15,0.08,0.33,16.8,0.0,0.0,0.0,1.3,1.3,0.1,-0.3,-0.3,https://fbref.com/en/players/e97150c0/Jeremy-Morel
+2019-2020,2020,Rennes,Ligue 1,Lucas Da Cunha,FRA,MF,18,2001.0,0.8,0.0,2.0,0.0,0.0,2.5,0.0,0.0,,25.0,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/007faf7a/Lucas-Da-Cunha
+2019-2020,2020,Rennes,Ligue 1,M'Baye Niang,SEN,FW,24,1994.0,23.6,10.0,64.0,28.0,43.8,2.71,1.19,0.16,0.36,15.3,0.0,2.0,0.0,9.3,7.7,0.12,0.7,2.3,https://fbref.com/en/players/2054d037/MBaye-Niang
+2019-2020,2020,Rennes,Ligue 1,Rafik Guitane,FRA,MF,20,1999.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7091324a/Rafik-Guitane
+2019-2020,2020,Rennes,Ligue 1,Raphinha,BRA,"MF,FW",22,1996.0,18.8,5.0,42.0,13.0,31.0,2.24,0.69,0.1,0.31,20.1,1.0,1.0,8.0,5.2,4.1,0.1,-0.2,-0.1,https://fbref.com/en/players/3423f250/Raphinha
+2019-2020,2020,Rennes,Ligue 1,Romain Del Castillo,FRA,"FW,MF",23,1996.0,13.8,2.0,27.0,9.0,33.3,1.96,0.65,0.04,0.11,20.6,1.0,1.0,0.0,3.1,2.3,0.09,-1.1,-1.3,https://fbref.com/en/players/0be95d34/Romain-Del-Castillo
+2019-2020,2020,Rennes,Ligue 1,Romain Salin,FRA,GK,35,1984.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/74733221/Romain-Salin
+2019-2020,2020,Rennes,Ligue 1,Sacha Boey,FRA,DF,18,2000.0,1.9,0.0,1.0,0.0,0.0,0.52,0.0,0.0,,11.5,0.0,0.0,0.0,0.1,0.1,0.1,-0.1,-0.1,https://fbref.com/en/players/6c8ddd52/Sacha-Boey
+2019-2020,2020,Rennes,Ligue 1,Souleyman Doumbia,CIV,DF,22,1996.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9daeac61/Souleyman-Doumbia
+2019-2020,2020,Rennes,Ligue 1,Steven Nzonzi,FRA,MF,30,1988.0,4.3,0.0,2.0,1.0,50.0,0.47,0.23,0.0,0.0,17.9,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/c7526c18/Steven-Nzonzi
+2019-2020,2020,Rennes,Ligue 1,Yann Gboho,FRA,FW,18,2001.0,2.5,1.0,3.0,1.0,33.3,1.19,0.4,0.33,1.0,12.4,0.0,0.0,0.0,0.2,0.2,0.08,0.8,0.8,https://fbref.com/en/players/6be41a31/Yann-Gboho
+2019-2020,2020,Saint-Étienne,Ligue 1,Arnaud Nordin,FRA,"FW,MF",21,1998.0,10.1,1.0,13.0,6.0,46.2,1.29,0.59,0.08,0.17,18.0,0.0,0.0,0.0,0.9,0.9,0.07,0.1,0.1,https://fbref.com/en/players/7b9a9e25/Arnaud-Nordin
+2019-2020,2020,Saint-Étienne,Ligue 1,Assane Dioussé,SEN,MF,21,1997.0,1.3,0.0,1.0,1.0,100.0,0.75,0.75,0.0,0.0,26.7,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/7f622eef/Assane-Diousse
+2019-2020,2020,Saint-Étienne,Ligue 1,Bilal Benkhedim,FRA,"MF,FW",18,2001.0,1.5,0.0,1.0,0.0,0.0,0.68,0.0,0.0,,10.3,0.0,0.0,0.0,0.4,0.4,0.39,-0.4,-0.4,https://fbref.com/en/players/b6047994/Bilal-Benkhedim
+2019-2020,2020,Saint-Étienne,Ligue 1,Charles Abi,FRA,FW,19,2000.0,6.9,0.0,5.0,0.0,0.0,0.72,0.0,0.0,,16.0,0.0,0.0,0.0,0.3,0.3,0.07,-0.3,-0.3,https://fbref.com/en/players/469d3d84/Charles-Abi
+2019-2020,2020,Saint-Étienne,Ligue 1,Denis Bouanga,GAB,"FW,MF",24,1994.0,22.7,10.0,75.0,34.0,45.3,3.31,1.5,0.09,0.21,17.8,3.0,3.0,2.0,10.3,7.9,0.11,-0.3,-0.9,https://fbref.com/en/players/0b0cbe5b/Denis-Bouanga
+2019-2020,2020,Saint-Étienne,Ligue 1,Edmilson Correia,GNB,"FW,DF",19,2000.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bc50c437/Edmilson-Correia
+2019-2020,2020,Saint-Étienne,Ligue 1,Franck Honorat,FRA,"FW,DF",22,1996.0,9.4,0.0,5.0,1.0,20.0,0.53,0.11,0.0,0.0,26.5,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/db7849ca/Franck-Honorat
+2019-2020,2020,Saint-Étienne,Ligue 1,Gabriel Silva,BRA,DF,28,1991.0,2.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4914ed4a/Gabriel-Silva
+2019-2020,2020,Saint-Étienne,Ligue 1,Harold Moukoudi,CMR,DF,21,1997.0,11.0,0.0,3.0,0.0,0.0,0.27,0.0,0.0,,9.7,0.0,0.0,0.0,0.3,0.3,0.11,-0.3,-0.3,https://fbref.com/en/players/5f26e0c5/Harold-Moukoudi
+2019-2020,2020,Saint-Étienne,Ligue 1,Jean-Eudes Aholou,CIV,MF,25,1994.0,7.0,1.0,10.0,4.0,40.0,1.43,0.57,0.1,0.25,17.7,0.0,0.0,0.0,0.7,0.7,0.07,0.3,0.3,https://fbref.com/en/players/48b28bfd/Jean-Eudes-Aholou
+2019-2020,2020,Saint-Étienne,Ligue 1,Jessy Moulin,FRA,GK,33,1986.0,5.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/28a65a2c/Jessy-Moulin
+2019-2020,2020,Saint-Étienne,Ligue 1,Lois Diony,FRA,FW,26,1992.0,7.4,2.0,15.0,7.0,46.7,2.03,0.95,0.13,0.29,17.2,0.0,0.0,2.0,1.2,1.2,0.08,0.8,0.8,https://fbref.com/en/players/4be0b467/Lois-Diony
+2019-2020,2020,Saint-Étienne,Ligue 1,Loïc Perrin,FRA,DF,33,1985.0,19.0,0.0,5.0,0.0,0.0,0.26,0.0,0.0,,13.8,0.0,0.0,0.0,0.6,0.6,0.12,-0.6,-0.6,https://fbref.com/en/players/6b200d45/Loic-Perrin
+2019-2020,2020,Saint-Étienne,Ligue 1,Mahdi Camara,FRA,MF,21,1998.0,10.0,0.0,6.0,2.0,33.3,0.6,0.2,0.0,0.0,20.2,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/8577e60a/Mahdi-Camara
+2019-2020,2020,Saint-Étienne,Ligue 1,Mathieu Debuchy,FRA,DF,34,1985.0,19.7,1.0,13.0,3.0,23.1,0.66,0.15,0.08,0.33,14.1,0.0,0.0,0.0,1.4,1.4,0.11,-0.4,-0.4,https://fbref.com/en/players/92232aad/Mathieu-Debuchy
+2019-2020,2020,Saint-Étienne,Ligue 1,Maxence Rivera,FRA,"MF,FW",17,2002.0,0.3,0.0,1.0,0.0,0.0,3.6,0.0,0.0,,15.7,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/46a7b605/Maxence-Rivera
+2019-2020,2020,Saint-Étienne,Ligue 1,Miguel Trauco,PER,DF,26,1992.0,16.4,1.0,12.0,2.0,16.7,0.73,0.12,0.08,0.5,20.4,0.0,0.0,1.0,0.9,0.9,0.08,0.1,0.1,https://fbref.com/en/players/e4b72e34/Miguel-Trauco
+2019-2020,2020,Saint-Étienne,Ligue 1,Robert Berić,SVN,FW,28,1991.0,4.6,1.0,7.0,1.0,14.3,1.53,0.22,0.14,1.0,8.7,0.0,0.0,0.0,1.4,1.4,0.2,-0.4,-0.4,https://fbref.com/en/players/9001138b/Robert-Beric
+2019-2020,2020,Saint-Étienne,Ligue 1,Romain Hamouma,FRA,"FW,MF",32,1987.0,9.6,6.0,20.0,12.0,60.0,2.08,1.25,0.3,0.5,13.2,0.0,0.0,1.0,4.1,4.1,0.2,1.9,1.9,https://fbref.com/en/players/0b4d8274/Romain-Hamouma
+2019-2020,2020,Saint-Étienne,Ligue 1,Ryad Boudebouz,ALG,"MF,FW",29,1990.0,17.7,1.0,25.0,5.0,20.0,1.41,0.28,0.0,0.0,24.5,1.0,1.0,5.0,2.2,1.4,0.06,-1.2,-1.4,https://fbref.com/en/players/1001ae82/Ryad-Boudebouz
+2019-2020,2020,Saint-Étienne,Ligue 1,Sergi Palencia,ESP,DF,23,1996.0,5.2,0.0,1.0,0.0,0.0,0.19,0.0,0.0,,16.0,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/19f8e480/Sergi-Palencia
+2019-2020,2020,Saint-Étienne,Ligue 1,Stefan Bajic,FRA,GK,17,2001.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/be13e5a8/Stefan-Bajic
+2019-2020,2020,Saint-Étienne,Ligue 1,Stéphane Ruffier,FRA,GK,32,1986.0,22.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cac76a72/Stephane-Ruffier
+2019-2020,2020,Saint-Étienne,Ligue 1,Timothée Kolodziejczak,FRA,DF,27,1991.0,14.5,0.0,3.0,1.0,33.3,0.21,0.07,0.0,0.0,15.6,0.0,0.0,0.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/ab096c6f/Timothee-Kolodziejczak
+2019-2020,2020,Saint-Étienne,Ligue 1,Wahbi Khazri,TUN,"FW,MF",28,1991.0,12.8,3.0,44.0,8.0,18.2,3.45,0.63,0.05,0.25,23.3,1.0,1.0,3.0,3.8,3.0,0.07,-0.8,-1.0,https://fbref.com/en/players/2677a1de/Wahbi-Khazri
+2019-2020,2020,Saint-Étienne,Ligue 1,Wesley Fofana,FRA,DF,18,2000.0,13.5,1.0,7.0,1.0,14.3,0.52,0.07,0.14,1.0,8.4,0.0,0.0,0.0,0.9,0.9,0.13,0.1,0.1,https://fbref.com/en/players/132a82f1/Wesley-Fofana
+2019-2020,2020,Saint-Étienne,Ligue 1,William Saliba,FRA,DF,18,2001.0,11.0,0.0,3.0,0.0,0.0,0.27,0.0,0.0,,15.6,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/972aeb2a/William-Saliba
+2019-2020,2020,Saint-Étienne,Ligue 1,Yann M'Vila,FRA,"MF,DF",29,1990.0,21.6,0.0,9.0,3.0,33.3,0.42,0.14,0.0,0.0,23.0,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/d4133fa1/Yann-MVila
+2019-2020,2020,Saint-Étienne,Ligue 1,Yohan Cabaye,FRA,MF,33,1986.0,9.5,0.0,11.0,3.0,27.3,1.15,0.31,0.0,0.0,23.2,0.0,0.0,1.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/ad7b19ef/Yohan-Cabaye
+2019-2020,2020,Saint-Étienne,Ligue 1,Yvann Macon,FRA,DF,20,1998.0,1.1,0.0,1.0,1.0,100.0,0.95,0.95,0.0,0.0,29.1,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/0bb6e193/Yvann-Macon
+2019-2020,2020,Saint-Étienne,Ligue 1,Zaydou Youssouf,FRA,MF,20,1999.0,12.0,0.0,8.0,2.0,25.0,0.67,0.17,0.0,0.0,28.3,0.0,0.0,0.0,0.7,0.7,0.08,-0.7,-0.7,https://fbref.com/en/players/e2f9bb5f/Zaydou-Youssouf
+2019-2020,2020,Strasbourg,Ligue 1,Abdallah N'dour,SEN,DF,25,1993.0,4.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4749367a/Abdallah-Ndour
+2019-2020,2020,Strasbourg,Ligue 1,Abdul Majeed Waris,GHA,FW,27,1991.0,4.1,2.0,6.0,2.0,33.3,1.46,0.49,0.33,1.0,15.5,0.0,0.0,0.0,1.1,1.1,0.19,0.9,0.9,https://fbref.com/en/players/46907171/Abdul-Majeed-Waris
+2019-2020,2020,Strasbourg,Ligue 1,Adrien Lebeau,FRA,"MF,FW",20,1999.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ca122e29/Adrien-Lebeau
+2019-2020,2020,Strasbourg,Ligue 1,Adrien Thomasson,FRA,"MF,FW",25,1993.0,23.0,8.0,50.0,18.0,36.0,2.17,0.78,0.16,0.44,16.4,0.0,0.0,0.0,5.6,5.6,0.11,2.4,2.4,https://fbref.com/en/players/c76b7567/Adrien-Thomasson
+2019-2020,2020,Strasbourg,Ligue 1,Alexander Djiku,GHA,"DF,MF",24,1994.0,22.9,1.0,20.0,7.0,35.0,0.87,0.31,0.05,0.14,18.1,0.0,0.0,0.0,2.6,2.6,0.13,-1.6,-1.6,https://fbref.com/en/players/43e7a164/Alexander-Djiku
+2019-2020,2020,Strasbourg,Ligue 1,Anthony Caci,FRA,DF,22,1997.0,7.7,1.0,4.0,3.0,75.0,0.52,0.39,0.25,0.33,19.9,0.0,0.0,0.0,0.4,0.4,0.1,0.6,0.6,https://fbref.com/en/players/0118c54c/Anthony-Caci
+2019-2020,2020,Strasbourg,Ligue 1,Benjamin Corgnet,FRA,"MF,FW",32,1987.0,2.9,0.0,4.0,1.0,25.0,1.38,0.34,0.0,0.0,13.9,0.0,0.0,0.0,0.5,0.5,0.13,-0.5,-0.5,https://fbref.com/en/players/cfd8dde3/Benjamin-Corgnet
+2019-2020,2020,Strasbourg,Ligue 1,Dimitri Liénard,FRA,MF,31,1988.0,16.5,2.0,34.0,10.0,29.4,2.06,0.6,0.06,0.2,26.0,0.0,0.0,7.0,1.6,1.6,0.05,0.4,0.4,https://fbref.com/en/players/f7691f63/Dimitri-Lienard
+2019-2020,2020,Strasbourg,Ligue 1,Ibrahima Sissoko,FRA,MF,21,1997.0,17.8,0.0,16.0,1.0,6.3,0.9,0.06,0.0,0.0,22.8,0.0,0.0,0.0,0.8,0.8,0.05,-0.8,-0.8,https://fbref.com/en/players/0f8418aa/Ibrahima-Sissoko
+2019-2020,2020,Strasbourg,Ligue 1,Jean-Ricner Bellegarde,FRA,MF,21,1998.0,16.6,0.0,18.0,4.0,22.2,1.08,0.24,0.0,0.0,22.3,0.0,0.0,0.0,1.0,1.0,0.05,-1.0,-1.0,https://fbref.com/en/players/10f0fdd3/Jean-Ricner-Bellegarde
+2019-2020,2020,Strasbourg,Ligue 1,Jonas Martin,FRA,MF,29,1990.0,2.7,0.0,1.0,0.0,0.0,0.36,0.0,0.0,,22.9,0.0,1.0,0.0,0.8,0.0,0.05,-0.8,0.0,https://fbref.com/en/players/468fdbad/Jonas-Martin
+2019-2020,2020,Strasbourg,Ligue 1,Jérémy Grimm,FRA,MF,32,1987.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/53283127/Jeremy-Grimm
+2019-2020,2020,Strasbourg,Ligue 1,Kenny Lala,FRA,"DF,MF",27,1991.0,22.7,2.0,17.0,5.0,29.4,0.75,0.22,0.0,0.0,24.5,2.0,2.0,5.0,3.2,1.6,0.1,-1.2,-1.6,https://fbref.com/en/players/770d7eb8/Kenny-Lala
+2019-2020,2020,Strasbourg,Ligue 1,Kévin Zohi,MLI,"FW,MF",22,1996.0,5.9,1.0,16.0,5.0,31.3,2.72,0.85,0.06,0.2,18.2,0.0,0.0,0.0,1.5,1.5,0.09,-0.5,-0.5,https://fbref.com/en/players/775185ae/Kevin-Zohi
+2019-2020,2020,Strasbourg,Ligue 1,Lamine Koné,CIV,DF,30,1989.0,16.4,1.0,8.0,2.0,25.0,0.49,0.12,0.13,0.5,10.9,0.0,0.0,0.0,0.7,0.7,0.08,0.3,0.3,https://fbref.com/en/players/a46472d0/Lamine-Kone
+2019-2020,2020,Strasbourg,Ligue 1,Lebo Mothiba,RSA,FW,23,1996.0,11.6,3.0,27.0,10.0,37.0,2.32,0.86,0.11,0.3,14.6,0.0,0.0,1.0,4.6,4.6,0.17,-1.6,-1.6,https://fbref.com/en/players/3eaf8817/Lebo-Mothiba
+2019-2020,2020,Strasbourg,Ligue 1,Lionel Carole,FRA,DF,28,1991.0,14.1,0.0,5.0,0.0,0.0,0.35,0.0,0.0,,26.2,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/5b5724d2/Lionel-Carole
+2019-2020,2020,Strasbourg,Ligue 1,Ludovic Ajorque,FRA,FW,25,1994.0,22.9,8.0,49.0,21.0,42.9,2.14,0.92,0.14,0.33,13.4,1.0,1.0,0.0,7.2,6.4,0.13,0.8,0.6,https://fbref.com/en/players/462475ed/Ludovic-Ajorque
+2019-2020,2020,Strasbourg,Ligue 1,Matz Sels,BEL,GK,27,1992.0,27.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/834b5c4c/Matz-Sels
+2019-2020,2020,Strasbourg,Ligue 1,Mohamed Simakan,FRA,DF,19,2000.0,16.7,0.0,9.0,3.0,33.3,0.54,0.18,0.0,0.0,16.5,0.0,0.0,0.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/fcb27134/Mohamed-Simakan
+2019-2020,2020,Strasbourg,Ligue 1,Mootaz Zemzemi,TUN,MF,19,1999.0,0.3,0.0,1.0,0.0,0.0,3.91,0.0,0.0,,29.7,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/242b350c/Mootaz-Zemzemi
+2019-2020,2020,Strasbourg,Ligue 1,Nuno da Costa,CPV,FW,28,1991.0,5.9,1.0,18.0,7.0,38.9,3.07,1.2,0.06,0.14,16.5,0.0,0.0,0.0,1.3,1.3,0.07,-0.3,-0.3,https://fbref.com/en/players/909222de/Nuno-da-Costa
+2019-2020,2020,Strasbourg,Ligue 1,Sanjin Prcić,BIH,"MF,FW",25,1993.0,0.9,0.0,1.0,1.0,100.0,1.15,1.15,0.0,0.0,21.2,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/51c30111/Sanjin-Prcic
+2019-2020,2020,Strasbourg,Ligue 1,Stefan Mitrović,SRB,DF,29,1990.0,22.8,1.0,5.0,1.0,20.0,0.22,0.04,0.2,1.0,10.1,0.0,0.0,0.0,0.4,0.4,0.08,0.6,0.6,https://fbref.com/en/players/e6777e6b/Stefan-Mitrovic
+2019-2020,2020,Strasbourg,Ligue 1,Youssouf Fofana,FRA,MF,20,1999.0,11.2,1.0,14.0,4.0,28.6,1.25,0.36,0.07,0.25,21.4,0.0,0.0,0.0,0.8,0.8,0.06,0.2,0.2,https://fbref.com/en/players/822d51d7/Youssouf-Fofana
+2019-2020,2020,Toulouse,Ligue 1,Aaron Leya Iseka,BEL,FW,21,1997.0,8.6,2.0,24.0,9.0,37.5,2.78,1.04,0.04,0.11,14.9,1.0,2.0,0.0,5.0,3.5,0.15,-3.0,-2.5,https://fbref.com/en/players/29ef0f49/Aaron-Leya-Iseka
+2019-2020,2020,Toulouse,Ligue 1,Adil Taoui,FRA,MF,17,2001.0,0.3,0.0,1.0,1.0,100.0,3.6,3.6,0.0,0.0,27.2,0.0,0.0,1.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/53e585f2/Adil-Taoui
+2019-2020,2020,Toulouse,Ligue 1,Agustín Rogel,URU,DF,21,1997.0,9.5,0.0,4.0,0.0,0.0,0.42,0.0,0.0,,8.9,0.0,0.0,0.0,0.5,0.5,0.11,-0.5,-0.5,https://fbref.com/en/players/ea42c03f/Agustin-Rogel
+2019-2020,2020,Toulouse,Ligue 1,Amine Adli,FRA,"MF,FW",19,2000.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dcfb17f4/Amine-Adli
+2019-2020,2020,Toulouse,Ligue 1,Bafodé Diakité,FRA,DF,18,2001.0,15.2,2.0,10.0,5.0,50.0,0.66,0.33,0.2,0.4,7.9,0.0,0.0,0.0,1.6,1.6,0.16,0.4,0.4,https://fbref.com/en/players/1bfb6fef/Bafode-Diakite
+2019-2020,2020,Toulouse,Ligue 1,Baptiste Reynet,FRA,GK,28,1990.0,22.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/bcf1b2e9/Baptiste-Reynet
+2019-2020,2020,Toulouse,Ligue 1,Corentin Jean,FRA,DF,24,1995.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7d9b37bf/Corentin-Jean
+2019-2020,2020,Toulouse,Ligue 1,Efthimis Koulouris,GRE,FW,23,1996.0,17.1,4.0,38.0,13.0,34.2,2.22,0.76,0.11,0.31,16.3,0.0,0.0,0.0,4.5,4.5,0.12,-0.5,-0.5,https://fbref.com/en/players/21f8d950/Efthimis-Koulouris
+2019-2020,2020,Toulouse,Ligue 1,Gen Shoji,JPN,DF,26,1992.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8b28686a/Gen-Shoji
+2019-2020,2020,Toulouse,Ligue 1,Ibrahim Sangaré,CIV,MF,21,1997.0,24.2,0.0,22.0,5.0,22.7,0.91,0.21,0.0,0.0,19.4,0.0,0.0,2.0,2.0,2.0,0.09,-2.0,-2.0,https://fbref.com/en/players/bced0375/Ibrahim-Sangare
+2019-2020,2020,Toulouse,Ligue 1,Issiaga Sylla,GUI,DF,25,1994.0,28.0,0.0,21.0,4.0,19.0,0.75,0.14,0.0,0.0,16.4,0.0,0.0,0.0,1.2,1.2,0.06,-1.2,-1.2,https://fbref.com/en/players/b99bec05/Issiaga-Sylla
+2019-2020,2020,Toulouse,Ligue 1,Janis Antiste,FRA,MF,16,2002.0,0.1,0.0,1.0,0.0,0.0,7.5,0.0,0.0,,13.9,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/38d9ce53/Janis-Antiste
+2019-2020,2020,Toulouse,Ligue 1,Jean-Victor Makengo,FRA,MF,21,1998.0,11.0,2.0,14.0,4.0,28.6,1.28,0.36,0.14,0.5,24.9,0.0,0.0,0.0,0.8,0.8,0.06,1.2,1.2,https://fbref.com/en/players/22bfb57e/Jean-Victor-Makengo
+2019-2020,2020,Toulouse,Ligue 1,Kalidou Sidibé,FRA,MF,20,1999.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ea540835/Kalidou-Sidibe
+2019-2020,2020,Toulouse,Ligue 1,Kelvin Amian,FRA,DF,21,1998.0,18.1,0.0,8.0,3.0,37.5,0.44,0.17,0.0,0.0,19.4,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/bcc81786/Kelvin-Amian
+2019-2020,2020,Toulouse,Ligue 1,Kouadio Koné,FRA,MF,18,2001.0,9.7,0.0,9.0,2.0,22.2,0.93,0.21,0.0,0.0,29.0,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/86574238/Kouadio-Kone
+2019-2020,2020,Toulouse,Ligue 1,Lovre Kalinić,CRO,GK,29,1990.0,3.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3a74f92b/Lovre-Kalinic
+2019-2020,2020,Toulouse,Ligue 1,Mathieu Dossevi,TOG,"MF,FW",31,1988.0,19.5,1.0,24.0,3.0,12.5,1.23,0.15,0.04,0.33,18.0,0.0,0.0,1.0,1.7,1.7,0.07,-0.7,-0.7,https://fbref.com/en/players/6421dd73/Mathieu-Dossevi
+2019-2020,2020,Toulouse,Ligue 1,Mathieu Goncalves,FRA,DF,18,2001.0,3.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d26cd32d/Mathieu-Goncalves
+2019-2020,2020,Toulouse,Ligue 1,Mauro Goicoechea,URU,GK,31,1988.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/132bb875/Mauro-Goicoechea
+2019-2020,2020,Toulouse,Ligue 1,Max Gradel,CIV,"MF,FW",31,1987.0,18.2,3.0,36.0,11.0,30.6,1.98,0.61,0.03,0.09,20.9,2.0,3.0,6.0,5.2,2.8,0.08,-2.2,-1.8,https://fbref.com/en/players/c5a500ca/Max-Gradel
+2019-2020,2020,Toulouse,Ligue 1,Moussa Diarra,MLI,DF,18,2000.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/698f11e3/Moussa-Diarra
+2019-2020,2020,Toulouse,Ligue 1,Nathan N'Goumou,FRA,FW,19,2000.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e110ea4b/Nathan-NGoumou
+2019-2020,2020,Toulouse,Ligue 1,Nicolas Isimat-Mirin,FRA,DF,27,1991.0,14.0,1.0,4.0,4.0,100.0,0.29,0.29,0.25,0.25,9.1,0.0,0.0,0.0,0.5,0.5,0.12,0.5,0.5,https://fbref.com/en/players/14e8e9d7/Nicolas-Isimat-Mirin
+2019-2020,2020,Toulouse,Ligue 1,Quentin Boisgard,FRA,"MF,FW",22,1997.0,12.7,1.0,17.0,2.0,11.8,1.34,0.16,0.06,0.5,22.2,0.0,0.0,2.0,0.8,0.8,0.05,0.2,0.2,https://fbref.com/en/players/f6496133/Quentin-Boisgard
+2019-2020,2020,Toulouse,Ligue 1,Ruben Gabrielsen,NOR,DF,27,1992.0,7.3,0.0,4.0,1.0,25.0,0.55,0.14,0.0,0.0,9.6,0.0,0.0,0.0,0.4,0.4,0.09,-0.4,-0.4,https://fbref.com/en/players/9e64fc85/Ruben-Gabrielsen
+2019-2020,2020,Toulouse,Ligue 1,Steven Moreira,FRA,DF,24,1994.0,15.4,0.0,6.0,0.0,0.0,0.39,0.0,0.0,,24.1,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/f10983ae/Steven-Moreira
+2019-2020,2020,Toulouse,Ligue 1,Wesley Saïd,FRA,"MF,FW",24,1995.0,12.9,2.0,25.0,10.0,40.0,1.94,0.78,0.08,0.2,18.0,0.0,0.0,0.0,3.3,3.3,0.13,-1.3,-1.3,https://fbref.com/en/players/90fcf472/Wesley-Said
+2019-2020,2020,Toulouse,Ligue 1,William Vainqueur,FRA,MF,30,1988.0,19.1,0.0,17.0,3.0,17.6,0.89,0.16,0.0,0.0,27.3,0.0,0.0,0.0,0.6,0.6,0.03,-0.6,-0.6,https://fbref.com/en/players/92cd4bef/William-Vainqueur
+2019-2020,2020,Toulouse,Ligue 1,Yaya Sanogo,FRA,FW,26,1993.0,10.1,3.0,25.0,10.0,40.0,2.47,0.99,0.08,0.2,14.4,1.0,1.0,0.0,3.3,2.5,0.1,-0.3,-0.5,https://fbref.com/en/players/11ced928/Yaya-Sanogo

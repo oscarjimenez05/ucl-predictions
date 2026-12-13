@@ -1,0 +1,562 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2015-2016,2016,Arsenal,Premier League,Aaron Ramsey,WAL,MF,24,1990.0,29.1,5.0,,21.0,,,0.72,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef619b0b/Aaron-Ramsey
+2015-2016,2016,Arsenal,Premier League,Alex Iwobi,NGA,"MF,FW",19,1996.0,7.0,2.0,,7.0,,,1.0,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ca5ec4b/Alex-Iwobi
+2015-2016,2016,Arsenal,Premier League,Alex Oxlade-Chamberlain,ENG,MF,21,1993.0,10.3,1.0,,5.0,,,0.49,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/38c7feef/Alex-Oxlade-Chamberlain
+2015-2016,2016,Arsenal,Premier League,Alexis Sánchez,CHI,MF,26,1988.0,27.1,13.0,,38.0,,,1.4,,0.34,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c0f8e9e/Alexis-Sanchez
+2015-2016,2016,Arsenal,Premier League,Calum Chambers,ENG,"MF,DF",20,1995.0,3.6,0.0,,1.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc6f5bdd/Calum-Chambers
+2015-2016,2016,Arsenal,Premier League,Danny Welbeck,ENG,FW,24,1990.0,6.4,4.0,,11.0,,,1.72,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce5143da/Danny-Welbeck
+2015-2016,2016,Arsenal,Premier League,David Ospina,COL,GK,26,1988.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/82b1198a/David-Ospina
+2015-2016,2016,Arsenal,Premier League,Francis Coquelin,FRA,MF,24,1991.0,18.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6951bf8/Francis-Coquelin
+2015-2016,2016,Arsenal,Premier League,Gabriel Paulista,BRA,DF,24,1990.0,19.6,1.0,,4.0,,,0.2,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7ca5c51/Gabriel-Paulista
+2015-2016,2016,Arsenal,Premier League,Héctor Bellerín,ESP,DF,20,1995.0,36.0,1.0,,3.0,,,0.08,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f874dd44/Hector-Bellerin
+2015-2016,2016,Arsenal,Premier League,Jack Wilshere,ENG,MF,23,1992.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c318325/Jack-Wilshere
+2015-2016,2016,Arsenal,Premier League,Joel Campbell,CRC,MF,23,1992.0,9.8,3.0,,7.0,,,0.71,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/895ff3ca/Joel-Campbell
+2015-2016,2016,Arsenal,Premier League,Kieran Gibbs,ENG,"DF,MF",25,1989.0,4.3,1.0,,1.0,,,0.23,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/46ee5234/Kieran-Gibbs
+2015-2016,2016,Arsenal,Premier League,Laurent Koscielny,FRA,DF,29,1985.0,31.6,4.0,,8.0,,,0.25,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5efb153/Laurent-Koscielny
+2015-2016,2016,Arsenal,Premier League,Mathieu Debuchy,FRA,DF,30,1985.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/92232aad/Mathieu-Debuchy
+2015-2016,2016,Arsenal,Premier League,Mathieu Flamini,FRA,MF,31,1984.0,12.1,0.0,,2.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/148d4105/Mathieu-Flamini
+2015-2016,2016,Arsenal,Premier League,Mesut Özil,GER,MF,26,1988.0,33.7,6.0,,20.0,,,0.59,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/16380240/Mesut-Ozil
+2015-2016,2016,Arsenal,Premier League,Mikel Arteta,ESP,MF,33,1982.0,1.9,0.0,,1.0,,,0.53,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d934d1e6/Mikel-Arteta
+2015-2016,2016,Arsenal,Premier League,Mohamed Elneny,EGY,MF,23,1992.0,8.8,0.0,,2.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/47a34c4f/Mohamed-Elneny
+2015-2016,2016,Arsenal,Premier League,Nacho Monreal,ESP,DF,29,1986.0,36.1,0.0,,4.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4cb83cc/Nacho-Monreal
+2015-2016,2016,Arsenal,Premier League,Olivier Giroud,FRA,FW,28,1986.0,27.0,16.0,,43.0,,,1.59,,0.35,,1.0,1.0,,,,,,,https://fbref.com/en/players/16ceb862/Olivier-Giroud
+2015-2016,2016,Arsenal,Premier League,Per Mertesacker,GER,DF,30,1984.0,22.8,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5be28712/Per-Mertesacker
+2015-2016,2016,Arsenal,Premier League,Petr Čech,CZE,GK,33,1982.0,34.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/71672fa0/Petr-Cech
+2015-2016,2016,Arsenal,Premier League,Santi Cazorla,ESP,MF,30,1984.0,14.3,0.0,,8.0,,,0.56,,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/e2e9c250/Santi-Cazorla
+2015-2016,2016,Arsenal,Premier League,Theo Walcott,ENG,"MF,FW",26,1989.0,15.3,5.0,,22.0,,,1.44,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ecb65be/Theo-Walcott
+2015-2016,2016,Aston Villa,Premier League,Adama Traoré,ESP,"FW,MF",19,1996.0,2.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a28eba4/Adama-Traore
+2015-2016,2016,Aston Villa,Premier League,Alan Hutton,SCO,DF,30,1984.0,25.9,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/688ae34c/Alan-Hutton
+2015-2016,2016,Aston Villa,Premier League,Aly Cissokho,FRA,DF,27,1987.0,17.8,0.0,,3.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/83a2bb30/Aly-Cissokho
+2015-2016,2016,Aston Villa,Premier League,André Green,ENG,"FW,MF",17,1998.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e287b7a/Andre-Green
+2015-2016,2016,Aston Villa,Premier League,Ashley Westwood,ENG,MF,25,1990.0,30.2,2.0,,9.0,,,0.3,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/495945ef/Ashley-Westwood
+2015-2016,2016,Aston Villa,Premier League,Brad Guzan,USA,GK,30,1984.0,28.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d899e3bf/Brad-Guzan
+2015-2016,2016,Aston Villa,Premier League,Carles Gil,ESP,"FW,MF",22,1992.0,15.9,2.0,,5.0,,,0.31,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/11c30a46/Carles-Gil
+2015-2016,2016,Aston Villa,Premier League,Carlos Sánchez,COL,MF,29,1986.0,15.2,0.0,,4.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/50b51fac/Carlos-Sanchez
+2015-2016,2016,Aston Villa,Premier League,Charles N'Zogbia,FRA,"DF,FW",29,1986.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e31f3e2/Charles-NZogbia
+2015-2016,2016,Aston Villa,Premier League,Ciaran Clark,IRL,DF,25,1989.0,16.0,1.0,,2.0,,,0.12,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b91cf8e/Ciaran-Clark
+2015-2016,2016,Aston Villa,Premier League,Gabby Agbonlahor,ENG,FW,28,1986.0,11.5,1.0,,6.0,,,0.52,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/db80f5f1/Gabby-Agbonlahor
+2015-2016,2016,Aston Villa,Premier League,Idrissa Gana Gueye,SEN,MF,25,1989.0,34.1,0.0,,4.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/72c812f3/Idrissa-Gana-Gueye
+2015-2016,2016,Aston Villa,Premier League,Jack Grealish,ENG,"MF,FW",19,1995.0,9.3,1.0,,4.0,,,0.43,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/b0b4fd3e/Jack-Grealish
+2015-2016,2016,Aston Villa,Premier League,Joleon Lescott,ENG,DF,32,1982.0,29.2,1.0,,3.0,,,0.1,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/62393d3b/Joleon-Lescott
+2015-2016,2016,Aston Villa,Premier League,Jordan Amavi,FRA,DF,21,1994.0,9.3,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/22721b88/Jordan-Amavi
+2015-2016,2016,Aston Villa,Premier League,Jordan Ayew,GHA,FW,23,1991.0,26.1,7.0,,21.0,,,0.8,,0.29,,1.0,1.0,,,,,,,https://fbref.com/en/players/da052c14/Jordan-Ayew
+2015-2016,2016,Aston Villa,Premier League,Jordan Lyden,AUS,"MF,DF",19,1996.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f246a2a8/Jordan-Lyden
+2015-2016,2016,Aston Villa,Premier League,Jordan Veretout,FRA,MF,22,1993.0,20.2,0.0,,6.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a56052c/Jordan-Veretout
+2015-2016,2016,Aston Villa,Premier League,Jores Okore,DEN,DF,22,1992.0,12.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd7138e5/Jores-Okore
+2015-2016,2016,Aston Villa,Premier League,José Ángel Crespo,ESP,FW,28,1987.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ec4c2f7/Jose-Angel-Crespo
+2015-2016,2016,Aston Villa,Premier League,Kevin Toner,IRL,"DF,MF",19,1996.0,3.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e2910435/Kevin-Toner
+2015-2016,2016,Aston Villa,Premier League,Kieran Richardson,ENG,"DF,MF",30,1984.0,8.0,0.0,,2.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2bf40b4/Kieran-Richardson
+2015-2016,2016,Aston Villa,Premier League,Leandro Bacuna,CUW,"DF,MF",23,1991.0,26.9,1.0,,9.0,,,0.34,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/9dc69d38/Leandro-Bacuna
+2015-2016,2016,Aston Villa,Premier League,Libor Kozák,CZE,FW,26,1989.0,2.9,0.0,,2.0,,,0.7,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/979d0640/Libor-Kozak
+2015-2016,2016,Aston Villa,Premier League,Mark Bunn,ENG,GK,30,1984.0,10.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a6738b6c/Mark-Bunn
+2015-2016,2016,Aston Villa,Premier League,Micah Richards,ENG,DF,27,1988.0,22.7,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff87875a/Micah-Richards
+2015-2016,2016,Aston Villa,Premier League,Rudy Gestede,BEN,FW,26,1988.0,18.5,5.0,,18.0,,,0.97,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/822b3ef9/Rudy-Gestede
+2015-2016,2016,Aston Villa,Premier League,Rushian Hepburn-Murphy,ENG,FW,16,1998.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e2012a6/Rushian-Hepburn-Murphy
+2015-2016,2016,Aston Villa,Premier League,Scott Sinclair,ENG,"FW,MF",26,1989.0,17.7,2.0,,7.0,,,0.39,,0.14,,1.0,1.0,,,,,,,https://fbref.com/en/players/273c483b/Scott-Sinclair
+2015-2016,2016,Bournemouth,Premier League,Adam Federici,AUS,GK,30,1985.0,5.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e5ea8be7/Adam-Federici
+2015-2016,2016,Bournemouth,Premier League,Adam Smith,ENG,DF,24,1991.0,23.3,2.0,,4.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/20b104bc/Adam-Smith
+2015-2016,2016,Bournemouth,Premier League,Andrew Surman,ENG,MF,28,1986.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7d41b619/Andrew-Surman
+2015-2016,2016,Bournemouth,Premier League,Artur Boruc,POL,GK,35,1980.0,32.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/34ccf6fa/Artur-Boruc
+2015-2016,2016,Bournemouth,Premier League,Benik Afobe,COD,FW,22,1993.0,10.3,4.0,,5.0,,,0.48,,0.8,,0.0,0.0,,,,,,,https://fbref.com/en/players/b63f4077/Benik-Afobe
+2015-2016,2016,Bournemouth,Premier League,Callum Wilson,ENG,"FW,MF",23,1992.0,8.6,5.0,,8.0,,,0.93,,0.5,,1.0,1.0,,,,,,,https://fbref.com/en/players/c596fcb0/Callum-Wilson
+2015-2016,2016,Bournemouth,Premier League,Charlie Daniels,ENG,DF,28,1986.0,36.5,3.0,,7.0,,,0.19,,0.14,,2.0,2.0,,,,,,,https://fbref.com/en/players/9d107085/Charlie-Daniels
+2015-2016,2016,Bournemouth,Premier League,Dan Gosling,ENG,MF,25,1990.0,27.2,3.0,,11.0,,,0.41,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/7fec31a0/Dan-Gosling
+2015-2016,2016,Bournemouth,Premier League,Eunan O'Kane,IRL,MF,25,1990.0,8.4,0.0,,2.0,,,0.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b7f8b1fc/Eunan-OKane
+2015-2016,2016,Bournemouth,Premier League,Glenn Murray,ENG,FW,31,1983.0,7.5,3.0,,13.0,,,1.73,,0.23,,0.0,1.0,,,,,,,https://fbref.com/en/players/f2f29dda/Glenn-Murray
+2015-2016,2016,Bournemouth,Premier League,Harry Arter,IRL,MF,25,1989.0,18.5,1.0,,7.0,,,0.38,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f4c5a52/Harry-Arter
+2015-2016,2016,Bournemouth,Premier League,Joshua King,NOR,"FW,MF",23,1992.0,21.3,6.0,,20.0,,,0.94,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/43458538/Joshua-King
+2015-2016,2016,Bournemouth,Premier League,Juan Iturbe,PAR,"FW,MF",22,1993.0,0.6,0.0,,1.0,,,1.58,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c0fbaf5/Juan-Iturbe
+2015-2016,2016,Bournemouth,Premier League,Junior Stanislas,ENG,MF,25,1989.0,15.9,3.0,,10.0,,,0.63,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/6992791d/Junior-Stanislas
+2015-2016,2016,Bournemouth,Premier League,Lee Tomlin,ENG,MF,26,1989.0,3.2,0.0,,3.0,,,0.93,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef1739b9/Lee-Tomlin
+2015-2016,2016,Bournemouth,Premier League,Lewis Grabban,ENG,FW,27,1988.0,6.4,0.0,,7.0,,,1.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a857282/Lewis-Grabban
+2015-2016,2016,Bournemouth,Premier League,Marc Pugh,ENG,MF,28,1987.0,14.9,3.0,,11.0,,,0.74,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/9aacb284/Marc-Pugh
+2015-2016,2016,Bournemouth,Premier League,Matt Ritchie,SCO,MF,25,1989.0,33.0,4.0,,17.0,,,0.51,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/71ef519e/Matt-Ritchie
+2015-2016,2016,Bournemouth,Premier League,Max Gradel,CIV,MF,27,1987.0,9.9,1.0,,6.0,,,0.61,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5a500ca/Max-Gradel
+2015-2016,2016,Bournemouth,Premier League,Ryan Allsop,ENG,GK,23,1992.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/af615123/Ryan-Allsop
+2015-2016,2016,Bournemouth,Premier League,Shaun MacDonald,WAL,MF,27,1988.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fdcff59c/Shaun-MacDonald
+2015-2016,2016,Bournemouth,Premier League,Simon Francis,ENG,DF,30,1985.0,37.6,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e0b6a73/Simon-Francis
+2015-2016,2016,Bournemouth,Premier League,Steve Cook,ENG,DF,24,1991.0,35.5,4.0,,8.0,,,0.23,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e5e4e63/Steve-Cook
+2015-2016,2016,Bournemouth,Premier League,Sylvain Distin,FRA,DF,37,1977.0,9.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/002d06bb/Sylvain-Distin
+2015-2016,2016,Bournemouth,Premier League,Tokelo Rantie,RSA,FW,24,1990.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ef25942/Tokelo-Rantie
+2015-2016,2016,Bournemouth,Premier League,Tommy Elphick,ENG,DF,27,1987.0,11.3,1.0,,2.0,,,0.18,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/14caf5c9/Tommy-Elphick
+2015-2016,2016,Bournemouth,Premier League,Tyrone Mings,ENG,DF,22,1993.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8397a50c/Tyrone-Mings
+2015-2016,2016,Bournemouth,Premier League,Yann Kermorgant,FRA,FW,33,1981.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0172d6cc/Yann-Kermorgant
+2015-2016,2016,Chelsea,Premier League,Alexandre Pato,BRA,FW,25,1989.0,1.5,1.0,,2.0,,,1.37,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/7dd83c7d/Alexandre-Pato
+2015-2016,2016,Chelsea,Premier League,Asmir Begović,BIH,GK,28,1987.0,15.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b4de647/Asmir-Begovic
+2015-2016,2016,Chelsea,Premier League,Baba Rahman,GHA,DF,21,1994.0,11.3,0.0,,2.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4086af3/Baba-Rahman
+2015-2016,2016,Chelsea,Premier League,Bertrand Traoré,BFA,"FW,MF",19,1995.0,4.2,2.0,,6.0,,,1.44,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c47541e0/Bertrand-Traore
+2015-2016,2016,Chelsea,Premier League,Branislav Ivanović,SRB,DF,31,1984.0,32.4,2.0,,7.0,,,0.22,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/85f8571a/Branislav-Ivanovic
+2015-2016,2016,Chelsea,Premier League,Cesc Fàbregas,ESP,MF,28,1987.0,32.2,5.0,,19.0,,,0.59,,0.16,,2.0,2.0,,,,,,,https://fbref.com/en/players/33508c78/Cesc-Fabregas
+2015-2016,2016,Chelsea,Premier League,César Azpilicueta,ESP,DF,25,1989.0,35.5,2.0,,5.0,,,0.14,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/53cad200/Cesar-Azpilicueta
+2015-2016,2016,Chelsea,Premier League,Diego Costa,ESP,FW,26,1988.0,26.4,12.0,,28.0,,,1.06,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/a190d597/Diego-Costa
+2015-2016,2016,Chelsea,Premier League,Eden Hazard,BEL,"MF,FW",24,1991.0,24.3,4.0,,14.0,,,0.58,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/a39bb753/Eden-Hazard
+2015-2016,2016,Chelsea,Premier League,Fikayo Tomori,ENG,DF,17,1997.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7edfbb8a/Fikayo-Tomori
+2015-2016,2016,Chelsea,Premier League,Gary Cahill,ENG,DF,29,1985.0,21.7,2.0,,4.0,,,0.18,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/7914b9fe/Gary-Cahill
+2015-2016,2016,Chelsea,Premier League,Jake Clarke-Salter,ENG,DF,17,1997.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0df092d3/Jake-Clarke-Salter
+2015-2016,2016,Chelsea,Premier League,John Obi Mikel,NGA,"MF,DF",28,1987.0,19.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/424d5f72/John-Obi-Mikel
+2015-2016,2016,Chelsea,Premier League,John Terry,ENG,DF,34,1980.0,22.1,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/68517cfd/John-Terry
+2015-2016,2016,Chelsea,Premier League,Juan Cuadrado,COL,"DF,FW",27,1988.0,0.3,0.0,,1.0,,,3.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ab1f153/Juan-Cuadrado
+2015-2016,2016,Chelsea,Premier League,Kenedy,BRA,"DF,MF",19,1996.0,6.2,1.0,,3.0,,,0.49,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/5eebbfdf/Kenedy
+2015-2016,2016,Chelsea,Premier League,Kurt Zouma,FRA,DF,20,1994.0,21.3,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce4246f5/Kurt-Zouma
+2015-2016,2016,Chelsea,Premier League,Loïc Rémy,FRA,FW,28,1987.0,3.2,1.0,,5.0,,,1.55,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c2da10f/Loic-Remy
+2015-2016,2016,Chelsea,Premier League,Matt Miazga,USA,DF,20,1995.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9fc0f253/Matt-Miazga
+2015-2016,2016,Chelsea,Premier League,Nemanja Matić,SRB,MF,26,1988.0,26.8,2.0,,8.0,,,0.3,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb7822d7/Nemanja-Matic
+2015-2016,2016,Chelsea,Premier League,Oscar,BRA,MF,23,1991.0,19.7,3.0,,16.0,,,0.81,,0.13,,1.0,2.0,,,,,,,https://fbref.com/en/players/57fe98dd/Oscar
+2015-2016,2016,Chelsea,Premier League,Pedro,ESP,MF,28,1987.0,22.6,7.0,,15.0,,,0.66,,0.47,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ca7254a/Pedro
+2015-2016,2016,Chelsea,Premier League,Radamel Falcao,COL,FW,29,1986.0,2.6,1.0,,5.0,,,1.9,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/66116290/Radamel-Falcao
+2015-2016,2016,Chelsea,Premier League,Ramires,BRA,MF,28,1987.0,6.8,2.0,,5.0,,,0.74,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/4cce2c67/Ramires
+2015-2016,2016,Chelsea,Premier League,Ruben Loftus-Cheek,ENG,MF,19,1996.0,4.6,1.0,,3.0,,,0.66,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/e97fd090/Ruben-Loftus-Cheek
+2015-2016,2016,Chelsea,Premier League,Tammy Abraham,ENG,FW,17,1997.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f586779e/Tammy-Abraham
+2015-2016,2016,Chelsea,Premier League,Thibaut Courtois,BEL,GK,23,1992.0,22.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1840e36d/Thibaut-Courtois
+2015-2016,2016,Chelsea,Premier League,Willian,BRA,MF,26,1988.0,30.4,5.0,,20.0,,,0.66,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b9ebd03/Willian
+2015-2016,2016,Crystal Palace,Premier League,Adrian Mariappa,JAM,DF,28,1986.0,2.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8aa5f52c/Adrian-Mariappa
+2015-2016,2016,Crystal Palace,Premier League,Alex McCarthy,ENG,GK,25,1989.0,7.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/36c2ca73/Alex-McCarthy
+2015-2016,2016,Crystal Palace,Premier League,Bakary Sako,MLI,"MF,FW",27,1988.0,11.9,2.0,,15.0,,,1.26,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/381d7d54/Bakary-Sako
+2015-2016,2016,Crystal Palace,Premier League,Brede Hangeland,NOR,DF,34,1981.0,7.0,0.0,,3.0,,,0.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7cbeb80c/Brede-Hangeland
+2015-2016,2016,Crystal Palace,Premier League,Connor Wickham,ENG,FW,22,1993.0,14.7,5.0,,9.0,,,0.61,,0.44,,1.0,1.0,,,,,,,https://fbref.com/en/players/41cc19c2/Connor-Wickham
+2015-2016,2016,Crystal Palace,Premier League,Damien Delaney,IRL,DF,34,1981.0,32.0,2.0,,7.0,,,0.22,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/210d9ecb/Damien-Delaney
+2015-2016,2016,Crystal Palace,Premier League,Dwight Gayle,ENG,FW,24,1990.0,8.6,3.0,,9.0,,,1.05,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/e58a03c6/Dwight-Gayle
+2015-2016,2016,Crystal Palace,Premier League,Emmanuel Adebayor,TOG,FW,31,1984.0,6.9,1.0,,4.0,,,0.58,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/936d9e3e/Emmanuel-Adebayor
+2015-2016,2016,Crystal Palace,Premier League,Fraizer Campbell,ENG,FW,27,1987.0,4.0,0.0,,1.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/81d63375/Fraizer-Campbell
+2015-2016,2016,Crystal Palace,Premier League,Glenn Murray,ENG,FW,31,1983.0,1.4,0.0,,1.0,,,0.71,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f2f29dda/Glenn-Murray
+2015-2016,2016,Crystal Palace,Premier League,Hiram Boateng,ENG,"FW,MF",19,1996.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/929917ce/Hiram-Boateng
+2015-2016,2016,Crystal Palace,Premier League,James McArthur,SCO,MF,27,1987.0,24.3,2.0,,4.0,,,0.16,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/cee31595/James-McArthur
+2015-2016,2016,Crystal Palace,Premier League,Jason Puncheon,ENG,"MF,FW",29,1986.0,29.1,2.0,,14.0,,,0.48,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd3f57ce/Jason-Puncheon
+2015-2016,2016,Crystal Palace,Premier League,Joe Ledley,WAL,MF,28,1987.0,10.9,1.0,,2.0,,,0.18,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/c221f149/Joe-Ledley
+2015-2016,2016,Crystal Palace,Premier League,Joel Ward,ENG,DF,25,1989.0,29.9,2.0,,6.0,,,0.2,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a7ff278/Joel-Ward
+2015-2016,2016,Crystal Palace,Premier League,Jonny Williams,WAL,"FW,MF",21,1993.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/49b8432c/Jonny-Williams
+2015-2016,2016,Crystal Palace,Premier League,Jordon Mutch,ENG,MF,23,1991.0,8.9,0.0,,2.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/37c408cc/Jordon-Mutch
+2015-2016,2016,Crystal Palace,Premier League,Julián Speroni,ARG,GK,36,1979.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e65a5e5/Julian-Speroni
+2015-2016,2016,Crystal Palace,Premier League,Lee Chung-yong,KOR,MF,27,1988.0,4.3,1.0,,2.0,,,0.46,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/49b05a83/Lee-Chung-yong
+2015-2016,2016,Crystal Palace,Premier League,Marouane Chamakh,MAR,FW,31,1984.0,2.9,0.0,,1.0,,,0.35,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/790ca5f3/Marouane-Chamakh
+2015-2016,2016,Crystal Palace,Premier League,Martin Kelly,ENG,DF,25,1990.0,11.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d7492450/Martin-Kelly
+2015-2016,2016,Crystal Palace,Premier League,Mile Jedinak,AUS,MF,30,1984.0,17.1,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/22fd2214/Mile-Jedinak
+2015-2016,2016,Crystal Palace,Premier League,Pape Souaré,SEN,DF,25,1990.0,33.5,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/46b5375e/Pape-Souare
+2015-2016,2016,Crystal Palace,Premier League,Patrick Bamford,ENG,"FW,MF",21,1993.0,1.4,0.0,,3.0,,,2.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/93feac6e/Patrick-Bamford
+2015-2016,2016,Crystal Palace,Premier League,Scott Dann,ENG,DF,28,1987.0,35.0,5.0,,11.0,,,0.31,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/52105203/Scott-Dann
+2015-2016,2016,Crystal Palace,Premier League,Sullay Kaikai,SLE,"FW,MF",19,1995.0,0.5,0.0,,1.0,,,2.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc166e49/Sullay-Kaikai
+2015-2016,2016,Crystal Palace,Premier League,Wayne Hennessey,WAL,GK,28,1987.0,29.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/76eca7e2/Wayne-Hennessey
+2015-2016,2016,Crystal Palace,Premier League,Wilfried Zaha,CIV,"MF,FW",22,1992.0,27.6,2.0,,9.0,,,0.33,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2bc3b1f/Wilfried-Zaha
+2015-2016,2016,Crystal Palace,Premier League,Yannick Bolasie,COD,"MF,FW",26,1989.0,23.1,5.0,,26.0,,,1.13,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/715fc0fe/Yannick-Bolasie
+2015-2016,2016,Crystal Palace,Premier League,Yohan Cabaye,FRA,MF,29,1986.0,29.9,5.0,,21.0,,,0.7,,0.1,,3.0,4.0,,,,,,,https://fbref.com/en/players/ad7b19ef/Yohan-Cabaye
+2015-2016,2016,Everton,Premier League,Aaron Lennon,ENG,"MF,FW",28,1987.0,17.1,5.0,,11.0,,,0.64,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ff964a0/Aaron-Lennon
+2015-2016,2016,Everton,Premier League,Arouna Koné,CIV,"MF,FW",31,1983.0,16.2,5.0,,14.0,,,0.87,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9a72ca4/Arouna-Kone
+2015-2016,2016,Everton,Premier League,Brendan Galloway,ZIM,DF,19,1996.0,13.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/321506b3/Brendan-Galloway
+2015-2016,2016,Everton,Premier League,Bryan Oviedo,CRC,DF,25,1990.0,11.1,0.0,,3.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/31faf295/Bryan-Oviedo
+2015-2016,2016,Everton,Premier League,Callum Connolly,ENG,"DF,MF",17,1997.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/39ad0b72/Callum-Connolly
+2015-2016,2016,Everton,Premier League,Darron Gibson,IRL,MF,27,1987.0,2.7,0.0,,1.0,,,0.37,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0e72e1c/Darron-Gibson
+2015-2016,2016,Everton,Premier League,Gareth Barry,ENG,MF,34,1981.0,31.5,0.0,,4.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7dbbe367/Gareth-Barry
+2015-2016,2016,Everton,Premier League,Gerard Deulofeu,ESP,"MF,FW",21,1994.0,15.4,2.0,,6.0,,,0.39,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/39583cfd/Gerard-Deulofeu
+2015-2016,2016,Everton,Premier League,James McCarthy,IRL,MF,24,1990.0,27.0,2.0,,7.0,,,0.26,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/64b08de7/James-McCarthy
+2015-2016,2016,Everton,Premier League,Joel Robles,ESP,GK,25,1990.0,13.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cda0b317/Joel-Robles
+2015-2016,2016,Everton,Premier League,John Stones,ENG,DF,21,1994.0,30.9,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5eecec3d/John-Stones
+2015-2016,2016,Everton,Premier League,Jonjoe Kenny,ENG,"DF,FW",18,1997.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/099e666f/Jonjoe-Kenny
+2015-2016,2016,Everton,Premier League,Kevin Mirallas,BEL,"MF,FW",27,1987.0,11.3,4.0,,16.0,,,1.42,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa51343f/Kevin-Mirallas
+2015-2016,2016,Everton,Premier League,Kieran Dowell,ENG,MF,17,1997.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f6ec02a/Kieran-Dowell
+2015-2016,2016,Everton,Premier League,Leighton Baines,ENG,DF,30,1984.0,16.4,2.0,,3.0,,,0.18,,0.33,,1.0,1.0,,,,,,,https://fbref.com/en/players/b18095b6/Leighton-Baines
+2015-2016,2016,Everton,Premier League,Leon Osman,ENG,"MF,FW",34,1981.0,2.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a014c247/Leon-Osman
+2015-2016,2016,Everton,Premier League,Matthew Pennington,ENG,DF,20,1994.0,3.3,0.0,,1.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ff967f7/Matthew-Pennington
+2015-2016,2016,Everton,Premier League,Muhamed Bešić,BIH,"MF,DF",22,1992.0,6.2,0.0,,2.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ca9f0f0/Muhamed-Besic
+2015-2016,2016,Everton,Premier League,Oumar Niasse,SEN,"MF,FW",25,1990.0,1.6,0.0,,1.0,,,0.63,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/af721f98/Oumar-Niasse
+2015-2016,2016,Everton,Premier League,Phil Jagielka,ENG,DF,32,1982.0,20.6,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3233eefd/Phil-Jagielka
+2015-2016,2016,Everton,Premier League,Ramiro Funes Mori,ARG,DF,24,1991.0,24.4,4.0,,6.0,,,0.25,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/89cbc961/Ramiro-Funes-Mori
+2015-2016,2016,Everton,Premier League,Romelu Lukaku,BEL,FW,22,1993.0,35.2,18.0,,48.0,,,1.36,,0.35,,1.0,2.0,,,,,,,https://fbref.com/en/players/5eae500a/Romelu-Lukaku
+2015-2016,2016,Everton,Premier League,Ross Barkley,ENG,MF,21,1993.0,34.2,8.0,,29.0,,,0.85,,0.21,,2.0,2.0,,,,,,,https://fbref.com/en/players/3a24769f/Ross-Barkley
+2015-2016,2016,Everton,Premier League,Steven Naismith,SCO,MF,28,1986.0,5.0,3.0,,6.0,,,1.19,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e98c186/Steven-Naismith
+2015-2016,2016,Everton,Premier League,Steven Pienaar,RSA,MF,33,1982.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8056f6e6/Steven-Pienaar
+2015-2016,2016,Everton,Premier League,Séamus Coleman,IRL,DF,26,1988.0,26.5,1.0,,6.0,,,0.23,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/0420d84f/Seamus-Coleman
+2015-2016,2016,Everton,Premier League,Tim Howard,USA,GK,36,1979.0,25.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c444465e/Tim-Howard
+2015-2016,2016,Everton,Premier League,Tom Cleverley,ENG,MF,25,1989.0,17.9,2.0,,7.0,,,0.39,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cdd8245/Tom-Cleverley
+2015-2016,2016,Everton,Premier League,Tom Davies,ENG,FW,17,1998.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9228b07c/Tom-Davies
+2015-2016,2016,Everton,Premier League,Tony Hibbert,ENG,DF,34,1981.0,0.5,0.0,,1.0,,,2.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c878c4bf/Tony-Hibbert
+2015-2016,2016,Everton,Premier League,Tyias Browning,CHN,DF,21,1994.0,3.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4e180f0/Tyias-Browning
+2015-2016,2016,Leicester City,Premier League,Andrej Kramarić,CRO,"FW,MF",24,1991.0,0.3,0.0,,1.0,,,3.75,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/603cb947/Andrej-Kramaric
+2015-2016,2016,Leicester City,Premier League,Andy King,WAL,MF,26,1988.0,11.8,2.0,,4.0,,,0.34,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/d790907f/Andy-King
+2015-2016,2016,Leicester City,Premier League,Christian Fuchs,AUT,DF,29,1986.0,30.1,0.0,,8.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a67a09fb/Christian-Fuchs
+2015-2016,2016,Leicester City,Premier League,Daniel Amartey,GHA,DF,20,1994.0,1.2,0.0,,1.0,,,0.87,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a4ef233/Daniel-Amartey
+2015-2016,2016,Leicester City,Premier League,Danny Drinkwater,ENG,MF,25,1990.0,33.7,3.0,,9.0,,,0.27,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/2649ff32/Danny-Drinkwater
+2015-2016,2016,Leicester City,Premier League,Danny Simpson,ENG,DF,28,1987.0,29.0,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3201b03d/Danny-Simpson
+2015-2016,2016,Leicester City,Premier League,Demarai Gray,ENG,MF,19,1996.0,2.1,0.0,,3.0,,,1.44,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4468ec10/Demarai-Gray
+2015-2016,2016,Leicester City,Premier League,Gökhan Inler,SUI,MF,31,1984.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3200c583/Gokhan-Inler
+2015-2016,2016,Leicester City,Premier League,Jamie Vardy,ENG,FW,28,1987.0,34.8,24.0,,53.0,,,1.52,,0.36,,5.0,6.0,,,,,,,https://fbref.com/en/players/45963054/Jamie-Vardy
+2015-2016,2016,Leicester City,Premier League,Jeffrey Schlupp,GHA,"DF,MF",22,1992.0,15.4,1.0,,6.0,,,0.39,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/3312f911/Jeffrey-Schlupp
+2015-2016,2016,Leicester City,Premier League,Joe Dodoo,ENG,"FW,MF",20,1995.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/beed85c7/Joe-Dodoo
+2015-2016,2016,Leicester City,Premier League,Kasper Schmeichel,DEN,GK,28,1986.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/53af52f3/Kasper-Schmeichel
+2015-2016,2016,Leicester City,Premier League,Leonardo Ulloa,ARG,FW,29,1986.0,10.9,6.0,,10.0,,,0.91,,0.5,,1.0,1.0,,,,,,,https://fbref.com/en/players/eed56f6c/Leonardo-Ulloa
+2015-2016,2016,Leicester City,Premier League,Marc Albrighton,ENG,MF,25,1989.0,30.5,2.0,,11.0,,,0.36,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/b827d5b3/Marc-Albrighton
+2015-2016,2016,Leicester City,Premier League,Marcin Wasilewski,POL,DF,35,1980.0,3.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/24249219/Marcin-Wasilewski
+2015-2016,2016,Leicester City,Premier League,N'Golo Kanté,FRA,MF,24,1991.0,33.6,1.0,,5.0,,,0.15,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/b9fbae28/NGolo-Kante
+2015-2016,2016,Leicester City,Premier League,Nathan Dyer,ENG,"FW,MF",27,1987.0,2.4,1.0,,2.0,,,0.82,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6dfd5af0/Nathan-Dyer
+2015-2016,2016,Leicester City,Premier League,Ritchie De Laet,BEL,DF,26,1988.0,7.3,1.0,,1.0,,,0.14,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc234f98/Ritchie-De-Laet
+2015-2016,2016,Leicester City,Premier League,Riyad Mahrez,ALG,MF,24,1991.0,33.7,17.0,,39.0,,,1.16,,0.33,,4.0,6.0,,,,,,,https://fbref.com/en/players/892d5bb1/Riyad-Mahrez
+2015-2016,2016,Leicester City,Premier League,Robert Huth,GER,DF,30,1984.0,35.0,3.0,,6.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/0bd1ea64/Robert-Huth
+2015-2016,2016,Leicester City,Premier League,Shinji Okazaki,JPN,"FW,MF",29,1986.0,22.8,5.0,,12.0,,,0.53,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/68796d61/Shinji-Okazaki
+2015-2016,2016,Leicester City,Premier League,Wes Morgan,JAM,DF,31,1984.0,38.0,2.0,,6.0,,,0.16,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/80c31c97/Wes-Morgan
+2015-2016,2016,Leicester City,Premier League,Yohan Benalouane,TUN,DF,28,1987.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8309b068/Yohan-Benalouane
+2015-2016,2016,Liverpool,Premier League,Adam Lallana,ENG,"MF,FW",27,1988.0,23.4,4.0,,15.0,,,0.64,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/99813635/Adam-Lallana
+2015-2016,2016,Liverpool,Premier League,Alberto Moreno,ESP,DF,23,1992.0,28.3,1.0,,8.0,,,0.28,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/11b9265b/Alberto-Moreno
+2015-2016,2016,Liverpool,Premier League,Brad Smith,AUS,DF,21,1994.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c76c717c/Brad-Smith
+2015-2016,2016,Liverpool,Premier League,Cameron Brannagan,ENG,MF,19,1996.0,1.3,0.0,,1.0,,,0.79,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9220e731/Cameron-Brannagan
+2015-2016,2016,Liverpool,Premier League,Christian Benteke,BEL,FW,24,1990.0,17.0,9.0,,20.0,,,1.18,,0.4,,1.0,1.0,,,,,,,https://fbref.com/en/players/ab070c55/Christian-Benteke
+2015-2016,2016,Liverpool,Premier League,Connor Randall,ENG,DF,19,1995.0,1.8,0.0,,1.0,,,0.55,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/412e1445/Connor-Randall
+2015-2016,2016,Liverpool,Premier League,Daniel Sturridge,ENG,FW,25,1989.0,10.9,8.0,,23.0,,,2.12,,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/1b7ec703/Daniel-Sturridge
+2015-2016,2016,Liverpool,Premier League,Danny Ings,ENG,FW,23,1992.0,3.8,2.0,,5.0,,,1.32,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/07802f7f/Danny-Ings
+2015-2016,2016,Liverpool,Premier League,Danny Ward,WAL,GK,22,1993.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3ce0e89/Danny-Ward
+2015-2016,2016,Liverpool,Premier League,Dejan Lovren,CRO,DF,26,1989.0,21.1,0.0,,6.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a2935f6/Dejan-Lovren
+2015-2016,2016,Liverpool,Premier League,Divock Origi,BEL,FW,20,1995.0,7.4,5.0,,12.0,,,1.61,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/43a166b4/Divock-Origi
+2015-2016,2016,Liverpool,Premier League,Emre Can,GER,"MF,DF",21,1994.0,27.7,1.0,,13.0,,,0.47,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/a65ce836/Emre-Can
+2015-2016,2016,Liverpool,Premier League,James Milner,ENG,"MF,FW",29,1986.0,26.8,5.0,,11.0,,,0.41,,0.36,,1.0,1.0,,,,,,,https://fbref.com/en/players/2f90f6b8/James-Milner
+2015-2016,2016,Liverpool,Premier League,Joe Allen,WAL,MF,25,1990.0,8.2,2.0,,4.0,,,0.49,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9feb8f24/Joe-Allen
+2015-2016,2016,Liverpool,Premier League,Joe Gomez,ENG,"DF,MF",18,1997.0,4.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7a11550b/Joe-Gomez
+2015-2016,2016,Liverpool,Premier League,Jon Flanagan,ENG,DF,22,1993.0,4.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f2428fd4/Jon-Flanagan
+2015-2016,2016,Liverpool,Premier League,Jordan Henderson,ENG,MF,25,1990.0,14.3,2.0,,6.0,,,0.42,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/935e6b8f/Jordan-Henderson
+2015-2016,2016,Liverpool,Premier League,Jordan Rossiter,ENG,MF,18,1997.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e459095/Jordan-Rossiter
+2015-2016,2016,Liverpool,Premier League,Jordon Ibe,ENG,"MF,FW",19,1995.0,13.1,1.0,,6.0,,,0.46,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f736ed2/Jordon-Ibe
+2015-2016,2016,Liverpool,Premier League,João Carlos Teixeira,POR,MF,22,1993.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/601299e9/Joao-Carlos-Teixeira
+2015-2016,2016,Liverpool,Premier League,Kevin Stewart,JAM,MF,21,1993.0,6.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff674795/Kevin-Stewart
+2015-2016,2016,Liverpool,Premier League,Kolo Touré,CIV,DF,34,1981.0,9.5,1.0,,2.0,,,0.21,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/3301c9f4/Kolo-Toure
+2015-2016,2016,Liverpool,Premier League,Lucas Leiva,BRA,"MF,DF",28,1987.0,21.7,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c78b5ed/Lucas-Leiva
+2015-2016,2016,Liverpool,Premier League,Mamadou Sakho,FRA,DF,25,1990.0,20.6,1.0,,1.0,,,0.05,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/87935cf3/Mamadou-Sakho
+2015-2016,2016,Liverpool,Premier League,Martin Škrtel,SVK,DF,30,1984.0,20.9,1.0,,1.0,,,0.05,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/defb905a/Martin-Skrtel
+2015-2016,2016,Liverpool,Premier League,Nathaniel Clyne,ENG,DF,24,1991.0,33.0,1.0,,6.0,,,0.18,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/0442183b/Nathaniel-Clyne
+2015-2016,2016,Liverpool,Premier League,Pedro Chirivella,ESP,MF,18,1997.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/68a26d51/Pedro-Chirivella
+2015-2016,2016,Liverpool,Premier League,Philippe Coutinho,BRA,"MF,FW",23,1992.0,22.2,8.0,,30.0,,,1.35,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/0ef89a37/Philippe-Coutinho
+2015-2016,2016,Liverpool,Premier League,Roberto Firmino,BRA,"FW,MF",23,1991.0,21.9,10.0,,25.0,,,1.14,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c370d81/Roberto-Firmino
+2015-2016,2016,Liverpool,Premier League,Sergi Canós,ESP,"DF,FW",18,1997.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1137759d/Sergi-Canos
+2015-2016,2016,Liverpool,Premier League,Sheyi Ojo,ENG,"MF,FW",18,1997.0,4.4,0.0,,1.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7b9a86e6/Sheyi-Ojo
+2015-2016,2016,Liverpool,Premier League,Simon Mignolet,BEL,GK,27,1988.0,34.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d436eb94/Simon-Mignolet
+2015-2016,2016,Liverpool,Premier League,Steven Caulker,SLE,DF,23,1991.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2592d9b5/Steven-Caulker
+2015-2016,2016,Liverpool,Premier League,Ádám Bogdán,HUN,GK,27,1987.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/56f99ec7/Adam-Bogdan
+2015-2016,2016,Manchester City,Premier League,Aleksandar Kolarov,SRB,DF,29,1985.0,25.4,3.0,,10.0,,,0.39,,0.3,,0.0,1.0,,,,,,,https://fbref.com/en/players/eda40760/Aleksandar-Kolarov
+2015-2016,2016,Manchester City,Premier League,Bacary Sagna,FRA,DF,32,1983.0,27.2,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ef56efd/Bacary-Sagna
+2015-2016,2016,Manchester City,Premier League,Bersant Celina,KVX,"FW,MF",18,1996.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3043d33f/Bersant-Celina
+2015-2016,2016,Manchester City,Premier League,David Silva,ESP,MF,29,1986.0,19.9,2.0,,4.0,,,0.2,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e2716bd0/David-Silva
+2015-2016,2016,Manchester City,Premier League,Eliaquim Mangala,FRA,DF,24,1991.0,22.3,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f520049f/Eliaquim-Mangala
+2015-2016,2016,Manchester City,Premier League,Fabian Delph,ENG,MF,25,1989.0,8.4,2.0,,5.0,,,0.6,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/111c3236/Fabian-Delph
+2015-2016,2016,Manchester City,Premier League,Fernandinho,BRA,MF,30,1985.0,30.3,2.0,,4.0,,,0.13,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/101da2b5/Fernandinho
+2015-2016,2016,Manchester City,Premier League,Fernando,BRA,MF,28,1987.0,19.1,2.0,,5.0,,,0.26,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/41f32541/Fernando
+2015-2016,2016,Manchester City,Premier League,Gaël Clichy,FRA,DF,30,1985.0,12.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/450ad405/Gael-Clichy
+2015-2016,2016,Manchester City,Premier League,Jesús Navas,ESP,MF,29,1985.0,25.4,0.0,,8.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f10bd22/Jesus-Navas
+2015-2016,2016,Manchester City,Premier League,Joe Hart,ENG,GK,28,1987.0,34.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cb4f24c6/Joe-Hart
+2015-2016,2016,Manchester City,Premier League,Kelechi Iheanacho,NGA,"FW,MF",18,1996.0,8.5,8.0,,12.0,,,1.41,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/c92e1a31/Kelechi-Iheanacho
+2015-2016,2016,Manchester City,Premier League,Kevin De Bruyne,BEL,MF,24,1991.0,22.2,7.0,,25.0,,,1.12,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/e46012d4/Kevin-De-Bruyne
+2015-2016,2016,Manchester City,Premier League,Manu García,ESP,"FW,MF",17,1998.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ed1a2a2/Manu-Garcia
+2015-2016,2016,Manchester City,Premier League,Martín Demichelis,ARG,DF,34,1980.0,11.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e9c7102a/Martin-Demichelis
+2015-2016,2016,Manchester City,Premier League,Nicolás Otamendi,ARG,DF,27,1988.0,29.7,1.0,,8.0,,,0.27,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d267745/Nicolas-Otamendi
+2015-2016,2016,Manchester City,Premier League,Pablo Zabaleta,ARG,DF,30,1985.0,11.8,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6813ac34/Pablo-Zabaleta
+2015-2016,2016,Manchester City,Premier League,Patrick Roberts,ENG,"FW,MF",18,1997.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/59d93937/Patrick-Roberts
+2015-2016,2016,Manchester City,Premier League,Raheem Sterling,ENG,MF,20,1994.0,21.3,6.0,,22.0,,,1.03,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/b400bde0/Raheem-Sterling
+2015-2016,2016,Manchester City,Premier League,Samir Nasri,FRA,"MF,FW",28,1987.0,6.0,2.0,,7.0,,,1.16,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/165bed61/Samir-Nasri
+2015-2016,2016,Manchester City,Premier League,Sergio Agüero,ARG,FW,27,1988.0,26.2,24.0,,52.0,,,1.98,,0.38,,4.0,5.0,,,,,,,https://fbref.com/en/players/4d034881/Sergio-Aguero
+2015-2016,2016,Manchester City,Premier League,Vincent Kompany,BEL,DF,29,1986.0,13.1,2.0,,3.0,,,0.23,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2bff301/Vincent-Kompany
+2015-2016,2016,Manchester City,Premier League,Wilfried Bony,CIV,FW,26,1988.0,13.6,4.0,,17.0,,,1.25,,0.24,,0.0,1.0,,,,,,,https://fbref.com/en/players/61abe9b6/Wilfried-Bony
+2015-2016,2016,Manchester City,Premier League,Willy Caballero,ARG,GK,33,1981.0,3.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a179d516/Willy-Caballero
+2015-2016,2016,Manchester City,Premier League,Yaya Touré,CIV,MF,32,1983.0,25.8,6.0,,24.0,,,0.93,,0.21,,1.0,1.0,,,,,,,https://fbref.com/en/players/c204f844/Yaya-Toure
+2015-2016,2016,Manchester Utd,Premier League,Adnan Januzaj,BEL,MF,20,1995.0,1.6,1.0,,1.0,,,0.62,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4737cebe/Adnan-Januzaj
+2015-2016,2016,Manchester Utd,Premier League,Ander Herrera,ESP,MF,25,1989.0,17.0,3.0,,6.0,,,0.35,,0.33,,1.0,1.0,,,,,,,https://fbref.com/en/players/436a9dd0/Ander-Herrera
+2015-2016,2016,Manchester Utd,Premier League,Andreas Pereira,BRA,MF,19,1996.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6639e500/Andreas-Pereira
+2015-2016,2016,Manchester Utd,Premier League,Anthony Martial,FRA,"MF,FW",19,1995.0,29.2,11.0,,25.0,,,0.85,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b788c01/Anthony-Martial
+2015-2016,2016,Manchester Utd,Premier League,Antonio Valencia,ECU,DF,29,1985.0,9.5,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/08aa17d0/Antonio-Valencia
+2015-2016,2016,Manchester Utd,Premier League,Ashley Young,ENG,"DF,MF",30,1985.0,11.8,1.0,,3.0,,,0.25,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/be927d03/Ashley-Young
+2015-2016,2016,Manchester Utd,Premier League,Bastian Schweinsteiger,GER,MF,30,1984.0,13.4,1.0,,3.0,,,0.22,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ccc22fea/Bastian-Schweinsteiger
+2015-2016,2016,Manchester Utd,Premier League,Cameron Borthwick-Jackson,ENG,DF,18,1997.0,7.7,0.0,,1.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff61102d/Cameron-Borthwick-Jackson
+2015-2016,2016,Manchester Utd,Premier League,Chris Smalling,ENG,DF,25,1989.0,35.0,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b6964eb6/Chris-Smalling
+2015-2016,2016,Manchester Utd,Premier League,Daley Blind,NED,DF,25,1990.0,34.6,1.0,,2.0,,,0.06,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/691bef82/Daley-Blind
+2015-2016,2016,Manchester Utd,Premier League,David de Gea,ESP,GK,24,1990.0,34.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ba6d84e/David-de-Gea
+2015-2016,2016,Manchester Utd,Premier League,Donald Love,SCO,"DF,MF",20,1994.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/160599ed/Donald-Love
+2015-2016,2016,Manchester Utd,Premier League,Guillermo Varela,URU,DF,22,1993.0,3.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c961282/Guillermo-Varela
+2015-2016,2016,Manchester Utd,Premier League,James Weir,ENG,MF,19,1995.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c8d651c1/James-Weir
+2015-2016,2016,Manchester Utd,Premier League,James Wilson,ENG,"FW,MF",19,1995.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b0d786ee/James-Wilson
+2015-2016,2016,Manchester Utd,Premier League,Javier Hernández,MEX,FW,27,1988.0,0.3,0.0,,1.0,,,3.75,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/189cee7b/Javier-Hernandez
+2015-2016,2016,Manchester Utd,Premier League,Jesse Lingard,ENG,MF,22,1992.0,18.1,4.0,,13.0,,,0.72,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/810e3c74/Jesse-Lingard
+2015-2016,2016,Manchester Utd,Premier League,Juan Mata,ESP,MF,27,1988.0,32.1,6.0,,22.0,,,0.69,,0.23,,1.0,1.0,,,,,,,https://fbref.com/en/players/29733c72/Juan-Mata
+2015-2016,2016,Manchester Utd,Premier League,Luke Shaw,ENG,DF,20,1995.0,5.0,0.0,,1.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c94165b/Luke-Shaw
+2015-2016,2016,Manchester Utd,Premier League,Marcos Rojo,ARG,DF,25,1990.0,13.9,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0991c04/Marcos-Rojo
+2015-2016,2016,Manchester Utd,Premier League,Marcus Rashford,ENG,FW,17,1997.0,9.5,5.0,,8.0,,,0.84,,0.63,,0.0,0.0,,,,,,,https://fbref.com/en/players/a1d5bd30/Marcus-Rashford
+2015-2016,2016,Manchester Utd,Premier League,Marouane Fellaini,BEL,MF,27,1987.0,11.9,1.0,,8.0,,,0.67,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/87575fd9/Marouane-Fellaini
+2015-2016,2016,Manchester Utd,Premier League,Matteo Darmian,ITA,DF,25,1989.0,21.4,1.0,,1.0,,,0.05,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/96e0490d/Matteo-Darmian
+2015-2016,2016,Manchester Utd,Premier League,Memphis,NED,MF,21,1994.0,16.5,2.0,,17.0,,,1.03,,0.12,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f696594/Memphis
+2015-2016,2016,Manchester Utd,Premier League,Michael Carrick,ENG,MF,34,1981.0,21.9,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab7263c1/Michael-Carrick
+2015-2016,2016,Manchester Utd,Premier League,Morgan Schneiderlin,FRA,MF,25,1989.0,24.5,1.0,,1.0,,,0.04,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/51b41c5c/Morgan-Schneiderlin
+2015-2016,2016,Manchester Utd,Premier League,Nick Powell,ENG,"FW,MF",21,1994.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/05ca4fcb/Nick-Powell
+2015-2016,2016,Manchester Utd,Premier League,Paddy McNair,NIR,DF,20,1995.0,3.5,0.0,,1.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ac454b5/Paddy-McNair
+2015-2016,2016,Manchester Utd,Premier League,Phil Jones,ENG,DF,23,1992.0,5.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/def899bd/Phil-Jones
+2015-2016,2016,Manchester Utd,Premier League,Sergio Romero,ARG,GK,28,1987.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e26e376/Sergio-Romero
+2015-2016,2016,Manchester Utd,Premier League,Timothy Fosu-Mensah,NED,DF,17,1998.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a9142dc3/Timothy-Fosu-Mensah
+2015-2016,2016,Manchester Utd,Premier League,Wayne Rooney,ENG,"FW,MF",29,1985.0,26.7,8.0,,25.0,,,0.94,,0.28,,1.0,1.0,,,,,,,https://fbref.com/en/players/f07be45a/Wayne-Rooney
+2015-2016,2016,Manchester Utd,Premier League,Will Keane,IRL,"FW,MF",22,1993.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc7f8f87/Will-Keane
+2015-2016,2016,Newcastle Utd,Premier League,Aleksandar Mitrović,SRB,FW,20,1994.0,23.5,9.0,,30.0,,,1.27,,0.23,,2.0,2.0,,,,,,,https://fbref.com/en/players/3925dbd6/Aleksandar-Mitrovic
+2015-2016,2016,Newcastle Utd,Premier League,Andros Townsend,ENG,MF,24,1991.0,12.1,4.0,,14.0,,,1.16,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/b28bbd58/Andros-Townsend
+2015-2016,2016,Newcastle Utd,Premier League,Ayoze Pérez,ESP,"MF,FW",22,1993.0,22.8,6.0,,15.0,,,0.66,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/819aa8e7/Ayoze-Perez
+2015-2016,2016,Newcastle Utd,Premier League,Chancel Mbemba,COD,DF,20,1994.0,32.5,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e76cb9cc/Chancel-Mbemba
+2015-2016,2016,Newcastle Utd,Premier League,Cheick Tioté,CIV,MF,29,1986.0,13.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e1270968/Cheick-Tiote
+2015-2016,2016,Newcastle Utd,Premier League,Daryl Janmaat,NED,DF,26,1989.0,30.6,2.0,,8.0,,,0.26,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/45da6694/Daryl-Janmaat
+2015-2016,2016,Newcastle Utd,Premier League,Emmanuel Rivière,FRA,FW,25,1990.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2bae5658/Emmanuel-Riviere
+2015-2016,2016,Newcastle Utd,Premier League,Fabricio Coloccini,ARG,DF,33,1982.0,25.5,1.0,,3.0,,,0.12,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/78b3399f/Fabricio-Coloccini
+2015-2016,2016,Newcastle Utd,Premier League,Florian Thauvin,FRA,MF,22,1993.0,4.7,0.0,,1.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b9fdeea/Florian-Thauvin
+2015-2016,2016,Newcastle Utd,Premier League,Gabriel Obertan,FRA,MF,26,1989.0,3.1,0.0,,2.0,,,0.65,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/adc264a8/Gabriel-Obertan
+2015-2016,2016,Newcastle Utd,Premier League,Georginio Wijnaldum,NED,MF,24,1990.0,35.1,11.0,,29.0,,,0.83,,0.34,,1.0,1.0,,,,,,,https://fbref.com/en/players/eb58eef0/Georginio-Wijnaldum
+2015-2016,2016,Newcastle Utd,Premier League,Henri Saivet,SEN,MF,24,1990.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3709655/Henri-Saivet
+2015-2016,2016,Newcastle Utd,Premier League,Ivan Toney,ENG,FW,19,1996.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e09f279b/Ivan-Toney
+2015-2016,2016,Newcastle Utd,Premier League,Jack Colback,ENG,MF,25,1989.0,26.5,1.0,,4.0,,,0.15,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/963a9201/Jack-Colback
+2015-2016,2016,Newcastle Utd,Premier League,Jamaal Lascelles,ENG,DF,21,1993.0,12.8,2.0,,4.0,,,0.31,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/450ab6fc/Jamaal-Lascelles
+2015-2016,2016,Newcastle Utd,Premier League,Jamie Sterry,ENG,"DF,MF",19,1995.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f13d0f83/Jamie-Sterry
+2015-2016,2016,Newcastle Utd,Premier League,Jonjo Shelvey,ENG,MF,23,1992.0,11.7,0.0,,7.0,,,0.6,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3727dd3c/Jonjo-Shelvey
+2015-2016,2016,Newcastle Utd,Premier League,Karl Darlow,ENG,GK,24,1990.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cde3309f/Karl-Darlow
+2015-2016,2016,Newcastle Utd,Premier League,Kevin Mbabu,SUI,DF,20,1995.0,1.6,0.0,,1.0,,,0.63,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/493924a7/Kevin-Mbabu
+2015-2016,2016,Newcastle Utd,Premier League,Massadio Haïdara,MLI,DF,22,1992.0,6.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5167c97e/Massadio-Haidara
+2015-2016,2016,Newcastle Utd,Premier League,Moussa Sissoko,FRA,MF,25,1989.0,35.7,1.0,,12.0,,,0.34,,0.08,,0.0,0.0,,,,,,,https://fbref.com/en/players/2acd49b9/Moussa-Sissoko
+2015-2016,2016,Newcastle Utd,Premier League,Papiss Cissé,SEN,FW,30,1985.0,11.9,3.0,,9.0,,,0.76,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/40f3ff51/Papiss-Cisse
+2015-2016,2016,Newcastle Utd,Premier League,Paul Dummett,WAL,DF,23,1991.0,21.0,1.0,,1.0,,,0.05,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3fe6bd8c/Paul-Dummett
+2015-2016,2016,Newcastle Utd,Premier League,Rob Elliot,IRL,GK,29,1986.0,21.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b1b25949/Rob-Elliot
+2015-2016,2016,Newcastle Utd,Premier League,Rolando Aarons,ENG,"DF,MF",19,1995.0,4.2,1.0,,1.0,,,0.24,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5942695/Rolando-Aarons
+2015-2016,2016,Newcastle Utd,Premier League,Seydou Doumbia,CIV,FW,27,1987.0,0.4,0.0,,1.0,,,2.81,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c49afee6/Seydou-Doumbia
+2015-2016,2016,Newcastle Utd,Premier League,Siem de Jong,NED,MF,26,1989.0,5.0,0.0,,3.0,,,0.59,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf2a6ace/Siem-de-Jong
+2015-2016,2016,Newcastle Utd,Premier League,Steven Taylor,ENG,DF,29,1986.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f9ba8ca/Steven-Taylor
+2015-2016,2016,Newcastle Utd,Premier League,Tim Krul,NED,GK,27,1988.0,8.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f23f9d20/Tim-Krul
+2015-2016,2016,Newcastle Utd,Premier League,Vurnon Anita,CUW,"MF,DF",26,1989.0,23.3,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/2d368fd5/Vurnon-Anita
+2015-2016,2016,Newcastle Utd,Premier League,Yoan Gouffran,FRA,MF,29,1986.0,2.5,0.0,,1.0,,,0.4,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a28d181a/Yoan-Gouffran
+2015-2016,2016,Norwich City,Premier League,Alexander Tettey,NOR,MF,29,1986.0,21.7,2.0,,3.0,,,0.14,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/75566759/Alexander-Tettey
+2015-2016,2016,Norwich City,Premier League,Andre Wisdom,ENG,DF,22,1993.0,9.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab6a3628/Andre-Wisdom
+2015-2016,2016,Norwich City,Premier League,Bradley Johnson,ENG,MF,28,1987.0,1.7,0.0,,2.0,,,1.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0d9bbbe/Bradley-Johnson
+2015-2016,2016,Norwich City,Premier League,Cameron Jerome,ENG,"FW,MF",28,1986.0,19.7,3.0,,11.0,,,0.56,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/680fb5ee/Cameron-Jerome
+2015-2016,2016,Norwich City,Premier League,Declan Rudd,ENG,GK,24,1991.0,11.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/42f4f848/Declan-Rudd
+2015-2016,2016,Norwich City,Premier League,Dieumerci Mbokani,COD,FW,29,1985.0,17.7,7.0,,17.0,,,0.96,,0.41,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9847696/Dieumerci-Mbokani
+2015-2016,2016,Norwich City,Premier League,Gary Hooper,ENG,FW,27,1988.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b73ce4ba/Gary-Hooper
+2015-2016,2016,Norwich City,Premier League,Gary O'Neil,ENG,MF,32,1983.0,19.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/754d4ac4/Gary-ONeil
+2015-2016,2016,Norwich City,Premier League,Graham Dorrans,SCO,MF,28,1987.0,14.3,0.0,,3.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/eeb032db/Graham-Dorrans
+2015-2016,2016,Norwich City,Premier League,Ivo Pinto,POR,DF,25,1990.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d82551b/Ivo-Pinto
+2015-2016,2016,Norwich City,Premier League,John Ruddy,ENG,GK,28,1986.0,27.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/da8b19e2/John-Ruddy
+2015-2016,2016,Norwich City,Premier League,Jonny Howson,ENG,MF,27,1988.0,32.8,3.0,,9.0,,,0.27,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/08b10f50/Jonny-Howson
+2015-2016,2016,Norwich City,Premier League,Kyle Lafferty,NIR,FW,27,1987.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3bf81c50/Kyle-Lafferty
+2015-2016,2016,Norwich City,Premier League,Lewis Grabban,ENG,FW,27,1988.0,2.8,1.0,,2.0,,,0.72,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a857282/Lewis-Grabban
+2015-2016,2016,Norwich City,Premier League,Martin Olsson,SWE,DF,27,1988.0,19.7,1.0,,6.0,,,0.3,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f72f79e/Martin-Olsson
+2015-2016,2016,Norwich City,Premier League,Matt Jarvis,ENG,MF,29,1986.0,11.3,1.0,,4.0,,,0.35,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/02d6d2b4/Matt-Jarvis
+2015-2016,2016,Norwich City,Premier League,Nathan Redmond,ENG,MF,21,1994.0,26.0,6.0,,17.0,,,0.65,,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab651565/Nathan-Redmond
+2015-2016,2016,Norwich City,Premier League,Patrick Bamford,ENG,FW,21,1993.0,2.6,0.0,,1.0,,,0.38,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/93feac6e/Patrick-Bamford
+2015-2016,2016,Norwich City,Premier League,Robbie Brady,IRL,"MF,DF",23,1992.0,33.2,3.0,,19.0,,,0.57,,0.16,,0.0,0.0,,,,,,,https://fbref.com/en/players/96bb8cc2/Robbie-Brady
+2015-2016,2016,Norwich City,Premier League,Russell Martin,SCO,DF,29,1986.0,30.0,3.0,,6.0,,,0.2,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/24952f1e/Russell-Martin
+2015-2016,2016,Norwich City,Premier League,Ryan Bennett,ENG,DF,25,1990.0,20.4,0.0,,3.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0bad4516/Ryan-Bennett
+2015-2016,2016,Norwich City,Premier League,Steven Naismith,SCO,MF,28,1986.0,9.7,1.0,,9.0,,,0.93,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e98c186/Steven-Naismith
+2015-2016,2016,Norwich City,Premier League,Steven Whittaker,SCO,DF,31,1984.0,7.3,1.0,,4.0,,,0.54,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/06f81a8c/Steven-Whittaker
+2015-2016,2016,Norwich City,Premier League,Sébastien Bassong,CMR,DF,29,1986.0,31.0,1.0,,3.0,,,0.1,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d521662/Sebastien-Bassong
+2015-2016,2016,Norwich City,Premier League,Timm Klose,SUI,DF,27,1988.0,9.4,1.0,,1.0,,,0.11,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f1d07f6/Timm-Klose
+2015-2016,2016,Norwich City,Premier League,Vadis Odjidja-Ofoe,BEL,MF,26,1989.0,3.1,0.0,,1.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/518918ad/Vadis-Odjidja-Ofoe
+2015-2016,2016,Norwich City,Premier League,Wes Hoolahan,IRL,MF,33,1982.0,22.1,4.0,,8.0,,,0.36,,0.38,,1.0,1.0,,,,,,,https://fbref.com/en/players/5236a502/Wes-Hoolahan
+2015-2016,2016,Norwich City,Premier League,Youssouf Mulumbu,COD,MF,28,1987.0,4.1,0.0,,1.0,,,0.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a275b145/Youssouf-Mulumbu
+2015-2016,2016,Southampton,Premier League,Charlie Austin,ENG,FW,26,1989.0,2.3,1.0,,2.0,,,0.85,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d228291/Charlie-Austin
+2015-2016,2016,Southampton,Premier League,Cuco Martina,CUW,DF,25,1989.0,12.1,1.0,,2.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/22551915/Cuco-Martina
+2015-2016,2016,Southampton,Premier League,Cédric Soares,POR,"DF,MF",23,1991.0,21.8,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/839c14e1/Cedric-Soares
+2015-2016,2016,Southampton,Premier League,Dušan Tadić,SRB,"MF,FW",26,1988.0,25.3,8.0,,16.0,,,0.63,,0.44,,1.0,1.0,,,,,,,https://fbref.com/en/players/2475dcc6/Dusan-Tadic
+2015-2016,2016,Southampton,Premier League,Fraser Forster,ENG,GK,27,1988.0,18.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3e39f12/Fraser-Forster
+2015-2016,2016,Southampton,Premier League,Gastón Ramírez,URU,"FW,MF",24,1990.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c851997/Gaston-Ramirez
+2015-2016,2016,Southampton,Premier League,Graziano Pellè,ITA,FW,30,1985.0,24.2,11.0,,25.0,,,1.03,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/9654d8de/Graziano-Pelle
+2015-2016,2016,Southampton,Premier League,Harrison Reed,ENG,MF,20,1995.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/803ae100/Harrison-Reed
+2015-2016,2016,Southampton,Premier League,James Ward-Prowse,ENG,MF,20,1994.0,17.2,2.0,,7.0,,,0.41,,0.14,,1.0,1.0,,,,,,,https://fbref.com/en/players/3515d404/James-Ward-Prowse
+2015-2016,2016,Southampton,Premier League,Jay Rodriguez,ENG,"MF,FW",26,1989.0,3.9,0.0,,6.0,,,1.54,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ab53cdb/Jay-Rodriguez
+2015-2016,2016,Southampton,Premier League,Jordy Clasie,NED,MF,24,1991.0,17.1,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/31c01b85/Jordy-Clasie
+2015-2016,2016,Southampton,Premier League,José Fonte,POR,DF,31,1983.0,35.2,2.0,,7.0,,,0.2,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/90f87966/Jose-Fonte
+2015-2016,2016,Southampton,Premier League,Juanmi,ESP,"FW,MF",22,1993.0,1.9,0.0,,1.0,,,0.52,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/84399660/Juanmi
+2015-2016,2016,Southampton,Premier League,Kelvin Davis,ENG,GK,38,1976.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/33b6ee02/Kelvin-Davis
+2015-2016,2016,Southampton,Premier League,Maarten Stekelenburg,NED,GK,32,1982.0,17.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fefce889/Maarten-Stekelenburg
+2015-2016,2016,Southampton,Premier League,Matt Targett,ENG,"DF,MF",19,1995.0,11.9,0.0,,2.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e514ab62/Matt-Targett
+2015-2016,2016,Southampton,Premier League,Maya Yoshida,JPN,"DF,MF",26,1988.0,11.3,1.0,,2.0,,,0.18,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/caffaf5a/Maya-Yoshida
+2015-2016,2016,Southampton,Premier League,Oriol Romeu,ESP,MF,23,1991.0,17.9,1.0,,8.0,,,0.45,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/4b511457/Oriol-Romeu
+2015-2016,2016,Southampton,Premier League,Paulo Gazzaniga,ARG,GK,23,1992.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/63d17038/Paulo-Gazzaniga
+2015-2016,2016,Southampton,Premier League,Ryan Bertrand,ENG,"DF,MF",25,1989.0,32.0,1.0,,2.0,,,0.06,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/01226327/Ryan-Bertrand
+2015-2016,2016,Southampton,Premier League,Sadio Mané,SEN,"MF,FW",23,1992.0,28.9,11.0,,34.0,,,1.18,,0.32,,0.0,1.0,,,,,,,https://fbref.com/en/players/c691bfe2/Sadio-Mane
+2015-2016,2016,Southampton,Premier League,Shane Long,IRL,"FW,MF",28,1987.0,23.5,10.0,,22.0,,,0.94,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f472354/Shane-Long
+2015-2016,2016,Southampton,Premier League,Steven Caulker,SLE,DF,23,1991.0,1.6,0.0,,2.0,,,1.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2592d9b5/Steven-Caulker
+2015-2016,2016,Southampton,Premier League,Steven Davis,NIR,MF,30,1985.0,28.9,5.0,,9.0,,,0.31,,0.56,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf15bbb1/Steven-Davis
+2015-2016,2016,Southampton,Premier League,Victor Wanyama,KEN,MF,24,1991.0,27.8,1.0,,5.0,,,0.18,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0900238/Victor-Wanyama
+2015-2016,2016,Southampton,Premier League,Virgil van Dijk,NED,DF,24,1991.0,34.0,3.0,,10.0,,,0.29,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/e06683ca/Virgil-van-Dijk
+2015-2016,2016,Stoke City,Premier League,Bojan Krkić,ESP,"MF,FW",24,1990.0,18.9,7.0,,15.0,,,0.8,,0.33,,2.0,2.0,,,,,,,https://fbref.com/en/players/9fa0a0b8/Bojan-Krkic
+2015-2016,2016,Stoke City,Premier League,Charlie Adam,SCO,MF,29,1985.0,11.6,1.0,,4.0,,,0.34,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/aff418dc/Charlie-Adam
+2015-2016,2016,Stoke City,Premier League,Dionatan Teixeira,BRA,DF,23,1992.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7f09bee/Dionatan-Teixeira
+2015-2016,2016,Stoke City,Premier League,Erik Pieters,NED,DF,26,1988.0,34.4,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ef37668/Erik-Pieters
+2015-2016,2016,Stoke City,Premier League,Geoff Cameron,USA,"DF,MF",30,1985.0,26.2,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a160ea3/Geoff-Cameron
+2015-2016,2016,Stoke City,Premier League,Giannelli Imbula,COD,MF,22,1992.0,14.0,2.0,,5.0,,,0.36,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/b86fe156/Giannelli-Imbula
+2015-2016,2016,Stoke City,Premier League,Glen Johnson,ENG,DF,30,1984.0,24.3,0.0,,5.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8cceca90/Glen-Johnson
+2015-2016,2016,Stoke City,Premier League,Glenn Whelan,IRL,MF,31,1984.0,35.2,0.0,,3.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d5bd56a5/Glenn-Whelan
+2015-2016,2016,Stoke City,Premier League,Ibrahim Afellay,NED,MF,29,1986.0,23.4,2.0,,8.0,,,0.34,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/9a8c6673/Ibrahim-Afellay
+2015-2016,2016,Stoke City,Premier League,Jack Butland,ENG,GK,22,1993.0,31.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc70a1d5/Jack-Butland
+2015-2016,2016,Stoke City,Premier League,Jakob Haugaard,DEN,GK,23,1992.0,4.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/142741bb/Jakob-Haugaard
+2015-2016,2016,Stoke City,Premier League,Jonathan Walters,IRL,"MF,FW",31,1983.0,19.2,5.0,,12.0,,,0.62,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/0356cf4f/Jonathan-Walters
+2015-2016,2016,Stoke City,Premier League,Joselu,ESP,FW,25,1990.0,12.2,4.0,,16.0,,,1.31,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/6265208f/Joselu
+2015-2016,2016,Stoke City,Premier League,Mame Biram Diouf,SEN,"FW,MF",27,1987.0,14.2,5.0,,17.0,,,1.2,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f4f3e49/Mame-Biram-Diouf
+2015-2016,2016,Stoke City,Premier League,Marc Muniesa,ESP,DF,23,1992.0,12.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4db76f57/Marc-Muniesa
+2015-2016,2016,Stoke City,Premier League,Marc Wilson,IRL,DF,27,1987.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c325c010/Marc-Wilson
+2015-2016,2016,Stoke City,Premier League,Marco van Ginkel,NED,MF,22,1992.0,8.4,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/47681787/Marco-van-Ginkel
+2015-2016,2016,Stoke City,Premier League,Marko Arnautović,AUT,"MF,FW",26,1989.0,31.2,11.0,,22.0,,,0.71,,0.36,,3.0,3.0,,,,,,,https://fbref.com/en/players/00459419/Marko-Arnautovic
+2015-2016,2016,Stoke City,Premier League,Peter Crouch,ENG,FW,34,1981.0,5.1,0.0,,3.0,,,0.58,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/73d9bdc7/Peter-Crouch
+2015-2016,2016,Stoke City,Premier League,Peter Odemwingie,NGA,FW,34,1981.0,1.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b16150ac/Peter-Odemwingie
+2015-2016,2016,Stoke City,Premier League,Phil Bardsley,SCO,DF,30,1985.0,9.1,0.0,,2.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ae30132/Phil-Bardsley
+2015-2016,2016,Stoke City,Premier League,Philipp Wollscheid,GER,DF,26,1989.0,29.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4cca587/Philipp-Wollscheid
+2015-2016,2016,Stoke City,Premier League,Ryan Shawcross,ENG,DF,27,1987.0,18.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/285a3d44/Ryan-Shawcross
+2015-2016,2016,Stoke City,Premier League,Shay Given,IRL,GK,39,1976.0,2.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0db918ff/Shay-Given
+2015-2016,2016,Stoke City,Premier League,Stephen Ireland,IRL,MF,28,1986.0,2.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bcf30f17/Stephen-Ireland
+2015-2016,2016,Stoke City,Premier League,Steve Sidwell,ENG,MF,32,1982.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ed083afd/Steve-Sidwell
+2015-2016,2016,Stoke City,Premier League,Xherdan Shaqiri,SUI,MF,23,1991.0,22.4,3.0,,11.0,,,0.49,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/6421ec64/Xherdan-Shaqiri
+2015-2016,2016,Sunderland,Premier League,Adam Johnson,ENG,MF,28,1987.0,12.8,2.0,,3.0,,,0.24,,0.33,,1.0,1.0,,,,,,,https://fbref.com/en/players/1ba61951/Adam-Johnson
+2015-2016,2016,Sunderland,Premier League,Adam Matthews,WAL,"DF,MF",23,1992.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d8bffa70/Adam-Matthews
+2015-2016,2016,Sunderland,Premier League,Billy Jones,ENG,DF,28,1987.0,22.6,1.0,,4.0,,,0.18,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa3cb1ad/Billy-Jones
+2015-2016,2016,Sunderland,Premier League,Costel Pantilimon,ROU,GK,28,1987.0,17.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d24e154c/Costel-Pantilimon
+2015-2016,2016,Sunderland,Premier League,Dame N'Doye,SEN,"MF,FW",30,1985.0,6.4,1.0,,4.0,,,0.63,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/4574720b/Dame-NDoye
+2015-2016,2016,Sunderland,Premier League,Danny Graham,ENG,FW,29,1985.0,4.0,0.0,,2.0,,,0.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7d7bdee6/Danny-Graham
+2015-2016,2016,Sunderland,Premier League,DeAndre Yedlin,USA,"DF,MF",22,1993.0,20.1,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae0a7ddf/DeAndre-Yedlin
+2015-2016,2016,Sunderland,Premier League,Duncan Watmore,ENG,"MF,FW",21,1994.0,10.2,3.0,,8.0,,,0.78,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b2bae51/Duncan-Watmore
+2015-2016,2016,Sunderland,Premier League,Fabio Borini,ITA,"MF,FW",24,1991.0,21.0,5.0,,18.0,,,0.86,,0.22,,1.0,1.0,,,,,,,https://fbref.com/en/players/ef5b337e/Fabio-Borini
+2015-2016,2016,Sunderland,Premier League,George Honeyman,ENG,MF,20,1994.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/84afeaff/George-Honeyman
+2015-2016,2016,Sunderland,Premier League,Jack Rodwell,ENG,MF,24,1991.0,13.0,1.0,,7.0,,,0.54,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/a07579ee/Jack-Rodwell
+2015-2016,2016,Sunderland,Premier League,Jan Kirchhoff,GER,MF,24,1990.0,11.9,0.0,,2.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a14d04e3/Jan-Kirchhoff
+2015-2016,2016,Sunderland,Premier League,Jeremain Lens,NED,"MF,FW",27,1987.0,14.4,3.0,,7.0,,,0.49,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f1721f0/Jeremain-Lens
+2015-2016,2016,Sunderland,Premier League,Jermain Defoe,ENG,FW,32,1982.0,28.3,15.0,,39.0,,,1.38,,0.36,,1.0,1.0,,,,,,,https://fbref.com/en/players/f1e8372d/Jermain-Defoe
+2015-2016,2016,Sunderland,Premier League,John O'Shea,IRL,DF,34,1981.0,22.3,0.0,,3.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c1f4685/John-OShea
+2015-2016,2016,Sunderland,Premier League,Jordan Pickford,ENG,GK,21,1994.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4806ec67/Jordan-Pickford
+2015-2016,2016,Sunderland,Premier League,Jordi Gómez,ESP,MF,30,1985.0,3.9,0.0,,1.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d92b0327/Jordi-Gomez
+2015-2016,2016,Sunderland,Premier League,Lamine Koné,CIV,DF,26,1989.0,14.6,2.0,,4.0,,,0.27,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/a46472d0/Lamine-Kone
+2015-2016,2016,Sunderland,Premier League,Lee Cattermole,ENG,MF,27,1988.0,24.6,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/538e77d5/Lee-Cattermole
+2015-2016,2016,Sunderland,Premier League,Ola Toivonen,SWE,MF,29,1986.0,7.3,0.0,,1.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/de4fe7a2/Ola-Toivonen
+2015-2016,2016,Sunderland,Premier League,Patrick van Aanholt,NED,DF,24,1990.0,33.0,4.0,,9.0,,,0.27,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/5f09991f/Patrick-van-Aanholt
+2015-2016,2016,Sunderland,Premier League,Rees Greenwood,ENG,MF,18,1996.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e5e459d4/Rees-Greenwood
+2015-2016,2016,Sunderland,Premier League,Seb Larsson,SWE,MF,30,1985.0,6.2,0.0,,1.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b26efc36/Seb-Larsson
+2015-2016,2016,Sunderland,Premier League,Sebastián Coates,URU,DF,24,1990.0,13.7,0.0,6.0,3.0,50.0,0.44,0.22,0.0,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1fbbfbde/Sebastian-Coates
+2015-2016,2016,Sunderland,Premier League,Steven Fletcher,SCO,FW,28,1987.0,11.2,4.0,,11.0,,,0.98,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c9c3502/Steven-Fletcher
+2015-2016,2016,Sunderland,Premier League,Thomas Robson,ENG,DF,19,1995.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a18298ff/Thomas-Robson
+2015-2016,2016,Sunderland,Premier League,Vito Mannone,ITA,GK,27,1988.0,19.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4173f1a/Vito-Mannone
+2015-2016,2016,Sunderland,Premier League,Wahbi Khazri,TUN,MF,24,1991.0,11.9,2.0,,5.0,,,0.42,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/2677a1de/Wahbi-Khazri
+2015-2016,2016,Sunderland,Premier League,Wes Brown,ENG,DF,35,1979.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/659ccc97/Wes-Brown
+2015-2016,2016,Sunderland,Premier League,Yann M'Vila,FRA,MF,25,1990.0,35.4,1.0,,5.0,,,0.14,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4133fa1/Yann-MVila
+2015-2016,2016,Sunderland,Premier League,Younès Kaboul,FRA,DF,29,1986.0,22.3,0.0,,4.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3680d723/Younes-Kaboul
+2015-2016,2016,Swansea City,Premier League,Alberto Paloschi,ITA,"FW,MF",25,1990.0,7.4,2.0,,7.0,,,0.94,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/b5cae4e6/Alberto-Paloschi
+2015-2016,2016,Swansea City,Premier League,André Ayew,GHA,"MF,FW",25,1989.0,32.5,12.0,,25.0,,,0.77,,0.48,,0.0,0.0,,,,,,,https://fbref.com/en/players/5dbefa9d/Andre-Ayew
+2015-2016,2016,Swansea City,Premier League,Ashley Williams,WAL,DF,30,1984.0,36.0,2.0,,6.0,,,0.17,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/a498e276/Ashley-Williams
+2015-2016,2016,Swansea City,Premier League,Bafétimbi Gomis,FRA,FW,29,1985.0,18.9,6.0,,17.0,,,0.9,,0.29,,1.0,1.0,,,,,,,https://fbref.com/en/players/3d6686f9/Bafetimbi-Gomis
+2015-2016,2016,Swansea City,Premier League,Federico Fernández,ARG,DF,26,1989.0,32.0,1.0,,3.0,,,0.09,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f25b010f/Federico-Fernandez
+2015-2016,2016,Swansea City,Premier League,Gylfi Sigurðsson,ISL,"MF,FW",25,1989.0,32.4,11.0,,32.0,,,0.99,,0.25,,3.0,3.0,,,,,,,https://fbref.com/en/players/76dd1480/Gylfi-Sigurdsson
+2015-2016,2016,Swansea City,Premier League,Jack Cork,ENG,MF,26,1989.0,28.3,1.0,,6.0,,,0.21,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/74e12f1e/Jack-Cork
+2015-2016,2016,Swansea City,Premier League,Jay Fulton,SCO,MF,21,1994.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/434ad289/Jay-Fulton
+2015-2016,2016,Swansea City,Premier League,Jefferson Montero,ECU,"MF,FW",25,1989.0,15.1,0.0,,6.0,,,0.4,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fa6561bf/Jefferson-Montero
+2015-2016,2016,Swansea City,Premier League,Jonjo Shelvey,ENG,MF,23,1992.0,13.5,1.0,,9.0,,,0.67,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/3727dd3c/Jonjo-Shelvey
+2015-2016,2016,Swansea City,Premier League,Jordi Amat,IDN,DF,23,1992.0,5.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d70a2141/Jordi-Amat
+2015-2016,2016,Swansea City,Premier League,Ki Sung-yueng,KOR,MF,26,1989.0,20.6,2.0,,7.0,,,0.34,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d8c99b0/Ki-Sung-yueng
+2015-2016,2016,Swansea City,Premier League,Kristoffer Nordfeldt,SWE,GK,26,1989.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/78549904/Kristoffer-Nordfeldt
+2015-2016,2016,Swansea City,Premier League,Kyle Bartley,ENG,DF,24,1991.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/18e96f64/Kyle-Bartley
+2015-2016,2016,Swansea City,Premier League,Kyle Naughton,ENG,DF,26,1988.0,19.7,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e860c42f/Kyle-Naughton
+2015-2016,2016,Swansea City,Premier League,Leon Britton,ENG,MF,32,1982.0,16.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b92dd711/Leon-Britton
+2015-2016,2016,Swansea City,Premier League,Leroy Fer,NED,MF,25,1990.0,8.4,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3cefa66a/Leroy-Fer
+2015-2016,2016,Swansea City,Premier League,Marvin Emnes,NED,MF,27,1988.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5900d91/Marvin-Emnes
+2015-2016,2016,Swansea City,Premier League,Matt Grimes,ENG,DF,20,1995.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/81a487b9/Matt-Grimes
+2015-2016,2016,Swansea City,Premier League,Modou Barrow,GAM,"MF,FW",22,1992.0,8.8,1.0,,4.0,,,0.46,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/75783f5f/Modou-Barrow
+2015-2016,2016,Swansea City,Premier League,Nathan Dyer,ENG,"FW,MF",27,1987.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6dfd5af0/Nathan-Dyer
+2015-2016,2016,Swansea City,Premier League,Neil Taylor,WAL,DF,26,1989.0,32.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2f9d19f/Neil-Taylor
+2015-2016,2016,Swansea City,Premier League,Stephen Kingsley,SCO,DF,21,1994.0,3.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/488cc9c7/Stephen-Kingsley
+2015-2016,2016,Swansea City,Premier League,Wayne Routledge,ENG,"MF,FW",30,1985.0,18.6,2.0,,9.0,,,0.48,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d387eee/Wayne-Routledge
+2015-2016,2016,Swansea City,Premier League,Àngel Rangel,ESP,DF,32,1982.0,20.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/93ee387c/Angel-Rangel
+2015-2016,2016,Swansea City,Premier League,Éder,POR,FW,27,1987.0,3.1,0.0,,1.0,,,0.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0fc9d0e/Eder
+2015-2016,2016,Swansea City,Premier League,Łukasz Fabiański,POL,GK,30,1985.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9328b835/Lukasz-Fabianski
+2015-2016,2016,Tottenham,Premier League,Alex Pritchard,ENG,"FW,MF",22,1993.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff9fcd4d/Alex-Pritchard
+2015-2016,2016,Tottenham,Premier League,Andros Townsend,ENG,"FW,MF",24,1991.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b28bbd58/Andros-Townsend
+2015-2016,2016,Tottenham,Premier League,Ben Davies,WAL,DF,22,1993.0,14.3,0.0,,2.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/44781702/Ben-Davies
+2015-2016,2016,Tottenham,Premier League,Christian Eriksen,DEN,MF,23,1992.0,32.6,6.0,,42.0,,,1.29,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/980522ec/Christian-Eriksen
+2015-2016,2016,Tottenham,Premier League,Clinton N'Jie,CMR,"FW,MF",21,1993.0,2.1,0.0,,2.0,,,0.94,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/77f278a0/Clinton-NJie
+2015-2016,2016,Tottenham,Premier League,Danny Rose,ENG,DF,25,1990.0,23.7,1.0,,4.0,,,0.17,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/89d10e53/Danny-Rose
+2015-2016,2016,Tottenham,Premier League,Dele Alli,ENG,MF,19,1996.0,27.4,10.0,,28.0,,,1.02,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/cea4ee8f/Dele-Alli
+2015-2016,2016,Tottenham,Premier League,Eric Dier,ENG,MF,21,1994.0,36.3,3.0,,7.0,,,0.19,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac861941/Eric-Dier
+2015-2016,2016,Tottenham,Premier League,Harry Kane,ENG,FW,22,1993.0,37.3,25.0,,75.0,,,2.01,,0.27,,5.0,5.0,,,,,,,https://fbref.com/en/players/21a66f6a/Harry-Kane
+2015-2016,2016,Tottenham,Premier League,Hugo Lloris,FRA,GK,28,1986.0,37.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f62b6ee/Hugo-Lloris
+2015-2016,2016,Tottenham,Premier League,Jan Vertonghen,BEL,DF,28,1987.0,28.8,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba23a904/Jan-Vertonghen
+2015-2016,2016,Tottenham,Premier League,Josh Onomah,ENG,"FW,MF",18,1997.0,0.9,0.0,,2.0,,,2.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6612cd8c/Josh-Onomah
+2015-2016,2016,Tottenham,Premier League,Kevin Wimmer,AUT,DF,22,1992.0,9.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/faf55ce4/Kevin-Wimmer
+2015-2016,2016,Tottenham,Premier League,Kieran Trippier,ENG,DF,24,1990.0,5.1,1.0,,1.0,,,0.2,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/21512407/Kieran-Trippier
+2015-2016,2016,Tottenham,Premier League,Kyle Walker,ENG,DF,25,1990.0,32.7,1.0,,7.0,,,0.21,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/86dd77d1/Kyle-Walker
+2015-2016,2016,Tottenham,Premier League,Michel Vorm,NED,GK,31,1983.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1bebde9d/Michel-Vorm
+2015-2016,2016,Tottenham,Premier League,Mousa Dembélé,BEL,MF,28,1987.0,25.2,3.0,,9.0,,,0.36,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7ee69fb/Mousa-Dembele
+2015-2016,2016,Tottenham,Premier League,Nabil Bentaleb,ALG,MF,20,1994.0,1.9,0.0,,2.0,,,1.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3189f61a/Nabil-Bentaleb
+2015-2016,2016,Tottenham,Premier League,Nacer Chadli,BEL,MF,25,1989.0,10.5,3.0,,7.0,,,0.67,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b54bf3b/Nacer-Chadli
+2015-2016,2016,Tottenham,Premier League,Ryan Mason,ENG,MF,24,1991.0,8.9,1.0,,9.0,,,1.01,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/c8fac933/Ryan-Mason
+2015-2016,2016,Tottenham,Premier League,Son Heung-min,KOR,MF,23,1992.0,12.3,4.0,,13.0,,,1.06,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/92e7e919/Son-Heung-min
+2015-2016,2016,Tottenham,Premier League,Toby Alderweireld,BEL,DF,26,1989.0,38.0,4.0,,14.0,,,0.37,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7d50789/Toby-Alderweireld
+2015-2016,2016,Tottenham,Premier League,Tom Carroll,ENG,MF,23,1992.0,5.7,1.0,,3.0,,,0.52,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a1900a4/Tom-Carroll
+2015-2016,2016,Tottenham,Premier League,Érik Lamela,ARG,MF,23,1992.0,26.3,5.0,,21.0,,,0.8,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/abe66106/Erik-Lamela
+2015-2016,2016,Watford,Premier League,Adlène Guedioura,ALG,MF,29,1985.0,4.8,0.0,,3.0,,,0.63,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f75825e3/Adlene-Guedioura
+2015-2016,2016,Watford,Premier League,Alessandro Diamanti,ITA,"FW,MF",32,1983.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cb5af1af/Alessandro-Diamanti
+2015-2016,2016,Watford,Premier League,Allan Nyom,CMR,DF,27,1988.0,27.4,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/97572117/Allan-Nyom
+2015-2016,2016,Watford,Premier League,Almen Abdi,SUI,MF,28,1986.0,21.9,2.0,,10.0,,,0.46,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d425d84/Almen-Abdi
+2015-2016,2016,Watford,Premier League,Ben Watson,ENG,MF,30,1985.0,31.3,2.0,,4.0,,,0.13,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/df540668/Ben-Watson
+2015-2016,2016,Watford,Premier League,Craig Cathcart,NIR,DF,26,1989.0,33.7,1.0,,2.0,,,0.06,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/89e4b358/Craig-Cathcart
+2015-2016,2016,Watford,Premier League,Giedrius Arlauskis,LTU,GK,27,1987.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1858bbf7/Giedrius-Arlauskis
+2015-2016,2016,Watford,Premier League,Heurelho Gomes,BRA,GK,34,1981.0,37.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d596e193/Heurelho-Gomes
+2015-2016,2016,Watford,Premier League,Ikechi Anya,SCO,"MF,DF",27,1988.0,18.7,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c55e973d/Ikechi-Anya
+2015-2016,2016,Watford,Premier League,José Holebas,GRE,DF,31,1984.0,10.5,1.0,,1.0,,,0.1,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/12aa7661/Jose-Holebas
+2015-2016,2016,Watford,Premier League,José Manuel Jurado,ESP,MF,29,1986.0,22.3,0.0,,10.0,,,0.45,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/71d4e271/Jose-Manuel-Jurado
+2015-2016,2016,Watford,Premier League,Juan Carlos Paredes,ECU,"DF,MF",28,1987.0,8.6,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d8c6afd/Juan-Carlos-Paredes
+2015-2016,2016,Watford,Premier League,Mario Suárez,ESP,MF,28,1987.0,8.3,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7106f0a0/Mario-Suarez
+2015-2016,2016,Watford,Premier League,Miguel Britos,URU,DF,30,1985.0,23.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/356a9a62/Miguel-Britos
+2015-2016,2016,Watford,Premier League,Miguel Layún,MEX,"MF,DF",27,1988.0,1.5,1.0,,1.0,,,0.69,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ad6295d4/Miguel-Layun
+2015-2016,2016,Watford,Premier League,Nathan Aké,NED,DF,20,1995.0,20.8,1.0,,5.0,,,0.24,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/eaeca114/Nathan-Ake
+2015-2016,2016,Watford,Premier League,Nordin Amrabat,MAR,"MF,FW",28,1987.0,5.6,0.0,,3.0,,,0.53,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7c2a398c/Nordin-Amrabat
+2015-2016,2016,Watford,Premier League,Obbi Oulare,BEL,FW,19,1996.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9e49c320/Obbi-Oulare
+2015-2016,2016,Watford,Premier League,Odion Ighalo,NGA,"FW,MF",26,1989.0,35.0,15.0,,48.0,,,1.37,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/03622183/Odion-Ighalo
+2015-2016,2016,Watford,Premier League,Sebastian Prödl,AUT,DF,28,1987.0,19.8,2.0,,5.0,,,0.25,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5e6d08d/Sebastian-Prodl
+2015-2016,2016,Watford,Premier League,Steven Berghuis,NED,"FW,MF",23,1991.0,2.6,0.0,,4.0,,,1.56,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/713c144a/Steven-Berghuis
+2015-2016,2016,Watford,Premier League,Troy Deeney,ENG,"FW,MF",27,1988.0,36.6,13.0,,31.0,,,0.85,,0.23,,6.0,7.0,,,,,,,https://fbref.com/en/players/82e34b69/Troy-Deeney
+2015-2016,2016,Watford,Premier League,Valon Behrami,SUI,MF,30,1985.0,14.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3d758d8/Valon-Behrami
+2015-2016,2016,Watford,Premier League,Víctor Ibarbo,COL,"FW,MF",25,1990.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/552d1e41/Victor-Ibarbo
+2015-2016,2016,Watford,Premier League,Étienne Capoue,FRA,MF,27,1988.0,31.3,0.0,,8.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5acc4a10/Etienne-Capoue
+2015-2016,2016,West Brom,Premier League,Alex Pritchard,ENG,"FW,MF",22,1993.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff9fcd4d/Alex-Pritchard
+2015-2016,2016,West Brom,Premier League,Ben Foster,ENG,GK,32,1983.0,15.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d0b3ceb9/Ben-Foster
+2015-2016,2016,West Brom,Premier League,Boaz Myhill,WAL,GK,32,1982.0,23.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7ca2d989/Boaz-Myhill
+2015-2016,2016,West Brom,Premier League,Callum McManaman,ENG,MF,24,1991.0,3.1,0.0,,1.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a5dbcc2/Callum-McManaman
+2015-2016,2016,West Brom,Premier League,Chris Brunt,NIR,"DF,MF",30,1984.0,20.0,0.0,,4.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ec7e6ad1/Chris-Brunt
+2015-2016,2016,West Brom,Premier League,Claudio Yacob,ARG,MF,28,1987.0,31.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bda6ffd4/Claudio-Yacob
+2015-2016,2016,West Brom,Premier League,Craig Dawson,ENG,DF,25,1990.0,37.6,4.0,,8.0,,,0.21,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e9e06cb/Craig-Dawson
+2015-2016,2016,West Brom,Premier League,Craig Gardner,ENG,MF,28,1986.0,22.6,3.0,,13.0,,,0.57,,0.23,,0.0,1.0,,,,,,,https://fbref.com/en/players/1117b9ff/Craig-Gardner
+2015-2016,2016,West Brom,Premier League,Cristian Gamboa,CRC,"DF,MF",25,1989.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f27680d9/Cristian-Gamboa
+2015-2016,2016,West Brom,Premier League,Darren Fletcher,SCO,MF,31,1984.0,37.5,1.0,,4.0,,,0.11,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/184e4970/Darren-Fletcher
+2015-2016,2016,West Brom,Premier League,Gareth McAuley,NIR,DF,35,1979.0,34.0,1.0,,3.0,,,0.09,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac7d7378/Gareth-McAuley
+2015-2016,2016,West Brom,Premier League,James Chester,WAL,DF,26,1989.0,10.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a772eba6/James-Chester
+2015-2016,2016,West Brom,Premier League,James McClean,IRL,"MF,FW",26,1989.0,26.8,2.0,,9.0,,,0.34,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/53538b39/James-McClean
+2015-2016,2016,West Brom,Premier League,James Morrison,SCO,MF,29,1986.0,14.9,3.0,,12.0,,,0.81,,0.25,,0.0,1.0,,,,,,,https://fbref.com/en/players/21a66e33/James-Morrison
+2015-2016,2016,West Brom,Premier League,Joleon Lescott,ENG,DF,32,1982.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/62393d3b/Joleon-Lescott
+2015-2016,2016,West Brom,Premier League,Jonas Olsson,SWE,DF,32,1983.0,22.4,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/48844a9b/Jonas-Olsson
+2015-2016,2016,West Brom,Premier League,Jonathan Leko,ENG,MF,16,1999.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/76b5cbbd/Jonathan-Leko
+2015-2016,2016,West Brom,Premier League,Jonny Evans,NIR,"DF,MF",27,1988.0,28.8,1.0,,1.0,,,0.03,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f8fcd2a5/Jonny-Evans
+2015-2016,2016,West Brom,Premier League,Rickie Lambert,ENG,FW,33,1982.0,6.9,1.0,,4.0,,,0.58,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/495de82c/Rickie-Lambert
+2015-2016,2016,West Brom,Premier League,Saido Berahino,BDI,"FW,MF",21,1993.0,19.4,4.0,,12.0,,,0.62,,0.33,,0.0,2.0,,,,,,,https://fbref.com/en/players/25b166d0/Saido-Berahino
+2015-2016,2016,West Brom,Premier League,Salomón Rondón,VEN,FW,25,1989.0,28.4,9.0,,20.0,,,0.7,,0.45,,0.0,0.0,,,,,,,https://fbref.com/en/players/b318a643/Salomon-Rondon
+2015-2016,2016,West Brom,Premier League,Sam Field,ENG,MF,17,1998.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd8a7d05/Sam-Field
+2015-2016,2016,West Brom,Premier League,Sandro,BRA,MF,26,1989.0,4.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1c2c925/Sandro
+2015-2016,2016,West Brom,Premier League,Serge Gnabry,GER,"FW,MF",20,1995.0,0.1,0.0,,1.0,,,6.92,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/88e357ef/Serge-Gnabry
+2015-2016,2016,West Brom,Premier League,Stéphane Sessègnon,BEN,"MF,FW",31,1984.0,19.5,2.0,,10.0,,,0.51,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/35c5f9b1/Stephane-Sessegnon
+2015-2016,2016,West Brom,Premier League,Sébastien Pocognoli,BEL,"DF,MF",27,1987.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc41eec1/Sebastien-Pocognoli
+2015-2016,2016,West Brom,Premier League,Tyler Roberts,WAL,"FW,MF",16,1999.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6c17e046/Tyler-Roberts
+2015-2016,2016,West Brom,Premier League,Victor Anichebe,NGA,FW,27,1988.0,4.1,0.0,,4.0,,,0.98,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4aed5c19/Victor-Anichebe
+2015-2016,2016,West Ham,Premier League,Aaron Cresswell,ENG,DF,25,1989.0,36.8,2.0,,7.0,,,0.19,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f974391/Aaron-Cresswell
+2015-2016,2016,West Ham,Premier League,Adrián,ESP,GK,28,1987.0,32.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f76e6b4e/Adrian
+2015-2016,2016,West Ham,Premier League,Alex Song,CMR,MF,27,1987.0,7.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1c32281d/Alex-Song
+2015-2016,2016,West Ham,Premier League,Andy Carroll,ENG,FW,26,1989.0,16.0,9.0,,25.0,,,1.56,,0.32,,1.0,1.0,,,,,,,https://fbref.com/en/players/b581987a/Andy-Carroll
+2015-2016,2016,West Ham,Premier League,Angelo Ogbonna,ITA,DF,27,1988.0,25.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/74b2cd7e/Angelo-Ogbonna
+2015-2016,2016,West Ham,Premier League,Carl Jenkinson,ENG,DF,23,1992.0,13.7,2.0,,3.0,,,0.22,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/874125a3/Carl-Jenkinson
+2015-2016,2016,West Ham,Premier League,Cheikhou Kouyaté,SEN,MF,25,1989.0,33.4,5.0,,18.0,,,0.54,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/8d3c902d/Cheikhou-Kouyate
+2015-2016,2016,West Ham,Premier League,Darren Randolph,IRL,GK,28,1987.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6385ebfb/Darren-Randolph
+2015-2016,2016,West Ham,Premier League,Diafra Sakho,SEN,FW,25,1989.0,16.9,5.0,,18.0,,,1.07,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/57c433c8/Diafra-Sakho
+2015-2016,2016,West Ham,Premier League,Dimitri Payet,FRA,"FW,MF",28,1987.0,28.5,9.0,,28.0,,,0.98,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/58ae47b2/Dimitri-Payet
+2015-2016,2016,West Ham,Premier League,Emmanuel Emenike,NGA,"FW,MF",28,1987.0,5.7,0.0,,2.0,,,0.35,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/df6bcd09/Emmanuel-Emenike
+2015-2016,2016,West Ham,Premier League,Enner Valencia,ECU,"FW,MF",25,1989.0,11.2,4.0,,12.0,,,1.07,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/fb485406/Enner-Valencia
+2015-2016,2016,West Ham,Premier League,James Collins,WAL,DF,31,1983.0,16.0,0.0,,4.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c61f1719/James-Collins
+2015-2016,2016,West Ham,Premier League,James Tomkins,ENG,DF,26,1989.0,21.8,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e7ca0439/James-Tomkins
+2015-2016,2016,West Ham,Premier League,Josh Cullen,IRL,"DF,MF",19,1996.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6d7d690/Josh-Cullen
+2015-2016,2016,West Ham,Premier League,Kevin Nolan,ENG,MF,33,1982.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d307105/Kevin-Nolan
+2015-2016,2016,West Ham,Premier League,Manuel Lanzini,ARG,MF,22,1993.0,21.2,6.0,,11.0,,,0.52,,0.55,,0.0,0.0,,,,,,,https://fbref.com/en/players/26f6dca8/Manuel-Lanzini
+2015-2016,2016,West Ham,Premier League,Mark Noble,ENG,MF,28,1987.0,35.5,7.0,,12.0,,,0.34,,0.33,,3.0,3.0,,,,,,,https://fbref.com/en/players/ff527768/Mark-Noble
+2015-2016,2016,West Ham,Premier League,Matt Jarvis,ENG,MF,29,1986.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/02d6d2b4/Matt-Jarvis
+2015-2016,2016,West Ham,Premier League,Mauro Zárate,ARG,"MF,FW",28,1987.0,8.8,3.0,,12.0,,,1.37,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc18ff4c/Mauro-Zarate
+2015-2016,2016,West Ham,Premier League,Michail Antonio,JAM,"MF,FW",25,1990.0,22.9,8.0,,20.0,,,0.88,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac05f970/Michail-Antonio
+2015-2016,2016,West Ham,Premier League,Modibo Maïga,MLI,"FW,MF",27,1987.0,0.3,1.0,,2.0,,,6.67,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/a546477d/Modibo-Maiga
+2015-2016,2016,West Ham,Premier League,Nikica Jelavić,CRO,FW,29,1985.0,3.9,1.0,,1.0,,,0.26,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a29f38c/Nikica-Jelavic
+2015-2016,2016,West Ham,Premier League,Pedro Obiang,EQG,MF,23,1992.0,12.1,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba1e04b3/Pedro-Obiang
+2015-2016,2016,West Ham,Premier League,Reece Oxford,ENG,"MF,DF",16,1998.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b6e0db2/Reece-Oxford
+2015-2016,2016,West Ham,Premier League,Sam Byram,ENG,DF,21,1993.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1bf811d4/Sam-Byram
+2015-2016,2016,West Ham,Premier League,Victor Moses,NGA,"MF,FW",24,1990.0,10.9,1.0,,4.0,,,0.37,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/e726e11e/Victor-Moses
+2015-2016,2016,West Ham,Premier League,Winston Reid,NZL,DF,27,1988.0,23.7,1.0,,5.0,,,0.21,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/562eed5c/Winston-Reid

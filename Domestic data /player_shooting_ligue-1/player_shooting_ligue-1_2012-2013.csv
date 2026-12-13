@@ -1,0 +1,563 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2012-2013,2013,Ajaccio,Ligue 1,Adrian Mutu,ROU,"FW,MF",33,1979.0,24.6,11.0,,45.0,,,1.83,,0.18,,3.0,4.0,,,,,,,https://fbref.com/en/players/7af7fbd8/Adrian-Mutu
+2012-2013,2013,Ajaccio,Ligue 1,Ammar Jemal,TUN,DF,25,1987.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/aaf30840/Ammar-Jemal
+2012-2013,2013,Ajaccio,Ligue 1,Andy Delort,ALG,FW,20,1991.0,2.8,1.0,,5.0,,,1.76,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/d33c706e/Andy-Delort
+2012-2013,2013,Ajaccio,Ligue 1,Anthony Lippini,FRA,DF,23,1988.0,6.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cc3e4c08/Anthony-Lippini
+2012-2013,2013,Ajaccio,Ligue 1,Arnaud Maire,FRA,DF,33,1979.0,3.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/09082933/Arnaud-Maire
+2012-2013,2013,Ajaccio,Ligue 1,Benjamin André,FRA,"DF,MF",21,1990.0,18.9,0.0,,5.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef9c1c95/Benjamin-Andre
+2012-2013,2013,Ajaccio,Ligue 1,Carl Medjani,ALG,"DF,MF",27,1985.0,18.9,1.0,,4.0,,,0.21,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/70c2f41a/Carl-Medjani
+2012-2013,2013,Ajaccio,Ligue 1,Chahir Belghazouani,MAR,"FW,MF",25,1986.0,21.6,6.0,,21.0,,,0.97,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/db4a0ffd/Chahir-Belghazouani
+2012-2013,2013,Ajaccio,Ligue 1,Damien Tibéri,FRA,"DF,MF",26,1985.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1bb49926/Damien-Tiberi
+2012-2013,2013,Ajaccio,Ligue 1,David Gigliotti,FRA,FW,27,1985.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5bf469be/David-Gigliotti
+2012-2013,2013,Ajaccio,Ligue 1,David Oberhauser,FRA,GK,21,1990.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/34d3a32e/David-Oberhauser
+2012-2013,2013,Ajaccio,Ligue 1,Dennis Oliech,KEN,FW,27,1985.0,8.9,3.0,,8.0,,,0.9,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/9cee06da/Dennis-Oliech
+2012-2013,2013,Ajaccio,Ligue 1,Eduardo dos Santos,BRA,FW,31,1980.0,13.8,3.0,,8.0,,,0.58,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/4411f23b/Eduardo-dos-Santos
+2012-2013,2013,Ajaccio,Ligue 1,Fabrice Begeorgi,FRA,"DF,FW",25,1987.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d1ac8b36/Fabrice-Begeorgi
+2012-2013,2013,Ajaccio,Ligue 1,Felipe Saad,BRA,DF,28,1983.0,10.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7a7eb049/Felipe-Saad
+2012-2013,2013,Ajaccio,Ligue 1,Fousseni Diawara,MLI,DF,31,1980.0,18.0,2.0,,5.0,,,0.28,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6d582ed/Fousseni-Diawara
+2012-2013,2013,Ajaccio,Ligue 1,Frédéric Sammaritano,FRA,"FW,MF",26,1986.0,9.8,1.0,,6.0,,,0.61,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/8802c1d5/Frederic-Sammaritano
+2012-2013,2013,Ajaccio,Ligue 1,Guillermo Ochoa,MEX,GK,27,1985.0,37.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1e9bde92/Guillermo-Ochoa
+2012-2013,2013,Ajaccio,Ligue 1,Jean-Baptiste Pierazzi,FRA,MF,27,1985.0,10.1,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/703ca242/Jean-Baptiste-Pierazzi
+2012-2013,2013,Ajaccio,Ligue 1,Johan Cavalli,FRA,MF,30,1981.0,25.5,2.0,,9.0,,,0.35,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/efa4038e/Johan-Cavalli
+2012-2013,2013,Ajaccio,Ligue 1,Matthieu Chalmé,FRA,DF,31,1980.0,11.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6b7a972/Matthieu-Chalme
+2012-2013,2013,Ajaccio,Ligue 1,Mehdi Mostefa,ALG,"DF,MF",28,1983.0,28.6,2.0,,10.0,,,0.35,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/b2a138bc/Mehdi-Mostefa
+2012-2013,2013,Ajaccio,Ligue 1,Paul Lasne,FRA,MF,23,1989.0,18.1,1.0,,6.0,,,0.33,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/542cc80f/Paul-Lasne
+2012-2013,2013,Ajaccio,Ligue 1,Ricardo Faty,SEN,MF,25,1986.0,21.2,2.0,,8.0,,,0.38,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab19c82c/Ricardo-Faty
+2012-2013,2013,Ajaccio,Ligue 1,Ronald Zubar,FRA,DF,26,1985.0,15.0,1.0,,2.0,,,0.13,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/57935ba0/Ronald-Zubar
+2012-2013,2013,Ajaccio,Ligue 1,Samuel Bouhours,FRA,DF,25,1987.0,28.8,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1451bcc6/Samuel-Bouhours
+2012-2013,2013,Ajaccio,Ligue 1,Sigamary Diarra,MLI,"FW,MF",28,1984.0,21.3,1.0,,18.0,,,0.85,,0.06,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c337a2f/Sigamary-Diarra
+2012-2013,2013,Ajaccio,Ligue 1,Yoann Poulard,FRA,DF,36,1976.0,35.9,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/11b8a92d/Yoann-Poulard
+2012-2013,2013,Bastia,Ligue 1,Abdoulaye Keita,MLI,MF,18,1994.0,1.1,0.0,,1.0,,,0.91,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ae77ece0/Abdoulaye-Keita
+2012-2013,2013,Bastia,Ligue 1,Anthony Modeste,FRA,FW,24,1988.0,33.6,15.0,,61.0,,,1.81,,0.2,,3.0,5.0,,,,,,,https://fbref.com/en/players/34e4343c/Anthony-Modeste
+2012-2013,2013,Bastia,Ligue 1,Christophe Vincent,FRA,MF,19,1992.0,0.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b07c4e52/Christophe-Vincent
+2012-2013,2013,Bastia,Ligue 1,Claudio Beauvue,GLP,"FW,MF",24,1988.0,8.6,1.0,,3.0,,,0.35,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ca253a3/Claudio-Beauvue
+2012-2013,2013,Bastia,Ligue 1,Florian Thauvin,FRA,"FW,MF",19,1993.0,25.0,10.0,,28.0,,,1.12,,0.32,,1.0,1.0,,,,,,,https://fbref.com/en/players/2b9fdeea/Florian-Thauvin
+2012-2013,2013,Bastia,Ligue 1,François Marque,FRA,DF,29,1983.0,4.8,1.0,,1.0,,,0.21,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/47def789/Francois-Marque
+2012-2013,2013,Bastia,Ligue 1,Féthi Harek,ALG,DF,29,1982.0,29.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d880dc16/Fethi-Harek
+2012-2013,2013,Bastia,Ligue 1,Gaël Angoula,FRA,"DF,MF",30,1982.0,14.5,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/504d4bb0/Gael-Angoula
+2012-2013,2013,Bastia,Ligue 1,Gilles Cioni,FRA,DF,28,1984.0,22.5,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2af93180/Gilles-Cioni
+2012-2013,2013,Bastia,Ligue 1,Ilan,BRA,FW,31,1980.0,10.0,3.0,,8.0,,,0.8,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/f0a36f0c/Ilan
+2012-2013,2013,Bastia,Ligue 1,Jacques Faty,SEN,DF,28,1984.0,10.0,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0ff01ff/Jacques-Faty
+2012-2013,2013,Bastia,Ligue 1,Joseph Barbato,FRA,FW,17,1994.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/105b7d7d/Joseph-Barbato
+2012-2013,2013,Bastia,Ligue 1,Julian Palmieri,FRA,"DF,MF",25,1986.0,30.3,1.0,,4.0,,,0.13,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/25444898/Julian-Palmieri
+2012-2013,2013,Bastia,Ligue 1,Julien Sablé,FRA,MF,31,1980.0,14.8,0.0,,2.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3eec50d0/Julien-Sable
+2012-2013,2013,Bastia,Ligue 1,Jérémy Choplin,FRA,"DF,MF",27,1985.0,25.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6745397/Jeremy-Choplin
+2012-2013,2013,Bastia,Ligue 1,Jérôme Rothen,FRA,MF,34,1978.0,26.5,3.0,,9.0,,,0.34,,0.22,,1.0,1.0,,,,,,,https://fbref.com/en/players/5ad9d2bc/Jerome-Rothen
+2012-2013,2013,Bastia,Ligue 1,Landry Bonnefoi,FRA,GK,28,1983.0,7.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e65dd8dc/Landry-Bonnefoi
+2012-2013,2013,Bastia,Ligue 1,Macedo Novaes,BRA,GK,29,1983.0,12.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/69ed8229/Macedo-Novaes
+2012-2013,2013,Bastia,Ligue 1,Maka Mary,FRA,DF,23,1989.0,5.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e6ff51c/Maka-Mary
+2012-2013,2013,Bastia,Ligue 1,Matthias Llambrich,FRA,MF,19,1993.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e42580a1/Matthias-Llambrich
+2012-2013,2013,Bastia,Ligue 1,Matthieu Sans,FRA,DF,24,1988.0,2.7,0.0,,1.0,,,0.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/58fc6c68/Matthieu-Sans
+2012-2013,2013,Bastia,Ligue 1,Mickaël Landreau,FRA,GK,33,1979.0,18.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/12bf5523/Mickael-Landreau
+2012-2013,2013,Bastia,Ligue 1,Sambou Yatabaré,MLI,MF,23,1989.0,22.1,1.0,,7.0,,,0.32,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/3cfd6114/Sambou-Yatabare
+2012-2013,2013,Bastia,Ligue 1,Samuel Inkoom,GHA,"DF,MF",23,1989.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9889cd78/Samuel-Inkoom
+2012-2013,2013,Bastia,Ligue 1,Sylvain Marchal,FRA,DF,32,1980.0,26.7,1.0,,3.0,,,0.11,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/149a5e41/Sylvain-Marchal
+2012-2013,2013,Bastia,Ligue 1,Toifilou Maoulida,FRA,FW,33,1979.0,19.3,6.0,,21.0,,,1.09,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/9d0e2252/Toifilou-Maoulida
+2012-2013,2013,Bastia,Ligue 1,Wahbi Khazri,TUN,"FW,MF",21,1991.0,22.7,7.0,,22.0,,,0.97,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/2677a1de/Wahbi-Khazri
+2012-2013,2013,Bastia,Ligue 1,Yannick Cahuzac,FRA,MF,27,1985.0,17.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/677ee102/Yannick-Cahuzac
+2012-2013,2013,Bastia,Ligue 1,Yassin El-Azzouzi,FRA,FW,29,1983.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2652ba0a/Yassin-El-Azzouzi
+2012-2013,2013,Bordeaux,Ligue 1,Abdou Traoré,MLI,MF,24,1988.0,5.9,0.0,,4.0,,,0.68,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/bb1e9544/Abdou-Traore
+2012-2013,2013,Bordeaux,Ligue 1,André Biyogo Poko,GAB,MF,19,1993.0,9.1,1.0,,3.0,,,0.33,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/77b8d8f1/Andre-Biyogo-Poko
+2012-2013,2013,Bordeaux,Ligue 1,Benoît Trémoulinas,FRA,DF,26,1985.0,26.9,1.0,,4.0,,,0.15,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/37a24709/Benoit-Tremoulinas
+2012-2013,2013,Bordeaux,Ligue 1,Cheick Diabaté,MLI,FW,24,1988.0,14.1,8.0,,25.0,,,1.77,,0.28,,1.0,1.0,,,,,,,https://fbref.com/en/players/95cfe655/Cheick-Diabate
+2012-2013,2013,Bordeaux,Ligue 1,Cédric Carrasso,FRA,GK,30,1981.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/17f5a888/Cedric-Carrasso
+2012-2013,2013,Bordeaux,Ligue 1,David Bellion,FRA,FW,29,1982.0,6.0,1.0,,11.0,,,1.84,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/a901d685/David-Bellion
+2012-2013,2013,Bordeaux,Ligue 1,Diego Rolán,URU,"FW,MF",19,1993.0,3.6,0.0,,4.0,,,1.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d1491e00/Diego-Rolan
+2012-2013,2013,Bordeaux,Ligue 1,Fahid Ben Khalfallah,TUN,"FW,MF",29,1982.0,12.4,0.0,,6.0,,,0.48,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d189a874/Fahid-Ben-Khalfallah
+2012-2013,2013,Bordeaux,Ligue 1,Florian Marange,FRA,DF,26,1986.0,15.3,0.0,,2.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5e8628cc/Florian-Marange
+2012-2013,2013,Bordeaux,Ligue 1,Grégory Sertic,FRA,MF,22,1989.0,18.4,0.0,,14.0,,,0.76,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4527123/Gregory-Sertic
+2012-2013,2013,Bordeaux,Ligue 1,Hadi Sacko,MLI,"FW,MF",18,1994.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8747700e/Hadi-Sacko
+2012-2013,2013,Bordeaux,Ligue 1,Henri Saivet,SEN,"FW,MF",21,1990.0,24.2,8.0,,23.0,,,0.95,,0.35,,0.0,1.0,,,,,,,https://fbref.com/en/players/f3709655/Henri-Saivet
+2012-2013,2013,Bordeaux,Ligue 1,Henrique,BRA,DF,29,1983.0,22.2,1.0,,6.0,,,0.27,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/7abf9b51/Henrique
+2012-2013,2013,Bordeaux,Ligue 1,Jaroslav Plašil,CZE,MF,30,1982.0,28.8,2.0,,9.0,,,0.31,,0.11,,1.0,1.0,,,,,,,https://fbref.com/en/players/516dc25b/Jaroslav-Plasil
+2012-2013,2013,Bordeaux,Ligue 1,Julien Faubert,FRA,"DF,FW",28,1983.0,10.1,0.0,,4.0,,,0.4,,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/525642e0/Julien-Faubert
+2012-2013,2013,Bordeaux,Ligue 1,Jussiê,BRA,"FW,MF",28,1983.0,8.5,1.0,,4.0,,,0.47,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c827ff8e/Jussie
+2012-2013,2013,Bordeaux,Ligue 1,Lamine Sané,SEN,"DF,MF",25,1987.0,32.7,1.0,,5.0,,,0.15,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/125cb9fe/Lamine-Sane
+2012-2013,2013,Bordeaux,Ligue 1,Landry N'Guémo,CMR,"DF,MF",26,1985.0,8.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/84d036fd/Landry-NGuemo
+2012-2013,2013,Bordeaux,Ligue 1,Ludovic Obraniak,POL,MF,27,1984.0,26.0,6.0,,26.0,,,1.0,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/3c6dd260/Ludovic-Obraniak
+2012-2013,2013,Bordeaux,Ligue 1,Marc Planus,FRA,DF,30,1982.0,26.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d73c1b19/Marc-Planus
+2012-2013,2013,Bordeaux,Ligue 1,Mariano,BRA,"DF,MF",26,1986.0,30.5,1.0,,5.0,,,0.16,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/e26f559f/Mariano
+2012-2013,2013,Bordeaux,Ligue 1,Matthieu Chalmé,FRA,DF,31,1980.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6b7a972/Matthieu-Chalme
+2012-2013,2013,Bordeaux,Ligue 1,Maxime Poundjé,FRA,DF,19,1992.0,5.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b92edde2/Maxime-Poundje
+2012-2013,2013,Bordeaux,Ligue 1,Michaël Ciani,FRA,DF,28,1984.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2ce3dc98/Michael-Ciani
+2012-2013,2013,Bordeaux,Ligue 1,Nicolas Maurice-Belay,FRA,"FW,MF",27,1985.0,20.8,0.0,,13.0,,,0.63,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a8e4f0c/Nicolas-Maurice-Belay
+2012-2013,2013,Bordeaux,Ligue 1,Yoan Gouffran,FRA,"FW,MF",26,1986.0,18.9,8.0,,27.0,,,1.43,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/a28d181a/Yoan-Gouffran
+2012-2013,2013,Brest,Ligue 1,Abdoul Sissoko,FRA,MF,22,1990.0,34.1,0.0,,2.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f7288611/Abdoul-Sissoko
+2012-2013,2013,Brest,Ligue 1,Abel Khaled,ALG,"FW,MF",19,1992.0,1.2,0.0,,2.0,,,1.73,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6bd1a7ce/Abel-Khaled
+2012-2013,2013,Brest,Ligue 1,Adama Ba,MTN,"FW,MF",18,1993.0,3.3,0.0,,2.0,,,0.6,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/220ce5b1/Adama-Ba
+2012-2013,2013,Brest,Ligue 1,Ahmed Kantari,MAR,DF,27,1985.0,27.9,1.0,,2.0,,,0.07,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/e45045d2/Ahmed-Kantari
+2012-2013,2013,Brest,Ligue 1,Alexis Thébaux,FRA,GK,27,1985.0,36.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e8abe105/Alexis-Thebaux
+2012-2013,2013,Brest,Ligue 1,André Auras,FRA,MF,21,1991.0,4.2,0.0,,1.0,,,0.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/56824dd7/Andre-Auras
+2012-2013,2013,Brest,Ligue 1,Benoît Lesoimier,FRA,MF,29,1983.0,21.5,2.0,,15.0,,,0.7,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/344119d6/Benoit-Lesoimier
+2012-2013,2013,Brest,Ligue 1,Bernard Mendy,FRA,"DF,FW",30,1981.0,29.6,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ea52a7a5/Bernard-Mendy
+2012-2013,2013,Brest,Ligue 1,Brahim Ferradj,ALG,"DF,MF",24,1987.0,8.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f340adaf/Brahim-Ferradj
+2012-2013,2013,Brest,Ligue 1,Brendan Chardonnet,FRA,DF,17,1994.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/16aa7d4c/Brendan-Chardonnet
+2012-2013,2013,Brest,Ligue 1,Bruno Grougi,FRA,MF,29,1983.0,21.7,1.0,,11.0,,,0.51,,0.09,,0.0,0.0,,,,,,,https://fbref.com/en/players/4aa7be38/Bruno-Grougi
+2012-2013,2013,Brest,Ligue 1,Charlison Benschop,CUW,FW,22,1989.0,16.4,5.0,,18.0,,,1.1,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/fc93fdf1/Charlison-Benschop
+2012-2013,2013,Brest,Ligue 1,Eden Ben Basat,ISR,FW,25,1986.0,16.4,9.0,,18.0,,,1.1,,0.33,,3.0,3.0,,,,,,,https://fbref.com/en/players/633d6842/Eden-Ben-Basat
+2012-2013,2013,Brest,Ligue 1,Florian Julien,FRA,FW,19,1993.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bce0a057/Florian-Julien
+2012-2013,2013,Brest,Ligue 1,Florian Lejeune,FRA,"DF,MF",21,1991.0,9.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6eaed4eb/Florian-Lejeune
+2012-2013,2013,Brest,Ligue 1,Florian Raspentino,FRA,"FW,MF",23,1989.0,16.1,4.0,,12.0,,,0.75,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/9448a3be/Florian-Raspentino
+2012-2013,2013,Brest,Ligue 1,Geoffrey Dernis,FRA,"FW,MF",31,1980.0,8.9,1.0,,5.0,,,0.56,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a50eab9/Geoffrey-Dernis
+2012-2013,2013,Brest,Ligue 1,Grégory Lorenzi,FRA,DF,28,1983.0,10.0,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/29e1675d/Gregory-Lorenzi
+2012-2013,2013,Brest,Ligue 1,Ismaël Traoré,CIV,DF,25,1986.0,13.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b666421b/Ismael-Traore
+2012-2013,2013,Brest,Ligue 1,Jhon Culma,COL,MF,31,1981.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2017dbe/Jhon-Culma
+2012-2013,2013,Brest,Ligue 1,Joan Hartock,FRA,GK,25,1987.0,1.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9424c1d/Joan-Hartock
+2012-2013,2013,Brest,Ligue 1,Johan Martial,FRA,DF,21,1991.0,17.7,0.0,,3.0,,,0.17,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/33406eee/Johan-Martial
+2012-2013,2013,Brest,Ligue 1,Jonathan Ayité,TOG,FW,27,1985.0,11.1,2.0,,12.0,,,1.08,,0.08,,1.0,1.0,,,,,,,https://fbref.com/en/players/5e887d66/Jonathan-Ayite
+2012-2013,2013,Brest,Ligue 1,Kamel Chafni,MAR,MF,30,1982.0,24.5,2.0,,14.0,,,0.57,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e78de2d/Kamel-Chafni
+2012-2013,2013,Brest,Ligue 1,Larsen Touré,GUI,"FW,MF",28,1984.0,12.7,2.0,,6.0,,,0.47,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/db30e7db/Larsen-Toure
+2012-2013,2013,Brest,Ligue 1,Lionel Cappone,FRA,GK,33,1979.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c6c0c0d4/Lionel-Cappone
+2012-2013,2013,Brest,Ligue 1,Magaye Gueye,FRA,"FW,MF",22,1990.0,4.5,0.0,,1.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/82b85f5a/Magaye-Gueye
+2012-2013,2013,Brest,Ligue 1,Mario Lička,CZE,MF,30,1982.0,17.4,0.0,,8.0,,,0.46,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/32d77282/Mario-Licka
+2012-2013,2013,Brest,Ligue 1,Ousmane Coulibaly,MLI,DF,23,1989.0,12.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4661fcbc/Ousmane-Coulibaly
+2012-2013,2013,Brest,Ligue 1,Paul Baysse,FRA,DF,24,1988.0,18.0,2.0,,5.0,,,0.28,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/2515040a/Paul-Baysse
+2012-2013,2013,Brest,Ligue 1,Richard Soumah,GUI,MF,25,1986.0,5.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/23135233/Richard-Soumah
+2012-2013,2013,Brest,Ligue 1,Timothée Dieng,FRA,"DF,MF",20,1992.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fabed0b8/Timothee-Dieng
+2012-2013,2013,Brest,Ligue 1,Tripy Makonda,FRA,DF,22,1990.0,6.1,0.0,,1.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0713cf26/Tripy-Makonda
+2012-2013,2013,Evian,Ligue 1,Aldo Angoula,FRA,DF,31,1981.0,18.7,1.0,,4.0,,,0.21,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/301a013a/Aldo-Angoula
+2012-2013,2013,Evian,Ligue 1,Ali M'Madi,COM,"FW,MF",22,1990.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b2d90df/Ali-MMadi
+2012-2013,2013,Evian,Ligue 1,Bertrand Laquait,FRA,GK,35,1977.0,27.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab05bd3c/Bertrand-Laquait
+2012-2013,2013,Evian,Ligue 1,Betão,BRA,DF,28,1983.0,16.0,1.0,,2.0,,,0.12,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f96e52eb/Betao
+2012-2013,2013,Evian,Ligue 1,Brice Dja Djédjé,CIV,"DF,MF",21,1990.0,25.9,1.0,,5.0,,,0.19,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/d8593687/Brice-Dja-Djedje
+2012-2013,2013,Evian,Ligue 1,Clarck N'Sikulu,COD,"FW,MF",20,1992.0,1.0,1.0,,1.0,,,0.96,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/26c68a5c/Clarck-NSikulu
+2012-2013,2013,Evian,Ligue 1,Cédric Barbosa,FRA,MF,36,1976.0,24.0,8.0,,26.0,,,1.08,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/21378be8/Cedric-Barbosa
+2012-2013,2013,Evian,Ligue 1,Cédric Cambon,FRA,"DF,MF",25,1986.0,16.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f4567db/Cedric-Cambon
+2012-2013,2013,Evian,Ligue 1,Cédric Mongongu,COD,DF,23,1989.0,17.1,0.0,,4.0,,,0.23,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/13f4ca73/Cedric-Mongongu
+2012-2013,2013,Evian,Ligue 1,Daniel Wass,DEN,"DF,MF",23,1989.0,33.1,2.0,,12.0,,,0.36,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/d83bbc54/Daniel-Wass
+2012-2013,2013,Evian,Ligue 1,David Jarolím,CZE,MF,33,1979.0,3.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4f3c32c8/David-Jarolim
+2012-2013,2013,Evian,Ligue 1,Diogo Campos Gomes,BRA,FW,21,1990.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d83848ed/Diogo-Campos-Gomes
+2012-2013,2013,Evian,Ligue 1,Djakaridja Koné,BFA,MF,26,1986.0,14.1,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/19b54bb6/Djakaridja-Kone
+2012-2013,2013,Evian,Ligue 1,Fabrice Ehret,FRA,"DF,MF",32,1979.0,9.4,1.0,,3.0,,,0.32,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f143b126/Fabrice-Ehret
+2012-2013,2013,Evian,Ligue 1,Guillaume Lacour,FRA,MF,31,1980.0,13.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/53660034/Guillaume-Lacour
+2012-2013,2013,Evian,Ligue 1,Iheb Mbarki,TUN,"DF,MF",20,1992.0,6.2,0.0,,1.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b8328c0/Iheb-Mbarki
+2012-2013,2013,Evian,Ligue 1,Johann Durand,FRA,GK,31,1981.0,1.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b1662e24/Johann-Durand
+2012-2013,2013,Evian,Ligue 1,Jonathan Mensah,GHA,DF,22,1990.0,5.3,0.0,,1.0,,,0.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8087e6cb/Jonathan-Mensah
+2012-2013,2013,Evian,Ligue 1,Kévin Bérigaud,FRA,FW,24,1988.0,26.6,4.0,,22.0,,,0.83,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/3250c6cd/Kevin-Berigaud
+2012-2013,2013,Evian,Ligue 1,Miloš Ninković,SRB,MF,27,1984.0,14.0,1.0,,5.0,,,0.36,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b89ba19/Milos-Ninkovic
+2012-2013,2013,Evian,Ligue 1,Mohammed Rabiu,GHA,MF,22,1989.0,21.7,2.0,,9.0,,,0.41,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4a9eb92/Mohammed-Rabiu
+2012-2013,2013,Evian,Ligue 1,Nadjib Baouia,ALG,FW,20,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ba0da7d/Nadjib-Baouia
+2012-2013,2013,Evian,Ligue 1,Olivier Sorlin,FRA,MF,33,1979.0,35.3,0.0,,1.0,,,0.03,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/935faf11/Olivier-Sorlin
+2012-2013,2013,Evian,Ligue 1,Saber Khalifa,TUN,FW,25,1986.0,22.3,13.0,,46.0,,,2.07,,0.26,,1.0,1.0,,,,,,,https://fbref.com/en/players/05174d9e/Saber-Khalifa
+2012-2013,2013,Evian,Ligue 1,Sidney Govou,FRA,"FW,MF",33,1979.0,6.5,0.0,,1.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/05428bc9/Sidney-Govou
+2012-2013,2013,Evian,Ligue 1,Stephan Andersen,DEN,GK,30,1981.0,8.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/314c2af0/Stephan-Andersen
+2012-2013,2013,Evian,Ligue 1,Yannick Sagbo,CIV,FW,24,1988.0,25.7,6.0,,24.0,,,0.93,,0.17,,2.0,2.0,,,,,,,https://fbref.com/en/players/8320d584/Yannick-Sagbo
+2012-2013,2013,Evian,Ligue 1,Youssef Adnane,FRA,FW,27,1985.0,8.0,2.0,,10.0,,,1.26,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/0cb152eb/Youssef-Adnane
+2012-2013,2013,Evian,Ligue 1,Zouheir Dhaouadi,TUN,"FW,MF",24,1988.0,2.6,1.0,,2.0,,,0.77,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/97a65bf5/Zouheir-Dhaouadi
+2012-2013,2013,Evian,Ligue 1,Éric Tié Bi,CIV,MF,22,1990.0,10.5,0.0,,1.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb4a5714/Eric-Tie-Bi
+2012-2013,2013,Lille,Ligue 1,Aurélien Chedjou,CMR,DF,27,1985.0,33.2,3.0,,9.0,,,0.27,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/80e4c841/Aurelien-Chedjou
+2012-2013,2013,Lille,Ligue 1,Barel Mouko,CGO,GK,33,1979.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c12c62d/Barel-Mouko
+2012-2013,2013,Lille,Ligue 1,Benoît Pedretti,FRA,MF,31,1980.0,15.7,2.0,,8.0,,,0.51,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1c8eff9/Benoit-Pedretti
+2012-2013,2013,Lille,Ligue 1,David Rozehnal,CZE,DF,32,1980.0,6.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f97753b7/David-Rozehnal
+2012-2013,2013,Lille,Ligue 1,Dimitri Payet,FRA,"FW,MF",25,1987.0,35.7,12.0,,66.0,,,1.85,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/58ae47b2/Dimitri-Payet
+2012-2013,2013,Lille,Ligue 1,Divock Origi,BEL,"FW,MF",17,1995.0,1.8,1.0,,1.0,,,0.56,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/43a166b4/Divock-Origi
+2012-2013,2013,Lille,Ligue 1,Djibril Sidibé,FRA,"DF,MF",20,1992.0,8.7,1.0,,3.0,,,0.34,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/4c5b714f/Djibril-Sidibe
+2012-2013,2013,Lille,Ligue 1,Florent Balmont,FRA,MF,32,1980.0,28.4,2.0,,10.0,,,0.35,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e7bfc23/Florent-Balmont
+2012-2013,2013,Lille,Ligue 1,Franck Béria,FRA,DF,29,1983.0,23.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4d64855/Franck-Beria
+2012-2013,2013,Lille,Ligue 1,Gianni Bruno,BEL,"FW,MF",20,1991.0,3.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f919f5a/Gianni-Bruno
+2012-2013,2013,Lille,Ligue 1,Idrissa Gana Gueye,SEN,MF,22,1989.0,21.7,0.0,,2.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/72c812f3/Idrissa-Gana-Gueye
+2012-2013,2013,Lille,Ligue 1,Laurent Bonnart,FRA,DF,32,1979.0,3.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbb6569e/Laurent-Bonnart
+2012-2013,2013,Lille,Ligue 1,Lucas Digne,FRA,"DF,MF",19,1993.0,31.2,2.0,,5.0,,,0.16,,0.2,,1.0,1.0,,,,,,,https://fbref.com/en/players/1b84dbe1/Lucas-Digne
+2012-2013,2013,Lille,Ligue 1,Marko Baša,MNE,DF,29,1982.0,33.3,5.0,,10.0,,,0.3,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f170b78c/Marko-Basa
+2012-2013,2013,Lille,Ligue 1,Marvin Martin,FRA,MF,24,1988.0,26.9,0.0,,7.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f4319ee8/Marvin-Martin
+2012-2013,2013,Lille,Ligue 1,Mathieu Debuchy,FRA,DF,27,1985.0,14.7,0.0,,1.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/92232aad/Mathieu-Debuchy
+2012-2013,2013,Lille,Ligue 1,Mickaël Landreau,FRA,GK,33,1979.0,15.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/12bf5523/Mickael-Landreau
+2012-2013,2013,Lille,Ligue 1,Nolan Roux,FRA,"FW,MF",24,1988.0,21.0,8.0,,32.0,,,1.52,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/3071a619/Nolan-Roux
+2012-2013,2013,Lille,Ligue 1,Rio Mavuba,FRA,MF,28,1984.0,17.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/48c16bf5/Rio-Mavuba
+2012-2013,2013,Lille,Ligue 1,Ronny Rodelin,FRA,"FW,MF",22,1989.0,17.2,3.0,,15.0,,,0.87,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f8c7aa9/Ronny-Rodelin
+2012-2013,2013,Lille,Ligue 1,Ryan Mendes,CPV,"FW,MF",22,1990.0,3.6,2.0,,5.0,,,1.37,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/ba6e01ab/Ryan-Mendes
+2012-2013,2013,Lille,Ligue 1,Salomon Kalou,CIV,"FW,MF",26,1985.0,24.4,14.0,,45.0,,,1.85,,0.29,,1.0,2.0,,,,,,,https://fbref.com/en/players/2042d931/Salomon-Kalou
+2012-2013,2013,Lille,Ligue 1,Steeve Elana,GUI,GK,32,1980.0,20.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/57c09a1b/Steeve-Elana
+2012-2013,2013,Lille,Ligue 1,Túlio de Melo,BRA,FW,27,1985.0,7.5,1.0,,9.0,,,1.19,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/a2a9ab91/Tulio-de-Melo
+2012-2013,2013,Lille,Ligue 1,Viktor Klonaridis,BEL,"FW,MF",20,1992.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dab0da1c/Viktor-Klonaridis
+2012-2013,2013,Lorient,Ligue 1,Alain Traoré,BFA,"FW,MF",23,1988.0,12.3,6.0,,23.0,,,1.87,,0.26,,0.0,1.0,,,,,,,https://fbref.com/en/players/8c7ae73d/Alain-Traore
+2012-2013,2013,Lorient,Ligue 1,Alaixys Romao,TOG,"DF,MF",28,1984.0,17.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0aa874f4/Alaixys-Romao
+2012-2013,2013,Lorient,Ligue 1,Arnaud Le Lan,FRA,DF,34,1978.0,9.5,1.0,,1.0,,,0.11,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/d93d51c4/Arnaud-Le-Lan
+2012-2013,2013,Lorient,Ligue 1,Arnold Mvuemba,COD,"FW,MF",27,1985.0,4.0,1.0,,2.0,,,0.5,,0.0,,1.0,1.0,,,,,,,https://fbref.com/en/players/50fd977e/Arnold-Mvuemba
+2012-2013,2013,Lorient,Ligue 1,Benjamin Corgnet,FRA,MF,25,1987.0,22.6,5.0,,24.0,,,1.06,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfd8dde3/Benjamin-Corgnet
+2012-2013,2013,Lorient,Ligue 1,Benjamin Lecomte,FRA,GK,21,1991.0,4.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2fa2a875/Benjamin-Lecomte
+2012-2013,2013,Lorient,Ligue 1,Bruno Ecuele Manga,GAB,DF,24,1988.0,16.5,0.0,,2.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/72a0fb65/Bruno-Ecuele-Manga
+2012-2013,2013,Lorient,Ligue 1,Enzo Reale,FRA,MF,20,1991.0,11.6,1.0,,4.0,,,0.34,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/03afb275/Enzo-Reale
+2012-2013,2013,Lorient,Ligue 1,Fabien Audard,FRA,GK,34,1978.0,33.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9bb204e5/Fabien-Audard
+2012-2013,2013,Lorient,Ligue 1,Fabien Robert,FRA,"FW,MF",23,1989.0,2.2,1.0,,3.0,,,1.37,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/34689a0c/Fabien-Robert
+2012-2013,2013,Lorient,Ligue 1,Gilles Sunu,TOG,"FW,MF",21,1991.0,4.7,3.0,,7.0,,,1.49,,0.43,,0.0,0.0,,,,,,,https://fbref.com/en/players/beff5d14/Gilles-Sunu
+2012-2013,2013,Lorient,Ligue 1,Grégory Bourillon,FRA,"DF,MF",28,1984.0,22.1,2.0,,6.0,,,0.27,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/0e59a941/Gregory-Bourillon
+2012-2013,2013,Lorient,Ligue 1,Innocent Emeghara,SUI,FW,23,1989.0,0.0,0.0,,1.0,,,22.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/692a8d3b/Innocent-Emeghara
+2012-2013,2013,Lorient,Ligue 1,Julien Quercia,FRA,"FW,MF",25,1986.0,3.3,1.0,,4.0,,,1.23,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ab6b24e/Julien-Quercia
+2012-2013,2013,Lorient,Ligue 1,Jérémie Aliadière,FRA,"FW,MF",29,1983.0,29.4,15.0,,56.0,,,1.9,,0.23,,2.0,2.0,,,,,,,https://fbref.com/en/players/68ef3d96/Jeremie-Aliadiere
+2012-2013,2013,Lorient,Ligue 1,Kévin Monnet-Paquet,FRA,"FW,MF",23,1988.0,29.0,6.0,,28.0,,,0.96,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/4a57580c/Kevin-Monnet-Paquet
+2012-2013,2013,Lorient,Ligue 1,Lamine Gassama,SEN,DF,22,1989.0,15.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2361ce33/Lamine-Gassama
+2012-2013,2013,Lorient,Ligue 1,Lamine Koné,CIV,DF,23,1989.0,29.8,3.0,,10.0,,,0.34,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/a46472d0/Lamine-Kone
+2012-2013,2013,Lorient,Ligue 1,Lucas Mareque,ARG,DF,29,1983.0,8.6,1.0,,2.0,,,0.23,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/942e2e68/Lucas-Mareque
+2012-2013,2013,Lorient,Ligue 1,Ludovic Giuly,FRA,"FW,MF",36,1976.0,6.5,1.0,,3.0,,,0.46,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/028d362d/Ludovic-Giuly
+2012-2013,2013,Lorient,Ligue 1,Mario Lemina,GAB,"DF,MF",18,1993.0,5.6,0.0,,1.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b471f99/Mario-Lemina
+2012-2013,2013,Lorient,Ligue 1,Mathias Autret,FRA,MF,21,1991.0,6.3,0.0,,1.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7dfbba27/Mathias-Autret
+2012-2013,2013,Lorient,Ligue 1,Mathieu Coutadeur,FRA,MF,26,1986.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef8ae23b/Mathieu-Coutadeur
+2012-2013,2013,Lorient,Ligue 1,Maxime Baca,FRA,DF,29,1983.0,21.7,0.0,,3.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3d82351b/Maxime-Baca
+2012-2013,2013,Lorient,Ligue 1,Maxime Barthelmé,FRA,"FW,MF",23,1988.0,29.8,2.0,,8.0,,,0.27,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b8b52d3/Maxime-Barthelme
+2012-2013,2013,Lorient,Ligue 1,Mohammed Abu,GHA,"FW,MF",20,1991.0,5.8,0.0,,2.0,,,0.34,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1f17b17/Mohammed-Abu
+2012-2013,2013,Lorient,Ligue 1,Pedrinho,POR,DF,27,1985.0,7.6,1.0,,2.0,,,0.26,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/fe11bf8f/Pedrinho
+2012-2013,2013,Lorient,Ligue 1,Rémi Mulumba,COD,MF,19,1992.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/05099e0e/Remi-Mulumba
+2012-2013,2013,Lorient,Ligue 1,Wesley Lautoa,NCL,"DF,MF",24,1987.0,24.6,2.0,,4.0,,,0.16,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6e5b5a45/Wesley-Lautoa
+2012-2013,2013,Lorient,Ligue 1,Yann Jouffre,FRA,MF,28,1984.0,27.9,4.0,,28.0,,,1.0,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d66c10d/Yann-Jouffre
+2012-2013,2013,Lyon,Ligue 1,Alassane Pléa,FRA,"FW,MF",19,1993.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/bc6bd723/Alassane-Plea
+2012-2013,2013,Lyon,Ligue 1,Alexandre Lacazette,FRA,FW,21,1991.0,25.3,3.0,,13.0,,,0.51,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/9dbb75ca/Alexandre-Lacazette
+2012-2013,2013,Lyon,Ligue 1,Aly Cissokho,FRA,DF,24,1987.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/83a2bb30/Aly-Cissokho
+2012-2013,2013,Lyon,Ligue 1,Anthony Lopes,POR,GK,21,1990.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f00de885/Anthony-Lopes
+2012-2013,2013,Lyon,Ligue 1,Anthony Martial,FRA,"FW,MF",16,1995.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8b788c01/Anthony-Martial
+2012-2013,2013,Lyon,Ligue 1,Anthony Réveillère,FRA,DF,32,1979.0,25.8,1.0,,2.0,,,0.08,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/8ad24039/Anthony-Reveillere
+2012-2013,2013,Lyon,Ligue 1,Arnold Mvuemba,COD,"FW,MF",27,1985.0,6.7,1.0,,2.0,,,0.3,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/50fd977e/Arnold-Mvuemba
+2012-2013,2013,Lyon,Ligue 1,Bafétimbi Gomis,FRA,FW,26,1985.0,28.8,16.0,,46.0,,,1.59,,0.26,,4.0,5.0,,,,,,,https://fbref.com/en/players/3d6686f9/Bafetimbi-Gomis
+2012-2013,2013,Lyon,Ligue 1,Bakary Koné,BFA,DF,24,1988.0,14.0,1.0,,2.0,,,0.14,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/1f713024/Bakary-Kone
+2012-2013,2013,Lyon,Ligue 1,Clinton N'Jie,CMR,"FW,MF",18,1993.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/77f278a0/Clinton-NJie
+2012-2013,2013,Lyon,Ligue 1,Clément Grenier,FRA,MF,21,1991.0,20.0,7.0,,24.0,,,1.2,,0.25,,1.0,1.0,,,,,,,https://fbref.com/en/players/8b298f56/Clement-Grenier
+2012-2013,2013,Lyon,Ligue 1,Cris,BRA,DF,35,1977.0,1.9,0.0,,1.0,,,0.52,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/823a6cc9/Cris
+2012-2013,2013,Lyon,Ligue 1,Dejan Lovren,CRO,DF,23,1989.0,17.3,1.0,,3.0,,,0.17,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/1a2935f6/Dejan-Lovren
+2012-2013,2013,Lyon,Ligue 1,Fabián Monzón,ARG,DF,25,1987.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ef115d48/Fabian-Monzon
+2012-2013,2013,Lyon,Ligue 1,Farès Bahlouli,FRA,MF,17,1995.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/776972d5/Fares-Bahlouli
+2012-2013,2013,Lyon,Ligue 1,Gueïda Fofana,FRA,"DF,MF",21,1991.0,18.9,2.0,,4.0,,,0.21,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/e543ad89/Gueida-Fofana
+2012-2013,2013,Lyon,Ligue 1,Hugo Lloris,FRA,GK,25,1986.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f62b6ee/Hugo-Lloris
+2012-2013,2013,Lyon,Ligue 1,Jimmy Briand,FRA,"FW,MF",26,1985.0,8.0,1.0,,3.0,,,0.37,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/f83c8d6c/Jimmy-Briand
+2012-2013,2013,Lyon,Ligue 1,Jordan Ferri,FRA,MF,20,1992.0,1.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/375622c5/Jordan-Ferri
+2012-2013,2013,Lyon,Ligue 1,Jérémy Pied,FRA,"DF,FW",23,1989.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a634b9d2/Jeremy-Pied
+2012-2013,2013,Lyon,Ligue 1,Lisandro López,ARG,"FW,MF",29,1983.0,25.1,11.0,,36.0,,,1.43,,0.22,,3.0,4.0,,,,,,,https://fbref.com/en/players/bc55bb5a/Lisandro-Lopez
+2012-2013,2013,Lyon,Ligue 1,Maxime Gonalons,FRA,MF,23,1989.0,34.8,3.0,,8.0,,,0.23,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/b8c1de25/Maxime-Gonalons
+2012-2013,2013,Lyon,Ligue 1,Michel Bastos,BRA,"DF,MF",28,1983.0,8.1,5.0,,12.0,,,1.49,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/014a3e8c/Michel-Bastos
+2012-2013,2013,Lyon,Ligue 1,Milan Biševac,SRB,DF,28,1983.0,28.6,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a51728e3/Milan-Bisevac
+2012-2013,2013,Lyon,Ligue 1,Mouhamadou Dabo,FRA,DF,25,1986.0,28.6,0.0,,2.0,,,0.07,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/78853b7b/Mouhamadou-Dabo
+2012-2013,2013,Lyon,Ligue 1,Rachid Ghezzal,ALG,"FW,MF",20,1992.0,9.2,1.0,,5.0,,,0.54,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc3a9a0d/Rachid-Ghezzal
+2012-2013,2013,Lyon,Ligue 1,Rémy Vercoutre,FRA,GK,32,1980.0,31.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d0900d4/Remy-Vercoutre
+2012-2013,2013,Lyon,Ligue 1,Samuel Umtiti,FRA,DF,18,1993.0,25.1,1.0,,4.0,,,0.16,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/3eed9821/Samuel-Umtiti
+2012-2013,2013,Lyon,Ligue 1,Steed Malbranque,FRA,MF,32,1980.0,27.6,2.0,,12.0,,,0.43,,0.08,,1.0,1.0,,,,,,,https://fbref.com/en/players/e3df61bc/Steed-Malbranque
+2012-2013,2013,Lyon,Ligue 1,Yassine Benzia,ALG,"FW,MF",17,1994.0,3.7,0.0,,3.0,,,0.81,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6fbde63a/Yassine-Benzia
+2012-2013,2013,Lyon,Ligue 1,Yoann Gourcuff,FRA,MF,26,1986.0,13.5,3.0,,15.0,,,1.11,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/3acddfdd/Yoann-Gourcuff
+2012-2013,2013,Marseille,Ligue 1,Alaixys Romao,TOG,"DF,MF",28,1984.0,14.8,0.0,,2.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0aa874f4/Alaixys-Romao
+2012-2013,2013,Marseille,Ligue 1,André Ayew,GHA,"FW,MF",22,1989.0,34.5,9.0,,44.0,,,1.28,,0.18,,1.0,2.0,,,,,,,https://fbref.com/en/players/5dbefa9d/Andre-Ayew
+2012-2013,2013,Marseille,Ligue 1,André-Pierre Gignac,FRA,"FW,MF",26,1985.0,27.0,13.0,,57.0,,,2.11,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/585e1b85/Andre-Pierre-Gignac
+2012-2013,2013,Marseille,Ligue 1,Benoît Cheyrou,FRA,MF,31,1981.0,23.4,2.0,,10.0,,,0.43,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/683e9dbc/Benoit-Cheyrou
+2012-2013,2013,Marseille,Ligue 1,Billel Omrani,ALG,FW,19,1993.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3060f38c/Billel-Omrani
+2012-2013,2013,Marseille,Ligue 1,Charles Kaboré,BFA,"DF,MF",24,1988.0,15.6,0.0,,4.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2c29554/Charles-Kabore
+2012-2013,2013,Marseille,Ligue 1,César Azpilicueta,ESP,"DF,MF",22,1989.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/53cad200/Cesar-Azpilicueta
+2012-2013,2013,Marseille,Ligue 1,Fabrice Apruzesse,FRA,FW,27,1985.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/741f3653/Fabrice-Apruzesse
+2012-2013,2013,Marseille,Ligue 1,Florian Raspentino,FRA,"FW,MF",23,1989.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9448a3be/Florian-Raspentino
+2012-2013,2013,Marseille,Ligue 1,Foued Kadir,ALG,MF,28,1983.0,4.9,0.0,,2.0,,,0.41,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0136606c/Foued-Kadir
+2012-2013,2013,Marseille,Ligue 1,Joey Barton,ENG,MF,29,1982.0,18.9,0.0,,4.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/93bfa675/Joey-Barton
+2012-2013,2013,Marseille,Ligue 1,Jordan Ayew,GHA,"FW,MF",20,1991.0,22.0,7.0,,23.0,,,1.05,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/da052c14/Jordan-Ayew
+2012-2013,2013,Marseille,Ligue 1,Jérémy Morel,MAD,DF,28,1984.0,35.6,1.0,,5.0,,,0.14,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/e97150c0/Jeremy-Morel
+2012-2013,2013,Marseille,Ligue 1,Kassim Abdallah,COM,DF,25,1987.0,9.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ae490cc/Kassim-Abdallah
+2012-2013,2013,Marseille,Ligue 1,Loïc Rémy,FRA,FW,25,1987.0,4.7,1.0,,5.0,,,1.07,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c2da10f/Loic-Remy
+2012-2013,2013,Marseille,Ligue 1,Lucas Mendes,BRA,DF,22,1990.0,22.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5169f27f/Lucas-Mendes
+2012-2013,2013,Marseille,Ligue 1,Mathieu Valbuena,FRA,"FW,MF",27,1984.0,34.8,3.0,,22.0,,,0.63,,0.14,,0.0,1.0,,,,,,,https://fbref.com/en/players/7a4cea18/Mathieu-Valbuena
+2012-2013,2013,Marseille,Ligue 1,Modou Sougou,SEN,"FW,MF",27,1984.0,4.6,0.0,,4.0,,,0.88,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9f595113/Modou-Sougou
+2012-2013,2013,Marseille,Ligue 1,Morgan Amalfitano,FRA,MF,27,1985.0,18.2,1.0,,10.0,,,0.55,,0.1,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab914649/Morgan-Amalfitano
+2012-2013,2013,Marseille,Ligue 1,Nicolas Nkoulou,CMR,DF,22,1990.0,37.8,1.0,,1.0,,,0.03,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/93cf32a8/Nicolas-Nkoulou
+2012-2013,2013,Marseille,Ligue 1,Rafidine Abdullah,COM,MF,18,1994.0,5.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/4d9ee090/Rafidine-Abdullah
+2012-2013,2013,Marseille,Ligue 1,Rod Fanni,FRA,DF,30,1981.0,32.5,2.0,,4.0,,,0.12,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/28c4631c/Rod-Fanni
+2012-2013,2013,Marseille,Ligue 1,Souleymane Diawara,SEN,DF,33,1978.0,8.4,1.0,,2.0,,,0.24,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/c1de9074/Souleymane-Diawara
+2012-2013,2013,Marseille,Ligue 1,Steve Mandanda,FRA,GK,27,1985.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1d2d5cc8/Steve-Mandanda
+2012-2013,2013,Marseille,Ligue 1,Stéphane Mbia,CMR,"DF,MF",26,1986.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c39d9657/Stephane-Mbia
+2012-2013,2013,Montpellier,Ligue 1,Abdelhamid El Kaoutari,MAR,DF,22,1990.0,22.6,0.0,,3.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/494a3a41/Abdelhamid-El-Kaoutari
+2012-2013,2013,Montpellier,Ligue 1,Anthony Mounier,FRA,"FW,MF",24,1987.0,14.4,2.0,,9.0,,,0.62,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/d9255c9a/Anthony-Mounier
+2012-2013,2013,Montpellier,Ligue 1,Benjamin Stambouli,FRA,"DF,MF",21,1990.0,18.7,1.0,,1.0,,,0.05,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5939baa2/Benjamin-Stambouli
+2012-2013,2013,Montpellier,Ligue 1,Bryan Dabo,BFA,MF,20,1992.0,9.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c53083ad/Bryan-Dabo
+2012-2013,2013,Montpellier,Ligue 1,Cyril Jeunechamp,FRA,"DF,MF",36,1975.0,5.0,0.0,,1.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0738014e/Cyril-Jeunechamp
+2012-2013,2013,Montpellier,Ligue 1,Daniel Congré,FRA,DF,27,1985.0,35.3,1.0,,3.0,,,0.08,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f5b4635/Daniel-Congre
+2012-2013,2013,Montpellier,Ligue 1,Emanuel Herrera,ARG,FW,25,1987.0,19.0,6.0,,24.0,,,1.26,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9436015/Emanuel-Herrera
+2012-2013,2013,Montpellier,Ligue 1,Garry Bocaly,FRA,DF,24,1988.0,6.3,0.0,,1.0,,,0.16,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d627659/Garry-Bocaly
+2012-2013,2013,Montpellier,Ligue 1,Gaëtan Charbonnier,FRA,"FW,MF",23,1988.0,10.9,4.0,,16.0,,,1.47,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/18ebca4b/Gaetan-Charbonnier
+2012-2013,2013,Montpellier,Ligue 1,Geoffrey Jourdren,FRA,GK,26,1986.0,32.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/aaa7b6bf/Geoffrey-Jourdren
+2012-2013,2013,Montpellier,Ligue 1,Henri Bedimo,CMR,DF,28,1984.0,29.9,0.0,,4.0,,,0.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d57f1c1/Henri-Bedimo
+2012-2013,2013,Montpellier,Ligue 1,Jamel Saihi,TUN,MF,25,1987.0,8.7,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b29dd71/Jamel-Saihi
+2012-2013,2013,Montpellier,Ligue 1,John Utaka,NGA,"FW,MF",30,1982.0,23.9,6.0,,25.0,,,1.05,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/8f0d78f4/John-Utaka
+2012-2013,2013,Montpellier,Ligue 1,Jonas Martin,FRA,"DF,MF",22,1990.0,5.7,0.0,,3.0,,,0.52,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/468fdbad/Jonas-Martin
+2012-2013,2013,Montpellier,Ligue 1,Jonathan Ligali,FRA,GK,21,1991.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c69a3268/Jonathan-Ligali
+2012-2013,2013,Montpellier,Ligue 1,Jonathan Tinhan,BEN,"FW,MF",23,1989.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/871fc5f8/Jonathan-Tinhan
+2012-2013,2013,Montpellier,Ligue 1,Joris Marveaux,MTQ,MF,29,1982.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/df8795f4/Joris-Marveaux
+2012-2013,2013,Montpellier,Ligue 1,Karim Aït-Fana,MAR,"FW,MF",23,1989.0,3.1,0.0,,3.0,,,0.95,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e4f090b8/Karim-Ait-Fana
+2012-2013,2013,Montpellier,Ligue 1,Laurent Pionnier,FRA,GK,30,1982.0,4.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/05856228/Laurent-Pionnier
+2012-2013,2013,Montpellier,Ligue 1,Mapou Yanga-Mbiwa,FRA,DF,23,1989.0,16.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/20573d10/Mapou-Yanga-Mbiwa
+2012-2013,2013,Montpellier,Ligue 1,Marco Estrada,CHI,"DF,MF",29,1983.0,20.7,4.0,,17.0,,,0.82,,0.24,,0.0,0.0,,,,,,,https://fbref.com/en/players/ac6d2ffd/Marco-Estrada
+2012-2013,2013,Montpellier,Ligue 1,Mathieu Deplagne,FRA,DF,20,1991.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ff16ecad/Mathieu-Deplagne
+2012-2013,2013,Montpellier,Ligue 1,Romain Pitau,FRA,MF,34,1977.0,8.5,0.0,,1.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8a45ccf1/Romain-Pitau
+2012-2013,2013,Montpellier,Ligue 1,Rémy Cabella,FRA,"FW,MF",22,1990.0,25.3,7.0,,27.0,,,1.07,,0.26,,0.0,0.0,,,,,,,https://fbref.com/en/players/148e136f/Remy-Cabella
+2012-2013,2013,Montpellier,Ligue 1,Souleymane Camara,SEN,FW,29,1982.0,28.6,10.0,,33.0,,,1.15,,0.27,,1.0,1.0,,,,,,,https://fbref.com/en/players/c58270f8/Souleymane-Camara
+2012-2013,2013,Montpellier,Ligue 1,Teddy Mézague,FRA,DF,22,1990.0,5.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e0760140/Teddy-Mezague
+2012-2013,2013,Montpellier,Ligue 1,Vitorino Hilton,BRA,DF,34,1977.0,29.7,1.0,,3.0,,,0.1,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c4bbea9f/Vitorino-Hilton
+2012-2013,2013,Montpellier,Ligue 1,Younès Belhanda,MAR,"FW,MF",22,1990.0,26.8,10.0,,26.0,,,0.97,,0.31,,2.0,3.0,,,,,,,https://fbref.com/en/players/e204ec12/Younes-Belhanda
+2012-2013,2013,Nancy,Ligue 1,André Luiz,BRA,DF,32,1980.0,17.5,2.0,,5.0,,,0.29,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/1cebf8fa/Andre-Luiz
+2012-2013,2013,Nancy,Ligue 1,Benjamin Moukandjo,CMR,"FW,MF",23,1988.0,24.8,5.0,,22.0,,,0.89,,0.18,,1.0,1.0,,,,,,,https://fbref.com/en/players/e0312377/Benjamin-Moukandjo
+2012-2013,2013,Nancy,Ligue 1,Damien Gregorini,FRA,GK,33,1979.0,23.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1edb2e8f/Damien-Gregorini
+2012-2013,2013,Nancy,Ligue 1,Djamel Bakar,COM,"FW,MF",23,1989.0,30.9,5.0,,28.0,,,0.91,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c2a312a/Djamel-Bakar
+2012-2013,2013,Nancy,Ligue 1,Florent Zitte,FRA,FW,19,1993.0,4.7,1.0,,3.0,,,0.64,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/3800cc0d/Florent-Zitte
+2012-2013,2013,Nancy,Ligue 1,Fouad Rachid,COM,MF,20,1991.0,0.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d886ca8/Fouad-Rachid
+2012-2013,2013,Nancy,Ligue 1,Guy N'dy Assembé,CMR,GK,26,1986.0,15.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/b41e280e/Guy-Ndy-Assembe
+2012-2013,2013,Nancy,Ligue 1,Hélder Maurílio,BRA,"DF,MF",24,1988.0,3.5,0.0,,1.0,,,0.28,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cf687463/Helder-Maurilio
+2012-2013,2013,Nancy,Ligue 1,Ibrahim Amadou,FRA,"DF,MF",19,1993.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9260926b/Ibrahim-Amadou
+2012-2013,2013,Nancy,Ligue 1,Jean-Landry Bassilekin,CMR,FW,20,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6ef10bd/Jean-Landry-Bassilekin
+2012-2013,2013,Nancy,Ligue 1,Jean-Michel Joachim,FRA,FW,20,1992.0,0.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e119a271/Jean-Michel-Joachim
+2012-2013,2013,Nancy,Ligue 1,Jeff Louis,HAI,MF,19,1992.0,4.2,0.0,,6.0,,,1.44,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/4ee7e082/Jeff-Louis
+2012-2013,2013,Nancy,Ligue 1,Jordan Lotiès,FRA,DF,27,1984.0,22.2,2.0,,11.0,,,0.5,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/64864d05/Jordan-Loties
+2012-2013,2013,Nancy,Ligue 1,Joël Sami,COD,DF,27,1984.0,24.8,0.0,,3.0,,,0.12,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/62ec9d5e/Joel-Sami
+2012-2013,2013,Nancy,Ligue 1,Julian Jeanvier,GUI,DF,20,1992.0,4.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5cb215fc/Julian-Jeanvier
+2012-2013,2013,Nancy,Ligue 1,Karim Coulibaly,FRA,MF,19,1993.0,2.5,0.0,,3.0,,,1.19,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9761a8c3/Karim-Coulibaly
+2012-2013,2013,Nancy,Ligue 1,Lossémy Karaboué,CIV,MF,24,1988.0,34.7,2.0,,19.0,,,0.55,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/eacab42f/Lossemy-Karaboue
+2012-2013,2013,Nancy,Ligue 1,Massadio Haïdara,MLI,"DF,MF",19,1992.0,16.1,0.0,,4.0,,,0.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5167c97e/Massadio-Haidara
+2012-2013,2013,Nancy,Ligue 1,Paul Alo'o,CMR,FW,28,1983.0,13.7,3.0,,18.0,,,1.31,,0.17,,0.0,1.0,,,,,,,https://fbref.com/en/players/5b37963b/Paul-Aloo
+2012-2013,2013,Nancy,Ligue 1,Romain Grange,FRA,"FW,MF",24,1988.0,10.4,2.0,,14.0,,,1.35,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/d054e5f8/Romain-Grange
+2012-2013,2013,Nancy,Ligue 1,Salif Sané,SEN,"DF,MF",21,1990.0,34.0,3.0,,8.0,,,0.24,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/791abba1/Salif-Sane
+2012-2013,2013,Nancy,Ligue 1,Simon Zenke,NGA,"FW,MF",23,1988.0,4.6,1.0,,2.0,,,0.43,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9eb8b2fc/Simon-Zenke
+2012-2013,2013,Nancy,Ligue 1,Sébastien Puygrenier,FRA,DF,30,1982.0,36.0,7.0,,16.0,,,0.44,,0.44,,0.0,0.0,,,,,,,https://fbref.com/en/players/13b1fd46/Sebastien-Puygrenier
+2012-2013,2013,Nancy,Ligue 1,Thomas Ayasse,FRA,MF,25,1987.0,13.0,2.0,,4.0,,,0.31,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/aca9ef32/Thomas-Ayasse
+2012-2013,2013,Nancy,Ligue 1,Thomas Mangani,FRA,MF,25,1987.0,28.3,0.0,,5.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c801616a/Thomas-Mangani
+2012-2013,2013,Nancy,Ligue 1,Vincent Muratori,FRA,DF,24,1987.0,13.2,0.0,,1.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/66673812/Vincent-Muratori
+2012-2013,2013,Nancy,Ligue 1,Yassine Jebbour,MAR,"DF,MF",20,1991.0,17.0,0.0,,1.0,,,0.06,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb398a20/Yassine-Jebbour
+2012-2013,2013,Nancy,Ligue 1,Yohan Mollo,FRA,"DF,FW",23,1989.0,12.9,3.0,,10.0,,,0.77,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/74950bcc/Yohan-Mollo
+2012-2013,2013,Nancy,Ligue 1,Ziri Hammar,ALG,MF,20,1992.0,3.6,0.0,,3.0,,,0.83,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/aa3a4a8c/Ziri-Hammar
+2012-2013,2013,Nice,Ligue 1,Abraham Gneki Guié,CIV,"FW,MF",26,1986.0,1.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/339b08d5/Abraham-Gneki-Guie
+2012-2013,2013,Nice,Ligue 1,Albert Rafetraniaina,MAD,"DF,MF",15,1996.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/40726d19/Albert-Rafetraniaina
+2012-2013,2013,Nice,Ligue 1,Alexy Bosetti,FRA,FW,19,1993.0,7.5,0.0,,4.0,,,0.53,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/48d960c3/Alexy-Bosetti
+2012-2013,2013,Nice,Ligue 1,Camel Meriem,FRA,MF,32,1979.0,12.9,3.0,,9.0,,,0.7,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/ebef883d/Camel-Meriem
+2012-2013,2013,Nice,Ligue 1,Darío Cvitanich,ARG,FW,28,1984.0,25.8,19.0,,46.0,,,1.78,,0.3,,5.0,6.0,,,,,,,https://fbref.com/en/players/06a4bf18/Dario-Cvitanich
+2012-2013,2013,Nice,Ligue 1,David Ospina,COL,GK,23,1988.0,25.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/82b1198a/David-Ospina
+2012-2013,2013,Nice,Ligue 1,Diacko Fofana,FRA,DF,18,1994.0,1.2,0.0,,1.0,,,0.87,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ad751c3/Diacko-Fofana
+2012-2013,2013,Nice,Ligue 1,Didier Digard,FRA,MF,26,1986.0,34.4,2.0,,11.0,,,0.32,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/557f1466/Didier-Digard
+2012-2013,2013,Nice,Ligue 1,Fabien Dao Castellana,FRA,MF,19,1993.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/30bbac2e/Fabien-Dao-Castellana
+2012-2013,2013,Nice,Ligue 1,Fabián Monzón,ARG,DF,25,1987.0,0.9,0.0,,0.0,,,0.0,,,,0.0,1.0,,,,,,,https://fbref.com/en/players/ef115d48/Fabian-Monzon
+2012-2013,2013,Nice,Ligue 1,Fabrice Abriel,FRA,MF,33,1979.0,19.9,1.0,,6.0,,,0.3,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/94ae30a8/Fabrice-Abriel
+2012-2013,2013,Nice,Ligue 1,Franck Dja Djédjé,CIV,"FW,MF",26,1986.0,2.2,0.0,,2.0,,,0.91,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/59feef54/Franck-Dja-Djedje
+2012-2013,2013,Nice,Ligue 1,Grégoire Puel,FRA,"DF,MF",20,1992.0,7.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/72394298/Gregoire-Puel
+2012-2013,2013,Nice,Ligue 1,Joris Delle,FRA,GK,22,1990.0,12.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/6883779a/Joris-Delle
+2012-2013,2013,Nice,Ligue 1,Jérémy Pied,FRA,"DF,FW",23,1989.0,17.1,0.0,,5.0,,,0.29,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a634b9d2/Jeremy-Pied
+2012-2013,2013,Nice,Ligue 1,Kafoumba Coulibaly,CIV,MF,26,1985.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/62317599/Kafoumba-Coulibaly
+2012-2013,2013,Nice,Ligue 1,Kévin Anin,FRA,MF,26,1986.0,10.1,1.0,,2.0,,,0.2,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b040de4/Kevin-Anin
+2012-2013,2013,Nice,Ligue 1,Kévin Diaz,FRA,MF,23,1988.0,4.6,0.0,,1.0,,,0.22,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/847658ef/Kevin-Diaz
+2012-2013,2013,Nice,Ligue 1,Kévin Gomis,GNB,DF,23,1989.0,11.6,0.0,,1.0,,,0.09,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d6cec71a/Kevin-Gomis
+2012-2013,2013,Nice,Ligue 1,Lloyd Palun,GAB,"DF,MF",23,1988.0,10.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c7afa124/Lloyd-Palun
+2012-2013,2013,Nice,Ligue 1,Lucas Rougeaux,FRA,DF,18,1994.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/26b0d610/Lucas-Rougeaux
+2012-2013,2013,Nice,Ligue 1,Luigi Bruins,NED,"FW,MF",25,1987.0,5.1,1.0,,3.0,,,0.59,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/c8456169/Luigi-Bruins
+2012-2013,2013,Nice,Ligue 1,Mahamane Traoré,MLI,MF,23,1988.0,22.5,3.0,,8.0,,,0.36,,0.38,,0.0,0.0,,,,,,,https://fbref.com/en/players/da5a5a29/Mahamane-Traore
+2012-2013,2013,Nice,Ligue 1,Neal Maupay,FRA,"FW,MF",15,1996.0,5.1,3.0,,6.0,,,1.18,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/4bcf39f6/Neal-Maupay
+2012-2013,2013,Nice,Ligue 1,Nemanja Pejčinović,SRB,DF,24,1987.0,28.3,3.0,,10.0,,,0.35,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/dabec4c3/Nemanja-Pejcinovic
+2012-2013,2013,Nice,Ligue 1,Renato Civelli,ARG,DF,28,1983.0,34.0,5.0,,18.0,,,0.53,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/71bc7742/Renato-Civelli
+2012-2013,2013,Nice,Ligue 1,Romain Genevois,HAI,DF,24,1987.0,22.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1040e783/Romain-Genevois
+2012-2013,2013,Nice,Ligue 1,Stéphane Bahoken,CMR,FW,20,1992.0,3.1,2.0,,4.0,,,1.31,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/5046b7d4/Stephane-Bahoken
+2012-2013,2013,Nice,Ligue 1,Timothée Kolodziejczak,FRA,DF,20,1991.0,37.0,0.0,,4.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/ab096c6f/Timothee-Kolodziejczak
+2012-2013,2013,Nice,Ligue 1,Valentin Eysseric,FRA,"FW,MF",20,1992.0,21.0,5.0,,22.0,,,1.05,,0.18,,1.0,1.0,,,,,,,https://fbref.com/en/players/ae82fa48/Valentin-Eysseric
+2012-2013,2013,Nice,Ligue 1,Xavier Pentecôte,FRA,FW,25,1986.0,0.6,0.0,,2.0,,,3.33,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/56cbdc98/Xavier-Pentecote
+2012-2013,2013,Nice,Ligue 1,Éric Bauthéac,FRA,"FW,MF",24,1987.0,32.2,9.0,,31.0,,,0.96,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/af859ca4/Eric-Bautheac
+2012-2013,2013,Paris S-G,Ligue 1,Adrien Rabiot,FRA,MF,17,1995.0,2.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8794e251/Adrien-Rabiot
+2012-2013,2013,Paris S-G,Ligue 1,Alex,BRA,DF,30,1982.0,22.9,2.0,,10.0,,,0.44,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/58721835/Alex
+2012-2013,2013,Paris S-G,Ligue 1,Alphonse Areola,FRA,GK,19,1993.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f965a72/Alphonse-Areola
+2012-2013,2013,Paris S-G,Ligue 1,Antoine Conte,GUI,DF,18,1994.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9cdfcd02/Antoine-Conte
+2012-2013,2013,Paris S-G,Ligue 1,Blaise Matuidi,FRA,MF,25,1987.0,34.8,5.0,,12.0,,,0.34,,0.42,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0cddebe/Blaise-Matuidi
+2012-2013,2013,Paris S-G,Ligue 1,Christophe Jallet,FRA,DF,28,1983.0,21.0,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/46d50339/Christophe-Jallet
+2012-2013,2013,Paris S-G,Ligue 1,Clément Chantôme,FRA,MF,24,1987.0,15.8,1.0,,5.0,,,0.32,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1df248c/Clement-Chantome
+2012-2013,2013,Paris S-G,Ligue 1,David Beckham,ENG,MF,37,1975.0,3.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/53539318/David-Beckham
+2012-2013,2013,Paris S-G,Ligue 1,Ezequiel Lavezzi,ARG,"FW,MF",27,1985.0,23.3,3.0,,16.0,,,0.69,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/6d6456d7/Ezequiel-Lavezzi
+2012-2013,2013,Paris S-G,Ligue 1,Gregory van der Wiel,NED,DF,24,1988.0,17.3,1.0,,5.0,,,0.29,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/2fb3ad46/Gregory-van-der-Wiel
+2012-2013,2013,Paris S-G,Ligue 1,Guillaume Hoarau,FRA,FW,28,1984.0,1.3,1.0,,2.0,,,1.53,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/cff7dcb0/Guillaume-Hoarau
+2012-2013,2013,Paris S-G,Ligue 1,Javier Pastore,ARG,MF,23,1989.0,27.5,4.0,,26.0,,,0.95,,0.15,,0.0,0.0,,,,,,,https://fbref.com/en/players/881ef58c/Javier-Pastore
+2012-2013,2013,Paris S-G,Ligue 1,Jérémy Ménez,FRA,"FW,MF",25,1987.0,22.7,5.0,,24.0,,,1.06,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/41976af1/Jeremy-Menez
+2012-2013,2013,Paris S-G,Ligue 1,Kingsley Coman,FRA,"FW,MF",16,1996.0,0.0,0.0,,1.0,,,22.5,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/042e8a49/Kingsley-Coman
+2012-2013,2013,Paris S-G,Ligue 1,Kévin Gameiro,FRA,FW,25,1987.0,9.8,8.0,,25.0,,,2.56,,0.32,,0.0,0.0,,,,,,,https://fbref.com/en/players/42276181/Kevin-Gameiro
+2012-2013,2013,Paris S-G,Ligue 1,Lucas Moura,BRA,"FW,MF",19,1992.0,8.1,0.0,,4.0,,,0.49,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2b622f01/Lucas-Moura
+2012-2013,2013,Paris S-G,Ligue 1,Mamadou Sakho,FRA,DF,22,1990.0,23.8,1.0,,3.0,,,0.13,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/87935cf3/Mamadou-Sakho
+2012-2013,2013,Paris S-G,Ligue 1,Marco Verratti,ITA,MF,19,1992.0,19.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1467af0d/Marco-Verratti
+2012-2013,2013,Paris S-G,Ligue 1,Mathieu Bodmer,FRA,"DF,MF",29,1982.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3642ba8/Mathieu-Bodmer
+2012-2013,2013,Paris S-G,Ligue 1,Maxwell,BRA,DF,30,1981.0,32.6,2.0,,8.0,,,0.25,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/6f08cece/Maxwell
+2012-2013,2013,Paris S-G,Ligue 1,Mohamed Sissoko,MLI,MF,27,1985.0,1.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2c1a819e/Mohamed-Sissoko
+2012-2013,2013,Paris S-G,Ligue 1,Nenê,BRA,"FW,MF",31,1981.0,5.6,1.0,,4.0,,,0.71,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/265ebd37/Nene
+2012-2013,2013,Paris S-G,Ligue 1,Nicolas Douchez,FRA,GK,32,1980.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/65df6f31/Nicolas-Douchez
+2012-2013,2013,Paris S-G,Ligue 1,Ronan Le Crom,FRA,GK,38,1974.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d1b9f5b/Ronan-Le-Crom
+2012-2013,2013,Paris S-G,Ligue 1,Salvatore Sirigu,ITA,GK,25,1987.0,32.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/10dc46f0/Salvatore-Sirigu
+2012-2013,2013,Paris S-G,Ligue 1,Siaka Tiéné,CIV,DF,30,1982.0,2.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d57aef1b/Siaka-Tiene
+2012-2013,2013,Paris S-G,Ligue 1,Sylvain Armand,FRA,DF,31,1980.0,11.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfa036c3/Sylvain-Armand
+2012-2013,2013,Paris S-G,Ligue 1,Thiago Motta,ITA,MF,29,1982.0,9.9,1.0,,2.0,,,0.2,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/57ef0d97/Thiago-Motta
+2012-2013,2013,Paris S-G,Ligue 1,Thiago Silva,BRA,DF,27,1984.0,21.1,0.0,,3.0,,,0.14,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/86e7deaf/Thiago-Silva
+2012-2013,2013,Paris S-G,Ligue 1,Zlatan Ibrahimović,SWE,FW,30,1981.0,33.1,30.0,,93.0,,,2.81,,0.28,,4.0,4.0,,,,,,,https://fbref.com/en/players/4cde5509/Zlatan-Ibrahimovic
+2012-2013,2013,Paris S-G,Ligue 1,Zoumana Camara,FRA,DF,33,1979.0,4.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dd8ab3d6/Zoumana-Camara
+2012-2013,2013,Reims,Ligue 1,Alexi Peuget,FRA,MF,21,1990.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/22dabac7/Alexi-Peuget
+2012-2013,2013,Reims,Ligue 1,Anthony Weber,FRA,"DF,MF",25,1987.0,34.2,1.0,,6.0,,,0.18,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/0927ab8e/Anthony-Weber
+2012-2013,2013,Reims,Ligue 1,Antoine Devaux,FRA,"DF,MF",27,1985.0,28.0,0.0,,5.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8af9e002/Antoine-Devaux
+2012-2013,2013,Reims,Ligue 1,Aïssa Mandi,ALG,DF,20,1991.0,27.3,2.0,,5.0,,,0.18,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/fbd6378b/Aissa-Mandi
+2012-2013,2013,Reims,Ligue 1,Bilal Ouali,ALG,MF,18,1993.0,0.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/c782fa4c/Bilal-Ouali
+2012-2013,2013,Reims,Ligue 1,Bocundji Ca,GNB,MF,25,1986.0,19.6,0.0,,3.0,,,0.15,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/13f455c2/Bocundji-Ca
+2012-2013,2013,Reims,Ligue 1,Christopher Glombard,FRA,"DF,MF",23,1989.0,22.9,1.0,,3.0,,,0.13,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/642319b8/Christopher-Glombard
+2012-2013,2013,Reims,Ligue 1,Diego,BRA,"DF,MF",24,1988.0,25.3,4.0,,22.0,,,0.87,,0.14,,1.0,2.0,,,,,,,https://fbref.com/en/players/cd09e9a1/Diego
+2012-2013,2013,Reims,Ligue 1,Florent Ghisolfi,FRA,MF,27,1985.0,3.7,0.0,,2.0,,,0.54,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a9d43589/Florent-Ghisolfi
+2012-2013,2013,Reims,Ligue 1,Floyd Ayité,TOG,"FW,MF",23,1988.0,14.2,2.0,,10.0,,,0.7,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/fd5888a0/Floyd-Ayite
+2012-2013,2013,Reims,Ligue 1,Franck Signorino,FRA,DF,30,1981.0,20.1,0.0,,2.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/88f4ddd2/Franck-Signorino
+2012-2013,2013,Reims,Ligue 1,Gaëtan Courtet,FRA,FW,23,1989.0,22.2,9.0,,24.0,,,1.08,,0.38,,0.0,1.0,,,,,,,https://fbref.com/en/players/386de9b1/Gaetan-Courtet
+2012-2013,2013,Reims,Ligue 1,Grzegorz Krychowiak,POL,MF,22,1990.0,34.0,4.0,,13.0,,,0.38,,0.15,,2.0,2.0,,,,,,,https://fbref.com/en/players/580d52dd/Grzegorz-Krychowiak
+2012-2013,2013,Reims,Ligue 1,Johan Liébus,FRA,GK,33,1978.0,1.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c139875/Johan-Liebus
+2012-2013,2013,Reims,Ligue 1,Johann Ramaré,FRA,MF,28,1984.0,16.6,0.0,,4.0,,,0.24,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/66b82457/Johann-Ramare
+2012-2013,2013,Reims,Ligue 1,Johny Placide,HAI,GK,24,1988.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1666a9d/Johny-Placide
+2012-2013,2013,Reims,Ligue 1,Julien Toudic,FRA,FW,26,1985.0,3.9,0.0,,1.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/8e726295/Julien-Toudic
+2012-2013,2013,Reims,Ligue 1,Kamel Ghilas,ALG,FW,28,1984.0,10.4,0.0,,9.0,,,0.86,,0.0,,0.0,1.0,,,,,,,https://fbref.com/en/players/7b144fc2/Kamel-Ghilas
+2012-2013,2013,Reims,Ligue 1,Khalid Sekkat,MAR,"DF,MF",28,1984.0,0.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/dc1079d7/Khalid-Sekkat
+2012-2013,2013,Reims,Ligue 1,Kossi Agassa,TOG,GK,34,1978.0,32.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/14a03f68/Kossi-Agassa
+2012-2013,2013,Reims,Ligue 1,Mickaël Tacalfred,GLP,DF,31,1981.0,26.9,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3ef5e819/Mickael-Tacalfred
+2012-2013,2013,Reims,Ligue 1,Mohamed Fofana,MLI,DF,27,1985.0,12.6,1.0,,2.0,,,0.16,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/3e65ec26/Mohamed-Fofana
+2012-2013,2013,Reims,Ligue 1,Nicolas Fauvergue,FRA,FW,27,1984.0,11.7,2.0,,8.0,,,0.68,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/c2798627/Nicolas-Fauvergue
+2012-2013,2013,Reims,Ligue 1,Nicolas de Préville,FRA,"FW,MF",21,1991.0,5.2,1.0,,3.0,,,0.58,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/b0547a87/Nicolas-de-Preville
+2012-2013,2013,Reims,Ligue 1,Odaïr Fortes,CPV,"FW,MF",25,1987.0,18.1,3.0,,9.0,,,0.5,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/357dc7b5/Odair-Fortes
+2012-2013,2013,Reims,Ligue 1,Pape Souaré,SEN,DF,22,1990.0,19.1,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/46b5375e/Pape-Souare
+2012-2013,2013,Rennes,Ligue 1,Abdoulaye Doucouré,MLI,MF,19,1993.0,3.5,1.0,,3.0,,,0.86,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/02b29014/Abdoulaye-Doucoure
+2012-2013,2013,Rennes,Ligue 1,Abdoulaye Sané,SEN,FW,19,1992.0,2.5,0.0,,1.0,,,0.4,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfc59851/Abdoulaye-Sane
+2012-2013,2013,Rennes,Ligue 1,Alou Diarra,FRA,MF,31,1981.0,8.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/9b74ce00/Alou-Diarra
+2012-2013,2013,Rennes,Ligue 1,Anders Konradsen,NOR,MF,22,1990.0,2.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/60fd5334/Anders-Konradsen
+2012-2013,2013,Rennes,Ligue 1,Axel Ngando,FRA,MF,19,1993.0,0.8,1.0,,1.0,,,1.32,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/954b2503/Axel-Ngando
+2012-2013,2013,Rennes,Ligue 1,Benoît Costil,FRA,GK,25,1987.0,36.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2434f24a/Benoit-Costil
+2012-2013,2013,Rennes,Ligue 1,Cheick Fantamady Diarra,MLI,"FW,MF",20,1992.0,6.6,1.0,,7.0,,,1.06,,0.14,,0.0,0.0,,,,,,,https://fbref.com/en/players/9220120b/Cheick-Fantamady-Diarra
+2012-2013,2013,Rennes,Ligue 1,Cheick N'Diaye,SEN,GK,27,1985.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/39bb3305/Cheick-NDiaye
+2012-2013,2013,Rennes,Ligue 1,Chris Mavinga,COD,DF,21,1991.0,25.8,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/fda36cfb/Chris-Mavinga
+2012-2013,2013,Rennes,Ligue 1,Dimitri Foulquier,FRA,"DF,MF",19,1993.0,8.8,0.0,,1.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/45e17712/Dimitri-Foulquier
+2012-2013,2013,Rennes,Ligue 1,Ejike Uzoenyi,NGA,"FW,MF",24,1988.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/047d9cc1/Ejike-Uzoenyi
+2012-2013,2013,Rennes,Ligue 1,Hérita Ilunga,COD,DF,30,1982.0,3.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1550f0e0/Herita-Ilunga
+2012-2013,2013,Rennes,Ligue 1,Jean Makoun,CMR,MF,29,1983.0,26.6,2.0,,5.0,,,0.19,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/728c9139/Jean-Makoun
+2012-2013,2013,Rennes,Ligue 1,Jean-Armel Kana-Biyik,CMR,DF,23,1989.0,29.1,0.0,,3.0,,,0.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/76a4233b/Jean-Armel-Kana-Biyik
+2012-2013,2013,Rennes,Ligue 1,Jirès Kembo Ekoko,FRA,FW,24,1988.0,0.3,0.0,,1.0,,,3.1,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f88e2f2/Jires-Kembo-Ekoko
+2012-2013,2013,Rennes,Ligue 1,John Boye,GHA,DF,25,1987.0,23.2,2.0,,4.0,,,0.17,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/861227d2/John-Boye
+2012-2013,2013,Rennes,Ligue 1,John Mensah,GHA,DF,29,1982.0,2.9,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/142ed694/John-Mensah
+2012-2013,2013,Rennes,Ligue 1,Jonathan Pitroipa,BFA,"FW,MF",26,1986.0,31.3,7.0,,35.0,,,1.12,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/f9c1fe93/Jonathan-Pitroipa
+2012-2013,2013,Rennes,Ligue 1,Julien Féret,FRA,MF,30,1982.0,31.0,11.0,,25.0,,,0.81,,0.36,,2.0,2.0,,,,,,,https://fbref.com/en/players/ac62861c/Julien-Feret
+2012-2013,2013,Rennes,Ligue 1,Kévin Beauverger,FRA,DF,18,1993.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a8998a07/Kevin-Beauverger
+2012-2013,2013,Rennes,Ligue 1,Kévin Théophile-Catherine,FRA,DF,22,1989.0,29.0,1.0,,3.0,,,0.1,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b994195/Kevin-Theophile-Catherine
+2012-2013,2013,Rennes,Ligue 1,Mevlüt Erdinç,TUR,FW,25,1987.0,25.7,10.0,,40.0,,,1.56,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/3b99b9e1/Mevlut-Erdinc
+2012-2013,2013,Rennes,Ligue 1,Onyekachi Apam,NGA,DF,25,1986.0,8.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/40965cd3/Onyekachi-Apam
+2012-2013,2013,Rennes,Ligue 1,Romain Alessandrini,FRA,"FW,MF",23,1989.0,17.4,10.0,,36.0,,,2.07,,0.28,,0.0,0.0,,,,,,,https://fbref.com/en/players/7a7610d2/Romain-Alessandrini
+2012-2013,2013,Rennes,Ligue 1,Romain Danzé,FRA,"DF,MF",26,1986.0,27.0,1.0,,8.0,,,0.3,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/a5876fca/Romain-Danze
+2012-2013,2013,Rennes,Ligue 1,Sadio Diallo,GUI,"FW,MF",21,1990.0,19.0,0.0,,9.0,,,0.47,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/abfe37a2/Sadio-Diallo
+2012-2013,2013,Rennes,Ligue 1,Steven Moreira,FRA,"DF,MF",17,1994.0,2.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f10983ae/Steven-Moreira
+2012-2013,2013,Rennes,Ligue 1,Vincent Pajot,FRA,MF,21,1990.0,22.7,0.0,,6.0,,,0.26,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f86ca403/Vincent-Pajot
+2012-2013,2013,Rennes,Ligue 1,Víctor Montaño,COL,FW,28,1984.0,4.0,1.0,,4.0,,,0.99,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/bcd514bc/Victor-Montano
+2012-2013,2013,Rennes,Ligue 1,Yann M'Vila,FRA,MF,22,1990.0,11.3,0.0,,2.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d4133fa1/Yann-MVila
+2012-2013,2013,Rennes,Ligue 1,Yassine Jebbour,MAR,"DF,MF",20,1991.0,2.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb398a20/Yassine-Jebbour
+2012-2013,2013,Saint-Étienne,Ligue 1,Alejandro Alonso,ARG,MF,30,1982.0,2.2,0.0,,1.0,,,0.45,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/52c2dde2/Alejandro-Alonso
+2012-2013,2013,Saint-Étienne,Ligue 1,Bakary Sako,MLI,MF,24,1988.0,1.5,0.0,,1.0,,,0.68,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/381d7d54/Bakary-Sako
+2012-2013,2013,Saint-Étienne,Ligue 1,Brandão,BRA,FW,32,1980.0,19.8,11.0,,33.0,,,1.67,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/15b4e984/Brandao
+2012-2013,2013,Saint-Étienne,Ligue 1,Bănel Nicoliță,ROU,MF,27,1985.0,1.7,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3f68d948/Banel-Nicolita
+2012-2013,2013,Saint-Étienne,Ligue 1,Danijel Aleksić,SRB,"FW,MF",21,1991.0,0.5,0.0,,2.0,,,4.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/d68cb24c/Danijel-Aleksic
+2012-2013,2013,Saint-Étienne,Ligue 1,Fabien Lemoine,FRA,MF,25,1987.0,27.9,1.0,,9.0,,,0.32,,0.11,,0.0,0.0,,,,,,,https://fbref.com/en/players/54d51e22/Fabien-Lemoine
+2012-2013,2013,Saint-Étienne,Ligue 1,Faouzi Ghoulam,ALG,DF,21,1991.0,20.0,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c5adc293/Faouzi-Ghoulam
+2012-2013,2013,Saint-Étienne,Ligue 1,François Clerc,FRA,DF,29,1983.0,31.0,1.0,,2.0,,,0.06,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6cc7e81b/Francois-Clerc
+2012-2013,2013,Saint-Étienne,Ligue 1,Idriss Saadi,ALG,FW,20,1992.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/17f29fb0/Idriss-Saadi
+2012-2013,2013,Saint-Étienne,Ligue 1,Ismaël Diomandé,CIV,MF,19,1992.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/10650926/Ismael-Diomande
+2012-2013,2013,Saint-Étienne,Ligue 1,Jean-Pascal Mignot,FRA,DF,31,1981.0,6.7,0.0,,2.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/9226e027/Jean-Pascal-Mignot
+2012-2013,2013,Saint-Étienne,Ligue 1,Jonathan Brison,FRA,"DF,MF",29,1983.0,21.5,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c0bd9792/Jonathan-Brison
+2012-2013,2013,Saint-Étienne,Ligue 1,Josuha Guilavogui,FRA,"DF,MF",21,1990.0,29.4,3.0,,10.0,,,0.34,,0.3,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6c43eec/Josuha-Guilavogui
+2012-2013,2013,Saint-Étienne,Ligue 1,Jérémy Clément,FRA,MF,27,1984.0,24.7,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/06cb3efe/Jeremy-Clement
+2012-2013,2013,Saint-Étienne,Ligue 1,Kurt Zouma,FRA,DF,17,1994.0,17.2,2.0,,8.0,,,0.47,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/ce4246f5/Kurt-Zouma
+2012-2013,2013,Saint-Étienne,Ligue 1,Kévin Mayi,GAB,"FW,MF",19,1993.0,1.0,0.0,,1.0,,,1.02,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/6a26e528/Kevin-Mayi
+2012-2013,2013,Saint-Étienne,Ligue 1,Loïc Perrin,FRA,"DF,MF",26,1985.0,34.0,2.0,,4.0,,,0.12,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/6b200d45/Loic-Perrin
+2012-2013,2013,Saint-Étienne,Ligue 1,Mathieu Bodmer,FRA,"DF,MF",29,1982.0,5.5,2.0,,5.0,,,0.91,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/f3642ba8/Mathieu-Bodmer
+2012-2013,2013,Saint-Étienne,Ligue 1,Max Gradel,CIV,"FW,MF",24,1987.0,15.6,3.0,,12.0,,,0.77,,0.17,,1.0,1.0,,,,,,,https://fbref.com/en/players/c5a500ca/Max-Gradel
+2012-2013,2013,Saint-Étienne,Ligue 1,Moustapha Bayal Sall,SEN,DF,26,1985.0,21.4,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/74577256/Moustapha-Bayal-Sall
+2012-2013,2013,Saint-Étienne,Ligue 1,Pierre-Emerick Aubameyang,GAB,"FW,MF",23,1989.0,35.7,19.0,,86.0,,,2.41,,0.21,,1.0,2.0,,,,,,,https://fbref.com/en/players/d5dd5f1f/Pierre-Emerick-Aubameyang
+2012-2013,2013,Saint-Étienne,Ligue 1,Renaud Cohade,FRA,MF,27,1984.0,29.2,4.0,,13.0,,,0.44,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/4e7d66f8/Renaud-Cohade
+2012-2013,2013,Saint-Étienne,Ligue 1,Romain Hamouma,FRA,"FW,MF",25,1987.0,19.9,5.0,,20.0,,,1.0,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b4d8274/Romain-Hamouma
+2012-2013,2013,Saint-Étienne,Ligue 1,Stéphane Ruffier,FRA,GK,25,1986.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/cac76a72/Stephane-Ruffier
+2012-2013,2013,Saint-Étienne,Ligue 1,Yohan Mollo,FRA,"DF,FW",23,1989.0,11.8,4.0,,11.0,,,0.93,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/74950bcc/Yohan-Mollo
+2012-2013,2013,Sochaux,Ligue 1,Abdoul Camara,GUI,"FW,MF",22,1990.0,9.1,0.0,,4.0,,,0.44,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/07296190/Abdoul-Camara
+2012-2013,2013,Sochaux,Ligue 1,Banana Yaya,CMR,"DF,MF",21,1991.0,8.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ee2f8207/Banana-Yaya
+2012-2013,2013,Sochaux,Ligue 1,Carlão,BRA,"DF,MF",26,1986.0,11.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/0d863fdc/Carlao
+2012-2013,2013,Sochaux,Ligue 1,Cédric Bakambu,COD,FW,21,1991.0,25.6,7.0,,34.0,,,1.33,,0.21,,0.0,0.0,,,,,,,https://fbref.com/en/players/0af4dcf0/Cedric-Bakambu
+2012-2013,2013,Sochaux,Ligue 1,Cédric Kanté,MLI,DF,33,1979.0,30.2,1.0,,3.0,,,0.1,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/42901a47/Cedric-Kante
+2012-2013,2013,Sochaux,Ligue 1,David Sauget,FRA,DF,32,1979.0,17.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/139db2d0/David-Sauget
+2012-2013,2013,Sochaux,Ligue 1,Giovanni Sio,CIV,"FW,MF",23,1989.0,12.2,4.0,,11.0,,,0.9,,0.36,,0.0,0.0,,,,,,,https://fbref.com/en/players/0fe7f7bc/Giovanni-Sio
+2012-2013,2013,Sochaux,Ligue 1,Ishmael Yartey,GHA,"FW,MF",22,1990.0,4.6,0.0,,2.0,,,0.43,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/af4672e0/Ishmael-Yartey
+2012-2013,2013,Sochaux,Ligue 1,Joseph Lopy,SEN,"DF,MF",20,1992.0,14.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3886c982/Joseph-Lopy
+2012-2013,2013,Sochaux,Ligue 1,Jérôme Roussillon,FRA,"DF,MF",19,1993.0,24.4,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/13203c45/Jerome-Roussillon
+2012-2013,2013,Sochaux,Ligue 1,Kalilou Traoré,MLI,MF,24,1987.0,9.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/a78a42a9/Kalilou-Traore
+2012-2013,2013,Sochaux,Ligue 1,Lionel Zouma,CTA,DF,18,1993.0,0.2,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1ac3df92/Lionel-Zouma
+2012-2013,2013,Sochaux,Ligue 1,Loïc Poujol,FRA,MF,23,1989.0,20.5,2.0,,5.0,,,0.24,,0.4,,0.0,0.0,,,,,,,https://fbref.com/en/players/16ddc7fe/Loic-Poujol
+2012-2013,2013,Sochaux,Ligue 1,Mathieu Peybernes,FRA,DF,21,1990.0,19.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/34c872d2/Mathieu-Peybernes
+2012-2013,2013,Sochaux,Ligue 1,Omar Daf,SEN,DF,35,1977.0,0.3,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/15128a4f/Omar-Daf
+2012-2013,2013,Sochaux,Ligue 1,Pierrick Cros,FRA,GK,21,1991.0,4.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f48570a0/Pierrick-Cros
+2012-2013,2013,Sochaux,Ligue 1,Rafaël Dias,FRA,MF,21,1991.0,6.5,1.0,,6.0,,,0.92,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/d45a265f/Rafael-Dias
+2012-2013,2013,Sochaux,Ligue 1,Roy Contout,FRA,FW,27,1985.0,16.6,0.0,,6.0,,,0.36,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/a86da3b4/Roy-Contout
+2012-2013,2013,Sochaux,Ligue 1,Ryad Boudebouz,ALG,"FW,MF",22,1990.0,26.5,3.0,,16.0,,,0.6,,0.06,,2.0,2.0,,,,,,,https://fbref.com/en/players/1001ae82/Ryad-Boudebouz
+2012-2013,2013,Sochaux,Ligue 1,Simon Pouplin,FRA,GK,27,1985.0,34.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e76c18e4/Simon-Pouplin
+2012-2013,2013,Sochaux,Ligue 1,Sloan Privat,FRA,FW,23,1989.0,20.1,9.0,,26.0,,,1.29,,0.35,,0.0,0.0,,,,,,,https://fbref.com/en/players/4df04a86/Sloan-Privat
+2012-2013,2013,Sochaux,Ligue 1,Sébastien Corchia,FRA,DF,21,1990.0,33.2,1.0,,6.0,,,0.18,,0.17,,0.0,1.0,,,,,,,https://fbref.com/en/players/0e7ccfc4/Sebastien-Corchia
+2012-2013,2013,Sochaux,Ligue 1,Sébastien Roudet,FRA,MF,31,1981.0,24.6,4.0,,14.0,,,0.57,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/23fd1821/Sebastien-Roudet
+2012-2013,2013,Sochaux,Ligue 1,Thierry Doubai,CIV,MF,24,1988.0,10.4,3.0,,6.0,,,0.57,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/186b5cfc/Thierry-Doubai
+2012-2013,2013,Sochaux,Ligue 1,Vincent Nogueira,FRA,MF,24,1988.0,25.4,2.0,,10.0,,,0.39,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/268c3cfc/Vincent-Nogueira
+2012-2013,2013,Sochaux,Ligue 1,Yassin Mikari,TUN,"DF,MF",29,1983.0,5.7,1.0,,3.0,,,0.52,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/64f5a574/Yassin-Mikari
+2012-2013,2013,Sochaux,Ligue 1,Édouard Butin,FRA,FW,24,1988.0,2.7,1.0,,3.0,,,1.13,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/7eeac466/Edouard-Butin
+2012-2013,2013,Toulouse,Ligue 1,Adil Hermach,MAR,"DF,MF",26,1986.0,6.8,0.0,,4.0,,,0.59,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c3655878/Adil-Hermach
+2012-2013,2013,Toulouse,Ligue 1,Adrien Rabiot,FRA,MF,17,1995.0,11.5,1.0,,6.0,,,0.52,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/8794e251/Adrien-Rabiot
+2012-2013,2013,Toulouse,Ligue 1,Adrien Regattin,MAR,"FW,MF",20,1991.0,12.5,3.0,,18.0,,,1.44,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/b87a2715/Adrien-Regattin
+2012-2013,2013,Toulouse,Ligue 1,Ali Ahamada,COM,GK,20,1991.0,35.0,1.0,,1.0,,,0.03,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0b64b1e6/Ali-Ahamada
+2012-2013,2013,Toulouse,Ligue 1,Aymen Abdennour,TUN,DF,22,1989.0,30.0,1.0,,4.0,,,0.13,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f798b41/Aymen-Abdennour
+2012-2013,2013,Toulouse,Ligue 1,Cheikh M'Bengue,SEN,DF,24,1988.0,25.9,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/88fdac8b/Cheikh-MBengue
+2012-2013,2013,Toulouse,Ligue 1,Daniel Braaten,NOR,"FW,MF",30,1982.0,15.4,2.0,,9.0,,,0.59,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/81a4581a/Daniel-Braaten
+2012-2013,2013,Toulouse,Ligue 1,Eden Ben Basat,ISR,FW,25,1986.0,4.7,3.0,,5.0,,,1.05,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/633d6842/Eden-Ben-Basat
+2012-2013,2013,Toulouse,Ligue 1,Emmanuel Rivière,FRA,FW,22,1990.0,7.9,4.0,,14.0,,,1.77,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/2bae5658/Emmanuel-Riviere
+2012-2013,2013,Toulouse,Ligue 1,Franck Tabanou,FRA,"DF,FW",23,1989.0,30.7,4.0,,23.0,,,0.75,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/15e1afd5/Franck-Tabanou
+2012-2013,2013,Toulouse,Ligue 1,Issiaga Sylla,GUI,"DF,MF",18,1994.0,2.6,1.0,,1.0,,,0.39,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/b99bec05/Issiaga-Sylla
+2012-2013,2013,Toulouse,Ligue 1,Jean-Daniel Akpa-Akpro,CIV,"DF,MF",19,1992.0,14.4,1.0,,2.0,,,0.14,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/fdf4b948/Jean-Daniel-Akpa-Akpro
+2012-2013,2013,Toulouse,Ligue 1,Jonathan Zebina,FRA,DF,34,1978.0,16.3,0.0,,3.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5b48889f/Jonathan-Zebina
+2012-2013,2013,Toulouse,Ligue 1,Kévin Rodrigues,POR,"DF,MF",18,1994.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/f1bed920/Kevin-Rodrigues
+2012-2013,2013,Toulouse,Ligue 1,Moussa Sissoko,FRA,MF,22,1989.0,17.2,1.0,,8.0,,,0.46,,0.13,,0.0,0.0,,,,,,,https://fbref.com/en/players/2acd49b9/Moussa-Sissoko
+2012-2013,2013,Toulouse,Ligue 1,Olivier Blondel,FRA,GK,33,1979.0,3.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/ccfbb10d/Olivier-Blondel
+2012-2013,2013,Toulouse,Ligue 1,Pantxi Sirieix,FRA,MF,31,1980.0,14.0,0.0,,3.0,,,0.21,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/e6dd61a7/Pantxi-Sirieix
+2012-2013,2013,Toulouse,Ligue 1,Pavle Ninkov,SRB,DF,27,1985.0,17.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/01b63256/Pavle-Ninkov
+2012-2013,2013,Toulouse,Ligue 1,Serge Aurier,CIV,"DF,MF",19,1992.0,27.7,1.0,,6.0,,,0.22,,0.17,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c2b4f07/Serge-Aurier
+2012-2013,2013,Toulouse,Ligue 1,Steeve Yago,BFA,DF,19,1992.0,19.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/7f9111ea/Steeve-Yago
+2012-2013,2013,Toulouse,Ligue 1,Wissam Ben Yedder,FRA,"FW,MF",21,1990.0,27.7,15.0,,48.0,,,1.73,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/942b4f90/Wissam-Ben-Yedder
+2012-2013,2013,Toulouse,Ligue 1,Yannick Djaló,POR,"FW,MF",26,1986.0,9.5,0.0,,3.0,,,0.32,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5c1ac072/Yannick-Djalo
+2012-2013,2013,Toulouse,Ligue 1,Étienne Capoue,FRA,MF,24,1988.0,33.5,7.0,,18.0,,,0.54,,0.33,,1.0,2.0,,,,,,,https://fbref.com/en/players/5acc4a10/Etienne-Capoue
+2012-2013,2013,Toulouse,Ligue 1,Étienne Didot,FRA,MF,29,1983.0,32.2,2.0,,10.0,,,0.31,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/d2aa8ac0/Etienne-Didot
+2012-2013,2013,Troyes,Ligue 1,Benjamin Nivet,FRA,MF,35,1977.0,33.2,10.0,,31.0,,,0.93,,0.29,,1.0,1.0,,,,,,,https://fbref.com/en/players/1ec4e202/Benjamin-Nivet
+2012-2013,2013,Troyes,Ligue 1,Corentin Jean,FRA,"FW,MF",17,1995.0,9.6,3.0,,11.0,,,1.15,,0.27,,0.0,0.0,,,,,,,https://fbref.com/en/players/7d9b37bf/Corentin-Jean
+2012-2013,2013,Troyes,Ligue 1,Eloge Enza Yamissi,CTA,"DF,MF",29,1983.0,13.1,0.0,,4.0,,,0.3,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/65dfd8d6/Eloge-Enza-Yamissi
+2012-2013,2013,Troyes,Ligue 1,Fabien Camus,TUN,MF,27,1985.0,27.2,7.0,,31.0,,,1.14,,0.23,,0.0,1.0,,,,,,,https://fbref.com/en/players/42443716/Fabien-Camus
+2012-2013,2013,Troyes,Ligue 1,Fabrice N'Sakala,COD,"DF,MF",22,1990.0,20.8,0.0,,1.0,,,0.05,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/de85e3cc/Fabrice-NSakala
+2012-2013,2013,Troyes,Ligue 1,Florian Jarjat,FRA,DF,32,1980.0,25.4,1.0,,3.0,,,0.12,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/33369a23/Florian-Jarjat
+2012-2013,2013,Troyes,Ligue 1,Georges Gope-Fenepej,NCL,FW,23,1988.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/8730ed6a/Georges-Gope-Fenepej
+2012-2013,2013,Troyes,Ligue 1,Granddi Ngoyi,COD,MF,24,1988.0,28.1,1.0,,4.0,,,0.14,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/570b6a34/Granddi-Ngoyi
+2012-2013,2013,Troyes,Ligue 1,Grégory Bettiol,FRA,FW,26,1986.0,0.9,0.0,,1.0,,,1.13,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/7490fa08/Gregory-Bettiol
+2012-2013,2013,Troyes,Ligue 1,Jean-Christophe Bahebeck,FRA,"FW,MF",19,1993.0,14.5,3.0,,16.0,,,1.1,,0.19,,0.0,0.0,,,,,,,https://fbref.com/en/players/a8be386b/Jean-Christophe-Bahebeck
+2012-2013,2013,Troyes,Ligue 1,Jimmy Cabot,FRA,"DF,FW",18,1994.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/46359159/Jimmy-Cabot
+2012-2013,2013,Troyes,Ligue 1,Julien Faussurier,FRA,"DF,MF",25,1987.0,27.5,3.0,,5.0,,,0.18,,0.6,,0.0,0.0,,,,,,,https://fbref.com/en/players/767212e6/Julien-Faussurier
+2012-2013,2013,Troyes,Ligue 1,Jérémie Bréchet,FRA,"DF,MF",32,1979.0,24.0,2.0,,3.0,,,0.12,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/2a13c80b/Jeremie-Brechet
+2012-2013,2013,Troyes,Ligue 1,Khassa Camara,MTN,MF,19,1992.0,0.8,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/eb931f7e/Khassa-Camara
+2012-2013,2013,Troyes,Ligue 1,Marcos,BRA,FW,32,1979.0,15.3,3.0,,14.0,,,0.92,,0.14,,1.0,1.0,,,,,,,https://fbref.com/en/players/9e9177bb/Marcos
+2012-2013,2013,Troyes,Ligue 1,Matthieu Saunier,FRA,DF,22,1990.0,13.6,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/fa4e0908/Matthieu-Saunier
+2012-2013,2013,Troyes,Ligue 1,Maxime Colin,FRA,"DF,MF",20,1991.0,15.5,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/2f71c116/Maxime-Colin
+2012-2013,2013,Troyes,Ligue 1,Mohamed Camara,GUI,FW,21,1990.0,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/e3abdfe3/Mohamed-Camara
+2012-2013,2013,Troyes,Ligue 1,Mohamed Yattara,GUI,FW,19,1993.0,12.4,3.0,,15.0,,,1.21,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/adf008e1/Mohamed-Yattara
+2012-2013,2013,Troyes,Ligue 1,Mounir Obbadi,MAR,MF,29,1983.0,18.3,2.0,,9.0,,,0.49,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/bd504946/Mounir-Obbadi
+2012-2013,2013,Troyes,Ligue 1,Quentin Othon,FRA,MF,24,1988.0,24.8,0.0,,2.0,,,0.08,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/f6256137/Quentin-Othon
+2012-2013,2013,Troyes,Ligue 1,Rincón,BRA,DF,25,1987.0,14.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d668fb7/Rincon
+2012-2013,2013,Troyes,Ligue 1,Stéphane Darbion,FRA,MF,28,1984.0,20.8,4.0,,14.0,,,0.67,,0.29,,0.0,0.0,,,,,,,https://fbref.com/en/players/75d97aa6/Stephane-Darbion
+2012-2013,2013,Troyes,Ligue 1,Sébastien Grax,FRA,FW,28,1984.0,3.4,1.0,,2.0,,,0.59,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/0f412b88/Sebastien-Grax
+2012-2013,2013,Troyes,Ligue 1,Thiago Xavier,BRA,"FW,MF",28,1983.0,14.9,0.0,,3.0,,,0.2,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/62562194/Thiago-Xavier
+2012-2013,2013,Troyes,Ligue 1,Yohann Thuram-Ulien,FRA,GK,23,1988.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/d3e78488/Yohann-Thuram-Ulien
+2012-2013,2013,Valenciennes,Ligue 1,Anthony Le Tallec,FRA,"FW,MF",27,1984.0,16.6,5.0,,23.0,,,1.39,,0.22,,0.0,0.0,,,,,,,https://fbref.com/en/players/5d81fb2c/Anthony-Le-Tallec
+2012-2013,2013,Valenciennes,Ligue 1,Benjamin Angoua,CIV,DF,25,1986.0,23.4,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/de715534/Benjamin-Angoua
+2012-2013,2013,Valenciennes,Ligue 1,Carlos Sánchez,COL,"DF,MF",26,1986.0,25.4,2.0,,6.0,,,0.24,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/50b51fac/Carlos-Sanchez
+2012-2013,2013,Valenciennes,Ligue 1,David Ducourtioux,FRA,"DF,MF",34,1978.0,22.6,0.0,,4.0,,,0.18,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/0a1f8ddf/David-Ducourtioux
+2012-2013,2013,Valenciennes,Ligue 1,Foued Kadir,ALG,MF,28,1983.0,11.8,6.0,,13.0,,,1.1,,0.46,,0.0,0.0,,,,,,,https://fbref.com/en/players/0136606c/Foued-Kadir
+2012-2013,2013,Valenciennes,Ligue 1,Gaël Danic,FRA,MF,30,1981.0,27.4,5.0,,19.0,,,0.69,,0.11,,3.0,3.0,,,,,,,https://fbref.com/en/players/5a529d5a/Gael-Danic
+2012-2013,2013,Valenciennes,Ligue 1,Gaëtan Bong,CMR,DF,24,1988.0,26.9,0.0,,3.0,,,0.11,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/cfd5e123/Gaetan-Bong
+2012-2013,2013,Valenciennes,Ligue 1,Gil,BRA,DF,25,1987.0,14.8,1.0,,1.0,,,0.07,,1.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/31edef00/Gil
+2012-2013,2013,Valenciennes,Ligue 1,Grégory Pujol,FRA,FW,32,1980.0,15.5,8.0,,26.0,,,1.68,,0.31,,0.0,0.0,,,,,,,https://fbref.com/en/players/fa669152/Gregory-Pujol
+2012-2013,2013,Valenciennes,Ligue 1,José Saez,FRA,MF,30,1982.0,5.0,2.0,,3.0,,,0.61,,0.67,,0.0,0.0,,,,,,,https://fbref.com/en/players/49f37d05/Jose-Saez
+2012-2013,2013,Valenciennes,Ligue 1,Kenny Lala,FRA,"DF,MF",20,1991.0,6.5,1.0,,3.0,,,0.46,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/770d7eb8/Kenny-Lala
+2012-2013,2013,Valenciennes,Ligue 1,Lindsay Rose,MRI,DF,20,1992.0,12.6,1.0,,5.0,,,0.4,,0.2,,0.0,0.0,,,,,,,https://fbref.com/en/players/6ee683f5/Lindsay-Rose
+2012-2013,2013,Valenciennes,Ligue 1,Loris Néry,FRA,DF,21,1991.0,17.4,1.0,,3.0,,,0.17,,0.33,,0.0,0.0,,,,,,,https://fbref.com/en/players/caede38a/Loris-Nery
+2012-2013,2013,Valenciennes,Ligue 1,Mamadou Samassa,MLI,FW,26,1986.0,2.1,1.0,,2.0,,,0.95,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/f5ce7201/Mamadou-Samassa
+2012-2013,2013,Valenciennes,Ligue 1,Maor Melikson,ISR,MF,27,1984.0,12.5,2.0,,8.0,,,0.64,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/ffc3c7ba/Maor-Melikson
+2012-2013,2013,Valenciennes,Ligue 1,Marco da Silva,FRA,MF,20,1992.0,0.0,0.0,,1.0,,,30.0,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/2e328792/Marco-da-Silva
+2012-2013,2013,Valenciennes,Ligue 1,Mathieu Dossevi,TOG,"FW,MF",24,1988.0,28.5,3.0,,16.0,,,0.56,,0.19,,0.0,1.0,,,,,,,https://fbref.com/en/players/6421dd73/Mathieu-Dossevi
+2012-2013,2013,Valenciennes,Ligue 1,Mody Traoré,FRA,DF,32,1980.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/1dfc8347/Mody-Traore
+2012-2013,2013,Valenciennes,Ligue 1,Nicolas Isimat-Mirin,FRA,DF,20,1991.0,28.0,0.0,,1.0,,,0.04,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/14e8e9d7/Nicolas-Isimat-Mirin
+2012-2013,2013,Valenciennes,Ligue 1,Nicolas Penneteau,FRA,GK,31,1981.0,38.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/3870f7c3/Nicolas-Penneteau
+2012-2013,2013,Valenciennes,Ligue 1,Opa Nguette,SEN,"FW,MF",18,1994.0,9.9,3.0,,13.0,,,1.31,,0.23,,0.0,0.0,,,,,,,https://fbref.com/en/players/75a63397/Opa-Nguette
+2012-2013,2013,Valenciennes,Ligue 1,Pape Abdou Camara,SEN,MF,20,1991.0,2.4,0.0,,3.0,,,1.25,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/5a4728b8/Pape-Abdou-Camara
+2012-2013,2013,Valenciennes,Ligue 1,Rudy Mater,FRA,DF,31,1980.0,22.3,1.0,,2.0,,,0.09,,0.5,,0.0,0.0,,,,,,,https://fbref.com/en/players/9c474d1f/Rudy-Mater
+2012-2013,2013,Valenciennes,Ligue 1,Rémi Gomis,SEN,MF,28,1984.0,22.9,1.0,,4.0,,,0.17,,0.25,,0.0,0.0,,,,,,,https://fbref.com/en/players/539f3173/Remi-Gomis
+2012-2013,2013,Valenciennes,Ligue 1,Vincent Aboubakar,CMR,FW,20,1992.0,13.2,2.0,,11.0,,,0.83,,0.18,,0.0,0.0,,,,,,,https://fbref.com/en/players/8637e09a/Vincent-Aboubakar
+2012-2013,2013,Valenciennes,Ligue 1,Younousse Sankharé,SEN,MF,22,1989.0,10.9,0.0,,3.0,,,0.27,,0.0,,0.0,0.0,,,,,,,https://fbref.com/en/players/c650629d/Younousse-Sankhare

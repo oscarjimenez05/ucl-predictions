@@ -1,0 +1,553 @@
+Season,Season_End_Year,Squad,League,Player,Nation,Pos,Age,Born,Mins_Per_90,Gls_Standard,Sh_Standard,SoT_Standard,SoT_percent_Standard,Sh_per_90_Standard,SoT_per_90_Standard,G_per_Sh_Standard,G_per_SoT_Standard,Dist_Standard,PK_Standard,PKatt_Standard,FK_Standard,xG_Expected,npxG_Expected,npxG_per_Sh_Expected,G_minus_xG_Expected,np:G_minus_xG_Expected,Url
+2017-2018,2018,Atalanta,Serie A,Alessandro Bastoni,ITA,DF,18,1999.0,1.0,0.0,1.0,0.0,0.0,0.99,0.0,0.0,,11.0,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/75b86fb3/Alessandro-Bastoni
+2017-2018,2018,Atalanta,Serie A,Andrea Masiello,ITA,DF,31,1986.0,30.1,4.0,22.0,7.0,31.8,0.73,0.23,0.18,0.57,11.3,0.0,0.0,0.0,2.9,2.9,0.13,1.1,1.1,https://fbref.com/en/players/e0314d87/Andrea-Masiello
+2017-2018,2018,Atalanta,Serie A,Andrea Petagna,ITA,FW,22,1995.0,18.0,4.0,43.0,14.0,32.6,2.39,0.78,0.09,0.29,13.0,0.0,0.0,0.0,4.7,4.7,0.11,-0.7,-0.7,https://fbref.com/en/players/03f946ed/Andrea-Petagna
+2017-2018,2018,Atalanta,Serie A,Andreas Cornelius,DEN,FW,24,1993.0,10.4,3.0,32.0,11.0,34.4,3.08,1.06,0.09,0.27,12.4,0.0,0.0,0.0,3.8,3.8,0.15,-0.8,-0.8,https://fbref.com/en/players/c693347d/Andreas-Cornelius
+2017-2018,2018,Atalanta,Serie A,Bryan Cristante,ITA,MF,22,1995.0,31.4,9.0,78.0,21.0,26.9,2.49,0.67,0.12,0.43,16.0,0.0,1.0,0.0,8.2,7.5,0.1,0.8,1.5,https://fbref.com/en/players/16657b95/Bryan-Cristante
+2017-2018,2018,Atalanta,Serie A,Etrit Berisha,ALB,GK,28,1989.0,31.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ee833569/Etrit-Berisha
+2017-2018,2018,Atalanta,Serie A,Francesco Rossi,ITA,GK,26,1991.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7b5f516f/Francesco-Rossi
+2017-2018,2018,Atalanta,Serie A,Gianluca Mancini,ITA,DF,21,1996.0,7.6,1.0,4.0,1.0,25.0,0.53,0.13,0.25,1.0,8.7,0.0,0.0,0.0,0.9,0.9,0.24,0.1,0.1,https://fbref.com/en/players/5aa53281/Gianluca-Mancini
+2017-2018,2018,Atalanta,Serie A,Hans Hateboer,NED,DF,23,1994.0,26.6,0.0,24.0,8.0,33.3,0.9,0.3,0.0,0.0,15.2,0.0,0.0,0.0,2.2,2.2,0.09,-2.2,-2.2,https://fbref.com/en/players/3b333ac3/Hans-Hateboer
+2017-2018,2018,Atalanta,Serie A,Jasmin Kurtić,SVN,MF,28,1989.0,7.4,2.0,11.0,4.0,36.4,1.5,0.54,0.18,0.5,13.2,0.0,0.0,0.0,1.5,1.5,0.14,0.5,0.5,https://fbref.com/en/players/144607cc/Jasmin-Kurtic
+2017-2018,2018,Atalanta,Serie A,Josip Iličić,SVN,"MF,FW",29,1988.0,22.2,11.0,87.0,34.0,39.1,3.91,1.53,0.1,0.26,20.9,2.0,2.0,11.0,9.0,7.5,0.09,2.0,1.5,https://fbref.com/en/players/68252d6d/Josip-Ilicic
+2017-2018,2018,Atalanta,Serie A,José Luis Palomino,ARG,DF,27,1990.0,22.0,1.0,9.0,2.0,22.2,0.41,0.09,0.11,0.5,9.6,0.0,0.0,0.0,1.7,1.7,0.19,-0.7,-0.7,https://fbref.com/en/players/921f6058/Jose-Luis-Palomino
+2017-2018,2018,Atalanta,Serie A,Leonardo Spinazzola,ITA,DF,24,1993.0,16.7,0.0,9.0,1.0,11.1,0.54,0.06,0.0,0.0,17.4,0.0,0.0,0.0,0.6,0.6,0.07,-0.6,-0.6,https://fbref.com/en/players/3626daea/Leonardo-Spinazzola
+2017-2018,2018,Atalanta,Serie A,Luca Vido,ITA,"FW,MF",20,1997.0,0.8,0.0,4.0,2.0,50.0,4.86,2.43,0.0,0.0,20.7,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/eb0d77a4/Luca-Vido
+2017-2018,2018,Atalanta,Serie A,Marten de Roon,NED,MF,26,1991.0,28.6,3.0,24.0,8.0,33.3,0.84,0.28,0.08,0.25,22.3,1.0,2.0,0.0,3.4,1.8,0.07,-0.4,0.2,https://fbref.com/en/players/2a1beb34/Marten-de-Roon
+2017-2018,2018,Atalanta,Serie A,Mattia Caldara,ITA,DF,23,1994.0,24.0,3.0,10.0,6.0,60.0,0.42,0.25,0.3,0.5,12.4,0.0,1.0,0.0,3.3,2.6,0.26,-0.3,0.4,https://fbref.com/en/players/ac7e640b/Mattia-Caldara
+2017-2018,2018,Atalanta,Serie A,Musa Barrow,GAM,FW,18,1998.0,4.9,3.0,26.0,14.0,53.8,5.28,2.84,0.12,0.21,16.3,0.0,0.0,0.0,2.1,2.1,0.08,0.9,0.9,https://fbref.com/en/players/e5bf73f3/Musa-Barrow
+2017-2018,2018,Atalanta,Serie A,Nicolas Haas,SUI,MF,21,1996.0,1.9,0.0,2.0,0.0,0.0,1.05,0.0,0.0,,24.0,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/fa449bba/Nicolas-Haas
+2017-2018,2018,Atalanta,Serie A,Papu Gómez,ARG,"MF,FW",29,1988.0,30.6,6.0,95.0,33.0,34.7,3.11,1.08,0.04,0.12,20.0,2.0,3.0,4.0,11.3,8.9,0.09,-5.3,-4.9,https://fbref.com/en/players/6e4df551/Papu-Gomez
+2017-2018,2018,Atalanta,Serie A,Pierluigi Gollini,ITA,GK,22,1995.0,6.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f0f7f62f/Pierluigi-Gollini
+2017-2018,2018,Atalanta,Serie A,Rafael Tolói,ITA,DF,26,1990.0,27.2,1.0,20.0,5.0,25.0,0.74,0.18,0.05,0.2,12.9,0.0,0.0,0.0,2.1,2.1,0.11,-1.1,-1.1,https://fbref.com/en/players/c56dc39e/Rafael-Toloi
+2017-2018,2018,Atalanta,Serie A,Remo Freuler,SUI,MF,25,1992.0,33.4,5.0,45.0,15.0,33.3,1.35,0.45,0.11,0.33,17.7,0.0,0.0,0.0,4.6,4.6,0.1,0.4,0.4,https://fbref.com/en/players/98d2c2c4/Remo-Freuler
+2017-2018,2018,Atalanta,Serie A,Riccardo Orsolini,ITA,"MF,FW",20,1997.0,1.4,0.0,3.0,0.0,0.0,2.16,0.0,0.0,,18.1,0.0,0.0,0.0,0.3,0.3,0.09,-0.3,-0.3,https://fbref.com/en/players/e14ec482/Riccardo-Orsolini
+2017-2018,2018,Atalanta,Serie A,Robin Gosens,GER,DF,23,1994.0,16.1,1.0,12.0,2.0,16.7,0.74,0.12,0.08,0.5,18.0,0.0,0.0,0.0,1.7,1.7,0.14,-0.7,-0.7,https://fbref.com/en/players/2d970560/Robin-Gosens
+2017-2018,2018,Atalanta,Serie A,Timothy Castagne,BEL,DF,21,1995.0,16.7,0.0,9.0,4.0,44.4,0.54,0.24,0.0,0.0,16.0,0.0,0.0,0.0,1.1,1.1,0.12,-1.1,-1.1,https://fbref.com/en/players/197640fd/Timothy-Castagne
+2017-2018,2018,Benevento,Serie A,Achraf Lazaar,MAR,"MF,DF",25,1992.0,5.3,1.0,7.0,4.0,57.1,1.32,0.75,0.14,0.25,20.1,0.0,0.0,0.0,0.3,0.3,0.04,0.7,0.7,https://fbref.com/en/players/957d41d2/Achraf-Lazaar
+2017-2018,2018,Benevento,Serie A,Alberto Brignoli,ITA,GK,25,1991.0,12.5,1.0,1.0,1.0,100.0,0.08,0.08,1.0,1.0,10.0,0.0,0.0,0.0,0.1,0.1,0.11,0.9,0.9,https://fbref.com/en/players/6989550f/Alberto-Brignoli
+2017-2018,2018,Benevento,Serie A,Alin Toșca,ROU,DF,25,1992.0,13.0,0.0,3.0,0.0,0.0,0.23,0.0,0.0,,15.2,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/322ba2df/Alin-Tosca
+2017-2018,2018,Benevento,Serie A,Amato Ciciretti,ITA,"MF,FW",23,1993.0,9.0,2.0,35.0,12.0,34.3,3.9,1.34,0.06,0.17,22.1,0.0,0.0,7.0,1.6,1.6,0.04,0.4,0.4,https://fbref.com/en/players/1ab0b878/Amato-Ciciretti
+2017-2018,2018,Benevento,Serie A,Andrea Costa,ITA,DF,31,1986.0,15.3,0.0,9.0,0.0,0.0,0.59,0.0,0.0,,8.8,0.0,0.0,0.0,1.3,1.3,0.15,-1.3,-1.3,https://fbref.com/en/players/f5e9a8bd/Andrea-Costa
+2017-2018,2018,Benevento,Serie A,Andrew Gravillon,GLP,DF,19,1998.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/49136c42/Andrew-Gravillon
+2017-2018,2018,Benevento,Serie A,Bacary Sagna,FRA,DF,34,1983.0,10.6,1.0,4.0,1.0,25.0,0.38,0.09,0.25,1.0,12.1,0.0,0.0,0.0,0.3,0.3,0.06,0.7,0.7,https://fbref.com/en/players/6ef56efd/Bacary-Sagna
+2017-2018,2018,Benevento,Serie A,Berat Djimsiti,ALB,DF,24,1993.0,30.0,0.0,9.0,2.0,22.2,0.3,0.07,0.0,0.0,9.9,0.0,0.0,0.0,1.0,1.0,0.12,-1.0,-1.0,https://fbref.com/en/players/6eee05f1/Berat-Djimsiti
+2017-2018,2018,Benevento,Serie A,Bright Gyamfi,GHA,DF,21,1996.0,3.6,0.0,4.0,2.0,50.0,1.1,0.55,0.0,0.0,18.0,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/251d982a/Bright-Gyamfi
+2017-2018,2018,Benevento,Serie A,Cheick Diabaté,MLI,FW,29,1988.0,7.4,8.0,20.0,11.0,55.0,2.71,1.49,0.4,0.73,9.5,0.0,0.0,0.0,5.0,5.0,0.25,3.0,3.0,https://fbref.com/en/players/95cfe655/Cheick-Diabate
+2017-2018,2018,Benevento,Serie A,Christian Puggioni,ITA,GK,36,1981.0,13.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b39dfab0/Christian-Puggioni
+2017-2018,2018,Benevento,Serie A,Christian Rutjens,,,,,0.0,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players//Christian-Rutjens
+2017-2018,2018,Benevento,Serie A,Cristiano Lombardi,ITA,"MF,DF",21,1995.0,12.4,0.0,17.0,5.0,29.4,1.38,0.4,0.0,0.0,15.7,0.0,0.0,0.0,1.1,1.1,0.07,-1.1,-1.1,https://fbref.com/en/players/f124b4c9/Cristiano-Lombardi
+2017-2018,2018,Benevento,Serie A,Danilo Cataldi,ITA,MF,22,1994.0,25.4,1.0,36.0,6.0,16.7,1.42,0.24,0.03,0.17,25.3,0.0,0.0,5.0,1.5,1.5,0.04,-0.5,-0.5,https://fbref.com/en/players/ba3d3bea/Danilo-Cataldi
+2017-2018,2018,Benevento,Serie A,Enrico Brignola,ITA,"MF,FW",18,1999.0,15.0,3.0,32.0,9.0,28.1,2.14,0.6,0.09,0.33,19.7,0.0,0.0,0.0,2.7,2.7,0.09,0.3,0.3,https://fbref.com/en/players/d0643f8f/Enrico-Brignola
+2017-2018,2018,Benevento,Serie A,Fabio Ceravolo,ITA,FW,30,1987.0,0.6,0.0,1.0,0.0,0.0,1.58,0.0,0.0,,11.1,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/4cc93246/Fabio-Ceravolo
+2017-2018,2018,Benevento,Serie A,Fabio Lucioni,ITA,DF,29,1987.0,8.0,0.0,6.0,1.0,16.7,0.75,0.12,0.0,0.0,9.2,0.0,0.0,0.0,0.5,0.5,0.09,-0.5,-0.5,https://fbref.com/en/players/8efa621b/Fabio-Lucioni
+2017-2018,2018,Benevento,Serie A,Filip Đuričić,SRB,"MF,FW",25,1992.0,10.8,0.0,15.0,7.0,46.7,1.39,0.65,0.0,0.0,18.9,0.0,0.0,0.0,0.8,0.8,0.05,-0.8,-0.8,https://fbref.com/en/players/eccbe56a/Filip-Djuricic
+2017-2018,2018,Benevento,Serie A,Gaetano Letizia,ITA,DF,27,1990.0,23.8,1.0,22.0,5.0,22.7,0.92,0.21,0.05,0.2,27.1,0.0,0.0,1.0,0.8,0.8,0.04,0.2,0.2,https://fbref.com/en/players/3dd45b70/Gaetano-Letizia
+2017-2018,2018,Benevento,Serie A,George Pușcaș,ROU,"FW,MF",21,1996.0,7.8,1.0,22.0,7.0,31.8,2.82,0.9,0.05,0.14,16.2,0.0,0.0,0.0,1.8,1.8,0.08,-0.8,-0.8,https://fbref.com/en/players/c23c8e0d/George-Puscas
+2017-2018,2018,Benevento,Serie A,Gianluca Di Chiara,ITA,DF,23,1993.0,11.2,0.0,5.0,0.0,0.0,0.45,0.0,0.0,,30.3,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/68852c0a/Gianluca-Di-Chiara
+2017-2018,2018,Benevento,Serie A,Giovanni Volpicelli,ITA,MF,17,1999.0,0.0,0.0,1.0,0.0,0.0,22.5,0.0,0.0,,28.0,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/844a87c2/Giovanni-Volpicelli
+2017-2018,2018,Benevento,Serie A,Guilherme,BRA,"MF,FW",26,1991.0,10.5,2.0,12.0,3.0,25.0,1.14,0.29,0.17,0.67,17.5,0.0,0.0,0.0,1.0,1.0,0.08,1.0,1.0,https://fbref.com/en/players/9e61c019/Guilherme
+2017-2018,2018,Benevento,Serie A,Jean-Claude Billong,CMR,DF,23,1993.0,3.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a3e1d20d/Jean-Claude-Billong
+2017-2018,2018,Benevento,Serie A,Karamoko Cissé,GUI,"FW,MF",28,1988.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b39569c0/Karamoko-Cisse
+2017-2018,2018,Benevento,Serie A,Ledian Memushaj,ALB,MF,30,1986.0,14.0,0.0,18.0,2.0,11.1,1.29,0.14,0.0,0.0,23.4,0.0,0.0,1.0,0.7,0.7,0.04,-0.7,-0.7,https://fbref.com/en/players/8011fcf6/Ledian-Memushaj
+2017-2018,2018,Benevento,Serie A,Lorenzo Del Pinto,ITA,MF,27,1990.0,8.4,0.0,6.0,2.0,33.3,0.71,0.24,0.0,0.0,21.5,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/081b6080/Lorenzo-Del-Pinto
+2017-2018,2018,Benevento,Serie A,Lorenzo Venuti,ITA,DF,22,1995.0,26.6,0.0,5.0,1.0,20.0,0.19,0.04,0.0,0.0,12.0,0.0,0.0,0.0,0.5,0.5,0.1,-0.5,-0.5,https://fbref.com/en/players/983ff2c7/Lorenzo-Venuti
+2017-2018,2018,Benevento,Serie A,Luca Antei,ITA,DF,25,1992.0,6.6,0.0,1.0,1.0,100.0,0.15,0.15,0.0,0.0,11.8,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/97c9bce3/Luca-Antei
+2017-2018,2018,Benevento,Serie A,Luca Sparandeo,ITA,DF,17,1999.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dfbb3234/Luca-Sparandeo
+2017-2018,2018,Benevento,Serie A,Mamadou Kanouté,SEN,"FW,MF",23,1993.0,0.4,0.0,1.0,0.0,0.0,2.81,0.0,0.0,,22.5,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/3d5ed93d/Mamadou-Kanoute
+2017-2018,2018,Benevento,Serie A,Marco D'Alessandro,ITA,"MF,FW",26,1991.0,11.6,1.0,16.0,9.0,56.3,1.38,0.78,0.06,0.11,16.4,0.0,0.0,0.0,1.9,1.9,0.12,-0.9,-0.9,https://fbref.com/en/players/060606ec/Marco-DAlessandro
+2017-2018,2018,Benevento,Serie A,Massimo Coda,ITA,FW,28,1988.0,15.7,4.0,59.0,19.0,32.2,3.75,1.21,0.05,0.16,17.8,1.0,1.0,2.0,5.6,4.8,0.08,-1.6,-1.8,https://fbref.com/en/players/4c7940d6/Massimo-Coda
+2017-2018,2018,Benevento,Serie A,Nicolas Viola,ITA,MF,27,1989.0,20.6,2.0,33.0,13.0,39.4,1.61,0.63,0.06,0.15,30.2,0.0,1.0,7.0,2.3,1.5,0.04,-0.3,0.5,https://fbref.com/en/players/45392b06/Nicolas-Viola
+2017-2018,2018,Benevento,Serie A,Pietro Iemmello,ITA,FW,25,1992.0,9.8,2.0,19.0,9.0,47.4,1.94,0.92,0.05,0.11,16.3,1.0,1.0,0.0,3.2,2.4,0.13,-1.2,-1.4,https://fbref.com/en/players/0861b8d6/Pietro-Iemmello
+2017-2018,2018,Benevento,Serie A,Raman Chibsah,GHA,MF,24,1993.0,11.6,0.0,7.0,3.0,42.9,0.6,0.26,0.0,0.0,16.6,0.0,0.0,0.0,0.9,0.9,0.15,-0.9,-0.9,https://fbref.com/en/players/aa5a409a/Raman-Chibsah
+2017-2018,2018,Benevento,Serie A,Samuel Armenteros,SWE,FW,27,1990.0,4.8,1.0,6.0,3.0,50.0,1.26,0.63,0.17,0.33,11.3,0.0,0.0,0.0,1.4,1.4,0.23,-0.4,-0.4,https://fbref.com/en/players/9c8f641a/Samuel-Armenteros
+2017-2018,2018,Benevento,Serie A,Sandro,BRA,MF,28,1989.0,12.8,1.0,15.0,4.0,26.7,1.17,0.31,0.07,0.25,23.2,0.0,0.0,0.0,0.7,0.7,0.05,0.3,0.3,https://fbref.com/en/players/c1c2c925/Sandro
+2017-2018,2018,Benevento,Serie A,Siriki Sanogo,CIV,MF,15,2001.0,0.4,0.0,1.0,0.0,0.0,2.31,0.0,0.0,,21.6,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/ff120e44/Siriki-Sanogo
+2017-2018,2018,Benevento,Serie A,Vid Belec,SVN,GK,27,1990.0,12.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4f8ce0e1/Vid-Belec
+2017-2018,2018,Benevento,Serie A,Vittorio Parigini,ITA,"MF,FW",21,1996.0,9.5,0.0,22.0,3.0,13.6,2.31,0.32,0.0,0.0,25.6,0.0,0.0,0.0,1.1,1.1,0.05,-1.1,-1.1,https://fbref.com/en/players/75efed2e/Vittorio-Parigini
+2017-2018,2018,Bologna,Serie A,Adam Masina,MAR,DF,23,1994.0,31.4,0.0,17.0,3.0,17.6,0.54,0.1,0.0,0.0,16.9,0.0,0.0,0.0,1.9,1.9,0.11,-1.9,-1.9,https://fbref.com/en/players/de0f152c/Adam-Masina
+2017-2018,2018,Bologna,Serie A,Andrea Poli,ITA,MF,27,1989.0,28.3,2.0,12.0,4.0,33.3,0.42,0.14,0.17,0.5,15.3,0.0,0.0,0.0,2.5,2.5,0.21,-0.5,-0.5,https://fbref.com/en/players/b3fd7075/Andrea-Poli
+2017-2018,2018,Bologna,Serie A,Angelo da Costa Júnior,BRA,GK,33,1983.0,4.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/18736214/Angelo-da-Costa-Junior
+2017-2018,2018,Bologna,Serie A,Antonio Mirante,ITA,GK,34,1983.0,33.0,0.0,1.0,1.0,100.0,0.03,0.03,0.0,0.0,12.0,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/30223b33/Antonio-Mirante
+2017-2018,2018,Bologna,Serie A,Antonio Santurro,DOM,GK,25,1992.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/61228681/Antonio-Santurro
+2017-2018,2018,Bologna,Serie A,Blerim Džemaili,SUI,"MF,FW",31,1986.0,13.3,1.0,14.0,8.0,57.1,1.06,0.6,0.07,0.13,21.6,0.0,0.0,0.0,0.7,0.7,0.05,0.3,0.3,https://fbref.com/en/players/756959aa/Blerim-Dzemaili
+2017-2018,2018,Bologna,Serie A,Bruno Petković,CRO,"FW,MF",22,1994.0,3.7,0.0,1.0,1.0,100.0,0.27,0.27,0.0,0.0,12.4,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/24228180/Bruno-Petkovic
+2017-2018,2018,Bologna,Serie A,Cesar Falletti,URU,"MF,FW",24,1992.0,3.6,1.0,10.0,3.0,30.0,2.8,0.84,0.1,0.33,18.3,0.0,0.0,0.0,1.2,1.2,0.12,-0.2,-0.2,https://fbref.com/en/players/00823e9a/Cesar-Falletti
+2017-2018,2018,Bologna,Serie A,Cheick Keita,MLI,DF,21,1996.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/82f32d55/Cheick-Keita
+2017-2018,2018,Bologna,Serie A,Domenico Maietta,ITA,DF,34,1982.0,5.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3d936ba9/Domenico-Maietta
+2017-2018,2018,Bologna,Serie A,Emil Krafth,SWE,DF,22,1994.0,10.5,0.0,2.0,1.0,50.0,0.19,0.1,0.0,0.0,16.0,0.0,0.0,0.0,0.3,0.3,0.15,-0.3,-0.3,https://fbref.com/en/players/77cf6852/Emil-Krafth
+2017-2018,2018,Bologna,Serie A,Erick Pulgar,CHI,MF,23,1994.0,30.8,3.0,33.0,11.0,33.3,1.07,0.36,0.09,0.27,28.4,0.0,1.0,5.0,2.2,1.4,0.04,0.8,1.6,https://fbref.com/en/players/4611e028/Erick-Pulgar
+2017-2018,2018,Bologna,Serie A,Federico Di Francesco,ITA,"FW,DF",23,1994.0,17.7,1.0,36.0,5.0,13.9,2.04,0.28,0.03,0.2,19.3,0.0,0.0,0.0,1.7,1.7,0.05,-0.7,-0.7,https://fbref.com/en/players/1fca9171/Federico-Di-Francesco
+2017-2018,2018,Bologna,Serie A,Felipe Avenatti,URU,FW,24,1993.0,5.2,0.0,3.0,1.0,33.3,0.58,0.19,0.0,0.0,12.7,0.0,0.0,0.0,0.3,0.3,0.09,-0.3,-0.3,https://fbref.com/en/players/23f9e9d3/Felipe-Avenatti
+2017-2018,2018,Bologna,Serie A,Filip Helander,SWE,DF,24,1993.0,27.8,0.0,4.0,1.0,25.0,0.14,0.04,0.0,0.0,13.9,0.0,0.0,0.0,0.3,0.3,0.07,-0.3,-0.3,https://fbref.com/en/players/27f0ddef/Filip-Helander
+2017-2018,2018,Bologna,Serie A,Giancarlo González,CRC,DF,29,1988.0,20.6,0.0,1.0,0.0,0.0,0.05,0.0,0.0,,6.0,0.0,0.0,0.0,0.1,0.1,0.12,-0.1,-0.1,https://fbref.com/en/players/117beb8f/Giancarlo-Gonzalez
+2017-2018,2018,Bologna,Serie A,Godfred Donsah,GHA,MF,21,1996.0,19.9,2.0,24.0,6.0,25.0,1.2,0.3,0.08,0.33,22.3,0.0,0.0,0.0,1.3,1.3,0.05,0.7,0.7,https://fbref.com/en/players/384dd218/Godfred-Donsah
+2017-2018,2018,Bologna,Serie A,Ibrahima Mbaye,SEN,DF,22,1994.0,19.6,1.0,7.0,4.0,57.1,0.36,0.2,0.14,0.25,12.5,0.0,0.0,0.0,1.0,1.0,0.15,0.0,0.0,https://fbref.com/en/players/cfbf9881/Ibrahima-Mbaye
+2017-2018,2018,Bologna,Serie A,Ladislav Krejčí,CZE,"MF,FW",25,1992.0,4.4,0.0,3.0,3.0,100.0,0.68,0.68,0.0,0.0,15.0,0.0,0.0,0.0,0.4,0.4,0.12,-0.4,-0.4,https://fbref.com/en/players/58027adc/Ladislav-Krejci
+2017-2018,2018,Bologna,Serie A,Lorenzo Crisetig,ITA,MF,24,1993.0,6.2,0.0,1.0,1.0,100.0,0.16,0.16,0.0,0.0,45.4,0.0,0.0,0.0,0.0,0.0,0.01,0.0,0.0,https://fbref.com/en/players/f54dfca8/Lorenzo-Crisetig
+2017-2018,2018,Bologna,Serie A,Mattia Destro,ITA,FW,26,1991.0,18.0,6.0,42.0,19.0,45.2,2.34,1.06,0.14,0.32,13.1,0.0,0.0,0.0,7.6,7.6,0.18,-1.6,-1.6,https://fbref.com/en/players/d7d32194/Mattia-Destro
+2017-2018,2018,Bologna,Serie A,Orji Okwonkwo,NGA,"FW,MF",19,1998.0,2.9,3.0,5.0,3.0,60.0,1.7,1.02,0.6,1.0,14.6,0.0,0.0,0.0,1.1,1.1,0.22,1.9,1.9,https://fbref.com/en/players/905a4f61/Orji-Okwonkwo
+2017-2018,2018,Bologna,Serie A,Riccardo Orsolini,ITA,"FW,DF",20,1997.0,3.8,0.0,5.0,1.0,20.0,1.32,0.26,0.0,0.0,19.7,0.0,0.0,1.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/e14ec482/Riccardo-Orsolini
+2017-2018,2018,Bologna,Serie A,Rodrigo Palacio,ARG,"FW,MF",35,1982.0,22.9,4.0,32.0,11.0,34.4,1.39,0.48,0.13,0.36,13.8,0.0,0.0,0.0,5.1,5.1,0.16,-1.1,-1.1,https://fbref.com/en/players/8d8178ac/Rodrigo-Palacio
+2017-2018,2018,Bologna,Serie A,Saphir Taïder,ALG,MF,25,1992.0,4.3,0.0,3.0,1.0,33.3,0.7,0.23,0.0,0.0,13.2,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/a12d0c05/Saphir-Taider
+2017-2018,2018,Bologna,Serie A,Sebastien De Maio,FRA,DF,30,1987.0,22.8,2.0,6.0,2.0,33.3,0.26,0.09,0.33,1.0,11.7,0.0,0.0,0.0,1.2,1.2,0.2,0.8,0.8,https://fbref.com/en/players/952a03fe/Sebastien-De-Maio
+2017-2018,2018,Bologna,Serie A,Simone Romagnoli,ITA,DF,27,1990.0,6.2,0.0,1.0,0.0,0.0,0.16,0.0,0.0,,11.6,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/09899de8/Simone-Romagnoli
+2017-2018,2018,Bologna,Serie A,Simone Verdi,ITA,"FW,MF",25,1992.0,31.4,10.0,90.0,27.0,30.0,2.87,0.86,0.09,0.3,23.2,2.0,2.0,26.0,7.8,6.3,0.07,2.2,1.7,https://fbref.com/en/players/0375723e/Simone-Verdi
+2017-2018,2018,Bologna,Serie A,Vasilis Torosidis,GRE,DF,32,1985.0,9.1,0.0,2.0,1.0,50.0,0.22,0.11,0.0,0.0,31.7,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/8ea2c099/Vasilis-Torosidis
+2017-2018,2018,Bologna,Serie A,Ádám Nagy,HUN,MF,22,1995.0,7.9,1.0,1.0,1.0,100.0,0.13,0.13,1.0,1.0,14.3,0.0,0.0,0.0,0.1,0.1,0.06,0.9,0.9,https://fbref.com/en/players/788b31e2/Adam-Nagy
+2017-2018,2018,Cagliari,Serie A,Alessandro Deiola,ITA,MF,21,1995.0,5.0,0.0,10.0,1.0,10.0,2.0,0.2,0.0,0.0,24.2,0.0,0.0,0.0,0.9,0.9,0.09,-0.9,-0.9,https://fbref.com/en/players/7f267d66/Alessandro-Deiola
+2017-2018,2018,Cagliari,Serie A,Alessio Cragno,ITA,GK,23,1994.0,28.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f554e29b/Alessio-Cragno
+2017-2018,2018,Cagliari,Serie A,Andrea Cossu,ITA,"MF,FW",37,1980.0,2.7,0.0,2.0,1.0,50.0,0.74,0.37,0.0,0.0,20.4,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/70fd593e/Andrea-Cossu
+2017-2018,2018,Cagliari,Serie A,Artur Ioniță,MDA,MF,26,1990.0,29.7,0.0,26.0,8.0,30.8,0.88,0.27,0.0,0.0,19.9,0.0,0.0,0.0,2.1,2.1,0.08,-2.1,-2.1,https://fbref.com/en/players/cedb3e36/Artur-Ionita
+2017-2018,2018,Cagliari,Serie A,Charalambos Lykogiannis,GRE,DF,23,1993.0,7.6,0.0,6.0,2.0,33.3,0.79,0.26,0.0,0.0,26.1,0.0,0.0,3.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/5efc5389/Charalambos-Lykogiannis
+2017-2018,2018,Cagliari,Serie A,Damir Ceter,COL,FW,19,1997.0,2.2,0.0,1.0,0.0,0.0,0.45,0.0,0.0,,9.7,0.0,0.0,0.0,0.1,0.1,0.08,-0.1,-0.1,https://fbref.com/en/players/eade5337/Damir-Ceter
+2017-2018,2018,Cagliari,Serie A,Daniele Dessena,ITA,"MF,DF",30,1987.0,6.4,0.0,2.0,0.0,0.0,0.31,0.0,0.0,,18.1,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/02b2937c/Daniele-Dessena
+2017-2018,2018,Cagliari,Serie A,Diego Farias,BRA,"FW,MF",27,1990.0,17.9,1.0,43.0,16.0,37.2,2.41,0.89,0.02,0.06,17.9,0.0,1.0,0.0,4.7,3.9,0.09,-3.7,-2.9,https://fbref.com/en/players/157d29b6/Diego-Farias
+2017-2018,2018,Cagliari,Serie A,Duje Čop,CRO,"FW,MF",27,1990.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8b0b02c9/Duje-Cop
+2017-2018,2018,Cagliari,Serie A,Fabio Pisacane,ITA,DF,31,1986.0,21.4,0.0,5.0,1.0,20.0,0.23,0.05,0.0,0.0,19.7,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/56400c01/Fabio-Pisacane
+2017-2018,2018,Cagliari,Serie A,Fabrizio Caligara,ITA,MF,17,2000.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/22ca11f1/Fabrizio-Caligara
+2017-2018,2018,Cagliari,Serie A,Filippo Romagna,ITA,DF,20,1997.0,21.0,0.0,4.0,1.0,25.0,0.19,0.05,0.0,0.0,28.5,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/84594618/Filippo-Romagna
+2017-2018,2018,Cagliari,Serie A,Gregory van der Wiel,NED,DF,29,1988.0,3.2,0.0,1.0,0.0,0.0,0.31,0.0,0.0,,26.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/2fb3ad46/Gregory-van-der-Wiel
+2017-2018,2018,Cagliari,Serie A,Han Kwang-song,PRK,FW,18,1998.0,3.1,0.0,3.0,1.0,33.3,0.97,0.32,0.0,0.0,12.3,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/87243064/Han-Kwang-song
+2017-2018,2018,Cagliari,Serie A,João Pedro,ITA,"MF,FW",25,1992.0,18.4,5.0,39.0,10.0,25.6,2.12,0.54,0.1,0.4,21.5,1.0,1.0,7.0,3.9,3.2,0.08,1.1,0.8,https://fbref.com/en/players/81255c03/Joao-Pedro
+2017-2018,2018,Cagliari,Serie A,Leandro Castán,BRA,DF,30,1986.0,12.7,0.0,1.0,0.0,0.0,0.08,0.0,0.0,,9.2,0.0,0.0,0.0,0.1,0.1,0.09,-0.1,-0.1,https://fbref.com/en/players/019f4d0d/Leandro-Castan
+2017-2018,2018,Cagliari,Serie A,Leonardo Pavoletti,ITA,FW,28,1988.0,30.2,11.0,87.0,34.0,39.1,2.88,1.13,0.13,0.32,11.4,0.0,0.0,0.0,11.9,11.9,0.14,-0.9,-0.9,https://fbref.com/en/players/d37b0350/Leonardo-Pavoletti
+2017-2018,2018,Cagliari,Serie A,Luca Ceppitelli,ITA,DF,27,1989.0,24.7,3.0,10.0,5.0,50.0,0.4,0.2,0.3,0.6,9.7,0.0,0.0,0.0,1.1,1.1,0.11,1.9,1.9,https://fbref.com/en/players/7d50454d/Luca-Ceppitelli
+2017-2018,2018,Cagliari,Serie A,Luca Cigarini,ITA,MF,31,1986.0,22.5,2.0,22.0,5.0,22.7,0.98,0.22,0.09,0.4,31.5,0.0,1.0,5.0,1.6,0.8,0.03,0.4,1.2,https://fbref.com/en/players/ae64d449/Luca-Cigarini
+2017-2018,2018,Cagliari,Serie A,Luca Crosta,ITA,GK,19,1998.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a4ec7d09/Luca-Crosta
+2017-2018,2018,Cagliari,Serie A,Marco Andreolli,ITA,DF,31,1986.0,20.3,0.0,3.0,1.0,33.3,0.15,0.05,0.0,0.0,14.1,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/13d820de/Marco-Andreolli
+2017-2018,2018,Cagliari,Serie A,Marco Capuano,ITA,DF,25,1991.0,7.7,0.0,2.0,0.0,0.0,0.26,0.0,0.0,,11.0,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/616aea37/Marco-Capuano
+2017-2018,2018,Cagliari,Serie A,Marco Sau,ITA,"FW,MF",29,1987.0,14.6,2.0,24.0,9.0,37.5,1.65,0.62,0.08,0.22,15.8,0.0,1.0,1.0,3.5,2.7,0.11,-1.5,-0.7,https://fbref.com/en/players/1ad1f50d/Marco-Sau
+2017-2018,2018,Cagliari,Serie A,Niccolò Giannetti,ITA,"FW,DF",26,1991.0,3.3,0.0,5.0,1.0,20.0,1.54,0.31,0.0,0.0,8.8,0.0,0.0,0.0,1.2,1.2,0.26,-1.2,-1.2,https://fbref.com/en/players/d9e750e5/Niccolo-Giannetti
+2017-2018,2018,Cagliari,Serie A,Nicolò Barella,ITA,MF,20,1997.0,32.8,6.0,31.0,8.0,25.8,0.94,0.24,0.1,0.38,27.1,3.0,3.0,0.0,3.6,1.2,0.04,2.4,1.8,https://fbref.com/en/players/6928979a/Nicolo-Barella
+2017-2018,2018,Cagliari,Serie A,Paolo Faragò,ITA,DF,24,1993.0,27.3,2.0,29.0,7.0,24.1,1.06,0.26,0.07,0.29,15.5,0.0,0.0,0.0,3.0,3.0,0.1,-1.0,-1.0,https://fbref.com/en/players/9085dd7c/Paolo-Farago
+2017-2018,2018,Cagliari,Serie A,Rafael,BRA,GK,35,1982.0,8.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/dd06d56c/Rafael
+2017-2018,2018,Cagliari,Serie A,Senna Miangue,BEL,"DF,FW",20,1997.0,8.9,0.0,3.0,0.0,0.0,0.34,0.0,0.0,,18.9,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/42591ed0/Senna-Miangue
+2017-2018,2018,Cagliari,Serie A,Simone Padoin,ITA,"DF,MF",33,1984.0,34.5,1.0,15.0,2.0,13.3,0.44,0.06,0.07,0.5,22.6,0.0,0.0,0.0,1.1,1.1,0.07,-0.1,-0.1,https://fbref.com/en/players/5eb72339/Simone-Padoin
+2017-2018,2018,Chievo,Serie A,Alessandro Gamberini,ITA,DF,35,1981.0,20.2,0.0,4.0,1.0,25.0,0.2,0.05,0.0,0.0,6.4,0.0,0.0,0.0,1.0,1.0,0.26,-1.0,-1.0,https://fbref.com/en/players/8ec95452/Alessandro-Gamberini
+2017-2018,2018,Chievo,Serie A,Boštjan Cesar,SVN,DF,35,1982.0,6.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/c1d18f10/Bostjan-Cesar
+2017-2018,2018,Chievo,Serie A,Dario Dainelli,ITA,DF,38,1979.0,16.7,0.0,3.0,1.0,33.3,0.18,0.06,0.0,0.0,7.1,0.0,0.0,0.0,0.7,0.7,0.22,-0.7,-0.7,https://fbref.com/en/players/3858e611/Dario-Dainelli
+2017-2018,2018,Chievo,Serie A,Emanuele Giaccherini,ITA,"MF,FW",32,1985.0,10.0,3.0,6.0,4.0,66.7,0.6,0.4,0.5,0.75,20.9,0.0,0.0,1.0,0.3,0.3,0.05,2.7,2.7,https://fbref.com/en/players/1c50f354/Emanuele-Giaccherini
+2017-2018,2018,Chievo,Serie A,Fabio Depaoli,ITA,"DF,MF",20,1997.0,13.2,0.0,5.0,1.0,20.0,0.38,0.08,0.0,0.0,18.8,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/d97f2e8d/Fabio-Depaoli
+2017-2018,2018,Chievo,Serie A,Fabrizio Cacciatore,ITA,DF,30,1986.0,31.9,2.0,21.0,10.0,47.6,0.66,0.31,0.1,0.2,18.6,0.0,0.0,0.0,1.2,1.2,0.06,0.8,0.8,https://fbref.com/en/players/00b0bb87/Fabrizio-Cacciatore
+2017-2018,2018,Chievo,Serie A,Gianluca Gaudino,GER,MF,20,1996.0,0.2,0.0,1.0,0.0,0.0,5.0,0.0,0.0,,23.2,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/0d72fbca/Gianluca-Gaudino
+2017-2018,2018,Chievo,Serie A,Ivan Radovanović,SRB,MF,28,1988.0,34.9,1.0,33.0,9.0,27.3,0.95,0.26,0.03,0.11,30.5,0.0,0.0,4.0,0.9,0.9,0.03,0.1,0.1,https://fbref.com/en/players/023937a9/Ivan-Radovanovic
+2017-2018,2018,Chievo,Serie A,Luca Garritano,ITA,"MF,FW",23,1994.0,2.1,0.0,4.0,1.0,25.0,1.9,0.48,0.0,0.0,21.5,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/1ceeae3e/Luca-Garritano
+2017-2018,2018,Chievo,Serie A,Lucas Castro,ARG,MF,28,1989.0,22.1,3.0,39.0,15.0,38.5,1.77,0.68,0.08,0.2,16.4,0.0,0.0,0.0,3.4,3.4,0.09,-0.4,-0.4,https://fbref.com/en/players/56b2957b/Lucas-Castro
+2017-2018,2018,Chievo,Serie A,Manuel Pucciarelli,ITA,"FW,MF",26,1991.0,15.3,2.0,26.0,8.0,30.8,1.7,0.52,0.08,0.25,18.5,0.0,0.0,0.0,2.2,2.2,0.08,-0.2,-0.2,https://fbref.com/en/players/a1c7b425/Manuel-Pucciarelli
+2017-2018,2018,Chievo,Serie A,Mariusz Stępiński,POL,FW,22,1995.0,7.9,5.0,19.0,8.0,42.1,2.4,1.01,0.26,0.63,15.6,0.0,0.0,0.0,2.2,2.2,0.12,2.8,2.8,https://fbref.com/en/players/7b536033/Mariusz-Stepinski
+2017-2018,2018,Chievo,Serie A,Massimo Gobbi,ITA,DF,36,1980.0,22.8,0.0,6.0,0.0,0.0,0.26,0.0,0.0,,21.9,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/635b0bae/Massimo-Gobbi
+2017-2018,2018,Chievo,Serie A,Mattia Bani,ITA,DF,23,1993.0,14.6,0.0,3.0,0.0,0.0,0.21,0.0,0.0,,8.0,0.0,0.0,0.0,0.3,0.3,0.09,-0.3,-0.3,https://fbref.com/en/players/0821331c/Mattia-Bani
+2017-2018,2018,Chievo,Serie A,Mehdi Léris,ALG,"MF,FW",19,1998.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7d3cbc67/Mehdi-Leris
+2017-2018,2018,Chievo,Serie A,Nenad Tomović,SRB,DF,29,1987.0,25.6,0.0,15.0,2.0,13.3,0.59,0.08,0.0,0.0,9.8,0.0,0.0,0.0,2.1,2.1,0.14,-2.1,-2.1,https://fbref.com/en/players/6aafdc27/Nenad-Tomovic
+2017-2018,2018,Chievo,Serie A,Nicola Rigoni,ITA,MF,26,1990.0,10.4,0.0,12.0,1.0,8.3,1.16,0.1,0.0,0.0,22.5,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/e327bd76/Nicola-Rigoni
+2017-2018,2018,Chievo,Serie A,Paweł Jaroszyński,POL,DF,22,1994.0,9.0,0.0,1.0,0.0,0.0,0.11,0.0,0.0,,25.9,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/958a601f/Pawel-Jaroszynski
+2017-2018,2018,Chievo,Serie A,Përparim Hetemaj,FIN,MF,30,1986.0,26.8,3.0,33.0,9.0,27.3,1.23,0.34,0.09,0.33,21.3,0.0,0.0,0.0,3.5,3.5,0.1,-0.5,-0.5,https://fbref.com/en/players/90b70194/Perparim-Hetemaj
+2017-2018,2018,Chievo,Serie A,Riccardo Meggiorini,ITA,FW,31,1985.0,8.7,0.0,11.0,4.0,36.4,1.26,0.46,0.0,0.0,15.5,0.0,0.0,0.0,1.3,1.3,0.12,-1.3,-1.3,https://fbref.com/en/players/2ec0f902/Riccardo-Meggiorini
+2017-2018,2018,Chievo,Serie A,Roberto Inglese,ITA,FW,25,1991.0,30.9,12.0,74.0,35.0,47.3,2.39,1.13,0.15,0.31,13.8,1.0,2.0,0.0,8.8,7.3,0.1,3.2,3.7,https://fbref.com/en/players/6c1f7328/Roberto-Inglese
+2017-2018,2018,Chievo,Serie A,Samuel Bastien,COD,MF,20,1996.0,15.1,1.0,15.0,4.0,26.7,1.0,0.27,0.07,0.25,23.4,0.0,0.0,0.0,0.9,0.9,0.06,0.1,0.1,https://fbref.com/en/players/ec30b9c8/Samuel-Bastien
+2017-2018,2018,Chievo,Serie A,Sergio Pellissier,ITA,FW,38,1979.0,6.2,1.0,10.0,1.0,10.0,1.61,0.16,0.1,1.0,9.7,0.0,0.0,0.0,2.1,2.1,0.21,-1.1,-1.1,https://fbref.com/en/players/878ee034/Sergio-Pellissier
+2017-2018,2018,Chievo,Serie A,Stefano Sorrentino,ITA,GK,38,1979.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/048877f5/Stefano-Sorrentino
+2017-2018,2018,Chievo,Serie A,Valter Birsa,SVN,"MF,FW",30,1986.0,27.8,3.0,48.0,17.0,35.4,1.73,0.61,0.06,0.18,23.7,0.0,0.0,5.0,2.3,2.3,0.05,0.7,0.7,https://fbref.com/en/players/455a2b79/Valter-Birsa
+2017-2018,2018,Crotone,Serie A,Adrian Stoian,ROU,"MF,FW",26,1991.0,23.7,2.0,20.0,6.0,30.0,0.84,0.25,0.1,0.33,21.7,0.0,0.0,0.0,1.6,1.0,0.05,0.4,1.0,https://fbref.com/en/players/4468b31a/Adrian-Stoian
+2017-2018,2018,Crotone,Serie A,Ahmad Benali,LBY,MF,25,1992.0,9.0,1.0,5.0,3.0,60.0,0.55,0.33,0.2,0.33,11.8,0.0,0.0,0.0,0.9,0.9,0.18,0.1,0.1,https://fbref.com/en/players/a128b07e/Ahmad-Benali
+2017-2018,2018,Crotone,Serie A,Aleksandar Tonev,BUL,"FW,MF",27,1990.0,4.5,0.0,10.0,3.0,30.0,2.24,0.67,0.0,0.0,25.9,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/c15d1af9/Aleksandar-Tonev
+2017-2018,2018,Crotone,Serie A,Alex Cordaz,ITA,GK,34,1983.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e66ebabb/Alex-Cordaz
+2017-2018,2018,Crotone,Serie A,Andrea Barberis,ITA,MF,23,1993.0,33.7,2.0,23.0,8.0,34.8,0.68,0.24,0.09,0.25,24.5,0.0,0.0,9.0,1.5,1.5,0.07,0.5,0.5,https://fbref.com/en/players/32ebfe1e/Andrea-Barberis
+2017-2018,2018,Crotone,Serie A,Andrea Nalini,ITA,"FW,MF",27,1990.0,18.2,0.0,20.0,9.0,45.0,1.1,0.49,0.0,0.0,19.3,0.0,0.0,0.0,1.1,1.1,0.05,-1.1,-1.1,https://fbref.com/en/players/65c75ea8/Andrea-Nalini
+2017-2018,2018,Crotone,Serie A,Ante Budimir,CRO,FW,26,1991.0,17.6,6.0,30.0,16.0,53.3,1.7,0.91,0.2,0.38,11.3,0.0,0.0,0.0,5.3,5.3,0.18,0.7,0.7,https://fbref.com/en/players/8f3565b3/Ante-Budimir
+2017-2018,2018,Crotone,Serie A,Aristóteles Romero,VEN,"MF,FW",21,1995.0,1.0,0.0,1.0,0.0,0.0,1.05,0.0,0.0,,9.8,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/9f069180/Aristoteles-Romero
+2017-2018,2018,Crotone,Serie A,Arlind Ajeti,ALB,DF,23,1993.0,14.1,0.0,8.0,0.0,0.0,0.57,0.0,0.0,,19.5,0.0,0.0,0.0,0.9,0.9,0.12,-0.9,-0.9,https://fbref.com/en/players/f9714604/Arlind-Ajeti
+2017-2018,2018,Crotone,Serie A,Bruno Martella,ITA,DF,24,1992.0,29.1,1.0,24.0,6.0,25.0,0.83,0.21,0.04,0.17,28.2,0.0,0.0,0.0,1.1,1.1,0.05,-0.1,-0.1,https://fbref.com/en/players/1e12c53b/Bruno-Martella
+2017-2018,2018,Crotone,Serie A,Daniel Pavlović,BIH,DF,29,1988.0,8.4,0.0,4.0,1.0,25.0,0.47,0.12,0.0,0.0,31.1,0.0,0.0,2.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/47146acb/Daniel-Pavlovic
+2017-2018,2018,Crotone,Serie A,Davide Faraoni,ITA,"DF,MF",25,1991.0,19.5,2.0,13.0,4.0,30.8,0.67,0.21,0.15,0.5,18.9,0.0,0.0,0.0,1.2,1.2,0.09,0.8,0.8,https://fbref.com/en/players/aae9d04a/Davide-Faraoni
+2017-2018,2018,Crotone,Serie A,Federico Ceccherini,ITA,DF,25,1992.0,35.9,1.0,16.0,4.0,25.0,0.45,0.11,0.06,0.25,15.5,0.0,0.0,0.0,1.6,1.6,0.1,-0.6,-0.6,https://fbref.com/en/players/d9624b51/Federico-Ceccherini
+2017-2018,2018,Crotone,Serie A,Federico Ricci,ITA,FW,23,1994.0,10.2,1.0,25.0,8.0,32.0,2.44,0.78,0.04,0.13,19.8,0.0,0.0,0.0,1.8,1.8,0.07,-0.8,-0.8,https://fbref.com/en/players/524eb8c5/Federico-Ricci
+2017-2018,2018,Crotone,Serie A,Giovanni Crociata,ITA,"MF,FW",19,1997.0,3.2,1.0,9.0,3.0,33.3,2.79,0.93,0.11,0.33,20.7,0.0,0.0,0.0,1.2,1.2,0.13,-0.2,-0.2,https://fbref.com/en/players/8c964914/Giovanni-Crociata
+2017-2018,2018,Crotone,Serie A,Leandro Cabrera,URU,DF,26,1991.0,4.1,0.0,3.0,0.0,0.0,0.74,0.0,0.0,,13.9,0.0,0.0,0.0,0.2,0.2,0.06,-0.2,-0.2,https://fbref.com/en/players/69cbc8b6/Leandro-Cabrera
+2017-2018,2018,Crotone,Serie A,Marcello Trotta,ITA,FW,24,1992.0,25.1,7.0,62.0,23.0,37.1,2.47,0.92,0.08,0.22,19.5,2.0,3.0,0.0,6.9,4.6,0.07,0.1,0.4,https://fbref.com/en/players/acdad0aa/Marcello-Trotta
+2017-2018,2018,Crotone,Serie A,Marco Capuano,ITA,DF,25,1991.0,15.6,0.0,1.0,1.0,100.0,0.06,0.06,0.0,0.0,9.9,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/616aea37/Marco-Capuano
+2017-2018,2018,Crotone,Serie A,Marco Tumminello,ITA,FW,18,1998.0,2.3,3.0,8.0,6.0,75.0,3.55,2.66,0.38,0.5,18.5,0.0,0.0,0.0,1.0,1.0,0.13,2.0,2.0,https://fbref.com/en/players/5bdd44d8/Marco-Tumminello
+2017-2018,2018,Crotone,Serie A,Marcus Rohdén,SWE,MF,26,1991.0,18.1,2.0,21.0,7.0,33.3,1.16,0.39,0.1,0.29,22.8,0.0,0.0,0.0,1.6,1.6,0.08,0.4,0.4,https://fbref.com/en/players/b5b27493/Marcus-Rohden
+2017-2018,2018,Crotone,Serie A,Mariano Julio Izco,ARG,MF,34,1983.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0d2bdb4b/Mariano-Julio-Izco
+2017-2018,2018,Crotone,Serie A,Mario Sampirisi,ITA,DF,24,1992.0,24.4,0.0,3.0,0.0,0.0,0.12,0.0,0.0,,22.6,0.0,0.0,0.0,0.3,0.3,0.1,-0.3,-0.3,https://fbref.com/en/players/cda2ec29/Mario-Sampirisi
+2017-2018,2018,Crotone,Serie A,Moussa Diaby,FRA,MF,18,1999.0,0.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/aeed5c06/Moussa-Diaby
+2017-2018,2018,Crotone,Serie A,Niccolò Zanellato,ITA,MF,19,1998.0,0.8,0.0,2.0,0.0,0.0,2.4,0.0,0.0,,21.0,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/741e058f/Niccolo-Zanellato
+2017-2018,2018,Crotone,Serie A,Noë Dussenne,BEL,FW,25,1992.0,0.9,0.0,1.0,0.0,0.0,1.07,0.0,0.0,,10.1,0.0,0.0,0.0,0.1,0.1,0.11,-0.1,-0.1,https://fbref.com/en/players/8b9b8e43/Noe-Dussenne
+2017-2018,2018,Crotone,Serie A,Oliver Kragl,GER,MF,27,1990.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1c17dfe0/Oliver-Kragl
+2017-2018,2018,Crotone,Serie A,Rolando Mandragora,ITA,MF,20,1997.0,36.0,2.0,34.0,9.0,26.5,0.94,0.25,0.06,0.22,26.1,0.0,0.0,1.0,1.9,1.9,0.06,0.1,0.1,https://fbref.com/en/players/c7259b83/Rolando-Mandragora
+2017-2018,2018,Crotone,Serie A,Simeon Nwankwo,NGA,FW,25,1992.0,13.5,7.0,33.0,11.0,33.3,2.44,0.81,0.21,0.64,14.3,0.0,0.0,0.0,4.2,4.2,0.13,2.8,2.8,https://fbref.com/en/players/80dbbd10/Simeon-Nwankwo
+2017-2018,2018,Crotone,Serie A,Stefan Simić,CZE,DF,22,1995.0,6.2,0.0,2.0,1.0,50.0,0.32,0.16,0.0,0.0,10.2,0.0,0.0,0.0,0.2,0.2,0.1,-0.2,-0.2,https://fbref.com/en/players/b5365398/Stefan-Simic
+2017-2018,2018,Fiorentina,Serie A,Bartłomiej Drągowski,POL,GK,19,1997.0,2.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/085e71a7/Bartlomiej-Dragowski
+2017-2018,2018,Fiorentina,Serie A,Bruno Gaspar,ANG,DF,24,1993.0,8.7,0.0,1.0,0.0,0.0,0.12,0.0,0.0,,30.0,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/55ae91f0/Bruno-Gaspar
+2017-2018,2018,Fiorentina,Serie A,Bryan Dabo,BFA,MF,25,1992.0,6.6,1.0,3.0,1.0,33.3,0.46,0.15,0.33,1.0,20.6,0.0,0.0,0.0,0.3,0.3,0.11,0.7,0.7,https://fbref.com/en/players/c53083ad/Bryan-Dabo
+2017-2018,2018,Fiorentina,Serie A,Carlos Sánchez,COL,"MF,DF",31,1986.0,4.1,1.0,5.0,2.0,40.0,1.22,0.49,0.2,0.5,19.2,0.0,0.0,0.0,0.8,0.8,0.17,0.2,0.2,https://fbref.com/en/players/50b51fac/Carlos-Sanchez
+2017-2018,2018,Fiorentina,Serie A,Cristiano Biraghi,ITA,DF,24,1992.0,33.1,1.0,35.0,6.0,17.1,1.06,0.18,0.03,0.17,21.8,0.0,0.0,7.0,1.6,1.6,0.05,-0.6,-0.6,https://fbref.com/en/players/9e1577aa/Cristiano-Biraghi
+2017-2018,2018,Fiorentina,Serie A,Cyril Théréau,FRA,"FW,MF",34,1983.0,12.4,5.0,28.0,9.0,32.1,2.27,0.73,0.07,0.22,20.3,3.0,3.0,0.0,5.6,3.3,0.12,-0.6,-1.3,https://fbref.com/en/players/4d3ab428/Cyril-Thereau
+2017-2018,2018,Fiorentina,Serie A,Davide Astori,ITA,DF,30,1987.0,25.0,1.0,9.0,2.0,22.2,0.36,0.08,0.11,0.5,9.1,0.0,0.0,0.0,1.0,1.0,0.11,0.0,0.0,https://fbref.com/en/players/1522dab2/Davide-Astori
+2017-2018,2018,Fiorentina,Serie A,Diego Falcinelli,ITA,FW,26,1991.0,4.9,0.0,14.0,4.0,28.6,2.86,0.82,0.0,0.0,15.5,0.0,0.0,0.0,1.3,1.3,0.09,-1.3,-1.3,https://fbref.com/en/players/a39b9ef6/Diego-Falcinelli
+2017-2018,2018,Fiorentina,Serie A,Federico Chiesa,ITA,"FW,MF",19,1997.0,33.5,6.0,109.0,30.0,27.5,3.26,0.9,0.06,0.2,19.7,0.0,0.0,0.0,7.0,7.0,0.06,-1.0,-1.0,https://fbref.com/en/players/b0f7e36c/Federico-Chiesa
+2017-2018,2018,Fiorentina,Serie A,Germán Pezzella,ARG,DF,26,1991.0,33.1,1.0,25.0,5.0,20.0,0.76,0.15,0.04,0.2,14.6,0.0,0.0,0.0,2.4,2.4,0.1,-1.4,-1.4,https://fbref.com/en/players/8c725b43/German-Pezzella
+2017-2018,2018,Fiorentina,Serie A,Gil Bastião Dias,POR,"FW,MF",20,1996.0,13.2,2.0,31.0,10.0,32.3,2.34,0.76,0.06,0.2,17.7,0.0,0.0,0.0,1.8,1.8,0.06,0.2,0.2,https://fbref.com/en/players/e61bdd69/Gil-Bastiao-Dias
+2017-2018,2018,Fiorentina,Serie A,Giovanni Simeone,ARG,FW,22,1995.0,33.3,14.0,107.0,37.0,34.6,3.21,1.11,0.13,0.38,15.1,0.0,0.0,0.0,14.3,14.3,0.13,-0.3,-0.3,https://fbref.com/en/players/343c0d52/Giovanni-Simeone
+2017-2018,2018,Fiorentina,Serie A,Jordan Veretout,FRA,MF,24,1993.0,35.7,8.0,59.0,16.0,27.1,1.65,0.45,0.1,0.38,26.4,2.0,3.0,11.0,5.4,3.0,0.05,2.6,3.0,https://fbref.com/en/players/4a56052c/Jordan-Veretout
+2017-2018,2018,Fiorentina,Serie A,Khouma Babacar,SEN,FW,24,1993.0,5.0,4.0,21.0,11.0,52.4,4.22,2.21,0.1,0.18,18.7,2.0,2.0,0.0,3.9,2.4,0.11,0.1,-0.4,https://fbref.com/en/players/422ec08a/Khouma-Babacar
+2017-2018,2018,Fiorentina,Serie A,Marco Benassi,ITA,"MF,FW",22,1994.0,30.9,5.0,70.0,26.0,37.1,2.26,0.84,0.07,0.19,21.6,0.0,0.0,0.0,4.0,4.0,0.06,1.0,1.0,https://fbref.com/en/players/0000acda/Marco-Benassi
+2017-2018,2018,Fiorentina,Serie A,Marco Sportiello,ITA,GK,25,1992.0,35.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ac4003af/Marco-Sportiello
+2017-2018,2018,Fiorentina,Serie A,Maximiliano Olivera,URU,DF,25,1992.0,4.6,0.0,3.0,1.0,33.3,0.66,0.22,0.0,0.0,23.9,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/32a33c68/Maximiliano-Olivera
+2017-2018,2018,Fiorentina,Serie A,Milan Badelj,CRO,MF,28,1989.0,26.1,2.0,33.0,6.0,18.2,1.26,0.23,0.06,0.33,21.5,0.0,0.0,0.0,2.0,2.0,0.06,0.0,0.0,https://fbref.com/en/players/e8c930bb/Milan-Badelj
+2017-2018,2018,Fiorentina,Serie A,Nenad Tomović,SRB,DF,29,1987.0,1.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/6aafdc27/Nenad-Tomovic
+2017-2018,2018,Fiorentina,Serie A,Nikola Milenković,SRB,DF,19,1997.0,13.9,0.0,9.0,1.0,11.1,0.65,0.07,0.0,0.0,15.3,0.0,0.0,0.0,0.7,0.7,0.08,-0.7,-0.7,https://fbref.com/en/players/bee704fc/Nikola-Milenkovic
+2017-2018,2018,Fiorentina,Serie A,Rafik Zekhnini,NOR,FW,19,1998.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/1b62a7df/Rafik-Zekhnini
+2017-2018,2018,Fiorentina,Serie A,Riccardo Saponara,ITA,"MF,FW",25,1991.0,10.0,0.0,21.0,6.0,28.6,2.1,0.6,0.0,0.0,20.9,0.0,0.0,0.0,1.0,1.0,0.05,-1.0,-1.0,https://fbref.com/en/players/3bb7af3b/Riccardo-Saponara
+2017-2018,2018,Fiorentina,Serie A,Sebastián Cristóforo,URU,MF,23,1993.0,3.0,0.0,2.0,0.0,0.0,0.67,0.0,0.0,,26.3,0.0,0.0,1.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/3c05c659/Sebastian-Cristoforo
+2017-2018,2018,Fiorentina,Serie A,Simone Lo Faso,ITA,FW,19,1998.0,0.4,0.0,2.0,0.0,0.0,5.0,0.0,0.0,,27.7,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/51c614fd/Simone-Lo-Faso
+2017-2018,2018,Fiorentina,Serie A,Valentin Eysseric,FRA,"FW,MF",25,1992.0,7.8,1.0,15.0,3.0,20.0,1.91,0.38,0.07,0.33,18.0,0.0,0.0,1.0,0.8,0.8,0.05,0.2,0.2,https://fbref.com/en/players/ae82fa48/Valentin-Eysseric
+2017-2018,2018,Fiorentina,Serie A,Vincent Laurini,FRA,DF,28,1989.0,17.9,0.0,1.0,0.0,0.0,0.06,0.0,0.0,,26.7,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/3535098b/Vincent-Laurini
+2017-2018,2018,Fiorentina,Serie A,Vitor Hugo,BRA,DF,26,1991.0,13.4,1.0,8.0,3.0,37.5,0.6,0.22,0.13,0.33,12.4,0.0,0.0,0.0,0.5,0.5,0.07,0.5,0.5,https://fbref.com/en/players/f2c1300a/Vitor-Hugo
+2017-2018,2018,Genoa,Serie A,Adel Taarabt,MAR,"FW,MF",28,1989.0,17.9,2.0,33.0,11.0,33.3,1.84,0.61,0.06,0.18,21.2,0.0,0.0,0.0,1.5,1.5,0.05,0.5,0.5,https://fbref.com/en/players/47dc80f5/Adel-Taarabt
+2017-2018,2018,Genoa,Serie A,Aleandro Rosi,ITA,DF,30,1987.0,18.9,0.0,14.0,3.0,21.4,0.74,0.16,0.0,0.0,17.7,0.0,0.0,0.0,1.1,1.1,0.08,-1.1,-1.1,https://fbref.com/en/players/1b729ba2/Aleandro-Rosi
+2017-2018,2018,Genoa,Serie A,Andrea Bertolacci,ITA,MF,26,1991.0,32.2,1.0,15.0,2.0,13.3,0.47,0.06,0.07,0.5,18.0,0.0,0.0,0.0,0.9,0.9,0.06,0.1,0.1,https://fbref.com/en/players/c75b6a02/Andrea-Bertolacci
+2017-2018,2018,Genoa,Serie A,Andrey Galabinov,BUL,FW,28,1988.0,12.5,3.0,33.0,14.0,42.4,2.63,1.12,0.06,0.14,16.9,1.0,1.0,1.0,3.7,2.9,0.09,-0.7,-0.9,https://fbref.com/en/players/0a1efd3c/Andrey-Galabinov
+2017-2018,2018,Genoa,Serie A,Armando Izzo,ITA,DF,25,1992.0,15.4,1.0,3.0,1.0,33.3,0.19,0.06,0.33,1.0,10.7,0.0,0.0,0.0,0.9,0.9,0.3,0.1,0.1,https://fbref.com/en/players/89976232/Armando-Izzo
+2017-2018,2018,Genoa,Serie A,Daniel Bessa,ITA,MF,24,1993.0,4.9,2.0,4.0,2.0,50.0,0.82,0.41,0.5,1.0,5.8,0.0,0.0,0.0,1.8,1.8,0.45,0.2,0.2,https://fbref.com/en/players/88895312/Daniel-Bessa
+2017-2018,2018,Genoa,Serie A,Darko Lazović,SRB,"DF,MF",26,1990.0,13.8,0.0,9.0,2.0,22.2,0.65,0.14,0.0,0.0,16.4,0.0,0.0,0.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/5128bde4/Darko-Lazovic
+2017-2018,2018,Genoa,Serie A,Davide Biraschi,ITA,DF,23,1994.0,20.0,0.0,4.0,0.0,0.0,0.2,0.0,0.0,,18.0,0.0,0.0,0.0,0.6,0.6,0.16,-0.6,-0.6,https://fbref.com/en/players/64cd167d/Davide-Biraschi
+2017-2018,2018,Genoa,Serie A,Diego Laxalt,URU,DF,24,1993.0,31.2,3.0,31.0,6.0,19.4,0.99,0.19,0.1,0.5,18.2,0.0,0.0,0.0,1.5,1.5,0.05,1.5,1.5,https://fbref.com/en/players/f26e3c59/Diego-Laxalt
+2017-2018,2018,Genoa,Serie A,Eddie Salcedo,ITA,FW,15,2001.0,0.4,0.0,2.0,2.0,100.0,5.29,5.29,0.0,0.0,17.3,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/0489bb30/Eddie-Salcedo
+2017-2018,2018,Genoa,Serie A,Ervin Zukanović,BIH,DF,30,1987.0,31.9,0.0,23.0,3.0,13.0,0.72,0.09,0.0,0.0,14.8,0.0,0.0,2.0,1.7,1.7,0.07,-1.7,-1.7,https://fbref.com/en/players/1253a12e/Ervin-Zukanovic
+2017-2018,2018,Genoa,Serie A,Eugenio Lamanna,ITA,GK,27,1989.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/349601c3/Eugenio-Lamanna
+2017-2018,2018,Genoa,Serie A,Federico Ricci,ITA,MF,23,1994.0,2.4,0.0,3.0,1.0,33.3,1.24,0.41,0.0,0.0,30.2,0.0,0.0,0.0,0.4,0.4,0.13,-0.4,-0.4,https://fbref.com/en/players/524eb8c5/Federico-Ricci
+2017-2018,2018,Genoa,Serie A,Francesco Migliore,ITA,DF,29,1988.0,3.7,0.0,1.0,0.0,0.0,0.27,0.0,0.0,,29.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/1a584cb2/Francesco-Migliore
+2017-2018,2018,Genoa,Serie A,Gianluca Lapadula,PER,FW,27,1990.0,16.6,6.0,49.0,7.0,14.3,2.95,0.42,0.06,0.43,13.7,3.0,4.0,0.0,10.5,7.3,0.15,-4.5,-4.3,https://fbref.com/en/players/2ead2809/Gianluca-Lapadula
+2017-2018,2018,Genoa,Serie A,Giuseppe Rossi,ITA,"FW,MF",30,1987.0,2.9,1.0,12.0,2.0,16.7,4.15,0.69,0.08,0.5,14.6,0.0,0.0,0.0,2.1,2.1,0.17,-1.1,-1.1,https://fbref.com/en/players/fe48a073/Giuseppe-Rossi
+2017-2018,2018,Genoa,Serie A,Goran Pandev,MKD,"FW,MF",34,1983.0,20.0,5.0,44.0,20.0,45.5,2.2,1.0,0.11,0.25,16.8,0.0,0.0,1.0,4.4,4.4,0.1,0.6,0.6,https://fbref.com/en/players/d711d04f/Goran-Pandev
+2017-2018,2018,Genoa,Serie A,Isaac Cofie,GHA,MF,25,1991.0,6.6,0.0,5.0,0.0,0.0,0.76,0.0,0.0,,23.2,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/c6dda86e/Isaac-Cofie
+2017-2018,2018,Genoa,Serie A,Iuri Medeiros,POR,"FW,MF",23,1994.0,7.1,2.0,20.0,7.0,35.0,2.81,0.98,0.1,0.29,21.3,0.0,0.0,1.0,0.9,0.9,0.04,1.1,1.1,https://fbref.com/en/players/97e2aa67/Iuri-Medeiros
+2017-2018,2018,Genoa,Serie A,Jawad El Yamiq,MAR,DF,25,1992.0,4.0,0.0,1.0,0.0,0.0,0.25,0.0,0.0,,25.5,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/f6f6b6e8/Jawad-El-Yamiq
+2017-2018,2018,Genoa,Serie A,Luca Rigoni,ITA,MF,32,1984.0,17.5,2.0,19.0,11.0,57.9,1.09,0.63,0.11,0.18,13.0,0.0,0.0,0.0,5.5,5.5,0.29,-3.5,-3.5,https://fbref.com/en/players/4dba2a97/Luca-Rigoni
+2017-2018,2018,Genoa,Serie A,Luca Rossettini,ITA,DF,32,1985.0,22.5,0.0,11.0,5.0,45.5,0.49,0.22,0.0,0.0,10.3,0.0,0.0,0.0,1.0,1.0,0.09,-1.0,-1.0,https://fbref.com/en/players/47a500ae/Luca-Rossettini
+2017-2018,2018,Genoa,Serie A,Mattia Perin,ITA,GK,24,1992.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4c62d0c8/Mattia-Perin
+2017-2018,2018,Genoa,Serie A,Miguel Veloso,POR,MF,31,1986.0,19.3,1.0,28.0,6.0,21.4,1.45,0.31,0.04,0.17,27.6,0.0,0.0,5.0,1.0,1.0,0.04,0.0,0.0,https://fbref.com/en/players/ab1ca213/Miguel-Veloso
+2017-2018,2018,Genoa,Serie A,Nicolás Spolli,ARG,DF,34,1983.0,20.0,0.0,7.0,0.0,0.0,0.35,0.0,0.0,,9.2,0.0,0.0,0.0,0.7,0.7,0.1,-0.7,-0.7,https://fbref.com/en/players/9a560ebe/Nicolas-Spolli
+2017-2018,2018,Genoa,Serie A,Oscar Hiljemark,SWE,MF,25,1992.0,14.2,0.0,12.0,4.0,33.3,0.84,0.28,0.0,0.0,17.7,0.0,0.0,1.0,1.1,1.1,0.1,-1.1,-1.1,https://fbref.com/en/players/98e958af/Oscar-Hiljemark
+2017-2018,2018,Genoa,Serie A,Pedro Pereira,POR,DF,19,1998.0,4.2,0.0,1.0,0.0,0.0,0.24,0.0,0.0,,21.9,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/c77be0cf/Pedro-Pereira
+2017-2018,2018,Genoa,Serie A,Petar Brlek,CRO,MF,23,1994.0,2.6,0.0,3.0,1.0,33.3,1.16,0.39,0.0,0.0,20.4,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/4590c6e7/Petar-Brlek
+2017-2018,2018,Genoa,Serie A,Pietro Pellegri,ITA,FW,16,2001.0,3.1,2.0,8.0,2.0,25.0,2.55,0.64,0.25,1.0,15.0,0.0,0.0,0.0,0.9,0.9,0.11,1.1,1.1,https://fbref.com/en/players/a44d3a3c/Pietro-Pellegri
+2017-2018,2018,Genoa,Serie A,Raffaele Palladino,ITA,"MF,FW",33,1984.0,2.6,0.0,4.0,4.0,100.0,1.56,1.56,0.0,0.0,14.9,0.0,0.0,0.0,0.9,0.9,0.23,-0.9,-0.9,https://fbref.com/en/players/961a4174/Raffaele-Palladino
+2017-2018,2018,Genoa,Serie A,Ricardo Centurión,ARG,"MF,FW",24,1993.0,0.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/fac896b0/Ricardo-Centurion
+2017-2018,2018,Genoa,Serie A,Santiago Gentiletti,ARG,DF,32,1985.0,3.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4ac07e1b/Santiago-Gentiletti
+2017-2018,2018,Genoa,Serie A,Stephane Omeonga,BEL,"MF,DF",21,1996.0,8.9,0.0,14.0,4.0,28.6,1.58,0.45,0.0,0.0,21.8,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/72c803a0/Stephane-Omeonga
+2017-2018,2018,Hellas Verona,Serie A,Alessio Cerci,ITA,FW,30,1987.0,18.2,3.0,41.0,12.0,29.3,2.26,0.66,0.05,0.17,20.0,1.0,1.0,4.0,3.3,2.5,0.06,-0.3,-0.5,https://fbref.com/en/players/5370cba7/Alessio-Cerci
+2017-2018,2018,Hellas Verona,Serie A,Alex Ferrari,ITA,DF,23,1994.0,23.7,1.0,8.0,1.0,12.5,0.34,0.04,0.13,1.0,21.8,0.0,0.0,0.0,0.8,0.8,0.1,0.2,0.2,https://fbref.com/en/players/d0dbca9f/Alex-Ferrari
+2017-2018,2018,Hellas Verona,Serie A,Andrea Danzi,ITA,MF,18,1999.0,4.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/263b855a/Andrea-Danzi
+2017-2018,2018,Hellas Verona,Serie A,Antonio Caracciolo,ITA,DF,27,1990.0,31.7,2.0,16.0,2.0,12.5,0.5,0.06,0.13,1.0,14.1,0.0,0.0,0.0,1.6,1.6,0.1,0.4,0.4,https://fbref.com/en/players/99d8fc35/Antonio-Caracciolo
+2017-2018,2018,Hellas Verona,Serie A,Bruno Petković,CRO,FW,22,1994.0,10.2,0.0,14.0,4.0,28.6,1.37,0.39,0.0,0.0,17.8,0.0,0.0,2.0,0.8,0.8,0.06,-0.8,-0.8,https://fbref.com/en/players/24228180/Bruno-Petkovic
+2017-2018,2018,Hellas Verona,Serie A,Bruno Zuculini,ARG,MF,24,1993.0,13.5,2.0,7.0,2.0,28.6,0.52,0.15,0.29,1.0,16.3,0.0,0.0,0.0,1.1,1.1,0.16,0.9,0.9,https://fbref.com/en/players/17cddb4d/Bruno-Zuculini
+2017-2018,2018,Hellas Verona,Serie A,Daniel Bessa,ITA,"MF,FW",24,1993.0,15.4,1.0,14.0,4.0,28.6,0.91,0.26,0.07,0.25,23.4,0.0,0.0,0.0,1.0,1.0,0.07,0.0,0.0,https://fbref.com/en/players/88895312/Daniel-Bessa
+2017-2018,2018,Hellas Verona,Serie A,Daniele Verde,ITA,"FW,MF",21,1996.0,21.7,2.0,37.0,11.0,29.7,1.7,0.51,0.05,0.18,27.0,0.0,0.0,7.0,2.3,2.3,0.06,-0.3,-0.3,https://fbref.com/en/players/d3298c99/Daniele-Verde
+2017-2018,2018,Hellas Verona,Serie A,Deian Boldor,ROU,DF,22,1995.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9b7533de/Deian-Boldor
+2017-2018,2018,Hellas Verona,Serie A,Enrico Bearzotti,ITA,"DF,FW",20,1996.0,4.6,0.0,4.0,1.0,25.0,0.88,0.22,0.0,0.0,31.1,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/c67836b8/Enrico-Bearzotti
+2017-2018,2018,Hellas Verona,Serie A,Franco Zuculini,ARG,"MF,FW",26,1990.0,3.7,0.0,4.0,2.0,50.0,1.09,0.55,0.0,0.0,24.8,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/9c31bb89/Franco-Zuculini
+2017-2018,2018,Hellas Verona,Serie A,Giampaolo Pazzini,ITA,FW,32,1984.0,11.0,4.0,12.0,3.0,25.0,1.09,0.27,0.0,0.0,21.1,4.0,4.0,0.0,3.9,0.7,0.06,0.1,-0.7,https://fbref.com/en/players/6ca663b4/Giampaolo-Pazzini
+2017-2018,2018,Hellas Verona,Serie A,Gian Filippo Felicioli,ITA,"MF,DF",19,1997.0,3.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ff219f73/Gian-Filippo-Felicioli
+2017-2018,2018,Hellas Verona,Serie A,Jagoš Vuković,SRB,DF,29,1988.0,14.8,1.0,3.0,1.0,33.3,0.2,0.07,0.33,1.0,14.1,0.0,0.0,0.0,0.2,0.2,0.08,0.8,0.8,https://fbref.com/en/players/ba06950a/Jagos-Vukovic
+2017-2018,2018,Hellas Verona,Serie A,Lee Seung-woo,KOR,"MF,FW",19,1998.0,4.0,1.0,11.0,3.0,27.3,2.77,0.75,0.09,0.33,20.8,0.0,0.0,0.0,0.4,0.4,0.04,0.6,0.6,https://fbref.com/en/players/0f22b650/Lee-Seung-woo
+2017-2018,2018,Hellas Verona,Serie A,Marcel Büchel,LIE,MF,26,1991.0,18.8,0.0,9.0,2.0,22.2,0.48,0.11,0.0,0.0,29.2,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/2edeb221/Marcel-Buchel
+2017-2018,2018,Hellas Verona,Serie A,Marco Fossati,ITA,MF,24,1992.0,12.2,0.0,10.0,1.0,10.0,0.82,0.08,0.0,0.0,27.2,0.0,0.0,1.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/39bec070/Marco-Fossati
+2017-2018,2018,Hellas Verona,Serie A,Marco Silvestri,ITA,GK,26,1991.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/0d422df7/Marco-Silvestri
+2017-2018,2018,Hellas Verona,Serie A,Martín Cáceres,URU,DF,30,1987.0,12.9,3.0,15.0,5.0,33.3,1.16,0.39,0.2,0.6,14.4,0.0,0.0,0.0,2.0,2.0,0.15,1.0,1.0,https://fbref.com/en/players/e94d79e3/Martin-Caceres
+2017-2018,2018,Hellas Verona,Serie A,Matteo Bianchetti,ITA,DF,24,1993.0,1.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b3a20f18/Matteo-Bianchetti
+2017-2018,2018,Hellas Verona,Serie A,Mattia Valoti,ITA,"MF,FW",23,1993.0,17.5,3.0,21.0,9.0,42.9,1.2,0.51,0.14,0.33,14.4,0.0,0.0,0.0,3.6,3.6,0.17,-0.6,-0.6,https://fbref.com/en/players/c414df9d/Mattia-Valoti
+2017-2018,2018,Hellas Verona,Serie A,Mattia Zaccagni,ITA,"MF,FW",22,1995.0,1.7,0.0,3.0,1.0,33.3,1.78,0.59,0.0,0.0,13.1,0.0,0.0,0.0,0.5,0.5,0.18,-0.5,-0.5,https://fbref.com/en/players/d85c238b/Mattia-Zaccagni
+2017-2018,2018,Hellas Verona,Serie A,Mohamed Fares,ALG,"DF,MF",21,1996.0,28.9,0.0,33.0,5.0,15.2,1.14,0.17,0.0,0.0,21.7,0.0,0.0,0.0,1.8,1.8,0.06,-1.8,-1.8,https://fbref.com/en/players/b7a5bc86/Mohamed-Fares
+2017-2018,2018,Hellas Verona,Serie A,Moise Kean,ITA,FW,17,2000.0,12.6,4.0,35.0,10.0,28.6,2.79,0.8,0.11,0.4,16.0,0.0,0.0,0.0,4.9,4.9,0.16,-0.9,-0.9,https://fbref.com/en/players/3d50bcdb/Moise-Kean
+2017-2018,2018,Hellas Verona,Serie A,Nícolas Andrade,BRA,GK,29,1988.0,36.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/326d09ef/Nicolas-Andrade
+2017-2018,2018,Hellas Verona,Serie A,Rolando Aarons,ENG,"MF,FW",21,1995.0,5.7,0.0,3.0,0.0,0.0,0.52,0.0,0.0,,17.4,0.0,0.0,0.0,0.2,0.2,0.05,-0.2,-0.2,https://fbref.com/en/players/c5942695/Rolando-Aarons
+2017-2018,2018,Hellas Verona,Serie A,Ryder Matos,BRA,"FW,MF",24,1993.0,10.9,0.0,16.0,4.0,25.0,1.47,0.37,0.0,0.0,19.1,0.0,0.0,0.0,0.7,0.7,0.05,-0.7,-0.7,https://fbref.com/en/players/7280b54f/Ryder-Matos
+2017-2018,2018,Hellas Verona,Serie A,Rômulo,ITA,"MF,DF",30,1987.0,35.2,3.0,27.0,6.0,22.2,0.77,0.17,0.04,0.17,22.5,2.0,2.0,5.0,3.9,2.3,0.09,-0.9,-1.3,https://fbref.com/en/players/07abb358/Romulo
+2017-2018,2018,Hellas Verona,Serie A,Samuel Souprayen,FRA,DF,28,1989.0,17.6,0.0,5.0,0.0,0.0,0.28,0.0,0.0,,25.1,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/f7c9fcd6/Samuel-Souprayen
+2017-2018,2018,Hellas Verona,Serie A,Simone Calvano,ITA,MF,24,1993.0,7.2,0.0,5.0,0.0,0.0,0.7,0.0,0.0,,22.1,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/9dabfcf5/Simone-Calvano
+2017-2018,2018,Hellas Verona,Serie A,Thomas Heurtaux,FRA,DF,29,1988.0,15.5,0.0,1.0,0.0,0.0,0.06,0.0,0.0,,17.7,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/32d1c24f/Thomas-Heurtaux
+2017-2018,2018,Hellas Verona,Serie A,Ľubomír Tupta,SVK,"MF,FW",19,1998.0,0.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b02af64f/Lubomir-Tupta
+2017-2018,2018,Inter,Serie A,Andrea Pinamonti,ITA,FW,18,1999.0,0.2,0.0,1.0,0.0,0.0,6.43,0.0,0.0,,16.5,0.0,0.0,0.0,0.1,0.1,0.08,-0.1,-0.1,https://fbref.com/en/players/08aa9cd1/Andrea-Pinamonti
+2017-2018,2018,Inter,Serie A,Andrea Ranocchia,ITA,DF,29,1988.0,7.0,2.0,7.0,3.0,42.9,1.0,0.43,0.29,0.67,8.6,0.0,0.0,0.0,0.8,0.8,0.11,1.2,1.2,https://fbref.com/en/players/539230cf/Andrea-Ranocchia
+2017-2018,2018,Inter,Serie A,Antonio Candreva,ITA,FW,30,1987.0,28.2,0.0,73.0,23.0,31.5,2.59,0.82,0.0,0.0,22.1,0.0,0.0,2.0,4.0,4.0,0.06,-4.0,-4.0,https://fbref.com/en/players/356c9002/Antonio-Candreva
+2017-2018,2018,Inter,Serie A,Borja Valero,ESP,MF,32,1985.0,28.5,2.0,18.0,8.0,44.4,0.63,0.28,0.11,0.25,17.0,0.0,0.0,0.0,1.5,1.5,0.08,0.5,0.5,https://fbref.com/en/players/0e21fc3c/Borja-Valero
+2017-2018,2018,Inter,Serie A,Dalbert Henrique,BRA,DF,23,1993.0,5.9,0.0,6.0,1.0,16.7,1.02,0.17,0.0,0.0,30.7,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/f45f9427/Dalbert-Henrique
+2017-2018,2018,Inter,Serie A,Danilo D'Ambrosio,ITA,DF,28,1988.0,33.1,2.0,18.0,6.0,33.3,0.54,0.18,0.11,0.33,13.4,0.0,0.0,0.0,2.7,2.7,0.19,-0.7,-0.7,https://fbref.com/en/players/44eb9093/Danilo-DAmbrosio
+2017-2018,2018,Inter,Serie A,Davide Santon,ITA,DF,26,1991.0,9.3,0.0,7.0,2.0,28.6,0.75,0.22,0.0,0.0,26.9,0.0,0.0,0.0,0.2,0.2,0.02,-0.2,-0.2,https://fbref.com/en/players/88c89891/Davide-Santon
+2017-2018,2018,Inter,Serie A,Ivan Perišić,CRO,FW,28,1989.0,36.8,11.0,116.0,38.0,32.8,3.15,1.03,0.09,0.29,17.4,0.0,0.0,2.0,8.6,8.6,0.07,2.4,2.4,https://fbref.com/en/players/6fe90922/Ivan-Perisic
+2017-2018,2018,Inter,Serie A,João Cancelo,POR,DF,23,1994.0,20.6,1.0,12.0,1.0,8.3,0.58,0.05,0.08,1.0,23.5,0.0,0.0,2.0,0.4,0.4,0.03,0.6,0.6,https://fbref.com/en/players/bd6351cd/Joao-Cancelo
+2017-2018,2018,Inter,Serie A,João Mário,POR,"MF,FW",24,1993.0,6.2,0.0,12.0,3.0,25.0,1.95,0.49,0.0,0.0,19.3,0.0,0.0,1.0,1.3,1.3,0.11,-1.3,-1.3,https://fbref.com/en/players/f0021247/Joao-Mario
+2017-2018,2018,Inter,Serie A,Lisandro López,ARG,DF,27,1989.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8320fe65/Lisandro-Lopez
+2017-2018,2018,Inter,Serie A,Marcelo Brozović,CRO,MF,24,1992.0,21.4,4.0,45.0,14.0,31.1,2.1,0.65,0.09,0.29,23.0,0.0,0.0,4.0,2.2,2.2,0.05,1.8,1.8,https://fbref.com/en/players/33b8d077/Marcelo-Brozovic
+2017-2018,2018,Inter,Serie A,Matías Vecino,URU,MF,25,1991.0,23.7,3.0,40.0,14.0,35.0,1.68,0.59,0.08,0.21,18.7,0.0,0.0,0.0,3.2,3.2,0.08,-0.2,-0.2,https://fbref.com/en/players/44ac04e9/Matias-Vecino
+2017-2018,2018,Inter,Serie A,Mauro Icardi,ARG,FW,24,1993.0,32.9,29.0,94.0,46.0,48.9,2.86,1.4,0.24,0.5,13.7,6.0,7.0,1.0,21.2,15.7,0.17,7.8,7.3,https://fbref.com/en/players/43b78598/Mauro-Icardi
+2017-2018,2018,Inter,Serie A,Milan Škriniar,SVK,DF,22,1995.0,38.0,4.0,21.0,10.0,47.6,0.55,0.26,0.19,0.4,12.3,0.0,0.0,0.0,3.2,3.2,0.15,0.8,0.8,https://fbref.com/en/players/30f5ffa9/Milan-Skriniar
+2017-2018,2018,Inter,Serie A,Miranda,BRA,DF,32,1984.0,30.3,0.0,9.0,1.0,11.1,0.3,0.03,0.0,0.0,10.7,0.0,0.0,0.0,0.7,0.7,0.08,-0.7,-0.7,https://fbref.com/en/players/314f2124/Miranda
+2017-2018,2018,Inter,Serie A,Rafinha,BRA,MF,24,1993.0,11.6,2.0,15.0,8.0,53.3,1.29,0.69,0.13,0.25,17.5,0.0,0.0,0.0,1.4,1.4,0.1,0.6,0.6,https://fbref.com/en/players/0c2ac3cb/Rafinha
+2017-2018,2018,Inter,Serie A,Roberto Gagliardini,ITA,MF,23,1994.0,22.1,0.0,21.0,2.0,9.5,0.95,0.09,0.0,0.0,18.0,0.0,0.0,0.0,1.5,1.5,0.07,-1.5,-1.5,https://fbref.com/en/players/ce30bfc8/Roberto-Gagliardini
+2017-2018,2018,Inter,Serie A,Samir Handanović,SVN,GK,33,1984.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/74419746/Samir-Handanovic
+2017-2018,2018,Inter,Serie A,Yann Karamoh,FRA,"FW,MF",19,1998.0,5.4,1.0,19.0,5.0,26.3,3.5,0.92,0.05,0.2,19.4,0.0,0.0,0.0,2.2,2.2,0.11,-1.2,-1.2,https://fbref.com/en/players/8b66d9cc/Yann-Karamoh
+2017-2018,2018,Inter,Serie A,Yuto Nagatomo,JPN,DF,30,1986.0,8.8,0.0,4.0,1.0,25.0,0.46,0.11,0.0,0.0,26.0,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/4b6960d2/Yuto-Nagatomo
+2017-2018,2018,Inter,Serie A,Éder,ITA,"FW,MF",30,1986.0,8.9,3.0,27.0,9.0,33.3,3.04,1.01,0.11,0.33,18.1,0.0,0.0,2.0,2.7,2.7,0.1,0.3,0.3,https://fbref.com/en/players/5a325298/Eder
+2017-2018,2018,Juventus,Serie A,Alex Sandro,BRA,DF,26,1991.0,23.5,4.0,18.0,7.0,38.9,0.77,0.3,0.22,0.57,15.9,0.0,0.0,0.0,1.6,1.6,0.09,2.4,2.4,https://fbref.com/en/players/0d82903c/Alex-Sandro
+2017-2018,2018,Juventus,Serie A,Andrea Barzagli,ITA,DF,36,1981.0,16.1,0.0,1.0,0.0,0.0,0.06,0.0,0.0,,22.8,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/7c0000fd/Andrea-Barzagli
+2017-2018,2018,Juventus,Serie A,Benedikt Höwedes,GER,DF,29,1988.0,2.7,1.0,2.0,1.0,50.0,0.73,0.36,0.5,1.0,6.1,0.0,0.0,0.0,0.6,0.6,0.3,0.4,0.4,https://fbref.com/en/players/d5c04323/Benedikt-Howedes
+2017-2018,2018,Juventus,Serie A,Blaise Matuidi,FRA,MF,30,1987.0,26.2,3.0,24.0,7.0,29.2,0.92,0.27,0.13,0.43,16.3,0.0,0.0,0.0,2.4,2.4,0.1,0.6,0.6,https://fbref.com/en/players/c0cddebe/Blaise-Matuidi
+2017-2018,2018,Juventus,Serie A,Carlo Pinsoglio,ITA,GK,27,1990.0,0.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f6a06749/Carlo-Pinsoglio
+2017-2018,2018,Juventus,Serie A,Claudio Marchisio,ITA,MF,31,1986.0,9.1,0.0,12.0,4.0,33.3,1.32,0.44,0.0,0.0,28.2,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/e304acd5/Claudio-Marchisio
+2017-2018,2018,Juventus,Serie A,Daniele Rugani,ITA,DF,23,1994.0,21.5,2.0,9.0,3.0,33.3,0.42,0.14,0.22,0.67,11.7,0.0,0.0,0.0,1.0,1.0,0.11,1.0,1.0,https://fbref.com/en/players/14b8fcdf/Daniele-Rugani
+2017-2018,2018,Juventus,Serie A,Douglas Costa,BRA,"FW,MF",26,1990.0,19.9,4.0,36.0,15.0,41.7,1.81,0.75,0.11,0.27,19.7,0.0,0.0,2.0,3.0,3.0,0.08,1.0,1.0,https://fbref.com/en/players/4fa7cb9b/Douglas-Costa
+2017-2018,2018,Juventus,Serie A,Federico Bernardeschi,ITA,"FW,MF",23,1994.0,9.4,4.0,27.0,11.0,40.7,2.87,1.17,0.15,0.36,19.8,0.0,0.0,2.0,2.8,2.8,0.1,1.2,1.2,https://fbref.com/en/players/ee93c1a9/Federico-Bernardeschi
+2017-2018,2018,Juventus,Serie A,Gianluigi Buffon,ITA,GK,39,1978.0,20.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e40d028b/Gianluigi-Buffon
+2017-2018,2018,Juventus,Serie A,Giorgio Chiellini,ITA,DF,32,1984.0,24.0,0.0,10.0,2.0,20.0,0.42,0.08,0.0,0.0,14.0,0.0,0.0,0.0,0.6,0.6,0.06,-0.6,-0.6,https://fbref.com/en/players/e85fb9b8/Giorgio-Chiellini
+2017-2018,2018,Juventus,Serie A,Gonzalo Higuaín,ARG,FW,29,1987.0,31.3,16.0,100.0,38.0,38.0,3.2,1.21,0.15,0.39,17.1,1.0,2.0,2.0,11.8,10.2,0.1,4.2,4.8,https://fbref.com/en/players/8a08491a/Gonzalo-Higuain
+2017-2018,2018,Juventus,Serie A,Juan Cuadrado,COL,"FW,MF",29,1988.0,15.0,4.0,27.0,8.0,29.6,1.8,0.53,0.15,0.5,16.3,0.0,0.0,0.0,3.9,3.9,0.15,0.1,0.1,https://fbref.com/en/players/0ab1f153/Juan-Cuadrado
+2017-2018,2018,Juventus,Serie A,Kwadwo Asamoah,GHA,DF,28,1988.0,17.4,0.0,7.0,1.0,14.3,0.4,0.06,0.0,0.0,25.0,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/089550f5/Kwadwo-Asamoah
+2017-2018,2018,Juventus,Serie A,Mario Mandžukić,CRO,FW,31,1986.0,25.8,5.0,50.0,20.0,40.0,1.94,0.77,0.1,0.25,12.9,0.0,0.0,0.0,5.8,5.8,0.12,-0.8,-0.8,https://fbref.com/en/players/afa0d4e0/Mario-Mandzukic
+2017-2018,2018,Juventus,Serie A,Mattia De Sciglio,ITA,DF,24,1992.0,10.8,1.0,5.0,1.0,20.0,0.46,0.09,0.2,1.0,24.8,0.0,0.0,0.0,0.1,0.1,0.03,0.9,0.9,https://fbref.com/en/players/ae4e2852/Mattia-De-Sciglio
+2017-2018,2018,Juventus,Serie A,Medhi Benatia,MAR,DF,30,1987.0,19.5,2.0,13.0,4.0,30.8,0.67,0.21,0.15,0.5,11.1,0.0,0.0,0.0,2.5,2.5,0.2,-0.5,-0.5,https://fbref.com/en/players/3b15ef2d/Medhi-Benatia
+2017-2018,2018,Juventus,Serie A,Miralem Pjanić,BIH,MF,27,1990.0,27.6,5.0,52.0,16.0,30.8,1.88,0.58,0.1,0.31,25.0,0.0,0.0,17.0,2.4,2.4,0.05,2.6,2.6,https://fbref.com/en/players/ad6df2d5/Miralem-Pjanic
+2017-2018,2018,Juventus,Serie A,Paulo Dybala,ARG,"MF,FW",23,1993.0,26.1,22.0,109.0,40.0,36.7,4.17,1.53,0.17,0.48,21.8,3.0,5.0,18.0,12.2,8.3,0.08,9.8,10.7,https://fbref.com/en/players/e0921a4f/Paulo-Dybala
+2017-2018,2018,Juventus,Serie A,Rodrigo Bentancur,URU,MF,20,1997.0,6.5,0.0,5.0,2.0,40.0,0.77,0.31,0.0,0.0,28.8,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/3b8674e6/Rodrigo-Bentancur
+2017-2018,2018,Juventus,Serie A,Sami Khedira,GER,MF,30,1987.0,21.2,9.0,31.0,17.0,54.8,1.46,0.8,0.29,0.53,16.8,0.0,0.0,0.0,3.7,3.7,0.12,5.3,5.3,https://fbref.com/en/players/38ac43d3/Sami-Khedira
+2017-2018,2018,Juventus,Serie A,Stefano Sturaro,ITA,"MF,DF",24,1993.0,6.8,0.0,5.0,1.0,20.0,0.73,0.15,0.0,0.0,19.0,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/2334478a/Stefano-Sturaro
+2017-2018,2018,Juventus,Serie A,Stephan Lichtsteiner,SUI,DF,33,1984.0,18.9,0.0,3.0,0.0,0.0,0.16,0.0,0.0,,30.5,0.0,1.0,0.0,0.9,0.1,0.03,-0.9,-0.1,https://fbref.com/en/players/99b1d0e6/Stephan-Lichtsteiner
+2017-2018,2018,Juventus,Serie A,Wojciech Szczęsny,POL,GK,27,1990.0,17.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/01b8a2b2/Wojciech-Szczesny
+2017-2018,2018,Lazio,Serie A,Adam Marušić,MNE,DF,24,1992.0,28.0,3.0,39.0,15.0,38.5,1.39,0.54,0.08,0.2,17.8,0.0,0.0,0.0,3.1,3.1,0.08,-0.1,-0.1,https://fbref.com/en/players/d4535821/Adam-Marusic
+2017-2018,2018,Lazio,Serie A,Alessandro Murgia,ITA,MF,20,1996.0,8.6,0.0,11.0,3.0,27.3,1.27,0.35,0.0,0.0,21.0,0.0,0.0,0.0,0.8,0.8,0.07,-0.8,-0.8,https://fbref.com/en/players/fb2c533b/Alessandro-Murgia
+2017-2018,2018,Lazio,Serie A,Bastos,ANG,DF,26,1991.0,15.6,4.0,9.0,4.0,44.4,0.58,0.26,0.44,1.0,12.5,0.0,0.0,0.0,2.9,2.9,0.32,1.1,1.1,https://fbref.com/en/players/c01c66d9/Bastos
+2017-2018,2018,Lazio,Serie A,Ciro Immobile,ITA,FW,27,1990.0,29.8,29.0,102.0,46.0,45.1,3.42,1.54,0.22,0.48,16.9,7.0,8.0,0.0,20.7,14.4,0.14,8.3,7.6,https://fbref.com/en/players/4431aed2/Ciro-Immobile
+2017-2018,2018,Lazio,Serie A,Davide Di Gennaro,ITA,MF,29,1988.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/951a4ee4/Davide-Di-Gennaro
+2017-2018,2018,Lazio,Serie A,Dušan Basta,SRB,DF,32,1984.0,8.6,0.0,10.0,3.0,30.0,1.16,0.35,0.0,0.0,18.9,0.0,0.0,0.0,0.5,0.5,0.05,-0.5,-0.5,https://fbref.com/en/players/3b57f7f8/Dusan-Basta
+2017-2018,2018,Lazio,Serie A,Felipe Anderson,BRA,"FW,MF",24,1993.0,12.9,4.0,26.0,10.0,38.5,2.01,0.77,0.15,0.4,19.4,0.0,0.0,1.0,2.8,2.8,0.11,1.2,1.2,https://fbref.com/en/players/9f1893b9/Felipe-Anderson
+2017-2018,2018,Lazio,Serie A,Felipe Caicedo,ECU,"FW,MF",28,1988.0,8.0,3.0,17.0,8.0,47.1,2.13,1.0,0.18,0.38,12.9,0.0,0.0,0.0,3.9,3.9,0.23,-0.9,-0.9,https://fbref.com/en/players/93b891d1/Felipe-Caicedo
+2017-2018,2018,Lazio,Serie A,Jordan Lukaku,BEL,DF,23,1994.0,15.1,1.0,6.0,3.0,50.0,0.4,0.2,0.17,0.33,15.2,0.0,0.0,0.0,1.2,1.2,0.2,-0.2,-0.2,https://fbref.com/en/players/0cd0e21b/Jordan-Lukaku
+2017-2018,2018,Lazio,Serie A,Lucas Leiva,BRA,MF,30,1987.0,32.0,2.0,27.0,9.0,33.3,0.84,0.28,0.07,0.22,16.0,0.0,0.0,0.0,2.7,2.7,0.1,-0.7,-0.7,https://fbref.com/en/players/4c78b5ed/Lucas-Leiva
+2017-2018,2018,Lazio,Serie A,Luis Alberto,ESP,"FW,MF",24,1992.0,29.7,11.0,79.0,23.0,29.1,2.66,0.78,0.13,0.43,22.3,1.0,2.0,9.0,7.2,5.7,0.07,3.8,4.3,https://fbref.com/en/players/5294a83f/Luis-Alberto
+2017-2018,2018,Lazio,Serie A,Luiz Felipe,ITA,DF,20,1997.0,13.0,0.0,2.0,0.0,0.0,0.15,0.0,0.0,,16.5,0.0,0.0,0.0,0.2,0.2,0.11,-0.2,-0.2,https://fbref.com/en/players/15d0c248/Luiz-Felipe
+2017-2018,2018,Lazio,Serie A,Marco Parolo,ITA,MF,32,1985.0,29.0,4.0,55.0,12.0,21.8,1.9,0.41,0.07,0.33,16.7,0.0,0.0,0.0,5.3,5.3,0.1,-1.3,-1.3,https://fbref.com/en/players/ed5886d2/Marco-Parolo
+2017-2018,2018,Lazio,Serie A,Martín Cáceres,URU,DF,30,1987.0,4.9,1.0,4.0,1.0,25.0,0.82,0.2,0.25,1.0,12.1,0.0,0.0,0.0,0.5,0.5,0.13,0.5,0.5,https://fbref.com/en/players/e94d79e3/Martin-Caceres
+2017-2018,2018,Lazio,Serie A,Maurício,BRA,DF,28,1988.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d5bd1abc/Mauricio
+2017-2018,2018,Lazio,Serie A,Nani,POR,"FW,MF",30,1986.0,4.3,3.0,14.0,8.0,57.1,3.26,1.86,0.21,0.38,22.2,0.0,0.0,1.0,1.2,1.2,0.09,1.8,1.8,https://fbref.com/en/players/15e9c7e6/Nani
+2017-2018,2018,Lazio,Serie A,Patric,ESP,DF,24,1993.0,6.6,0.0,2.0,1.0,50.0,0.3,0.15,0.0,0.0,18.6,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/f7223718/Patric
+2017-2018,2018,Lazio,Serie A,Senad Lulić,BIH,"DF,MF",31,1986.0,27.0,3.0,16.0,7.0,43.8,0.59,0.26,0.13,0.29,20.8,1.0,1.0,0.0,2.0,1.2,0.08,1.0,0.8,https://fbref.com/en/players/7fd58fe3/Senad-Lulic
+2017-2018,2018,Lazio,Serie A,Sergej Milinković-Savić,SRB,MF,22,1995.0,31.6,12.0,91.0,34.0,37.4,2.88,1.08,0.13,0.35,19.7,0.0,0.0,5.0,6.4,6.4,0.07,5.6,5.6,https://fbref.com/en/players/4e6dbac4/Sergej-Milinkovic-Savic
+2017-2018,2018,Lazio,Serie A,Simone Palombi,ITA,FW,21,1996.0,0.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d0e6399c/Simone-Palombi
+2017-2018,2018,Lazio,Serie A,Stefan de Vrij,NED,DF,25,1992.0,33.7,6.0,14.0,7.0,50.0,0.42,0.21,0.43,0.86,12.8,0.0,0.0,0.0,2.1,2.1,0.15,3.9,3.9,https://fbref.com/en/players/d0d8dd44/Stefan-de-Vrij
+2017-2018,2018,Lazio,Serie A,Thomas Strakosha,ALB,GK,22,1995.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/339fe0e8/Thomas-Strakosha
+2017-2018,2018,Lazio,Serie A,Wallace,BRA,DF,22,1994.0,11.1,0.0,9.0,1.0,11.1,0.81,0.09,0.0,0.0,23.7,0.0,0.0,0.0,0.4,0.4,0.05,-0.4,-0.4,https://fbref.com/en/players/d61b3354/Wallace
+2017-2018,2018,Lazio,Serie A,Ștefan Radu,ROU,DF,30,1986.0,28.8,0.0,9.0,4.0,44.4,0.31,0.14,0.0,0.0,17.4,0.0,0.0,0.0,0.5,0.5,0.06,-0.5,-0.5,https://fbref.com/en/players/53de807a/Stefan-Radu
+2017-2018,2018,Milan,Serie A,Alessio Romagnoli,ITA,DF,22,1995.0,26.1,2.0,10.0,5.0,50.0,0.38,0.19,0.2,0.4,14.5,0.0,0.0,0.0,1.1,1.1,0.12,0.9,0.9,https://fbref.com/en/players/3ead85f9/Alessio-Romagnoli
+2017-2018,2018,Milan,Serie A,Andrea Conti,ITA,DF,23,1994.0,1.7,0.0,1.0,0.0,0.0,0.57,0.0,0.0,,12.7,0.0,0.0,0.0,0.0,0.0,0.05,0.0,0.0,https://fbref.com/en/players/8fef5412/Andrea-Conti
+2017-2018,2018,Milan,Serie A,André Silva,POR,FW,21,1995.0,10.4,2.0,35.0,10.0,28.6,3.35,0.96,0.06,0.2,12.8,0.0,0.0,0.0,3.8,3.8,0.11,-1.8,-1.8,https://fbref.com/en/players/3effaa34/Andre-Silva
+2017-2018,2018,Milan,Serie A,Cristián Zapata,COL,DF,30,1986.0,11.0,0.0,4.0,1.0,25.0,0.36,0.09,0.0,0.0,10.4,0.0,0.0,0.0,0.3,0.3,0.06,-0.3,-0.3,https://fbref.com/en/players/b1deecf8/Cristian-Zapata
+2017-2018,2018,Milan,Serie A,Davide Calabria,ITA,DF,20,1996.0,17.4,1.0,8.0,4.0,50.0,0.46,0.23,0.13,0.25,20.5,0.0,0.0,0.0,0.8,0.8,0.09,0.2,0.2,https://fbref.com/en/players/2146785a/Davide-Calabria
+2017-2018,2018,Milan,Serie A,Emanuele Torrasi,ITA,MF,18,1999.0,0.1,0.0,,0.0,,,0.0,,,,0.0,0.0,,,,,,,https://fbref.com/en/players/16bc48f8/Emanuele-Torrasi
+2017-2018,2018,Milan,Serie A,Fabio Borini,ITA,"DF,FW",26,1991.0,17.9,2.0,37.0,14.0,37.8,2.07,0.78,0.05,0.14,19.3,0.0,0.0,0.0,2.0,2.0,0.05,0.0,0.0,https://fbref.com/en/players/ef5b337e/Fabio-Borini
+2017-2018,2018,Milan,Serie A,Franck Kessié,CIV,MF,20,1996.0,36.3,5.0,71.0,19.0,26.8,1.96,0.52,0.03,0.11,19.1,3.0,4.0,0.0,7.5,4.4,0.06,-2.5,-2.4,https://fbref.com/en/players/05e19d6a/Franck-Kessie
+2017-2018,2018,Milan,Serie A,Giacomo Bonaventura,ITA,MF,27,1989.0,28.2,8.0,63.0,29.0,46.0,2.23,1.03,0.13,0.28,20.2,0.0,0.0,1.0,4.1,4.1,0.07,3.9,3.9,https://fbref.com/en/players/d995ed27/Giacomo-Bonaventura
+2017-2018,2018,Milan,Serie A,Gianluigi Donnarumma,ITA,GK,18,1999.0,38.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/08f5afaa/Gianluigi-Donnarumma
+2017-2018,2018,Milan,Serie A,Hakan Çalhanoğlu,TUR,"FW,MF",23,1994.0,24.1,6.0,86.0,28.0,32.6,3.56,1.16,0.07,0.21,21.8,0.0,0.0,10.0,5.2,5.2,0.06,0.8,0.8,https://fbref.com/en/players/cd0fa27b/Hakan-Calhanoglu
+2017-2018,2018,Milan,Serie A,Ignazio Abate,ITA,DF,30,1986.0,11.7,1.0,4.0,2.0,50.0,0.34,0.17,0.25,0.5,17.1,0.0,0.0,0.0,0.2,0.2,0.04,0.8,0.8,https://fbref.com/en/players/1c529186/Ignazio-Abate
+2017-2018,2018,Milan,Serie A,José Mauri,ITA,MF,21,1996.0,0.1,0.0,1.0,1.0,100.0,6.92,6.92,0.0,0.0,16.9,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/644faf10/Jose-Mauri
+2017-2018,2018,Milan,Serie A,Leonardo Bonucci,ITA,DF,30,1987.0,34.3,2.0,23.0,6.0,26.1,0.67,0.18,0.09,0.33,19.1,0.0,0.0,0.0,2.4,2.4,0.1,-0.4,-0.4,https://fbref.com/en/players/52ec54d0/Leonardo-Bonucci
+2017-2018,2018,Milan,Serie A,Luca Antonelli,ITA,"DF,FW",30,1987.0,1.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/40f0ed6c/Luca-Antonelli
+2017-2018,2018,Milan,Serie A,Lucas Biglia,ARG,MF,31,1986.0,22.7,1.0,21.0,4.0,19.0,0.93,0.18,0.05,0.25,25.0,0.0,0.0,0.0,0.8,0.8,0.04,0.2,0.2,https://fbref.com/en/players/5710a281/Lucas-Biglia
+2017-2018,2018,Milan,Serie A,Manuel Locatelli,ITA,MF,19,1998.0,7.6,0.0,11.0,5.0,45.5,1.45,0.66,0.0,0.0,27.0,0.0,0.0,0.0,0.3,0.3,0.03,-0.3,-0.3,https://fbref.com/en/players/a8a874f1/Manuel-Locatelli
+2017-2018,2018,Milan,Serie A,Mateo Musacchio,ARG,DF,26,1990.0,13.4,0.0,3.0,0.0,0.0,0.22,0.0,0.0,,11.3,0.0,0.0,0.0,0.2,0.2,0.07,-0.2,-0.2,https://fbref.com/en/players/91899ca8/Mateo-Musacchio
+2017-2018,2018,Milan,Serie A,Nikola Kalinić,CRO,FW,29,1988.0,20.1,6.0,49.0,21.0,42.9,2.43,1.04,0.12,0.29,12.2,0.0,0.0,0.0,8.6,8.6,0.17,-2.6,-2.6,https://fbref.com/en/players/d4931a5a/Nikola-Kalinic
+2017-2018,2018,Milan,Serie A,Patrick Cutrone,ITA,FW,19,1998.0,16.7,10.0,45.0,20.0,44.4,2.69,1.2,0.22,0.5,11.5,0.0,0.0,0.0,7.8,7.8,0.19,2.2,2.2,https://fbref.com/en/players/a4fe8cda/Patrick-Cutrone
+2017-2018,2018,Milan,Serie A,Ricardo Rodríguez,SUI,DF,24,1992.0,33.4,1.0,28.0,6.0,21.4,0.84,0.18,0.0,0.0,27.1,1.0,2.0,1.0,2.3,0.8,0.03,-1.3,-0.8,https://fbref.com/en/players/7f78ad23/Ricardo-Rodriguez
+2017-2018,2018,Milan,Serie A,Riccardo Montolivo,ITA,MF,32,1985.0,12.1,1.0,12.0,2.0,16.7,0.99,0.17,0.08,0.5,24.6,0.0,0.0,0.0,0.6,0.6,0.05,0.4,0.4,https://fbref.com/en/players/b746d309/Riccardo-Montolivo
+2017-2018,2018,Milan,Serie A,Suso,ESP,"FW,MF",23,1993.0,31.4,6.0,94.0,37.0,39.4,2.99,1.18,0.06,0.16,24.3,0.0,0.0,12.0,4.3,4.3,0.05,1.7,1.7,https://fbref.com/en/players/4e219ad2/Suso
+2017-2018,2018,Napoli,Serie A,Adam Ounas,ALG,FW,20,1996.0,1.1,0.0,5.0,1.0,20.0,4.69,0.94,0.0,0.0,23.5,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/ed90babd/Adam-Ounas
+2017-2018,2018,Napoli,Serie A,Allan,BRA,MF,26,1991.0,31.7,4.0,37.0,12.0,32.4,1.17,0.38,0.11,0.33,22.6,0.0,0.0,0.0,3.8,3.8,0.1,0.2,0.2,https://fbref.com/en/players/cc700722/Allan
+2017-2018,2018,Napoli,Serie A,Amadou Diawara,GUI,MF,20,1997.0,7.3,1.0,6.0,3.0,50.0,0.82,0.41,0.17,0.33,28.0,0.0,0.0,0.0,0.2,0.2,0.03,0.8,0.8,https://fbref.com/en/players/bf309d24/Amadou-Diawara
+2017-2018,2018,Napoli,Serie A,Arkadiusz Milik,POL,"FW,MF",23,1994.0,5.0,5.0,23.0,13.0,56.5,4.62,2.61,0.22,0.38,15.4,0.0,0.0,0.0,4.5,4.5,0.19,0.5,0.5,https://fbref.com/en/players/85613cf0/Arkadiusz-Milik
+2017-2018,2018,Napoli,Serie A,Christian Maggio,ITA,DF,35,1982.0,7.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/31d7f557/Christian-Maggio
+2017-2018,2018,Napoli,Serie A,Dries Mertens,BEL,FW,30,1987.0,33.4,18.0,123.0,42.0,34.1,3.69,1.26,0.11,0.33,18.4,4.0,5.0,13.0,17.9,14.0,0.11,0.1,0.0,https://fbref.com/en/players/89b2c8a9/Dries-Mertens
+2017-2018,2018,Napoli,Serie A,Elseid Hysaj,ALB,DF,23,1994.0,34.7,0.0,11.0,2.0,18.2,0.32,0.06,0.0,0.0,21.7,0.0,0.0,0.0,0.4,0.4,0.04,-0.4,-0.4,https://fbref.com/en/players/2f3452eb/Elseid-Hysaj
+2017-2018,2018,Napoli,Serie A,Emanuele Giaccherini,ITA,"FW,MF",32,1985.0,0.7,0.0,1.0,0.0,0.0,1.41,0.0,0.0,,16.5,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/1c50f354/Emanuele-Giaccherini
+2017-2018,2018,Napoli,Serie A,Faouzi Ghoulam,ALG,DF,26,1991.0,10.9,2.0,10.0,5.0,50.0,0.91,0.46,0.2,0.4,19.1,0.0,0.0,1.0,0.7,0.7,0.07,1.3,1.3,https://fbref.com/en/players/c5adc293/Faouzi-Ghoulam
+2017-2018,2018,Napoli,Serie A,Jorginho,ITA,MF,25,1991.0,29.4,2.0,15.0,3.0,20.0,0.51,0.1,0.07,0.33,25.4,1.0,2.0,0.0,2.1,0.4,0.03,-0.1,0.6,https://fbref.com/en/players/45db685d/Jorginho
+2017-2018,2018,Napoli,Serie A,José Callejón,ESP,FW,30,1987.0,36.0,10.0,64.0,32.0,50.0,1.78,0.89,0.16,0.31,14.2,0.0,0.0,0.0,9.6,9.6,0.15,0.4,0.4,https://fbref.com/en/players/78841da9/Jose-Callejon
+2017-2018,2018,Napoli,Serie A,Kalidou Koulibaly,SEN,DF,26,1991.0,34.1,5.0,17.0,7.0,41.2,0.5,0.21,0.29,0.71,10.6,0.0,0.0,0.0,2.6,2.6,0.16,2.4,2.4,https://fbref.com/en/players/da974c7b/Kalidou-Koulibaly
+2017-2018,2018,Napoli,Serie A,Lorenzo Insigne,ITA,FW,26,1991.0,34.3,8.0,176.0,64.0,36.4,5.13,1.86,0.04,0.11,19.6,1.0,1.0,4.0,14.4,13.5,0.08,-6.4,-6.5,https://fbref.com/en/players/2f557579/Lorenzo-Insigne
+2017-2018,2018,Napoli,Serie A,Lorenzo Tonelli,ITA,DF,27,1990.0,3.9,1.0,3.0,2.0,66.7,0.77,0.51,0.33,0.5,11.2,0.0,0.0,0.0,0.2,0.2,0.06,0.8,0.8,https://fbref.com/en/players/8cc29864/Lorenzo-Tonelli
+2017-2018,2018,Napoli,Serie A,Luigi Sepe,ITA,GK,26,1991.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/343f753a/Luigi-Sepe
+2017-2018,2018,Napoli,Serie A,Marek Hamšík,SVK,MF,30,1987.0,26.3,7.0,86.0,31.0,36.0,3.26,1.18,0.08,0.23,19.6,0.0,0.0,0.0,6.6,6.6,0.08,0.4,0.4,https://fbref.com/en/players/e6ad16b2/Marek-Hamsik
+2017-2018,2018,Napoli,Serie A,Marko Rog,CRO,"MF,FW",22,1995.0,3.2,1.0,5.0,4.0,80.0,1.56,1.25,0.2,0.25,19.0,0.0,0.0,0.0,0.7,0.7,0.14,0.3,0.3,https://fbref.com/en/players/b6b2b820/Marko-Rog
+2017-2018,2018,Napoli,Serie A,Mário Rui,POR,DF,26,1991.0,23.2,2.0,7.0,2.0,28.6,0.3,0.09,0.29,1.0,30.9,0.0,0.0,2.0,0.3,0.3,0.04,1.7,1.7,https://fbref.com/en/players/0b5a292a/Mario-Rui
+2017-2018,2018,Napoli,Serie A,Nikola Maksimović,SRB,DF,25,1991.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/16b9d5cf/Nikola-Maksimovic
+2017-2018,2018,Napoli,Serie A,Pepe Reina,ESP,GK,34,1982.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e358587b/Pepe-Reina
+2017-2018,2018,Napoli,Serie A,Piotr Zieliński,POL,"MF,FW",23,1994.0,18.5,4.0,39.0,15.0,38.5,2.11,0.81,0.1,0.27,22.5,0.0,0.0,0.0,2.5,2.5,0.06,1.5,1.5,https://fbref.com/en/players/a5296e55/Piotr-Zielinski
+2017-2018,2018,Napoli,Serie A,Raúl Albiol,ESP,DF,31,1985.0,30.5,3.0,17.0,7.0,41.2,0.56,0.23,0.18,0.43,11.1,0.0,0.0,0.0,1.4,1.4,0.08,1.6,1.6,https://fbref.com/en/players/4bd414c1/Raul-Albiol
+2017-2018,2018,Napoli,Serie A,Vlad Chiricheș,ROU,DF,27,1989.0,6.5,0.0,3.0,0.0,0.0,0.46,0.0,0.0,,24.8,0.0,0.0,0.0,0.3,0.3,0.09,-0.3,-0.3,https://fbref.com/en/players/c316607a/Vlad-Chiriches
+2017-2018,2018,Roma,Serie A,Aleksandar Kolarov,SRB,DF,31,1985.0,34.0,2.0,63.0,13.0,20.6,1.85,0.38,0.03,0.15,29.1,0.0,0.0,25.0,2.5,2.5,0.04,-0.5,-0.5,https://fbref.com/en/players/eda40760/Aleksandar-Kolarov
+2017-2018,2018,Roma,Serie A,Alessandro Florenzi,ITA,DF,26,1991.0,26.5,1.0,38.0,6.0,15.8,1.43,0.23,0.03,0.17,19.5,0.0,1.0,0.0,3.8,3.1,0.08,-2.8,-2.1,https://fbref.com/en/players/e288d4b3/Alessandro-Florenzi
+2017-2018,2018,Roma,Serie A,Alisson,BRA,GK,24,1992.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7a2e46a8/Alisson
+2017-2018,2018,Roma,Serie A,Bruno Peres,BRA,DF,27,1990.0,12.8,0.0,7.0,2.0,28.6,0.55,0.16,0.0,0.0,22.5,0.0,0.0,1.0,0.5,0.5,0.08,-0.5,-0.5,https://fbref.com/en/players/852351df/Bruno-Peres
+2017-2018,2018,Roma,Serie A,Cengiz Ünder,TUR,FW,20,1997.0,13.9,7.0,46.0,16.0,34.8,3.31,1.15,0.15,0.44,18.6,0.0,0.0,0.0,4.6,4.6,0.1,2.4,2.4,https://fbref.com/en/players/1880614f/Cengiz-Under
+2017-2018,2018,Roma,Serie A,Daniele De Rossi,ITA,MF,34,1983.0,20.3,1.0,11.0,3.0,27.3,0.54,0.15,0.09,0.33,18.5,0.0,0.0,0.0,0.8,0.8,0.07,0.2,0.2,https://fbref.com/en/players/532d2690/Daniele-De-Rossi
+2017-2018,2018,Roma,Serie A,Diego Perotti,ARG,"FW,MF",29,1988.0,17.9,5.0,34.0,11.0,32.4,1.9,0.62,0.09,0.27,21.1,2.0,4.0,0.0,5.6,2.5,0.07,-0.6,0.5,https://fbref.com/en/players/a40d5a0c/Diego-Perotti
+2017-2018,2018,Roma,Serie A,Edin Džeko,BIH,FW,31,1986.0,33.5,16.0,152.0,56.0,36.8,4.53,1.67,0.11,0.29,14.5,0.0,0.0,0.0,17.4,17.4,0.11,-1.4,-1.4,https://fbref.com/en/players/3bb7f478/Edin-Dzeko
+2017-2018,2018,Roma,Serie A,Elio Capradossi,ITA,DF,21,1996.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/174944a3/Elio-Capradossi
+2017-2018,2018,Roma,Serie A,Emerson Palmieri,ITA,DF,22,1994.0,0.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/e0bc6fdc/Emerson-Palmieri
+2017-2018,2018,Roma,Serie A,Federico Fazio,ARG,DF,30,1987.0,32.5,2.0,18.0,4.0,22.2,0.55,0.12,0.11,0.5,11.7,0.0,0.0,0.0,2.4,2.4,0.13,-0.4,-0.4,https://fbref.com/en/players/4e358a2d/Federico-Fazio
+2017-2018,2018,Roma,Serie A,Gerson,BRA,"MF,FW",20,1997.0,10.1,2.0,9.0,3.0,33.3,0.89,0.3,0.22,0.67,14.4,0.0,0.0,0.0,1.3,1.3,0.14,0.7,0.7,https://fbref.com/en/players/8827bf46/Gerson
+2017-2018,2018,Roma,Serie A,Grégoire Defrel,MTQ,"FW,MF",26,1991.0,5.4,1.0,13.0,4.0,30.8,2.41,0.74,0.0,0.0,17.6,1.0,1.0,0.0,2.3,1.5,0.11,-1.3,-1.5,https://fbref.com/en/players/854ee61a/Gregoire-Defrel
+2017-2018,2018,Roma,Serie A,Héctor Moreno,MEX,DF,29,1988.0,2.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5d311e8d/Hector-Moreno
+2017-2018,2018,Roma,Serie A,Jonathan Silva,ARG,DF,23,1994.0,1.2,0.0,1.0,1.0,100.0,0.8,0.8,0.0,0.0,23.3,0.0,0.0,1.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/f2308b33/Jonathan-Silva
+2017-2018,2018,Roma,Serie A,Juan Jesus,BRA,DF,26,1991.0,18.4,0.0,2.0,1.0,50.0,0.11,0.05,0.0,0.0,10.8,0.0,0.0,0.0,0.5,0.5,0.23,-0.5,-0.5,https://fbref.com/en/players/79083382/Juan-Jesus
+2017-2018,2018,Roma,Serie A,Kevin Strootman,NED,MF,27,1990.0,25.1,1.0,20.0,7.0,35.0,0.8,0.28,0.05,0.14,16.0,0.0,0.0,0.0,2.7,2.7,0.14,-1.7,-1.7,https://fbref.com/en/players/ef2e5e1a/Kevin-Strootman
+2017-2018,2018,Roma,Serie A,Kostas Manolas,GRE,DF,26,1991.0,26.0,2.0,10.0,3.0,30.0,0.38,0.12,0.2,0.67,10.7,0.0,0.0,0.0,1.4,1.4,0.14,0.6,0.6,https://fbref.com/en/players/c707411f/Kostas-Manolas
+2017-2018,2018,Roma,Serie A,Lorenzo Pellegrini,ITA,MF,21,1996.0,20.0,3.0,39.0,20.0,51.3,1.95,1.0,0.08,0.15,21.2,0.0,0.0,1.0,2.6,2.6,0.07,0.4,0.4,https://fbref.com/en/players/4a5a45c7/Lorenzo-Pellegrini
+2017-2018,2018,Roma,Serie A,Marco Tumminello,ITA,FW,18,1998.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/5bdd44d8/Marco-Tumminello
+2017-2018,2018,Roma,Serie A,Maxime Gonalons,FRA,MF,28,1989.0,12.2,0.0,12.0,2.0,16.7,0.99,0.16,0.0,0.0,21.9,0.0,0.0,0.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/b8c1de25/Maxime-Gonalons
+2017-2018,2018,Roma,Serie A,Mirko Antonucci,ITA,FW,18,1999.0,0.3,0.0,1.0,0.0,0.0,2.9,0.0,0.0,,2.0,0.0,0.0,0.0,0.6,0.6,0.56,-0.6,-0.6,https://fbref.com/en/players/91976866/Mirko-Antonucci
+2017-2018,2018,Roma,Serie A,Patrik Schick,CZE,"FW,MF",21,1996.0,11.0,2.0,27.0,11.0,40.7,2.45,1.0,0.07,0.18,12.2,0.0,0.0,0.0,3.1,3.1,0.12,-1.1,-1.1,https://fbref.com/en/players/5d4f7d61/Patrik-Schick
+2017-2018,2018,Roma,Serie A,Radja Nainggolan,BEL,MF,29,1988.0,29.0,4.0,61.0,13.0,21.3,2.1,0.45,0.07,0.31,24.2,0.0,0.0,1.0,3.1,3.1,0.05,0.9,0.9,https://fbref.com/en/players/1f9328da/Radja-Nainggolan
+2017-2018,2018,Roma,Serie A,Rick Karsdorp,NED,DF,22,1995.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9f84febe/Rick-Karsdorp
+2017-2018,2018,Roma,Serie A,Stephan El Shaarawy,ITA,FW,24,1992.0,23.9,7.0,73.0,23.0,31.5,3.05,0.96,0.1,0.3,16.3,0.0,0.0,0.0,8.9,8.9,0.12,-1.9,-1.9,https://fbref.com/en/players/d3aaad90/Stephan-El-Shaarawy
+2017-2018,2018,Roma,Serie A,Łukasz Skorupski,POL,GK,26,1991.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/ab4449d6/Lukasz-Skorupski
+2017-2018,2018,SPAL,Serie A,Alberto Grassi,ITA,MF,22,1995.0,25.0,3.0,37.0,13.0,35.1,1.48,0.52,0.08,0.23,18.3,0.0,0.0,0.0,2.9,2.9,0.08,0.1,0.1,https://fbref.com/en/players/6cc97b6a/Alberto-Grassi
+2017-2018,2018,SPAL,Serie A,Alberto Paloschi,ITA,FW,27,1990.0,24.3,7.0,26.0,11.0,42.3,1.07,0.45,0.27,0.64,11.1,0.0,0.0,0.0,7.2,7.2,0.28,-0.2,-0.2,https://fbref.com/en/players/b5cae4e6/Alberto-Paloschi
+2017-2018,2018,SPAL,Serie A,Alex Meret,ITA,GK,20,1997.0,12.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9413b19f/Alex-Meret
+2017-2018,2018,SPAL,Serie A,Alfred Gomis,SEN,GK,23,1993.0,25.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/cecbce23/Alfred-Gomis
+2017-2018,2018,SPAL,Serie A,Bartosz Salamon,POL,DF,26,1991.0,19.2,0.0,11.0,1.0,9.1,0.57,0.05,0.0,0.0,13.8,0.0,0.0,0.0,1.0,1.0,0.09,-1.0,-1.0,https://fbref.com/en/players/9b30df1e/Bartosz-Salamon
+2017-2018,2018,SPAL,Serie A,Boukary Dramé,SEN,"DF,MF",32,1985.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/a5cd894b/Boukary-Drame
+2017-2018,2018,SPAL,Serie A,Eros Schiavon,ITA,"MF,DF",34,1983.0,4.3,0.0,1.0,0.0,0.0,0.23,0.0,0.0,,31.2,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/c4f97172/Eros-Schiavon
+2017-2018,2018,SPAL,Serie A,Everton Luiz,BRA,MF,29,1988.0,7.1,0.0,1.0,0.0,0.0,0.14,0.0,0.0,,33.9,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/3799e138/Everton-Luiz
+2017-2018,2018,SPAL,Serie A,Federico Bonazzoli,ITA,"FW,DF",20,1997.0,2.0,0.0,9.0,2.0,22.2,4.6,1.02,0.0,0.0,20.2,0.0,0.0,0.0,0.6,0.6,0.07,-0.6,-0.6,https://fbref.com/en/players/bf57eaab/Federico-Bonazzoli
+2017-2018,2018,SPAL,Serie A,Federico Mattiello,ITA,DF,22,1995.0,24.5,0.0,16.0,4.0,25.0,0.65,0.16,0.0,0.0,17.5,0.0,0.0,0.0,0.7,0.7,0.04,-0.7,-0.7,https://fbref.com/en/players/fba81826/Federico-Mattiello
+2017-2018,2018,SPAL,Serie A,Federico Viviani,ITA,MF,25,1992.0,27.6,3.0,51.0,14.0,27.5,1.85,0.51,0.06,0.21,26.9,0.0,1.0,19.0,3.4,2.6,0.05,-0.4,0.4,https://fbref.com/en/players/2258c078/Federico-Viviani
+2017-2018,2018,SPAL,Serie A,Felipe dal Belo,BRA,DF,33,1984.0,28.6,1.0,15.0,5.0,33.3,0.52,0.17,0.07,0.2,13.1,0.0,0.0,0.0,2.4,2.4,0.16,-1.4,-1.4,https://fbref.com/en/players/8cea6319/Felipe-dal-Belo
+2017-2018,2018,SPAL,Serie A,Filippo Costa,ITA,DF,22,1995.0,16.4,0.0,7.0,1.0,14.3,0.43,0.06,0.0,0.0,19.0,0.0,0.0,2.0,0.3,0.3,0.04,-0.3,-0.3,https://fbref.com/en/players/00528660/Filippo-Costa
+2017-2018,2018,SPAL,Serie A,Francesco Vicari,ITA,DF,22,1994.0,31.7,0.0,9.0,1.0,11.1,0.28,0.03,0.0,0.0,19.5,0.0,0.0,0.0,0.6,0.6,0.07,-0.6,-0.6,https://fbref.com/en/players/de045b15/Francesco-Vicari
+2017-2018,2018,SPAL,Serie A,Gabriele Marchegiani,ITA,GK,21,1996.0,0.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8cf63012/Gabriele-Marchegiani
+2017-2018,2018,SPAL,Serie A,Jasmin Kurtić,SVN,"MF,FW",28,1989.0,16.0,1.0,19.0,6.0,31.6,1.19,0.37,0.05,0.17,22.4,0.0,0.0,0.0,1.0,1.0,0.05,0.0,0.0,https://fbref.com/en/players/144607cc/Jasmin-Kurtic
+2017-2018,2018,SPAL,Serie A,Lorenco Šimić,CRO,DF,21,1996.0,3.5,1.0,2.0,1.0,50.0,0.57,0.28,0.5,1.0,12.0,0.0,0.0,0.0,0.1,0.1,0.07,0.9,0.9,https://fbref.com/en/players/65e4dede/Lorenco-Simic
+2017-2018,2018,SPAL,Serie A,Luca Mora,ITA,MF,29,1988.0,10.4,0.0,5.0,0.0,0.0,0.48,0.0,0.0,,22.6,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/42fff925/Luca-Mora
+2017-2018,2018,SPAL,Serie A,Luca Rizzo,ITA,MF,25,1992.0,5.4,2.0,10.0,7.0,70.0,1.84,1.29,0.2,0.29,17.4,0.0,0.0,0.0,0.5,0.5,0.05,1.5,1.5,https://fbref.com/en/players/a3e4b724/Luca-Rizzo
+2017-2018,2018,SPAL,Serie A,Manuel Lazzari,ITA,DF,23,1993.0,34.6,2.0,23.0,5.0,21.7,0.66,0.14,0.09,0.4,22.5,0.0,0.0,0.0,1.2,1.2,0.05,0.8,0.8,https://fbref.com/en/players/02caf6e0/Manuel-Lazzari
+2017-2018,2018,SPAL,Serie A,Marco Borriello,ITA,FW,35,1982.0,8.6,1.0,11.0,4.0,36.4,1.28,0.47,0.09,0.25,22.3,0.0,0.0,3.0,0.6,0.6,0.06,0.4,0.4,https://fbref.com/en/players/a889ffc7/Marco-Borriello
+2017-2018,2018,SPAL,Serie A,Marios Oikonomou,GRE,DF,24,1992.0,1.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/3b9858f5/Marios-Oikonomou
+2017-2018,2018,SPAL,Serie A,Mattia Vitale,ITA,"MF,FW",19,1997.0,1.1,0.0,2.0,0.0,0.0,1.84,0.0,0.0,,19.5,0.0,0.0,0.0,0.3,0.3,0.17,-0.3,-0.3,https://fbref.com/en/players/8e4b894b/Mattia-Vitale
+2017-2018,2018,SPAL,Serie A,Michele Cremonesi,ITA,DF,29,1988.0,4.3,0.0,1.0,0.0,0.0,0.23,0.0,0.0,,14.0,0.0,0.0,0.0,0.0,0.0,0.04,0.0,0.0,https://fbref.com/en/players/53636fce/Michele-Cremonesi
+2017-2018,2018,SPAL,Serie A,Mirco Antenucci,ITA,FW,32,1984.0,28.6,11.0,60.0,21.0,35.0,2.1,0.74,0.1,0.29,19.2,5.0,5.0,0.0,8.1,4.2,0.07,2.9,1.8,https://fbref.com/en/players/43a2e16c/Mirco-Antenucci
+2017-2018,2018,SPAL,Serie A,Pasquale Schiattarella,ITA,MF,30,1987.0,22.1,1.0,20.0,3.0,15.0,0.9,0.14,0.05,0.33,26.0,0.0,0.0,0.0,0.7,0.7,0.03,0.3,0.3,https://fbref.com/en/players/bd84fc61/Pasquale-Schiattarella
+2017-2018,2018,SPAL,Serie A,Sauli Väisänen,FIN,DF,23,1994.0,6.0,0.0,3.0,0.0,0.0,0.5,0.0,0.0,,8.9,0.0,0.0,0.0,0.4,0.4,0.14,-0.4,-0.4,https://fbref.com/en/players/23214a49/Sauli-Vaisanen
+2017-2018,2018,SPAL,Serie A,Sergio Floccari,ITA,FW,35,1981.0,9.8,3.0,21.0,6.0,28.6,2.14,0.61,0.14,0.5,14.8,0.0,0.0,0.0,3.4,3.4,0.16,-0.4,-0.4,https://fbref.com/en/players/df301450/Sergio-Floccari
+2017-2018,2018,SPAL,Serie A,Thiago Cionek,POL,DF,31,1986.0,15.0,1.0,8.0,4.0,50.0,0.53,0.27,0.13,0.25,15.1,0.0,0.0,0.0,0.5,0.5,0.06,0.5,0.5,https://fbref.com/en/players/46f5c54d/Thiago-Cionek
+2017-2018,2018,Sampdoria,Serie A,Bartosz Bereszyński,POL,DF,25,1992.0,27.6,0.0,5.0,0.0,0.0,0.18,0.0,0.0,,27.5,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/61b3978f/Bartosz-Bereszynski
+2017-2018,2018,Sampdoria,Serie A,Christian Puggioni,ITA,GK,36,1981.0,9.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b39dfab0/Christian-Puggioni
+2017-2018,2018,Sampdoria,Serie A,Daniel Pavlović,BIH,DF,29,1988.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/47146acb/Daniel-Pavlovic
+2017-2018,2018,Sampdoria,Serie A,Dawid Kownacki,POL,FW,20,1997.0,9.1,5.0,21.0,11.0,52.4,2.3,1.2,0.24,0.45,13.7,0.0,0.0,0.0,2.2,2.2,0.1,2.8,2.8,https://fbref.com/en/players/be5e1c4c/Dawid-Kownacki
+2017-2018,2018,Sampdoria,Serie A,Dennis Praet,BEL,MF,23,1994.0,29.5,1.0,33.0,11.0,33.3,1.12,0.37,0.03,0.09,21.4,0.0,0.0,0.0,2.0,2.0,0.06,-1.0,-1.0,https://fbref.com/en/players/86695068/Dennis-Praet
+2017-2018,2018,Sampdoria,Serie A,Duván Zapata,COL,FW,26,1991.0,23.4,11.0,57.0,22.0,38.6,2.43,0.94,0.19,0.5,13.5,0.0,0.0,0.0,9.7,9.7,0.17,1.3,1.3,https://fbref.com/en/players/d3de9af0/Duvan-Zapata
+2017-2018,2018,Sampdoria,Serie A,Emiliano Viviano,ITA,GK,31,1985.0,27.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/03760df0/Emiliano-Viviano
+2017-2018,2018,Sampdoria,Serie A,Fabio Quagliarella,ITA,FW,34,1983.0,30.2,19.0,105.0,39.0,37.1,3.48,1.29,0.11,0.31,18.8,7.0,8.0,2.0,18.3,12.0,0.11,0.7,0.0,https://fbref.com/en/players/ee4f2f3b/Fabio-Quagliarella
+2017-2018,2018,Sampdoria,Serie A,Federico Bonazzoli,ITA,FW,20,1997.0,0.3,0.0,1.0,0.0,0.0,3.21,0.0,0.0,,17.6,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/bf57eaab/Federico-Bonazzoli
+2017-2018,2018,Sampdoria,Serie A,Filip Đuričić,SRB,MF,25,1992.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/eccbe56a/Filip-Djuricic
+2017-2018,2018,Sampdoria,Serie A,Gastón Ramírez,URU,MF,26,1990.0,24.6,3.0,49.0,20.0,40.8,1.99,0.81,0.06,0.15,21.8,0.0,0.0,12.0,3.9,3.9,0.08,-0.9,-0.9,https://fbref.com/en/players/2c851997/Gaston-Ramirez
+2017-2018,2018,Sampdoria,Serie A,Gian Marco Ferrari,ITA,DF,25,1992.0,29.4,2.0,9.0,5.0,55.6,0.31,0.17,0.22,0.4,9.2,0.0,0.0,0.0,1.3,1.3,0.14,0.7,0.7,https://fbref.com/en/players/8650af85/Gian-Marco-Ferrari
+2017-2018,2018,Sampdoria,Serie A,Gianluca Caprari,ITA,"FW,MF",24,1993.0,20.1,5.0,68.0,23.0,33.8,3.38,1.14,0.07,0.22,17.7,0.0,0.0,5.0,8.2,8.2,0.12,-3.2,-3.2,https://fbref.com/en/players/54e53b7e/Gianluca-Caprari
+2017-2018,2018,Sampdoria,Serie A,Ivan Strinić,CRO,DF,30,1987.0,13.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/52e2ef8f/Ivan-Strinic
+2017-2018,2018,Sampdoria,Serie A,Jacopo Sala,ITA,DF,25,1991.0,11.0,0.0,3.0,0.0,0.0,0.27,0.0,0.0,,25.1,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/da5a981b/Jacopo-Sala
+2017-2018,2018,Sampdoria,Serie A,Joachim Andersen,DEN,DF,21,1996.0,6.1,0.0,3.0,0.0,0.0,0.49,0.0,0.0,,16.0,0.0,0.0,0.0,0.1,0.1,0.05,-0.1,-0.1,https://fbref.com/en/players/e34fc66d/Joachim-Andersen
+2017-2018,2018,Sampdoria,Serie A,Karol Linetty,POL,MF,22,1995.0,23.8,3.0,26.0,7.0,26.9,1.09,0.29,0.12,0.43,19.8,0.0,0.0,0.0,2.2,2.2,0.09,0.8,0.8,https://fbref.com/en/players/d023d70f/Karol-Linetty
+2017-2018,2018,Sampdoria,Serie A,Leonardo Capezzi,ITA,MF,22,1995.0,2.4,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/07ea0ef2/Leonardo-Capezzi
+2017-2018,2018,Sampdoria,Serie A,Lucas Torreira,URU,MF,21,1996.0,35.3,4.0,33.0,10.0,30.3,0.93,0.28,0.12,0.4,26.5,0.0,0.0,6.0,1.4,1.4,0.04,2.6,2.6,https://fbref.com/en/players/52611641/Lucas-Torreira
+2017-2018,2018,Sampdoria,Serie A,Matías Silvestre,ARG,DF,32,1984.0,34.0,1.0,17.0,5.0,29.4,0.5,0.15,0.06,0.2,11.6,0.0,0.0,0.0,2.1,2.1,0.12,-1.1,-1.1,https://fbref.com/en/players/b6ca47a2/Matias-Silvestre
+2017-2018,2018,Sampdoria,Serie A,Nicola Murru,ITA,DF,22,1994.0,16.1,0.0,5.0,0.0,0.0,0.31,0.0,0.0,,26.5,0.0,0.0,0.0,0.2,0.2,0.04,-0.2,-0.2,https://fbref.com/en/players/d183e9d6/Nicola-Murru
+2017-2018,2018,Sampdoria,Serie A,Ognjen Stijepović,MNE,"FW,MF",17,1999.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/80ad4216/Ognjen-Stijepovic
+2017-2018,2018,Sampdoria,Serie A,Ricky Álvarez,ARG,MF,29,1988.0,3.0,1.0,10.0,3.0,30.0,3.37,1.01,0.1,0.33,23.1,0.0,0.0,1.0,0.4,0.4,0.04,0.6,0.6,https://fbref.com/en/players/92a5ac34/Ricky-Alvarez
+2017-2018,2018,Sampdoria,Serie A,Valerio Verre,ITA,MF,23,1994.0,4.0,0.0,6.0,1.0,16.7,1.5,0.25,0.0,0.0,23.8,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/33ecf462/Valerio-Verre
+2017-2018,2018,Sampdoria,Serie A,Vasco Regini,ITA,DF,26,1990.0,12.0,0.0,2.0,0.0,0.0,0.17,0.0,0.0,,9.5,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/339c6ed4/Vasco-Regini
+2017-2018,2018,Sampdoria,Serie A,Vid Belec,SVN,GK,27,1990.0,2.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4f8ce0e1/Vid-Belec
+2017-2018,2018,Sampdoria,Serie A,Édgar Barreto,PAR,MF,33,1984.0,21.8,1.0,21.0,6.0,28.6,0.96,0.27,0.05,0.17,20.5,0.0,0.0,0.0,1.3,1.3,0.06,-0.3,-0.3,https://fbref.com/en/players/43a1bea5/Edgar-Barreto
+2017-2018,2018,Sassuolo,Serie A,Alessandro Matri,ITA,FW,32,1984.0,10.2,3.0,29.0,10.0,34.5,2.86,0.98,0.07,0.2,13.8,1.0,3.0,0.0,7.0,4.6,0.16,-4.0,-2.6,https://fbref.com/en/players/58d97e77/Alessandro-Matri
+2017-2018,2018,Sassuolo,Serie A,Alfred Duncan,GHA,MF,24,1993.0,21.6,0.0,40.0,9.0,22.5,1.85,0.42,0.0,0.0,23.1,0.0,0.0,0.0,2.0,2.0,0.05,-2.0,-2.0,https://fbref.com/en/players/528492ea/Alfred-Duncan
+2017-2018,2018,Sassuolo,Serie A,Andrea Consigli,ITA,GK,30,1987.0,36.8,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8cabdc1e/Andrea-Consigli
+2017-2018,2018,Sassuolo,Serie A,Antonino Ragusa,ITA,"FW,MF",27,1990.0,9.2,0.0,21.0,6.0,28.6,2.29,0.65,0.0,0.0,14.8,0.0,0.0,0.0,3.1,3.0,0.16,-3.1,-3.0,https://fbref.com/en/players/e967e202/Antonino-Ragusa
+2017-2018,2018,Sassuolo,Serie A,Claud Adjapong,ITA,"DF,FW",19,1998.0,13.6,0.0,14.0,4.0,28.6,1.03,0.3,0.0,0.0,20.7,0.0,0.0,0.0,0.8,0.8,0.06,-0.8,-0.8,https://fbref.com/en/players/ce5b170a/Claud-Adjapong
+2017-2018,2018,Sassuolo,Serie A,Cristian Dell'Orco,ITA,DF,23,1994.0,4.7,0.0,1.0,0.0,0.0,0.21,0.0,0.0,,12.8,0.0,0.0,0.0,0.1,0.1,0.07,-0.1,-0.1,https://fbref.com/en/players/b0243215/Cristian-DellOrco
+2017-2018,2018,Sassuolo,Serie A,Davide Biondini,ITA,MF,34,1983.0,2.3,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b4c3070a/Davide-Biondini
+2017-2018,2018,Sassuolo,Serie A,Diego Falcinelli,ITA,FW,26,1991.0,14.6,2.0,42.0,13.0,31.0,2.88,0.89,0.05,0.15,14.8,0.0,0.0,0.0,4.2,4.0,0.1,-2.2,-2.0,https://fbref.com/en/players/a39b9ef6/Diego-Falcinelli
+2017-2018,2018,Sassuolo,Serie A,Domenico Berardi,ITA,FW,22,1994.0,25.5,4.0,81.0,23.0,28.4,3.18,0.9,0.02,0.09,22.6,2.0,4.0,5.0,8.9,5.8,0.07,-4.9,-3.8,https://fbref.com/en/players/53a0e358/Domenico-Berardi
+2017-2018,2018,Sassuolo,Serie A,Edoardo Goldaniga,ITA,DF,23,1993.0,12.8,1.0,5.0,1.0,20.0,0.39,0.08,0.2,1.0,14.6,0.0,0.0,0.0,0.4,0.4,0.08,0.6,0.6,https://fbref.com/en/players/4b029b31/Edoardo-Goldaniga
+2017-2018,2018,Sassuolo,Serie A,Federico Peluso,ITA,DF,33,1984.0,28.8,1.0,11.0,2.0,18.2,0.38,0.07,0.09,0.5,9.7,0.0,0.0,0.0,1.0,0.9,0.08,0.0,0.1,https://fbref.com/en/players/4f2908e5/Federico-Peluso
+2017-2018,2018,Sassuolo,Serie A,Francesco Acerbi,ITA,DF,29,1988.0,38.0,0.0,15.0,2.0,13.3,0.39,0.05,0.0,0.0,18.0,0.0,0.0,0.0,1.0,1.0,0.07,-1.0,-1.0,https://fbref.com/en/players/b96b595c/Francesco-Acerbi
+2017-2018,2018,Sassuolo,Serie A,Francesco Cassata,ITA,MF,20,1997.0,5.1,1.0,4.0,1.0,25.0,0.79,0.2,0.25,1.0,28.4,0.0,0.0,1.0,0.2,0.2,0.06,0.8,0.8,https://fbref.com/en/players/96960855/Francesco-Cassata
+2017-2018,2018,Sassuolo,Serie A,Francesco Magnanelli,ITA,MF,32,1984.0,27.7,0.0,12.0,1.0,8.3,0.43,0.04,0.0,0.0,25.8,0.0,0.0,0.0,0.4,0.3,0.03,-0.4,-0.3,https://fbref.com/en/players/07767f42/Francesco-Magnanelli
+2017-2018,2018,Sassuolo,Serie A,Gianluca Pegolo,ITA,GK,36,1981.0,1.2,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/f058ed1f/Gianluca-Pegolo
+2017-2018,2018,Sassuolo,Serie A,Gianluca Scamacca,ITA,"FW,MF",18,1999.0,0.3,0.0,3.0,0.0,0.0,11.74,0.0,0.0,,29.8,0.0,0.0,0.0,0.1,0.1,0.02,-0.1,-0.1,https://fbref.com/en/players/8790f988/Gianluca-Scamacca
+2017-2018,2018,Sassuolo,Serie A,Khouma Babacar,SEN,FW,24,1993.0,8.3,2.0,25.0,5.0,20.0,3.0,0.6,0.04,0.2,16.9,1.0,1.0,1.0,3.5,2.7,0.11,-1.5,-1.7,https://fbref.com/en/players/422ec08a/Khouma-Babacar
+2017-2018,2018,Sassuolo,Serie A,Luca Mazzitelli,ITA,MF,21,1995.0,11.3,0.0,17.0,4.0,23.5,1.5,0.35,0.0,0.0,21.0,0.0,0.0,0.0,1.2,1.2,0.07,-1.2,-1.2,https://fbref.com/en/players/dc61b402/Luca-Mazzitelli
+2017-2018,2018,Sassuolo,Serie A,Marcello Gazzola,ITA,DF,32,1985.0,8.2,0.0,1.0,0.0,0.0,0.12,0.0,0.0,,32.4,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/93390969/Marcello-Gazzola
+2017-2018,2018,Sassuolo,Serie A,Matteo Politano,ITA,FW,23,1993.0,31.2,10.0,100.0,34.0,34.0,3.2,1.09,0.1,0.29,20.2,0.0,2.0,6.0,9.4,7.8,0.08,0.6,2.2,https://fbref.com/en/players/5e861944/Matteo-Politano
+2017-2018,2018,Sassuolo,Serie A,Mauricio Lemos,URU,DF,21,1995.0,7.8,1.0,8.0,4.0,50.0,1.03,0.51,0.13,0.25,20.7,0.0,0.0,2.0,0.5,0.5,0.06,0.5,0.5,https://fbref.com/en/players/dbe5a587/Mauricio-Lemos
+2017-2018,2018,Sassuolo,Serie A,Nicholas Pierini,ITA,"MF,FW",18,1998.0,0.5,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7cc89a5f/Nicholas-Pierini
+2017-2018,2018,Sassuolo,Serie A,Paolo Cannavaro,ITA,DF,36,1981.0,16.0,0.0,5.0,0.0,0.0,0.31,0.0,0.0,,16.3,0.0,0.0,0.0,0.3,0.3,0.05,-0.3,-0.3,https://fbref.com/en/players/46ed55b6/Paolo-Cannavaro
+2017-2018,2018,Sassuolo,Serie A,Pol Lirola,ESP,"DF,FW",19,1997.0,22.5,0.0,7.0,2.0,28.6,0.31,0.09,0.0,0.0,25.0,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/ff800ed8/Pol-Lirola
+2017-2018,2018,Sassuolo,Serie A,Rogério,BRA,DF,19,1998.0,10.1,0.0,3.0,1.0,33.3,0.3,0.1,0.0,0.0,21.7,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/10e7f486/Rogerio
+2017-2018,2018,Sassuolo,Serie A,Simone Missiroli,ITA,MF,31,1986.0,32.4,1.0,24.0,7.0,29.2,0.74,0.22,0.04,0.14,14.5,0.0,0.0,0.0,2.4,2.4,0.1,-1.4,-1.4,https://fbref.com/en/players/331c0a43/Simone-Missiroli
+2017-2018,2018,Sassuolo,Serie A,Stefano Sensi,ITA,MF,21,1995.0,11.6,2.0,21.0,5.0,23.8,1.82,0.43,0.1,0.4,24.8,0.0,0.0,3.0,1.6,1.6,0.08,0.4,0.4,https://fbref.com/en/players/b70bde8f/Stefano-Sensi
+2017-2018,2018,Sassuolo,Serie A,Timo Letschert,NED,DF,24,1993.0,4.6,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/be9938ed/Timo-Letschert
+2017-2018,2018,Torino,Serie A,Adem Ljajić,SRB,"MF,FW",25,1991.0,24.1,6.0,61.0,21.0,34.4,2.53,0.87,0.1,0.29,21.0,0.0,0.0,16.0,4.3,4.2,0.07,1.7,1.8,https://fbref.com/en/players/2648e18f/Adem-Ljajic
+2017-2018,2018,Torino,Serie A,Afriyie Acquah,GHA,MF,25,1992.0,10.6,1.0,9.0,3.0,33.3,0.85,0.28,0.11,0.33,24.2,0.0,0.0,0.0,0.4,0.4,0.04,0.6,0.6,https://fbref.com/en/players/d7403bd5/Afriyie-Acquah
+2017-2018,2018,Torino,Serie A,Alessandro Buongiorno,ITA,DF,18,1999.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/4ae67f27/Alessandro-Buongiorno
+2017-2018,2018,Torino,Serie A,Andrea Belotti,ITA,FW,23,1993.0,29.8,10.0,84.0,27.0,32.1,2.82,0.91,0.12,0.37,14.5,0.0,2.0,0.0,10.5,8.9,0.11,-0.5,1.1,https://fbref.com/en/players/d705ba44/Andrea-Belotti
+2017-2018,2018,Torino,Serie A,Antonio Barreca,ITA,DF,22,1995.0,5.2,0.0,1.0,0.0,0.0,0.19,0.0,0.0,,23.6,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/6a189491/Antonio-Barreca
+2017-2018,2018,Torino,Serie A,Cristian Ansaldi,ARG,DF,30,1986.0,20.8,1.0,18.0,6.0,33.3,0.87,0.29,0.06,0.17,20.7,0.0,0.0,0.0,0.7,0.7,0.04,0.3,0.3,https://fbref.com/en/players/bbafc0c4/Cristian-Ansaldi
+2017-2018,2018,Torino,Serie A,Cristian Molinaro,ITA,DF,34,1983.0,17.4,0.0,2.0,0.0,0.0,0.12,0.0,0.0,,18.5,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/1c8c5aed/Cristian-Molinaro
+2017-2018,2018,Torino,Serie A,Daniele Baselli,ITA,MF,25,1992.0,28.0,4.0,35.0,9.0,25.7,1.25,0.32,0.11,0.44,19.1,0.0,0.0,0.0,3.8,3.8,0.11,0.2,0.2,https://fbref.com/en/players/ea06dd97/Daniele-Baselli
+2017-2018,2018,Torino,Serie A,Davide Zappacosta,ITA,"DF,FW",25,1992.0,1.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/7fe90ccd/Davide-Zappacosta
+2017-2018,2018,Torino,Serie A,Emiliano Moretti,ITA,DF,36,1981.0,19.8,0.0,4.0,1.0,25.0,0.2,0.05,0.0,0.0,10.6,0.0,0.0,0.0,0.4,0.4,0.1,-0.4,-0.4,https://fbref.com/en/players/55667895/Emiliano-Moretti
+2017-2018,2018,Torino,Serie A,Iago Falque,ESP,"FW,MF",27,1990.0,31.3,12.0,76.0,22.0,28.9,2.42,0.7,0.16,0.55,18.8,0.0,0.0,4.0,8.6,8.6,0.11,3.4,3.4,https://fbref.com/en/players/440c84ed/Iago-Falque
+2017-2018,2018,Torino,Serie A,Joel Obi,NGA,MF,26,1991.0,13.9,5.0,16.0,7.0,43.8,1.15,0.51,0.31,0.71,14.2,0.0,0.0,0.0,3.5,3.5,0.23,1.5,1.5,https://fbref.com/en/players/614c38fb/Joel-Obi
+2017-2018,2018,Torino,Serie A,Kevin Bonifazi,ITA,"DF,MF",21,1996.0,4.5,0.0,1.0,0.0,0.0,0.22,0.0,0.0,,24.4,0.0,0.0,0.0,0.0,0.0,0.03,0.0,0.0,https://fbref.com/en/players/fb77bfef/Kevin-Bonifazi
+2017-2018,2018,Torino,Serie A,Lorenzo De Silvestri,ITA,DF,29,1988.0,32.8,5.0,23.0,13.0,56.5,0.7,0.4,0.22,0.38,12.6,0.0,0.0,0.0,3.1,3.1,0.14,1.9,1.9,https://fbref.com/en/players/e74f0e59/Lorenzo-De-Silvestri
+2017-2018,2018,Torino,Serie A,Lucas Boyé,ARG,FW,21,1996.0,1.7,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/d49f3e6b/Lucas-Boye
+2017-2018,2018,Torino,Serie A,Lyanco,BRA,DF,20,1997.0,3.5,0.0,2.0,0.0,0.0,0.57,0.0,0.0,,27.0,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/b5bf1770/Lyanco
+2017-2018,2018,Torino,Serie A,M'Baye Niang,SEN,FW,22,1994.0,17.0,4.0,48.0,18.0,37.5,2.82,1.06,0.08,0.22,18.2,0.0,0.0,1.0,4.7,4.7,0.1,-0.7,-0.7,https://fbref.com/en/players/2054d037/MBaye-Niang
+2017-2018,2018,Torino,Serie A,Mirko Valdifiori,ITA,MF,31,1986.0,6.9,0.0,2.0,0.0,0.0,0.29,0.0,0.0,,30.4,0.0,0.0,0.0,0.1,0.1,0.03,-0.1,-0.1,https://fbref.com/en/players/c710f7d5/Mirko-Valdifiori
+2017-2018,2018,Torino,Serie A,Nicolas Nkoulou,CMR,DF,27,1990.0,36.2,2.0,15.0,4.0,26.7,0.41,0.11,0.13,0.5,12.0,0.0,0.0,0.0,2.0,2.0,0.13,0.0,0.0,https://fbref.com/en/players/93cf32a8/Nicolas-Nkoulou
+2017-2018,2018,Torino,Serie A,Nicolás Burdisso,ARG,DF,36,1981.0,23.0,0.0,10.0,1.0,10.0,0.43,0.04,0.0,0.0,9.2,0.0,0.0,0.0,1.7,1.7,0.17,-1.7,-1.7,https://fbref.com/en/players/9417f322/Nicolas-Burdisso
+2017-2018,2018,Torino,Serie A,Salvatore Sirigu,ITA,GK,30,1987.0,37.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/10dc46f0/Salvatore-Sirigu
+2017-2018,2018,Torino,Serie A,Samuel Gustafson,SWE,"MF,FW",22,1995.0,0.9,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/b1e61f23/Samuel-Gustafson
+2017-2018,2018,Torino,Serie A,Simone Edera,ITA,"FW,MF",20,1997.0,3.6,1.0,8.0,5.0,62.5,2.2,1.38,0.13,0.2,21.4,0.0,0.0,0.0,0.3,0.3,0.04,0.7,0.7,https://fbref.com/en/players/8697c095/Simone-Edera
+2017-2018,2018,Torino,Serie A,Tomás Rincón,VEN,MF,29,1988.0,33.3,1.0,17.0,5.0,29.4,0.51,0.15,0.06,0.2,23.8,0.0,0.0,0.0,0.7,0.7,0.04,0.3,0.3,https://fbref.com/en/players/f1cfc209/Tomas-Rincon
+2017-2018,2018,Torino,Serie A,Umar Sadiq,NGA,FW,20,1997.0,2.5,0.0,3.0,0.0,0.0,1.2,0.0,0.0,,14.9,0.0,0.0,0.0,0.9,0.9,0.32,-0.9,-0.9,https://fbref.com/en/players/686cbe7d/Umar-Sadiq
+2017-2018,2018,Torino,Serie A,Vanja Milinković-Savić,SRB,GK,20,1997.0,1.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/9fa26bc2/Vanja-Milinkovic-Savic
+2017-2018,2018,Torino,Serie A,Álex Berenguer,ESP,FW,22,1995.0,11.6,1.0,14.0,9.0,64.3,1.21,0.78,0.07,0.11,21.0,0.0,0.0,0.0,1.0,1.0,0.07,0.0,0.0,https://fbref.com/en/players/dc1c2fce/Alex-Berenguer
+2017-2018,2018,Udinese,Serie A,Albano Bizzarri,ARG,GK,39,1977.0,32.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/32b9b5fa/Albano-Bizzarri
+2017-2018,2018,Udinese,Serie A,Ali Adnan Kadhim,IRQ,"DF,FW",23,1993.0,18.6,0.0,12.0,3.0,25.0,0.65,0.16,0.0,0.0,27.6,0.0,0.0,5.0,0.5,0.5,0.04,-0.5,-0.5,https://fbref.com/en/players/06050480/Ali-Adnan-Kadhim
+2017-2018,2018,Udinese,Serie A,Andrija Balić,CRO,MF,19,1997.0,12.0,0.0,16.0,3.0,18.8,1.33,0.25,0.0,0.0,25.8,0.0,0.0,1.0,0.8,0.8,0.05,-0.8,-0.8,https://fbref.com/en/players/9be4ee80/Andrija-Balic
+2017-2018,2018,Udinese,Serie A,Antonín Barák,CZE,MF,22,1994.0,30.1,7.0,38.0,22.0,57.9,1.26,0.73,0.18,0.32,20.7,0.0,0.0,0.0,2.8,2.8,0.07,4.2,4.2,https://fbref.com/en/players/01efac19/Antonin-Barak
+2017-2018,2018,Udinese,Serie A,Bram Nuytinck,NED,DF,27,1990.0,26.2,1.0,12.0,1.0,8.3,0.46,0.04,0.08,1.0,11.7,0.0,0.0,1.0,1.0,1.0,0.09,0.0,0.0,https://fbref.com/en/players/e33f36d5/Bram-Nuytinck
+2017-2018,2018,Udinese,Serie A,Cyril Théréau,FRA,"FW,MF",34,1983.0,2.0,2.0,2.0,1.0,50.0,1.0,0.5,0.5,1.0,29.2,1.0,1.0,1.0,0.9,0.1,0.06,1.1,0.9,https://fbref.com/en/players/4d3ab428/Cyril-Thereau
+2017-2018,2018,Udinese,Serie A,Danilo Larangeira,BRA,DF,33,1984.0,30.8,1.0,15.0,5.0,33.3,0.49,0.16,0.07,0.2,12.3,0.0,0.0,0.0,1.3,1.3,0.09,-0.3,-0.3,https://fbref.com/en/players/fed5f993/Danilo-Larangeira
+2017-2018,2018,Udinese,Serie A,Emil Hallfreðsson,ISL,MF,33,1984.0,8.5,0.0,2.0,1.0,50.0,0.24,0.12,0.0,0.0,30.6,0.0,0.0,0.0,0.0,0.0,0.02,0.0,0.0,https://fbref.com/en/players/86015b20/Emil-Hallfredsson
+2017-2018,2018,Udinese,Serie A,Francesco Zampano,ITA,DF,23,1993.0,4.6,0.0,2.0,0.0,0.0,0.44,0.0,0.0,,21.0,0.0,0.0,0.0,0.1,0.1,0.04,-0.1,-0.1,https://fbref.com/en/players/8e45910b/Francesco-Zampano
+2017-2018,2018,Udinese,Serie A,Gabriele Angella,ITA,DF,28,1989.0,9.9,0.0,4.0,1.0,25.0,0.4,0.1,0.0,0.0,10.1,0.0,0.0,0.0,0.3,0.3,0.08,-0.3,-0.3,https://fbref.com/en/players/0c971997/Gabriele-Angella
+2017-2018,2018,Udinese,Serie A,Giuseppe Pezzella,ITA,"DF,FW",19,1997.0,10.0,0.0,7.0,1.0,14.3,0.7,0.1,0.0,0.0,26.3,0.0,0.0,0.0,0.2,0.2,0.03,-0.2,-0.2,https://fbref.com/en/players/149c5f5d/Giuseppe-Pezzella
+2017-2018,2018,Udinese,Serie A,Jakub Jankto,CZE,"MF,FW",21,1996.0,29.5,4.0,58.0,14.0,24.1,1.97,0.47,0.07,0.29,18.6,0.0,0.0,0.0,4.3,4.3,0.07,-0.3,-0.3,https://fbref.com/en/players/1ea5f91c/Jakub-Jankto
+2017-2018,2018,Udinese,Serie A,Jens Stryger Larsen,DEN,DF,26,1991.0,28.1,1.0,19.0,5.0,26.3,0.68,0.18,0.05,0.2,16.6,0.0,0.0,1.0,1.8,1.8,0.09,-0.8,-0.8,https://fbref.com/en/players/f91e81c9/Jens-Stryger-Larsen
+2017-2018,2018,Udinese,Serie A,Kevin Lasagna,ITA,FW,24,1992.0,23.7,12.0,72.0,31.0,43.1,3.04,1.31,0.17,0.39,14.8,0.0,0.0,2.0,11.3,11.3,0.16,0.7,0.7,https://fbref.com/en/players/09538fdb/Kevin-Lasagna
+2017-2018,2018,Udinese,Serie A,Maxi López,ARG,FW,33,1984.0,18.7,2.0,28.0,8.0,28.6,1.5,0.43,0.04,0.13,15.6,1.0,1.0,0.0,4.2,3.4,0.12,-2.2,-2.4,https://fbref.com/en/players/ad469944/Maxi-Lopez
+2017-2018,2018,Udinese,Serie A,Molla Wagué,MLI,DF,26,1991.0,0.6,0.0,1.0,0.0,0.0,1.58,0.0,0.0,,11.8,0.0,0.0,0.0,0.1,0.1,0.08,-0.1,-0.1,https://fbref.com/en/players/a440d8ca/Molla-Wague
+2017-2018,2018,Udinese,Serie A,Riad Bajić,BIH,"FW,MF",23,1994.0,0.9,0.0,2.0,1.0,50.0,2.25,1.13,0.0,0.0,11.6,0.0,0.0,0.0,0.2,0.2,0.08,-0.2,-0.2,https://fbref.com/en/players/49d399d5/Riad-Bajic
+2017-2018,2018,Udinese,Serie A,Rodrigo De Paul,ARG,"FW,MF",23,1994.0,25.8,4.0,49.0,12.0,24.5,1.9,0.47,0.0,0.0,24.3,4.0,4.0,3.0,6.3,3.2,0.06,-2.3,-3.2,https://fbref.com/en/players/162efffd/Rodrigo-De-Paul
+2017-2018,2018,Udinese,Serie A,Ryder Matos,BRA,MF,24,1993.0,1.9,0.0,1.0,0.0,0.0,0.53,0.0,0.0,,10.4,0.0,0.0,0.0,0.1,0.1,0.06,-0.1,-0.1,https://fbref.com/en/players/7280b54f/Ryder-Matos
+2017-2018,2018,Udinese,Serie A,Samir Santos,BRA,DF,22,1994.0,28.5,2.0,7.0,2.0,28.6,0.25,0.07,0.29,1.0,17.6,0.0,0.0,0.0,0.6,0.6,0.09,1.4,1.4,https://fbref.com/en/players/92b4758e/Samir-Santos
+2017-2018,2018,Udinese,Serie A,Seko Fofana,CIV,MF,22,1995.0,20.8,3.0,40.0,9.0,22.5,1.93,0.43,0.05,0.22,25.6,1.0,1.0,0.0,2.5,1.7,0.04,0.5,0.3,https://fbref.com/en/players/5313ed43/Seko-Fofana
+2017-2018,2018,Udinese,Serie A,Silvan Widmer,SUI,"DF,FW",24,1993.0,18.1,3.0,12.0,3.0,25.0,0.66,0.17,0.25,1.0,15.6,0.0,0.0,0.0,1.4,1.4,0.11,1.6,1.6,https://fbref.com/en/players/f68b64fc/Silvan-Widmer
+2017-2018,2018,Udinese,Serie A,Simone Pontisso,ITA,MF,20,1997.0,0.1,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/8a2d3fdb/Simone-Pontisso
+2017-2018,2018,Udinese,Serie A,Simone Scuffet,ITA,GK,21,1996.0,6.0,0.0,0.0,0.0,,0.0,0.0,,,,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,https://fbref.com/en/players/41bd99ea/Simone-Scuffet
+2017-2018,2018,Udinese,Serie A,Stipe Perica,CRO,FW,22,1995.0,10.5,1.0,21.0,5.0,23.8,2.0,0.48,0.05,0.2,13.6,0.0,0.0,0.0,2.3,2.3,0.11,-1.3,-1.3,https://fbref.com/en/players/269b4638/Stipe-Perica
+2017-2018,2018,Udinese,Serie A,Svante Ingelsson,SWE,MF,19,1998.0,3.6,1.0,7.0,1.0,14.3,1.94,0.28,0.14,1.0,19.2,0.0,0.0,0.0,0.4,0.4,0.05,0.6,0.6,https://fbref.com/en/players/4133cfcf/Svante-Ingelsson
+2017-2018,2018,Udinese,Serie A,Valon Behrami,SUI,MF,32,1985.0,15.5,1.0,9.0,2.0,22.2,0.58,0.13,0.11,0.5,21.8,0.0,0.0,0.0,0.5,0.5,0.06,0.5,0.5,https://fbref.com/en/players/d3d758d8/Valon-Behrami
