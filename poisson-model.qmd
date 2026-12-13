@@ -1,6 +1,6 @@
 ---
 title: "UEFA Champions League Golden Boot Winner Prediction"
-format: html
+format: pdf
 editor: visual
 author: "Eudmarly Gedeon and Oscar Jimenez"
 ---
@@ -277,4 +277,157 @@ ucl_folds <- sliding_period(
 )
 
 ucl_folds
+```
+
+```{r}
+ucl_recipe <- recipe(
+  ucl_gls ~ prev_dom_gls + prev_dom_np_gls + prev_dom_gls90 + prev_dom_sot90 +
+    prev_dom_90s + prev_dom_pkatt + prev_dom_pct + prev_dom_sot_pct +
+    prev_ucl_gls + prev_ucl_90s + prev_ucl_sot90 + prev_ucl_pkatt +
+    prev_ucl_pct + prev_ucl_rank + played_ucl_prev +
+    prev_stage_depth + prev_team_gf_mp + prev_team_pts_mp +
+    Age + is_fw + is_mf + format_max_mp,
+  data = ucl_train
+) |>
+  step_impute_median(all_numeric_predictors()) |>
+  step_normalize(all_numeric_predictors())
+```
+
+# Train models
+
+```{r}
+library(glmnet)
+library(ranger)
+library(poissonreg)
+
+set.seed(182)
+reg_metrics <- metric_set(rmse, mae)
+lambda_grid <- grid_regular(penalty(range = c(-4, 1)), levels = 15)
+
+# Baseline: Linear Regression
+lm_wf <- workflow() |>
+  add_recipe(ucl_recipe) |>
+  add_model(linear_reg() |> set_engine("lm"))
+
+lm_res <- fit_resamples(lm_wf, resamples = ucl_folds, metrics = reg_metrics)
+
+# Poisson-Ridge Regression (count model + Ridge penalty)
+pois_wf <- workflow() |>
+  add_recipe(ucl_recipe) |>
+  add_model(poisson_reg(penalty = tune(), mixture = 0) |> set_engine("glmnet"))
+
+pois_res <- tune_grid(
+  pois_wf,
+  resamples = ucl_folds,
+  grid = lambda_grid,
+  metrics = reg_metrics
+)
+
+# Random Forest
+rf_wf <- workflow() |>
+  add_recipe(ucl_recipe) |>
+  add_model(
+    rand_forest(trees = 500, mtry = 5, min_n = 10) |>
+      set_engine("ranger", importance = "impurity") |>
+      set_mode("regression")
+  )
+
+rf_res <- fit_resamples(rf_wf, resamples = ucl_folds, metrics = reg_metrics)
+```
+
+```{r}
+best_pois <- select_best(pois_res,  metric = "rmse")
+
+cv_summary <- bind_rows(
+  collect_metrics(lm_res) |> mutate(model = "Linear (Baseline)"),
+  collect_metrics(pois_res)  |> semi_join(best_pois,  by = "penalty") |> mutate(model = "Poisson-Ridge"),
+  collect_metrics(rf_res) |> mutate(model = "Random Forest")
+) |>
+  select(model, .metric, mean, std_err) |>
+  arrange(.metric, mean)
+
+cv_summary
+```
+
+```{r}
+# Finalize & fit on full ucl_train
+lm_fit <- fit(lm_wf, data = ucl_train)
+pois_fit <- fit(finalize_workflow(pois_wf,  best_pois),  data = ucl_train)
+rf_fit <- fit(rf_wf, data = ucl_train)
+
+# Generate test-set predictions
+test_preds <- ucl_test |>
+  select(Season, season_end, Player, Squad, ucl_gls) |>
+  mutate(
+    pred_lm = predict(lm_fit,    ucl_test)$.pred,
+    pred_pois  = predict(pois_fit,  ucl_test)$.pred,
+    pred_rf = predict(rf_fit,    ucl_test)$.pred
+  )
+
+# Test-set RMSE comparison
+test_preds |>
+  pivot_longer(starts_with("pred_"), names_to = "model", values_to = ".pred") |>
+  group_by(model) |>
+  reg_metrics(truth = ucl_gls, estimate = .pred) |>
+  arrange(.metric, .estimate)
+
+# Golden Boot sanity check: Top 15 predicted scorers in 2025-2026 (Poisson-Ridge)
+test_preds |>
+  filter(season_end == 2026) |>
+  arrange(desc(pred_pois)) |>
+  select(Player, Squad, actual_gls = ucl_gls, pred_pois, pred_rf) |>
+  slice_head(n = 15)
+```
+
+```{r}
+# Evaluate specifically on Forwards (where the Golden Boot actually lives)
+test_preds |>
+  left_join(
+    ucl_test |> select(Season, Player, Squad, is_fw),
+    by = c("Season", "Player", "Squad")
+  ) |>
+  filter(is_fw == 1) |>
+  pivot_longer(starts_with("pred_"), names_to = "model", values_to = ".pred") |>
+  group_by(model) |>
+  summarise(
+    fw_rmse  = rmse_vec(ucl_gls, .pred),
+    spearman = cor(ucl_gls, .pred, method = "spearman")
+  ) |>
+  arrange(fw_rmse)
+
+# See which features matter most in Poisson-Ridge (standardized coefficients)
+pois_fit |>
+  extract_fit_parsnip() |>
+  tidy() |>
+  filter(term != "(Intercept)") |>
+  arrange(desc(abs(estimate))) |>
+  print(n = 25)
+```
+
+# Predict 26-27 Golden Boot
+
+```{r}
+# Refit final Poisson-Ridge workflow on ALL completed seasons (2001-2026)
+final_pois_wf  <- finalize_workflow(pois_wf, best_pois)
+final_pois_fit <- fit(final_pois_wf, data = model_data)
+
+# Predict 2026-2027 Golden Boot standings
+preds_2027 <- predict_2027 |>
+  select(Player, Squad, Age, primary_pos,
+         goals_so_far = ucl_gls, ucl_90s_so_far = ucl_90s) |>
+  mutate(
+    pred_preseason = predict(final_pois_fit, new_data = predict_2027)$.pred,
+    # Blend: goals already scored + expected remaining goals (~60% of a deep UCL run left)
+    proj_may_2027  = goals_so_far + 0.60 * pred_preseason
+  )
+
+# Top 15 by Pure Pre-Season Model Forecast
+preds_2027 |>
+  arrange(desc(pred_preseason)) |>
+  slice_head(n = 15)
+
+# Top 15 by Updated May 2027 Projection (incorporating 2026-27 league phase)
+preds_2027 |>
+  arrange(desc(proj_may_2027)) |>
+  slice_head(n = 15)
 ```
