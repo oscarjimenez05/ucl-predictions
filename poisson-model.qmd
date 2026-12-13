@@ -5,14 +5,14 @@ editor: visual
 author: "Eudmarly Gedeon and Oscar Jimenez"
 ---
 
-## Get the data
+## Load the data
 
 ```{r}
 library(tidyverse)
 ```
 
 ```{r}
-domestic_files <- list.files("Domestic data ", pattern = "^player_shooting_.*\\.csv$",
+domestic_files <- list.files("DomesticData", pattern = "^player_shooting_.*\\.csv$",
                              recursive = TRUE, full.names = TRUE)
 
 domestic_shooting <- map_dfr(sort(domestic_files), function(path) {
@@ -23,14 +23,26 @@ domestic_shooting <- map_dfr(sort(domestic_files), function(path) {
 ```
 
 ```{r}
-ucl_player_files <- list.files("Data/player_shooting",
-                                pattern = "^UCL_Player_Shooting_.*\\.csv$",
-                                full.names = TRUE)
+ucl_player_files <- list.files(
+  "Data/player_shooting",
+  pattern = "^UCL_Player_Shooting_.*\\.csv$",
+  full.names = TRUE
+)
+stopifnot("No UCL player files found! Check folder path." = length(ucl_player_files) > 0)
 
 ucl_player_shooting <- map_dfr(sort(ucl_player_files), function(path) {
-  read_csv(path, show_col_types = FALSE) |>
+  read_csv(path, show_col_types = FALSE,
+           col_types = cols(.default = col_character())) |>
     mutate(Season = str_extract(basename(path), "\\d{4}-\\d{4}"))
-})
+}) |>
+  mutate(
+    Age = as.numeric(str_extract(Age, "^\\d+")),
+    across(
+      c(Rk, Born, `90s`, Gls, Sh, SoT, `SoT%`, `Sh/90`, `SoT/90`,
+        `G/Sh`, `G/SoT`, PK, PKatt),
+      as.numeric
+    )
+  )
 ```
 
 ```{r}
@@ -44,34 +56,110 @@ ucl_team <- map_dfr(sort(ucl_team_files), function(path) {
 })
 ```
 
-```{r}
-dim(domestic_shooting)
-dim(ucl_player_shooting)
-dim(ucl_team)
-names(domestic_shooting)
-names(ucl_player_shooting)
-names(ucl_team)
-glimpse(domestic_shooting)
-```
-
-You can add options to executable code like this
+## Clean the data
 
 ```{r}
-domestic_clean <- domestic_shooting |>
+# 1. Helper to standardize club names across UCL & Domestic CSVs
+clean_squad <- function(x) {
+  x |>
+    str_remove("^[a-z]{2,3}\\s+") |>
+    str_squish() |>
+    recode(
+      "Eintracht Frankfurt" = "Frankfurt",
+      "Eint Frankfurt"      = "Frankfurt",
+      "Paris Saint-Germain" = "Paris SG",
+      "Manchester United"   = "Manchester Utd",
+      "Internazionale"      = "Inter",
+      "Borussia Dortmund"   = "Dortmund",
+      "Bayer Leverkusen"    = "Leverkusen",
+      "Atlético de Madrid"  = "Atlético Madrid"
+      # Inspect unmatched clubs across 2000-2026 and append aliases here
+    )
+}
+
+# 2. Clean & deduplicate Domestic data (1 row per Player-Season)
+dom_agg <- domestic_shooting |>
   filter(Mins_Per_90 > 0) |>
   mutate(
-    goals_per_90 = Gls_Standard / Mins_Per_90,
-    shots_per_90 = Sh_Standard / Mins_Per_90,
-    sot_per_90 = SoT_Standard / Mins_Per_90
-  )
-```
+    season_end = as.integer(str_extract(Season, "\\d{4}$")),
+    Squad      = clean_squad(Squad),
+    Pos_clean  = str_remove_all(Pos, ","),
+    primary_pos = str_sub(Pos_clean, 1, 2)
+  ) |>
+  group_by(Player, season_end) |>
+  summarise(
+    dom_league  = League[which.max(Mins_Per_90)],
+    dom_squad   = Squad[which.max(Mins_Per_90)],
+    dom_90s     = sum(Mins_Per_90, na.rm = TRUE),
+    dom_gls     = sum(Gls_Standard, na.rm = TRUE),
+    dom_sot     = sum(SoT_Standard, na.rm = TRUE),
+    dom_pk      = sum(PK_Standard, na.rm = TRUE),
+    dom_pkatt   = sum(PKatt_Standard, na.rm = TRUE),
+    .groups = "drop"
+  ) |>
+  group_by(season_end, dom_league) |>
+  mutate(
+    dom_gls_per90   = dom_gls / dom_90s,
+    dom_sot_per90   = dom_sot / dom_90s,
+    dom_np_gls      = dom_gls - dom_pk,
+    # Era-normalized ordinal / percentile features
+    dom_gls_rank    = min_rank(desc(dom_gls)),
+    dom_gls_pct     = percent_rank(dom_gls),
+    dom_sot90_pct   = percent_rank(dom_sot_per90)
+  ) |>
+  ungroup()
 
-```{r}
-colSums(is.na(domestic_clean))
-domestic_clean |> count(League)
-domestic_clean |> count(Season)
-ucl_player_shooting |> count(Season)
-ucl_team |> count(Season)
-```
+# 3. Clean & deduplicate UCL Team data with era-invariant stage depth
+ucl_team_clean <- ucl_team |>
+  mutate(
+    season_end = as.integer(str_extract(Season, "\\d{4}$")),
+    Squad      = clean_squad(Squad),
+    stage_depth = case_when(
+      Rk == "1"                    ~ 6,
+      Rk == "2"                    ~ 5,
+      Rk == "SF"                   ~ 4,
+      Rk == "QF"                   ~ 3,
+      Rk %in% c("R16", "GR2", "KO") ~ 2,
+      TRUE                         ~ 1   # GR, GR1, Lg
+    ),
+    team_gf_per_mp = GF / MP,
+    team_pts_per_mp = Pts / MP
+  ) |>
+  select(season_end, Squad, team_mp = MP, team_gf = GF,
+         team_gf_per_mp, team_pts_per_mp, stage_depth)
 
-The `echo: false` option disables the printing of code (only output is displayed).
+# 4. Clean & deduplicate UCL Player data (keep FBref ID `-9999`)
+ucl_player_clean <- ucl_player_shooting |>
+  rename(fbref_id = `-9999`) |>
+  mutate(
+    season_end  = as.integer(str_extract(Season, "\\d{4}$")),
+    is_top5     = str_detect(Squad, "^(eng|es|de|it|fr)\\s"),
+    Squad       = clean_squad(Squad),
+    Pos_clean   = str_remove_all(Pos, ","),
+    primary_pos = str_sub(Pos_clean, 1, 2),
+    is_fw       = as.integer(str_detect(Pos_clean, "FW")),
+    is_mf       = as.integer(str_detect(Pos_clean, "MF")),
+    format_max_mp = if_else(season_end <= 2003 | season_end >= 2025, 17, 13)
+  ) |>
+  filter(primary_pos != "GK", `90s` > 0) |>
+  group_by(fbref_id, Player, season_end) |>
+  summarise(
+    Squad         = Squad[which.max(`90s`)],
+    is_top5       = any(is_top5),
+    Age           = first(Age),
+    is_fw         = max(is_fw),
+    is_mf         = max(is_mf),
+    format_max_mp = first(format_max_mp),
+    ucl_90s       = sum(`90s`, na.rm = TRUE),
+    ucl_gls       = sum(Gls, na.rm = TRUE),
+    ucl_sot       = sum(SoT, na.rm = TRUE),
+    ucl_pkatt     = sum(PKatt, na.rm = TRUE),
+    .groups = "drop"
+  ) |>
+  group_by(season_end) |>
+  mutate(
+    ucl_gls_rank = min_rank(desc(ucl_gls)),
+    ucl_gls_pct  = percent_rank(ucl_gls)
+  ) |>
+  ungroup()
+```
